@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T14:45:19.505Z",
-  "checkedAt": "2026-11-28T14:45:19.505Z",
+  "generatedAt": "2026-11-28T15:00:36.270Z",
+  "checkedAt": "2026-11-28T15:00:36.270Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -313,6 +313,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/ai-bionic-eye-breakthrough-restore-sight"
+    },
+    {
+      "id": "034bd0da2106b80a",
+      "title": "Hawker staff probed over leave fraud",
+      "excerpt": "The Food & Environmental Hygiene Department said today that it has initiated a disciplinary investigation into several hawker control officers…",
+      "fullText": "The Food & Environmental Hygiene Department said today that it has initiated a disciplinary investigation into several hawker control officers suspected of fraudulently obtaining approval for temporary absence from duty, purportedly to participate in staff union affairs.\n\nThe department noted that any false declarations or abusive acts will not be tolerated, and that it will take stern disciplinary actions against those found to have committed acts of misconduct.\n\nAs criminal offences may be involved, the department has reported the case to the Police.\n\nThe department emphasised that officers granted approval for temporary absence from duty must comply with all relevant requirements and approval conditions, and that all staff members, including union representatives, must abide by the discipline and integrity standards applicable to civil servants.\n\nApart from initiating a disciplinary investigation into this case, the department will also review the existing mechanism governing the application for and monitoring of staff taking temporary absence from duty to handle union affairs, with a view to preventing abuses without hindering normal union activities.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261128/20261128_201227_918/images/20261128221304143.jpg",
+      "publishedAt": "2026-11-27T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261128/20261128_201227_918.html"
     },
     {
       "id": "21361396237e810c",
@@ -1171,17 +1182,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/apple-tightens-mac-security-ai-agents-seek-your-files"
-    },
-    {
-      "id": "3fe343cc9225e0f9",
-      "title": "CE visits Wang Fuk Court residents",
-      "excerpt": "Chief Executive John Lee recently visited residents affected by the Wang Fuk Court fire in Tai Po who are temporarily…",
-      "fullText": "Chief Executive John Lee recently visited residents affected by the Wang Fuk Court fire in Tai Po who are temporarily staying in Aberdeen to check on their well-being and the progress of their new housing arrangements. He was joined on last Saturday’s visit by Secretary for Home & Youth Affairs Alice Mak and Secretary for Labour & Welfare Chris Sun.\n\nResidents from two households who expect to move into their new units next month told Mr Lee the properties suited their needs. They added that moving in earlier had greatly eased their minds.\n\nThey thanked the Government for its help, including support from the “one social worker per household” scheme and the District Services & Community Care Teams with financial assistance, document replacement and medical arrangements. They also backed the Government’s push for systemic reforms and its fight against bid-rigging.\n\nMr Lee said the Government is deeply saddened by the suffering caused by the fire and will continue to do everything possible to support Wang Fuk Court residents.\n\n“Through the ‘one social worker per household’ mechanism and the Care Teams, we will continue to follow up comprehensively on residents’ needs in relation to supplies, medical care, emotional support and assistance in choosing new accommodation. We will continue to stand by the residents and provide them with appropriate support to help them start a new life,” he said.\n\nMr Lee reiterated that the Government is speeding up long-term housing plans to help residents rebuild their lives quickly. At the same time, it is amending six laws to close loopholes in building maintenance and renovation works so similar incidents do not happen again.\n\nHe stressed that these legal changes will stop criminals and syndicates from exploiting building maintenance and renovation projects for unlawful gain. This will address public concerns about fraud in building repairs.\n\nThe Chief Executive has instructed officials to put residents first, review every stage of building maintenance and renovation and swiftly finish drafting the legislative amendments for the Legislative Council’s scrutiny to strengthen regulation.\n\nThe Government also thanked the Tung Wah Group of Hospitals for offering free legal services to help with property purchase matters.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261125/20261125_162513_250/images/20261125175422518.jpg",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261125/20261125_162513_250.html"
     },
     {
       "id": "ae94d86fc39a8762",
