@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T07:15:20.040Z",
-  "checkedAt": "2026-11-29T07:15:20.040Z",
+  "generatedAt": "2026-11-29T07:30:25.533Z",
+  "checkedAt": "2026-11-29T07:30:25.533Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -214,6 +214,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/11/20261126/20261126_173618_092.html"
+    },
+    {
+      "id": "9711deb8ab42cbca",
+      "title": "129 get CE public service awards",
+      "excerpt": "Chief Executive John Lee today presented the Chief Executive's Commendation for Government/Public Service to 129 recipients on the second day…",
+      "fullText": "Chief Executive John Lee today presented the Chief Executive's Commendation for Government/Public Service to 129 recipients on the second day of the 2026 Honours & Awards Presentation Ceremony, held at the Government House.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261129/20261129_123234_097/images/20261129145433943.jpg",
+      "publishedAt": "2026-11-28T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261129/20261129_123234_097.html"
     },
     {
       "id": "d58e23c09809d1a0",
@@ -1259,17 +1270,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/apple-tightens-mac-security-ai-agents-seek-your-files"
-    },
-    {
-      "id": "ae94d86fc39a8762",
-      "title": "GBA legal conference held in Macao",
-      "excerpt": "Deputy Secretary for Justice Cheung Kwok-kwan today led a delegation to Macao to attend the eighth Greater Bay Area (GBA)…",
-      "fullText": "Deputy Secretary for Justice Cheung Kwok-kwan today led a delegation to Macao to attend the eighth Greater Bay Area (GBA) Legal Departments Joint Conference.\n\nMr Cheung had an in-depth exchange with Guangdong Department of Justice Director-General Chen Xudong and Macao Special Administrative Region Government Secretary for Administration & Justice Wong Sio Chak.\n\nThe conference aims to advance the development of the rule of law in the GBA through the collaborative efforts of the three sides.\n\nDuring the conference, representatives from the legal departments of Guangdong, Hong Kong and Macao held in-depth discussions on key areas including mediation, arbitration, legislative collaboration and nurturing legal talent.\n\nThey have achieved interim progress in formulating and promoting GBA standards, further strengthening their work on aligning mechanisms and rules.\n\nThe three jurisdictions have officially launched the “Platform for Promotion of the GBA Standards on Arbitration & Mediation”.\n\nThe first batch of more than 10 arbitration and mediation institutions has joined the platform. They will work closely with the joint conference to promote the relevant GBA standards and gather feedback from the sectors and users.\n\nThe initiative aims to facilitate the alignment of arbitration and mediation mechanisms among the three jurisdictions and continuously improve the relevant standards.\n\nMr Cheung said the mechanisms for the GBA standards on arbitration and mediation will become more comprehensive upon the platform’s establishment, covering the formulation, promotion and refinement of standards. As a result, he added, these benchmarks are not only created, but also put into practice and continuously refined.\n\nIn addition, Guangdong, Hong Kong and Macao have agreed to advance with research on legislative collaboration.\n\nMr Cheung said the “Task Force on Expediting the Alignment of Rules & Mechanisms in Guangdong, Hong Kong & Macao”, which he leads, is currently being formed. It will co-ordinate with relevant bureaus and support the joint conference’s work.\n\nThe conference also endorsed the GBA Mediator Panel 2026, and the three parties took the opportunity to exchange views on the use of the GBA Arbitrator Panel.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261125/20261125_184527_288/images/20261126114620617.jpg",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261125/20261125_184527_288.html"
     },
     {
       "id": "e65ba6ed19e481fe",
