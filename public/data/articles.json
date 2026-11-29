@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T05:00:29.114Z",
-  "checkedAt": "2026-11-29T05:30:27.115Z",
+  "generatedAt": "2026-11-29T05:45:31.506Z",
+  "checkedAt": "2026-11-29T05:45:31.506Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "28fbc0700590f953",
+      "title": "Urgent probe into Tuen Mun scaffolding net fire",
+      "excerpt": "Labour minister Chris Sun on Sunday said the government would not hesitate to enforce the law if contractors were found…",
+      "fullText": "Labour minister Chris Sun on Sunday said the government would not hesitate to enforce the law if contractors were found to have failed to take any reasonable measures to bar smoking following a fire along a scaffolding net on the exterior of a Tuen Mun industrial building.\n\nMore than 200 people had to evacuate the facility after a No. 1 alarm fire broke out at Raton Industrial Building on Saturday.\n\nThe Fire Services Department said earlier that they preliminarily believed cigarette butts had caused the fire.\n\nSpeaking to reporters, Sun said the government was highly concerned about the incident, and the Labour Department would carry out an urgent investigation.\n\nIt would also carry out a special inspection operation starting on Monday targeting building maintenance sites with large-scale scaffolding to ensure the effective implementation of a complete smoking ban at construction sites that took effect on July 17.\n\n“During which, the Labour Department inspected 7,000 construction sites,” Sun said.\n\n“Whether it’s targeting individuals or contractors that we considered that they had not taken reasonable measures, law enforcement actions had been taken.”\n\nHe added that information provided by the public, including photos and videos, had also helped with officers' work.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T05:37:03.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879648-20261129.htm"
+    },
     {
       "id": "fded87f04f1c30c8",
       "title": "'Over 1k tests done ahead of full opening of bypass'",
@@ -632,17 +643,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879472-20261127.htm"
-    },
-    {
-      "id": "c2ec6aa529d33c22",
-      "title": "Hackers using AI to find loopholes: HKCERT",
-      "excerpt": "Artificial intelligence tools have made it easier for hackers to find and exploit system vulnerabilities, contributing to a recent rise…",
-      "fullText": "Artificial intelligence tools have made it easier for hackers to find and exploit system vulnerabilities, contributing to a recent rise in cyber security incidents and data leaks in Hong Kong, the Hong Kong Computer Emergency Response Team Coordination Centre (HKCERT) said on Friday.\n\nOtto Lee, head of HKCERT at the Productivity Council, told an RTHK programme that 15,877 cyber security incident reports were recorded in 2025, up more than 20 percent and a record high, while 4,404 cases were logged in the third quarter of 2026 alone, a rise of about 15 percent year on year.\n\nLee attributed the trend to three factors: the rapid digital transformation of businesses, which now run websites, mobile apps, cloud services and payment systems; increasingly complex links between systems through application programming interfaces and third-party platforms; and a rise in supply chain attacks, where hackers use one compromised vendor as a springboard to hit several organisations at once.\n\n\"It's like a house that now has many doors. Hackers use AI tools to scan around the clock without interruption, so as long as one of those doors isn't locked properly, they can find a loophole and get in within minutes,\" Lee said.\n\nHe said AI was a major factor, noting that hacking tools previously had to be bought or built but now include AI agents that can be pointed at a domain or a file and automatically hunt for weaknesses.\n\n\"Building a fake website, therefore, is absolutely very simple; in a few minutes you can build a very similar one. Everyone can do it, as long as you use AI,\" he said, adding that the lower cost barrier had created room for profit.\n\nLee also said the growth in reported cases partly reflected greater awareness among organisations of the need to disclose incidents.\n\nHe said the most common weaknesses found in cases reported to HKCERT were unpatched systems, misconfigured databases that left data exposed online, a lack of multi-factor authentication, weak API authorisation, insufficient logging, and organisations holding on to large volumes of sensitive data long after it was needed.\n\nHe urged companies to treat incident response planning as a priority, warning that some firms had no back-ups at all, while others found their back-ups had been stolen or could not be restored.\n\nFor members of the public affected by a data leak, Lee advised them to check the scope of the breach and change their passwords, monitor their accounts and statements for unusual transactions, and be on guard against phishing and fraud, warning that hackers may wait some time before using leaked data.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-27T04:29:33.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879474-20261127.htm"
     },
     {
       "id": "6ef419d3a5be5710",
