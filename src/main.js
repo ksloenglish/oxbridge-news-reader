@@ -25,6 +25,7 @@ import {
   refreshSavedGlosses,
 } from "./lookup.js";
 import { activeSet, loadUi, loadWords, saveUi, saveWords } from "./storage.js";
+import { shellPinForVisualViewport } from "./viewport-pin.js";
 
 const base = import.meta.env.BASE_URL;
 const app = document.querySelector("#app");
@@ -782,21 +783,51 @@ function refreshNewsHighlights() {
 
 // iPad Safari can leave visualViewport.offsetTop > 0 after a bottom overscroll,
 // so the layout top sits under the browser chrome. Nudge the shell only then.
+// Pinch-zoom reuses these events with a smaller visual viewport; shellPin
+// leaves that case alone so the page magnifies and pans instead of reflowing.
 function pinShellToVisualViewport() {
   const vv = window.visualViewport;
   const shell = app.querySelector(":scope > .app");
   if (!vv || !shell) return;
-  const top = Math.max(0, vv.offsetTop);
-  const left = Math.max(0, vv.offsetLeft);
-  const shifted = top > 0.5 || left > 0.5;
-  const heightGap = Math.abs(shell.getBoundingClientRect().height - vv.height);
-  if (!shifted && heightGap <= 2 && !shell.style.transform) return;
-  const frameHeight = `${Math.round((shifted ? top : 0) + vv.height)}px`;
-  document.documentElement.style.height = frameHeight;
-  document.body.style.height = frameHeight;
-  shell.style.height = `${Math.round(vv.height)}px`;
-  shell.style.transform = shifted ? `translate(${left}px, ${top}px)` : "";
-  shell.style.width = left > 0.5 ? `${Math.round(vv.width)}px` : "";
+  const update = shellPinForVisualViewport(
+    {
+      offsetTop: vv.offsetTop,
+      offsetLeft: vv.offsetLeft,
+      width: vv.width,
+      height: vv.height,
+      scale: vv.scale,
+    },
+    {
+      height: shell.getBoundingClientRect().height,
+      pinned: Boolean(shell.style.transform),
+    },
+    { width: window.innerWidth, height: window.innerHeight },
+  );
+  if (update.action === "skip") return;
+  if (update.action === "clear") {
+    clearShellPin(shell);
+    return;
+  }
+  document.documentElement.style.height = update.frameHeight;
+  document.body.style.height = update.frameHeight;
+  shell.style.height = update.shellHeight;
+  shell.style.transform = update.transform;
+  shell.style.width = update.width;
+}
+
+function clearShellPin(shell) {
+  if (
+    !document.documentElement.style.height
+    && !document.body.style.height
+    && !shell.style.height
+    && !shell.style.transform
+    && !shell.style.width
+  ) return;
+  document.documentElement.style.height = "";
+  document.body.style.height = "";
+  shell.style.height = "";
+  shell.style.transform = "";
+  shell.style.width = "";
 }
 
 function watchVisualViewport() {
