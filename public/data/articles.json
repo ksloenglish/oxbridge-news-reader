@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T12:45:18.143Z",
-  "checkedAt": "2026-11-29T13:15:19.355Z",
+  "generatedAt": "2026-11-29T13:30:27.124Z",
+  "checkedAt": "2026-11-29T13:30:27.124Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -324,6 +324,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/data-breach-beginning-what-criminals-may-do-next"
+    },
+    {
+      "id": "41c860acafad9cc9",
+      "title": "INTERPOL meeting to open on Nov 30",
+      "excerpt": "The 94th INTERPOL General Assembly will be held in Hong Kong for four consecutive days starting on Monday, with police…",
+      "fullText": "The 94th INTERPOL General Assembly will be held in Hong Kong for four consecutive days starting on Monday, with police leaders from more than 160 member countries expected to attend.\n\nINTERPOL’s Executive Director of Capacity Building & Innovation Wu Ying told reporters today that INTERPOL's mission is to connect and empower law enforcement for a safer world.\n\n“We are going to review the annual activity plans and how we are going to use our budget, also some directions where we are going to improve and develop our new capabilities that will support law enforcement officers in their fight against crime on a daily basis,” she said.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261129/20261129_191455_567/images/20261129210931932.jpg",
+      "publishedAt": "2026-11-28T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261129/20261129_191455_567.html"
     },
     {
       "id": "84699689b5084d8c",
@@ -1325,17 +1336,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/apple-tightens-mac-security-ai-agents-seek-your-files"
-    },
-    {
-      "id": "e65ba6ed19e481fe",
-      "title": "LCSD follows up on URBTIX incident",
-      "excerpt": "The Leisure & Cultural Services Department confirmed today that, as reported by the URBTIX system contractor yesterday, the system was…",
-      "fullText": "The Leisure & Cultural Services Department confirmed today that, as reported by the URBTIX system contractor yesterday, the system was illegally accessed in a hacking incident.\n\nUpon discovering the incident, the contractor said it took immediate measures to stop the hack and reviewed the system to ensure its normal operation.\n\nThe URBTIX system was developed and is owned by the contractor at its own cost. It mainly provides ticketing services for the department's performance venues.\n\nPreliminary findings suggest that the incident involves the personal data of around 1,300,000 users, including usernames or names, telephone numbers and email addresses. The system does not collect information on users' identity documents and masks credit card information.\n\nThe department said it is highly concerned about the incident and has asked the contractor to conduct a detailed investigation and submit a report. It has also reported the matter to the Police Force, the Security Bureau, the Digital Policy Office (DPO) and the Office of the Privacy Commissioner for Personal Data (PCPD).\n\nAdditionally, the department and the contractor are making arrangements to inform people affected. The department is also consulting the PCPD and the DPO in conducting a comprehensive review of the incident with the contractor, with a view to strengthening protection measures for the system and preventing the recurrence of similar incidents.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261125/20261125_194241_650/images/20261125200737684.jpg",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261125/20261125_194241_650.html"
     },
     {
       "id": "ed9a4078c1858e2d",
