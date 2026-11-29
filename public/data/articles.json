@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T16:15:19.006Z",
-  "checkedAt": "2026-11-29T23:30:25.239Z",
+  "generatedAt": "2026-11-29T23:45:19.055Z",
+  "checkedAt": "2026-11-29T23:45:19.055Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "rthk-world",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 4
+      "articleCount": 5
     },
     {
       "id": "rfa-english",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 13
+      "articleCount": 14
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "5810125714a1b4c4",
+      "title": "Shenzhou mission fills Hong Kong with pride: CE",
+      "excerpt": "Chief Executive John Lee on Monday congratulated the success of the Shenzhou-23 mission on behalf of the SAR, expressing heartfelt…",
+      "fullText": "Chief Executive John Lee on Monday congratulated the success of the Shenzhou-23 mission on behalf of the SAR, expressing heartfelt gratitude to the nation for its staunch support and trust in enabling Hong Kong to take part in the mission.\n\nHong Kong’s first astronaut, Lai Ka-ying, returned safely to earth on Monday morning along with return mission commander Zhang Zhiyuan and Pakistan's first man in space, Muhammad Zeeshan Ali.\n\nIn a statement, Lee said \"The China Manned Space Programme has once again achieved new glory. The successful completion of the Shenzhou-23 mission has filled all Hong Kong citizens with immense excitement and pride.\n\n“As the HKSAR's first payload expert to take part in the country's manned spaceflight mission, Dr Lai Ka-ying has successfully completed her on-orbit scientific research and returned triumphantly… She has contributed Hong Kong's strengths to the country's efforts in building a space power through overcoming difficulties and striving for self-improvement.”\n\nHe added that the SAR government will continue to vigorously promote Hong Kong's development into an international innovation and technology centre and an international hub for high-calibre talent, nurturing more outstanding talent to serve the country's space endeavour.\n\nThe CE also noted that the nation's 15th Five-Year Plan clearly sets out the need to accelerate the building of a space power. Under the strategic direction set out in Hong Kong's First Five-Year Plan, he said the SAR government will continue to deepen co-operation with the country in the fields of aerospace and frontier technologies, and support and promote the active participation of Hong Kong's research institutions and universities in national space research projects.\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T23:39:56.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879709-20261130.htm"
+    },
+    {
+      "id": "d66a0fa02c97b1b0",
+      "title": "Shenzhou-23 returns to earth in successful landing",
+      "excerpt": "Shenzhou-23's return capsule handed safely in Inner Mongolia on Monday morning, bringing home Hong Kong's first astronaut Lai Ka-ying, commander…",
+      "fullText": "Shenzhou-23's return capsule handed safely in Inner Mongolia on Monday morning, bringing home Hong Kong's first astronaut Lai Ka-ying, commander Zhang Zhiyuan and Pakistani astronaut Muhammad Zeeshan Ali.\n\nAll three were brought out of the spacecraft in good health. Upon her exit, Lai said it was the honour of a lifetime to have represented Hong Kong on a national space mission.\n\n“I am deeply grateful to the motherland for giving me this opportunity to realise my dream”, she said.\n\n“Through this journey to space, I deeply felt how Hong Kong and the motherland are always of one heart and mind, bound by the same blood. The motherland will always be our strongest pillar of support.”\n\nLai said she hopes young people in Hong Kong and Macao would work hard and look up to pursue their dreams.\n\nThe landing was deemed a complete success. The China Manned Space Agency said the return capsule first separated from the orbital capsule of the Shenzhou-23 crewed spaceship early on Monday morning, before also splitting from propulsion capsule. It then made the fiery re-entry to earth before the main parachute deployed, guiding the spacecraft down to the Dongfeng landing site in Inner Mongolia.\n\nMedical personnel confirmed that all three astronauts were in good physical condition.\n\nState broadcaster CCTV reported that Lai had delivered a \"perfect\" report after six months on the Shenzhou-23 mission as a payload specialist.\n\nIt said while in orbit, Lai completed scientific experiments on the genetic stability of multiple generations of rice grown in space, as well as how the staple adapted to its environment.\n\nShe also supported her crewmates during spacewalks by operating a robotic arm from inside the cabin – helping them repair a solar wing and install space debris protection devices.\n\nLai and her crewmates also served as \"space teachers\" in a Tiangong Classroom session for Hong Kong and Macao.\n\nCCTV says Lai approached every task with a rigorous attitude and a scientific spirit. It says she would serve as an inspiration for young people – especially those in Hong Kong and Macao – to carry on the nation's 'space dream' and show them the strength of China's scientific and technological prowess.\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T23:28:10.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879707-20261130.htm"
+    },
     {
       "id": "b0cde23202189e89",
       "title": "Banks warn AI agents could leave you paying for mistakes",
@@ -722,17 +744,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879528-20261127.htm"
     },
     {
-      "id": "c7fc1a1a4a513ddf",
-      "title": "90,000 users compromised in SmartPLAY data breach",
-      "excerpt": "Around 90,000 users of the government's SmartPLAY booking system for public sports and recreational facilities were involved in a data…",
-      "fullText": "Around 90,000 users of the government's SmartPLAY booking system for public sports and recreational facilities were involved in a data breach, according to the Office of the Privacy Commissioner for Personal Data (PCPD).\n\nThe privacy watchdog said on Friday that it has launched an investigation after being notified of the incident by the Leisure and Cultural Services Department (LCSD).\n\nThe PCPD said that the compromised personal data may include names, gender, dates of birth, addresses, email addresses, and phone numbers.\n\nIt reminded members of the public to stay vigilant when they receive unknown or suspicious calls, messages, or emails, and refrain from opening attachments, accessing hyperlinks, or disclosing personal data.\n\n\"Even if the caller or message sender is able to state the individual's personal details, they should stop and think before providing further personal data or making payment,\" the office added.\n\nIn a statement, the LCSD said it was informed by the contractor of the breach on Thursday, and immediate measures have since been taken to stop the attack.\n\n\"The incident does not involve information on users' identity documents, and SmartPLAY does not store any information on credit cards or other forms of making payments,\" the statement added.\n\nSystem managers have also temporarily disabled users from recovering lost passwords, asking them instead to visit a physical venue while checks are being performed.\n\nA separate announcement will be made when the function resumes, the LCSD said.\n_____________________________\nLast updated: 2026-11-27 HKT 21:20\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-11-27T11:05:58.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879523-20261127.htm"
-    },
-    {
       "id": "0403e31e5a79f0ae",
       "title": "HK stocks rally as Beijing brings in 'national team'",
       "excerpt": "Mainland stocks leapt to their largest gains in more than two years on Friday and the yuan rallied after Beijing…",
@@ -962,17 +973,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/holiday-shopping-data-needs-cleanup-before-black-friday"
-    },
-    {
-      "id": "90aed9a9324404f3",
-      "title": "Nine hurt in huge explosion at Bangkok oil facility",
-      "excerpt": "A huge explosion rocked an oil facility in eastern Bangkok on Thursday, injuring nine people with three of them in…",
-      "fullText": "A huge explosion rocked an oil facility in eastern Bangkok on Thursday, injuring nine people with three of them in a critical condition, Thai authorities said.\n\nThe blast was so strong that it rattled doors several kilometres away, according to AFP reporters, who saw a column of flames above the site in Phra Khanong followed by thick black smoke.\n\nThai Prime Minister Anutin Charnvirakul has ordered urgent checks on the fire's possible effects on the health and safety of residents near the refinery, the government said in a statement.\n\nEnergy minister Akanat Promphan, visiting the scene, told reporters that the fire appeared to break out at a distillation tower, \"which was at least 100 metres away from the oil depot\", limiting the damage.\n\nThai energy conglomerate Bangchak Corporation, which runs the site, said it brought the situation under control within 30 minutes.\n\nThe cause of the incident was under investigation, it said in a statement.\n\nThe firm later said \"air quality monitoring around the refinery shows normal levels\".\n\nAkanat said authorities tested for carbon monoxide, sulphur dioxide and other contaminants in a one-kilometre radius around the facility and found no irregularities.\n\nBut the government was suspending production at the plant until the energy ministry was confident operations could resume without issue, he said.\n\nPolice told AFP that students from nearby schools had been evacuated, and residents were also asked to leave.\n\nThe Erawan Emergency Medical Centre, which is operated by Bangkok city authorities, reported nine people were injured -- three classified as critical, a change from its initial assessment.\n\nBlack smoke swept across the Thai capital's skyline in the immediate aftermath of the blast.\n\nA city-wide alert sent to mobile phones by Bangkok authorities urged people to avoid the area.\n\nBangchak Corporation's website describes the site as a \"modern complex refinery with a maximum capacity of 120,000 barrels per day\".\n\nAn explosion occurred at the refinery in July 2012, triggering a massive fire but no reported injuries. It was owned at the time by Bangchak Petroleum, which became the Bangchak Corporation.\n\nThe 2012 incident prompted questions about why such a large facility was located near a residential area. (AFP/Xinhua)\n\nEdited by Raymond Yeung",
-      "imageUrl": null,
-      "publishedAt": "2026-11-26T13:01:39.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879405-20261126.htm"
     },
     {
       "id": "227500b60b862fb0",
@@ -1569,28 +1569,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1878806-20261122.htm"
     },
     {
-      "id": "cbaade92878ff249",
-      "title": "China slams US curbs on phone numbers access",
-      "excerpt": "China on Sunday called on the United States to revoke proposed restrictions on Chinese telecom operators' direct access to US…",
-      "fullText": "China on Sunday called on the United States to revoke proposed restrictions on Chinese telecom operators' direct access to US phone numbers, saying the move violates the principles of non-discrimination and fair competition.\n\nThe US Federal Communications Commission (FCC) abused its regulatory powers and overstretched the concept of national security, while making arbitrary accusations against Chinese telecom companies without factual basis and maliciously undermining their operations in the United States, a Commerce Ministry spokesperson noted in response to a media query.\n\nAffected entities include China's three biggest telecom firms: China Unicom, China Telecom and China Mobile.\n\nThe FCC has recently continued to push to decouple and sever supply chains between China and the United States in telecommunications, communications, testing and certification, the spokesperson added.\n\nSuch moves run counter to the important consensus reached by the two heads of state and undermine the stability of China-US economic and trade relations, the spokesperson said.\n\nChina urges the United States to immediately rescind the measures and return to the right way of resolving issues through consultations, the spokesperson said, noting that China will take necessary measures to firmly safeguard its own interests.\n\nThe criticism by Beijing comes after President Xi Jinping hosted his US counterpart Donald Trump at the Apec summit in Shenzhen, where Xi hailed \"stable and improved\" ties with Washington. (Xinhua, with additional reporting by AFP)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-22T08:47:22.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1878787-20261122.htm"
-    },
-    {
-      "id": "166b1fd60007387a",
-      "title": "China ready to speed up Singapore FTA talks: Premier",
-      "excerpt": "Premier Li Qiang said China stands ready to work with Singapore to accelerate negotiations on the China-Singapore Free Trade Agreement…",
-      "fullText": "Premier Li Qiang said China stands ready to work with Singapore to accelerate negotiations on the China-Singapore Free Trade Agreement (FTA) 4.0 and promote a higher level of two-way opening-up.\n\nLi made the remarks on Saturday during talks with Singaporean Prime Minister Lawrence Wong in Beijing.\n\nChina and Singapore signed a Memorandum of Understanding in Shenzhen on Friday to launch negotiations on upgrading the China-Singapore Free Trade Agreement.\n\nKey focus areas include the digital economy, greater cooperation and market access in public procurement, as well as emerging sectors like artificial intelligence.\n\nLi said China is willing to strengthen strategic communication with Singapore, consolidate political mutual trust, support each other on issues concerning their respective core interests and major concerns, and expand practical cooperation.\n\nNoting that China and Singapore share similar approaches to social governance and face many common challenges, Li called for greater exchanges and mutual learning to address an aging population, promote balanced development and improve public services.\n\nWong, for his part, said Singapore looks forward to maintaining closer high-level exchanges with China, strengthening the alignment of development strategies, deepening cooperation in areas such as AI, the digital economy, green energy and connectivity, and enhancing people-to-people and cultural exchanges.\n\nThe Singaporean leader also congratulated China on successfully hosting the Apec summit. (Xinhua/Agencies)\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-11-21T12:37:02.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1878723-20261121.htm"
-    },
-    {
       "id": "c5b148c74c21e782",
       "title": "$500M investment could bring AI robots to your workplace",
       "excerpt": "Genesis AI raised $500 million to expand its general-purpose robot Eno, which learns physical skills from workers wearing special electronic…",
@@ -1743,6 +1721,28 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261118/20261118_182002_711.html"
+    },
+    {
+      "id": "ee3c36d14a72e573",
+      "title": "Villagers in northern Laos are afraid to use river water after rare-earth pond spill",
+      "excerpt": "Government and Chinese-financed mining company say water is safe, but residents are skeptical after animal deaths.",
+      "fullText": "Read a version of this story in Lao .\nAfter ponds at a Chinese-financed rare-earth mining operation burst and potentially contaminated two rivers in northern Laos, villagers living downstream told Radio Free Asia they don’t think the water is safe.\nVillagers in northern Laos fear using river water after drainage ponds at a Chinese-financed rare earth mine burst upstream from their communities.\nOn Nov. 1, several drainage ponds began to overflow at the Laos-China Rare Mineral Development Company North 2 Ltd. in Houaphanh province’s Xam Neua district. The water from the ponds drained into the Nam Vaen River, which flows into the Nam Xam River, which crosses the border into Vietnam.\nThere are approximately 18 affected villages that rely on the two rivers for agriculture, and this is the third rare-earth spill in the area after similar incidents in February 2024 and April 2026.\nAuthorities began an investigation on Nov. 4, consulting with officials from the mining company, who assured the government that the water was safe. But as early as Nov. 6, residents living downstream from the mining operation reported that fish were dying. Later, reports surfaced that birds and livestock like cows and pigs had also died. Authorities suspended mining indefinitely on Nov. 13.\nA dead cow lies in the waters of the Nam Xam river in Houaphanh province, Laos, Nov. 13, 2026.\n(Samakhom Khet 4) The local government should have visited the affected villages instead of just talking to the company, a resident of Muang Vaen village told RFA on condition of anonymity for security reasons.\n“They say there is no contamination, telling the people to be confident that nothing is wrong, but right now, fish are dying in massive numbers,” the villager said. “They didn’t go inspect the downstream area where the incident happened – they didn’t come at all. They went to the site up at the top, listening to them, listening to the company at the project site saying ‘nothing is wrong, this and that.’ They’re just trying to keep people from panicking.”\nDuring the investigation, the mining company told the government that the pond that burst was a natural water storage pond, not a chemical waste storage pond. The company stated it has repaired the water pipes and will compensate damages to two families whose rice fields were damaged, in accordance with the law.\nThe villager said the people still do not dare consume the water or even use it for household chores, despite the assurances from the provincial government that there is no issue and they can use the water as usual.\nA map showing the location of the spill in Houaphanh Province, Laos.\n(RFA) Shortly after the incident, an official of the Houaphanh Provincial Department of Agriculture and Environment told RFA that residents living downstream should temporarily stop using the water until inspection results are available and the problem is resolved.\nLater, on Nov. 15, another official of the same department told RFA that authorities are currently investigating why the animals are dying.\n“Right now, they have fixed it,” the second official said. “Currently, agricultural production can proceed, and the water can be used normally. As for the dead fish and other dead animals, they are still analyzing it.”\nForeign-invested farming, mining and development projects in Laos have sparked friction over cases of environmental pollution and land often taken without proper compensation, leaving villagers fearing retaliation if they speak out.\nSkeptical residents\nResidents have raised questions and demanded that relevant authorities conduct a serious investigation following state media reports clarifying that there was no chemical contamination of the water.\nThey also told RFA that they do not trust the Nov. 4 investigation, after which authorities announced that they found no severe impact and no dead aquatic animals, though there was still an issue with water concentration that might be caused by saltwater seepage from an old mining pit. The authorities at that time said they were waiting for official confirmation test results from the National Water Quality Research Institute.\nBut some of the residents have turned to mountain spring water, which is more difficult to collect, and is insufficient for their livelihoods, they told RFA. They do not trust the government because a similar incident occurred at the same mining operation in 2024. At that time the villagers tested the water themselves and found it was contaminated.\nThe rare earth mine developed by the Laos-China Rare Mineral Development Company North 2 Limited in Xam Neua district, Houaphanh province, Laos, is seen Feb. 27, 2024.\n(Airbus) “Many villages are indirectly affected, so to speak – all 18 or 19 villages here,” a second villager told RFA on condition of anonymity to speak freely. “We cannot use the main river, the Nam Vaen.”\nThe villagers are demanding that authorities help them find replacement water to use for watering vegetables and agricultural production.\n“Right now, for drinking and living water, it’s just mountain spring water and tiny streams, which isn’t enough to water vegetables and other crops,” the second villager said. “We are facing many hardships. They came to inspect and said nothing was wrong, yet we see so many dead fish there. Just like the previous time—when we took the water to get tested and we found contamination. When they took it to get tested, they didn’t find anything.”\nEdited by Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/YCXPLJLJOVFSXLOCKSFWNXD5XY.jpg?auth=7e40cf5785b34206c5ebed02fb62c13061c37bf63e24f4db0bbfa3eb4d8b081f&smart=true&width=1500",
+      "publishedAt": "2026-11-16T23:11:43.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/laos/2026/11/16/laos-water-rare-earth-contamination-china/"
+    },
+    {
+      "id": "3906c31aeea1c326",
+      "title": "Unemployment rate drops to 3.8%",
+      "excerpt": "The seasonally adjusted unemployment rate decreased from 3.9% in the three months from July to September to 3.8% in the…",
+      "fullText": "The seasonally adjusted unemployment rate decreased from 3.9% in the three months from July to September to 3.8% in the period from August to October, the Census & Statistics Department announced today.\n\nThe underemployment rate remained at 2%.\n\nTotal employment was 3,653,800, down 1,200 from the previous three-month period, while the labour force dropped by around 5,800 to 3,804,200.\n\nLooking ahead, Secretary for Labour & Welfare Chris Sun said that the ongoing expansion of the local economy, solid consumption sentiment and continued growth in inbound tourism should render support to the overall labour market conditions.\n\n“The Government will continue to closely monitor the evolving external uncertainties for their potential implications on corporate hiring sentiments and provide job-seekers with appropriate support,\" Mr Sun said.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261117/20261117_163139_927/images/20261117171521395.jpg",
+      "publishedAt": "2026-11-16T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261117/20261117_163139_927.html"
     }
   ]
 }
