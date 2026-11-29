@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T12:15:19.614Z",
-  "checkedAt": "2026-11-29T12:30:25.574Z",
+  "generatedAt": "2026-11-29T12:45:18.143Z",
+  "checkedAt": "2026-11-29T12:45:18.143Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "05257a551eee0b7e",
+      "title": "Evening News on TV32 - Nov 29",
+      "excerpt": "Top stories for Sunday, Nov 29, 2026 - Fresh concerns are raised about smoking at construction sites as scaffolding netting…",
+      "fullText": "Top stories for Sunday, Nov 29, 2026\n\n- Fresh concerns are raised about smoking at construction sites as scaffolding netting goes up in flames.\n\n- Spain votes in an election that could bring the far-right into power.\n\n- Los Angeles is rattled by its biggest quake in years.",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T12:25:13.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879674-20261129.htm"
+    },
     {
       "id": "0b662601891de1ce",
       "title": "Uber Kids lets 10-year-olds ride alone. Would you?",
@@ -676,17 +687,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879523-20261127.htm"
-    },
-    {
-      "id": "59212c66e79e50dd",
-      "title": "InnoParks veteran to lead Hung Shui Kiu Park",
-      "excerpt": "The Hung Shui Kiu Industry Park Company has appointed Yiu Hing-leung as its first chief executive for a three-year term…",
-      "fullText": "The Hung Shui Kiu Industry Park Company has appointed Yiu Hing-leung as its first chief executive for a three-year term starting December 1.\n\nHis appointment followed an open recruitment process and received the approval of the SAR chief executive, the company said.\n\nAccording to authorities, Yiu has spent more than three decades in the technology and industrial sectors.\n\nHe previously held senior roles at Hong Kong Science and Technology Parks Corporation, including chief corporate development officer and head of innofacturing.\n\nWhile there, he drove the conversion of industrial estates into \"InnoParks\" and oversaw projects involving technology and industry clusters and incubation programmes.\n\nJeffrey Lam, chairman of the park company’s board of directors, said Yiu’s experience, business contacts and understanding of Hong Kong’s industrial development made him a strong fit for the role.\n\n\"I have every confidence that, leveraging his expertise and years of experience in driving new industrialisation, Dr Yiu will be able to lead the park company in attracting a high-value-added and diverse range of industries to set up operations and building a thriving industry ecosystem in the long term,\" he said in a statement.\n\nLam also said accelerating the Northern Metropolis is a key objective under Hong Kong’s first five-year plan and that the government-owned company is an important tool for advancing industry there through varied approaches.\n\nThe company is responsible for developing and operating the roughly 27.5-hectare Hung Shui Kiu Industry Park.\n\nIts transport links and proximity to Qianhai in Shenzhen are expected to help attract high-value and smart production, including pharmaceutical manufacturing and food processing.\n\nThe company said it began operating after its board was appointed in the middle of the year and was now working actively to attract enterprises and investment.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-27T09:57:01.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879510-20261127.htm"
     },
     {
       "id": "0403e31e5a79f0ae",
