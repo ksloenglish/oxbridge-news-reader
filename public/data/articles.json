@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T09:45:26.782Z",
-  "checkedAt": "2026-11-29T10:00:31.424Z",
+  "generatedAt": "2026-11-29T10:15:17.666Z",
+  "checkedAt": "2026-11-29T10:15:17.666Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -95,8 +95,19 @@
   ],
   "articles": [
     {
+      "id": "000d77ca89788caa",
+      "title": "Privacy watchdog probes Prudential data breach",
+      "excerpt": "Insurance firm Prudential has reported a data breach that involved unauthorised access to its servicing portal, leading to the disclosure…",
+      "fullText": "Insurance firm Prudential has reported a data breach that involved unauthorised access to its servicing portal, leading to the disclosure of some customer information.\n\nIn a notice posted on its website, Prudential said its services were not impacted by the incident on Thursday, and customers could continue to access services through its customer portal as usual.\n\nThe insurer said it was notifying affected customers and would offer assistance when necessary.\n\nIt also urged customers to stay vigilant against suspicious calls, emails and messages amid a rise in cybersecurity incidents around the world.\n\nThe Office of the Privacy Commissioner for Personal Data said it had been informed of the incident and had launched a compliance check.\n\nThe insurer was still checking the number of affected customers and the types of personal data involved, the privacy watchdog said.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T10:08:14.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879662-20261129.htm"
+    },
+    {
       "id": "f339e56b5da98e55",
-      "title": "Pakistani astronaut completes first space experiment",
+      "title": "Pakistani astronaut completes space experiment",
       "excerpt": "Pakistani astronaut Muhammad Zeeshan Ali completed his assigned experiment involving photosynthetic cyanobacteria aboard China's Tiangong space station on Saturday, his…",
       "fullText": "Pakistani astronaut Muhammad Zeeshan Ali completed his assigned experiment involving photosynthetic cyanobacteria aboard China's Tiangong space station on Saturday, his fourth day in the space station.\n\nAli arrived at the space station aboard the Shenzhou-24 spacecraft on Wednesday, together with Chinese astronauts Tang Hongbo and Wu Yi, becoming the first foreign astronaut to do so.\n\nDuring the Shenzhou-24 mission, four scientific experiments under China-Pakistan international cooperation will be carried out in the space station for the first time.\n\nThe Pakistani side led the design of the experiment plans and the demonstration of scientific objectives, while the Chinese side provided engineering support to facilitate their implementation.\n\nThe experiment materials, including photosynthetic cyanobacteria, the grain crop quinoa, graphene hybrid composite materials and carbon fiber composite materials, had arrived at the space station in advance.\n\nOne of Ali's assigned tasks was to conduct the cyanobacteria experiment. Already adapted to life in space, Ali pulled himself along the handrails and glided effortlessly into the Wentian lab module.\n\nMeanwhile, experts from China and Pakistan on the ground in Beijing were ready to provide support. Once the space-ground communication link was established, Ali began his work in coordination with the scientists.\n\nAli took out the container used for the photosynthetic cyanobacteria experiment, and used a camera to document the cyanobacteria's growth. The images were jointly interpreted by the space and ground teams. Then he gently shook the container according to the experiment procedures, before completing another round of photographing and transmission of images.\n\nThe choice of cyanobacteria as a research subject was particularly significant.\n\nCyanobacteria are the oldest oxygenic photosynthetic organisms on Earth and are considered promising candidate species for developing closed-loop ecosystems in space.\n\nThey can absorb carbon dioxide and release oxygen while also being rich in high-quality protein. These characteristics make them valuable subjects for research into stable and controllable extraterrestrial life-support systems, a key challenge for humanity as it ventures into deep space.\n\n\"At present, the first round of in-orbit sampling for the cyanobacteria experiment has been completed, and the remaining batches of cyanobacteria will be sampled and preserved later as planned,\" said Zhang Yuxin, an engineer at the Technology and Engineering Center for Space Utilization under the Chinese Academy of Sciences.\n\nAli will return to Earth with the Shenzhou-23 astronauts Zhang Zhiyuan and Hong Kong's Lai Ka-ying.\n\nShenzhou-23 astronaut Zhu Yangzhu, who has already spent six months in orbit for a year-long stay experiment, will remain aboard the space station for the Shenzhou-24 mission together with commander Tang Hongbo and astronaut Wu Yi.\n\nWhen Ali returns to Earth, he will bring back the first batch of cyanobacteria samples for the research team to conduct further in-depth analysis and research. (Xinhua)\n\nEdited by Edmond Fong",
       "imageUrl": null,
@@ -676,17 +687,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879494-20261127.htm"
-    },
-    {
-      "id": "855951731f1d4aee",
-      "title": "Police, retailers warn of data breaches and scams",
-      "excerpt": "Authorities and retailers have warned that weak application programming interface (API) security and AI-driven attacks are fuelling a rise in…",
-      "fullText": "Authorities and retailers have warned that weak application programming interface (API) security and AI-driven attacks are fuelling a rise in data breaches and precision scams.\n\nThe warning came at a joint press conference by the police, the Office of the Privacy Commissioner for Personal Data (PCPD), the Computer Emergency Response Team Coordination Centre and the Retail Management Association, which said the threats cut across industries and borders.\n\nSuperintendent Rachel Hui of the cyber security and technology crime bureau disclosed that a single breach at a chain retailer in November exposed the data of more than one million customers.\n\n\"These over one million hits were actually done within several days. It would never be done by a human. It is not a human speed,\" she said.\n\nHui said police were taking a proactive approach, including monitoring the dark web for leaked data.\n\n\"We can find that there are affected organisations that ... have never reported [these cases] to the police or the PCPD, but they have their data leaked or have something left on the dark web,\" she said.\n\n\"So what we are actually doing is to work with [them] to proactively alert those organisations to plug their loopholes.\"\n\nThe data breach of the retailer was among 11 cases linked to API vulnerabilities out of 30 cyber incidents that the police handled between October 1 and November 24.\n\nAPI keys, the police said, are often written directly into app or website source code, allowing attackers to extract them and access backend databases when identity checks and rate limits are weak.\n\nThe PCPD said it had received 330 data-breach notifications by November 25, up nearly 50 percent from 223 in the same period last year.\n\nOf these breaches, 156 involved hacking, more than double the 75 cases a year earlier.\n\nMeanwhile, the coordination centre said it had handled more than 14,000 cybersecurity incidents in the first 10 months of the year, up more than seven percent year on year, with phishing remaining the most serious category.\n\nOfficers warned that leaked order details are increasingly being used for precision scams.\n\nFraudsters pose as customer service staff, cite real purchase information, claim a refund or compensation is due, and then send fake links or apps to steal banking passwords, one-time codes and credit-card data.\n\nPolice stressed that genuine refunds do not require bank passwords or verification codes, and urged residents to verify requests through official channels, use the Scameter search engine and call the anti-scam hotline if in doubt.\n\nThe agencies urged companies to adopt a “zero trust” approach, inventory their systems and APIs, separate testing and production systems, patch vulnerabilities, monitor for abnormal activity and report breaches promptly.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-27T06:55:37.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879484-20261127.htm"
     },
     {
       "id": "6ef419d3a5be5710",
