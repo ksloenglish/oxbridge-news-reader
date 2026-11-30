@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T14:15:31.358Z",
-  "checkedAt": "2026-11-30T14:30:26.552Z",
+  "generatedAt": "2026-11-30T14:45:20.994Z",
+  "checkedAt": "2026-11-30T14:45:20.994Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "4a4209222582757a",
+      "title": "Quality HealthCare reports data breach",
+      "excerpt": "Quality HealthCare Medical Services is the latest company to report a data-breach incident relating to one of its databases. Health…",
+      "fullText": "Quality HealthCare Medical Services is the latest company to report a data-breach incident relating to one of its databases.\n\nHealth authorities said they were notified by the private healthcare provider on Monday over unauthorised access recently to certain personal data, including names, birth dates, HKID numbers and phone numbers.\n\nThe Health Bureau said it has since suspended the healthcare provider’s connection to the eHealth system until security risks are confirmed to be under control to ensure the system’s security and integrity, and the database concerned has no direct connection to the eHealth system.\n\n“During this period, the overall operation of eHealth has remained normal, and there is no evidence indicating that the eHealth system has been compromised or that any personal data within the system has been leaked,” the bureau said in a statement.\n\nQuality HealthCare said in a statement that it has taken immediate steps to contain the incident and imposed additional security measures.\n\n\"Our core clinical systems were not involved, and no patient health records, credit card details or payment information were accessed,\" it added.\n\nThe Department of Health has asked the healthcare provider to submit a detailed investigation report within four weeks.\n\nIt will assess if Quality HealthCare has contravened Private Healthcare Facilities Ordinance or the relevant code of practice, and take necessary actions.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T14:22:12.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879827-20261130.htm"
+    },
     {
       "id": "a826a121b98391f3",
       "title": "Students' physical activity remains low, study finds",
@@ -632,17 +643,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879650-20261129.htm"
-    },
-    {
-      "id": "28fbc0700590f953",
-      "title": "Urgent probe into Tuen Mun scaffolding net fire",
-      "excerpt": "Labour minister Chris Sun on Sunday said the government would not hesitate to enforce the law if contractors were found…",
-      "fullText": "Labour minister Chris Sun on Sunday said the government would not hesitate to enforce the law if contractors were found to have failed to take any reasonable measures to bar smoking following a fire along a scaffolding net on the exterior of a Tuen Mun industrial building.\n\nMore than 200 people had to evacuate the facility after a No. 1 alarm fire broke out at Raton Industrial Building on Saturday.\n\nThe Fire Services Department said earlier that they preliminarily believed cigarette butts had caused the fire.\n\nSpeaking to reporters, Sun said the government was highly concerned about the incident, and the Labour Department would carry out an urgent investigation.\n\nIt would also carry out a special inspection operation starting on Monday targeting building maintenance sites with large-scale scaffolding to ensure the effective implementation of a complete smoking ban at construction sites that took effect on July 17.\n\n“During this time, the Labour Department inspected more than 7,000 construction sites,” Sun said.\n\n“Whether it’s targeting individuals or contractors that we considered that they had not taken reasonable measures, law enforcement actions had been taken.”\n\nHe added that information provided by the public, including photos and videos, had also helped with officers' work.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T05:37:03.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879648-20261129.htm"
     },
     {
       "id": "195920bfd8d758ba",
