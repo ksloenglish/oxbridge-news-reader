@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T15:00:40.219Z",
-  "checkedAt": "2026-11-30T15:00:40.219Z",
+  "generatedAt": "2026-11-30T15:15:23.299Z",
+  "checkedAt": "2026-11-30T15:15:23.299Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -489,6 +489,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_121455_918.html"
+    },
+    {
+      "id": "a6f6123df2e048ee",
+      "title": "Tuen Mun site fire probe launched",
+      "excerpt": "The Labour Department has launched an on-site investigation to identify the cause of a November 28 fire at a Tuen…",
+      "fullText": "The Labour Department has launched an on-site investigation to identify the cause of a November 28 fire at a Tuen Mun industrial building maintenance site, suspending all work on the external wall scaffolding.\n\nIn a statement, the department said it is deeply concerned about the incident and is targeting high-fire-risk sites to protect workers.\n\nIt has issued suspension notices to the contractors involved, barring them from resuming work until adequate safety measures are in place to reduce the hazards.\n\nThe department also plans to prosecute the contractors for failing to take all reasonable steps to enforce the site’s smoking ban.\n\nToday, the department began a special enforcement operation at high-fire-risk sites, inspecting fire prevention, smoking ban enforcement and emergency arrangements at building maintenance projects with large-scale scaffolding. It stressed that strict enforcement action will follow if fire risk controls are not properly implemented.\n\nThe department noted that the Construction Sites (Safety) Regulations and other related anti-smoking laws prohibit anyone from smoking on construction sites, with offenders facing a $3,000 fixed penalty. Principal contractors and subcontractors must take all reasonable measures to enforce the ban, or face a maximum fine of $400,000 for any breaches.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_200601_388/images/20261130220822042.jpg",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_200601_388.html"
     },
     {
       "id": "bb3ba004871c5209",
@@ -1039,17 +1050,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/housefishing-could-fool-you-ai-real-estate-photos"
-    },
-    {
-      "id": "1e01058b77899266",
-      "title": "Bypass set to open fully on Dec 6",
-      "excerpt": "The Kowloon Bay Section of the Central Kowloon Bypass will open for traffic at 7am on December 6, completing the…",
-      "fullText": "The Kowloon Bay Section of the Central Kowloon Bypass will open for traffic at 7am on December 6, completing the road’s commissioning.\n\nA flat toll of $8 will be charged for all vehicle types via the HKeToll system upon commissioning.\n\nTogether with the already commissioned Yau Ma Tei Section of the bypass, and the Tseung Kwan O-Lam Tin Tunnel, the new section makes up Route 6, linking Tseung Kwan O, Kowloon East and Kowloon West.\n\nThe Civil Engineering & Development Department said that Route 6 will cut peak-hour journey times between Tseung Kwan O and Yau Ma Tei to about 12 minutes, while relieving congestion along major Kwun Tong corridors such as the Kwun Tong Bypass and Kwun Tong Road.\n\nThe Kowloon Bay Section is about 3.4 kilometres long, including 3.1km in the form of tunnels. Various innovative technologies were adopted in its construction. For example, the subsea tunnel section was constructed using two 14-metre-wide Tunnel Boring Machines, averting the need for reclamation and maintaining the operation of waterfront facilities during the works.\n\nFrom midnight to 7am on December 6, the Yau Ma Tei Section will be temporarily closed to allow for updates to traffic signs and road markings as well as final preparatory work for the HKeToll system.\n\nFollowing full commissioning of the bypass at 7am on December 6, new traffic, public transport and toll arrangements will be implemented.\n\nWith the addition of the Kowloon Bay Section, the number of bus routes operating via Route 6 will reach 20 by the end of this year, offering about 300 trips daily.\n\nHighlighting that traffic may be heavier in the initial period as motorists take time to adapt to new road sections, the Transport Department urged motorists to watch the videos in its driving guide , and choose appropriate routes based on actual traffic conditions.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261127/20261127_130149_374/images/20261127142313972.jpg",
-      "publishedAt": "2026-11-26T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261127/20261127_130149_374.html"
     },
     {
       "id": "3235dca747e71f47",
