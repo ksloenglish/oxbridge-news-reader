@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T09:45:19.213Z",
-  "checkedAt": "2026-11-30T10:30:34.191Z",
+  "generatedAt": "2026-11-30T10:45:21.106Z",
+  "checkedAt": "2026-11-30T10:45:21.106Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -368,6 +368,17 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879707-20261130.htm"
+    },
+    {
+      "id": "2284da3e86675cf2",
+      "title": "Views sought on transparency",
+      "excerpt": "The Financial Services & the Treasury Bureau today announced the start of a two-month public consultation on legislative proposals aimed…",
+      "fullText": "The Financial Services & the Treasury Bureau today announced the start of a two-month public consultation on legislative proposals aimed at enhancing the beneficial ownership transparency of companies and express trusts.\n\nIn light of the latest international anti-money laundering standards, the proposals cover local companies, registered non-Hong Kong companies and express trusts.\n\nThe consultation document also proposes enhanced supervision of certified public accountants providing trust or company services.\n\nSpecific proposals include extending the existing requirement for local companies to keep a significant controllers register to registered non-Hong Kong companies, and requiring such information to be reported to the Companies Registry.\n\nRegarding express trusts, Hong Kong will continue with the existing system, under which trust registration is not required.\n\nThe Government aims to introduce an amendment bill into the Legislative Council next year, with a view to implementing the new arrangements progressively, tentatively starting from around mid-2028.\n\nMembers of the public can submit their views by email , or by mail to 15/F, Queensway Government Offices, 66 Queensway, Hong Kong.\n\nThe public consultation will end on January 29.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_173304_558/images/20261130182701961.jpg",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_173304_558.html"
     },
     {
       "id": "3cf9c1010b250e4b",
@@ -1050,17 +1061,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/11/20261127/20261127_193618_305.html"
-    },
-    {
-      "id": "661ef462e4710a7c",
-      "title": "FS promotes ties in the Netherlands",
-      "excerpt": "Leading a delegation to the Netherlands, Financial Secretary Paul Chan attended several events, including an exchange session in Amsterdam aimed…",
-      "fullText": "Leading a delegation to the Netherlands, Financial Secretary Paul Chan attended several events, including an exchange session in Amsterdam aimed at boosting co-operation between Hong Kong and the Netherlands.\n\nYesterday morning, Mr Chan and the delegation joined an exchange session in Amsterdam co-organised by the Hong Kong Trade Development Council (HKTDC), Amsterdam Trade & Invest, StartupAmsterdam and Amsterdam Science Park.\n\nDuring the session, Amsterdam representatives briefed the delegation on how the city develops its innovation and technology (I&T) ecosystem and outlined its priority areas in research and industry. They also explained how the city fosters close collaboration among universities, research institutes, investors and businesses to bring research outcomes from the laboratory to the market.\n\nSpeaking at a keynote luncheon, Mr Chan gave an update on Hong Kong’s latest economic situation. Addressing Dutch businesses and young innovators, he highlighted the city’s quality lifestyle and encouraged everyone to visit Hong Kong to experience its vibrancy and opportunities first-hand.\n\nIn the afternoon, Mr Chan and the delegation travelled to Leiden to visit the Netherlands’ largest bioscience park. Both sides explored partnership opportunities across various areas, including closer collaboration between the science parks of the two places.\n\nThe Financial Secretary then visited the Centre for Human Drug Research in Leiden, which specialises in early-stage clinical research, to learn about its facilities and work.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261127/20261127_105213_864/images/20261127124010747.jpg",
-      "publishedAt": "2026-11-26T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261127/20261127_105213_864.html"
     },
     {
       "id": "7499d9a98c605429",
