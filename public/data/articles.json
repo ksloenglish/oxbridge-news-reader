@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T11:45:34.233Z",
-  "checkedAt": "2026-11-30T11:45:34.233Z",
+  "generatedAt": "2026-11-30T11:55:39.633Z",
+  "checkedAt": "2026-11-30T11:55:39.633Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "2277aede09ec71e2",
+      "title": "Duterte pleads not guilty in ICC trial",
+      "excerpt": "Former Philippines president Rodrigo Duterte pleaded not guilty to all charges of crimes against humanity as his landmark International Criminal…",
+      "fullText": "Former Philippines president Rodrigo Duterte pleaded not guilty to all charges of crimes against humanity as his landmark International Criminal Court trial opened on Monday over murders allegedly committed during his \"war on drugs\".\n\nDuterte faces three counts of co-conspiring to commit murders as part of his crackdown on drug users and pushers, first as mayor of the city of Davao and then president of the Philippines.\n\n\"I plead not guilty to all three charges,\" the 81-year-old said in English after rising to address presiding judge Joanna Korner.\n\nDressed in a grey suit with no tie, Duterte was ushered into the courtroom flanked by armed guards, becoming the first former Asian leader to stand trial at the ICC.\n\nKorner said he could remain seated, but Duterte – whose fragile health has been at the heart of pre-trial proceedings – struggled to his feet anyway.\n\nA video was played in court warning spectators in the packed public gallery that the trial could be upsetting, inviting them to leave if they became emotional.\n\nDozens of Duterte backers gathered outside to show support for their former leader, chanting \"Bring Him Home\" at the glass court building in The Hague.\n\nFor victims' families, the trial is the culmination of 10 years fighting for justice for loved ones subjected to extrajudicial killings.\n\nAt a church hall in Manila, family members of victims booed as Duterte's face appeared on a large screen, then sat largely in silence as he entered his plea.\n\nMinutes earlier, Marissa Lazaro, 55, had burst into tears as she recounted her family's ordeal, recalling how her 20-year-old son, Chris, was killed in August 2017 during the drug war.\n\n\"(Duterte) is very fortunate because he will undergo a trial. He will have the chance to speak,\" she said.\n\n\"Our family members were never given the opportunity to stand trial, never given the chance to speak, and never allowed to be with their families to defend themselves. Instead, they were killed while completely defenceless,\" she said.\n\nThe trial will last months, likely years, with prosecutors racing against time to secure a conviction against a man in his 80s in poor health.\n\nProsecutors have selected 84 alleged murders to illustrate what they say was a \"widespread and systematic attack\" against the people of the Philippines that cost the lives of thousands.\n\nThe trial, arguably the highest-profile case ever heard at the ICC, shows that \"no one is above the law... regardless of their position,\" said deputy prosecutor Nazhat Shameem Khan in her opening statement.\n\nFellow prosecutor Julian Nicholls played a four-minute \"compilation video\" of Duterte's presidential election campaign, during which he vowed to kill drug pushers.\n\n\"He was elected as president and he really did kill people, his own people, the men, women and children of the Philippines. This is the man before you,\" said Nicholls.\n\nAfter what Nicholls said was \"decades of terrorising and murdering citizens of Davao city\", Duterte carried out his campaign pledge, he alleged.\n\n\"The evidence in this trial will show, he did exactly what he said he would, murdering thousands of Filipino people.\"\n\nAs the video played, Duterte followed closely, occasionally appearing to break out in a smile.\n\nAfter the prosecution's opening statement, victims' representatives will speak, then finally the lead lawyer for the defence will set out their case.\n\nFollowing these opening skirmishes, the prosecution will set out its full case, expected to involve as many as 100 witnesses spread over several months of questioning.\n\nThe case for the defence, led by experienced British lawyer Peter Haynes, is that the killings alleged do not amount to crimes against humanity – the required bar for the ICC to issue a verdict.\n\n\"There was no state or organisational policy to murder. This is not a crimes against humanity case and, as such, does not belong before this court,\" Haynes wrote in his pre-trial briefing.\n\nCentral to the case has been the health of Duterte, with the defence saying he is unable to reliably remember anything that happened during the period in question.\n\nThe former president is unlikely to give testimony himself but is expected to appear in court daily despite what the defence says is his poor health.\n\nWith the United States vowing to dismantle the ICC \"brick-by-brick\", the high-profile case assumes huge importance, said Carsten Stahn, professor of international criminal law and global justice at the University of Leiden.\n\n\"I think it's one of the most important cases ever for the ICC,\" said Stahn. (AFP)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T11:41:44.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879797-20261130.htm"
+    },
     {
       "id": "4803161b8a08dd89",
       "title": "Outgoing HA chair says development goals achieved",
@@ -929,17 +940,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/11/20261128/20261128_140212_299.html"
-    },
-    {
-      "id": "ef9e1bdc59d3e292",
-      "title": "Hackers breach US Air Force cloud computing platform",
-      "excerpt": "Hackers have breached the US Air Force's flagship cloud computing platform, three people familiar with the matter told Reuters, in…",
-      "fullText": "Hackers have breached the US Air Force's flagship cloud computing platform, three people familiar with the matter told Reuters, in a development that could jeopardise a vast swathe of sensitive tactical, personnel and logistics data.\n\nThe intrusion at Cloud One was discovered within the past month or so during work to upgrade the system, two of the people said, adding that the discovery has led to disruption across the platform.\n\nReuters could not establish the identity of the hackers, the full scope of the intrusion or whether any data had been stolen.\n\nIn a statement to Reuters, the Air Force said it \"does not comment on the security posture, vulnerabilities or operational status of specific networks and systems\".\n\n\"We continuously take prudent measures to protect Department (of the Air Force) information, systems and mission capabilities,\" it added.\n\nInitiated in 2017, Cloud One was meant to serve as a one-stop shop for the Air Force's IT needs, combining the resources of four operators — Microsoft, Amazon, Oracle and Alphabet — to power scores of applications including those that manage personnel data and pay or logistics and maintenance.\n\nAmong them are the Air Force's Cloud-Based Command and Control, which collates air defence radar and other data feeds from across North America, and the Theater Integrated Combat Munitions System, which tracks bombs and missiles across more than 200 US Air Force locations worldwide.\n\nCloud One is among the US military's largest cloud platforms, according to two sources.\n\n\"A breach here is a big deal,\" one source said.\n\nInvestigators have called in Cyber Command, the US military's cyber force, to assess the damage, one source said. Cyber Command did not respond to requests for comment.\n\nThe news of the breach comes amid heightened anxiety over AI-powered intrusions, a particularly serious problem for cloud-based networks because AI models can swiftly detect weaknesses across wide surface areas.\n\nThe US government has already been dealing with the fallout from at least six other recently disclosed cyber incidents, including two at the FBI, a previous hack of Pentagon data, a recent leak of Department of Homeland Security personnel information, a breach affecting at least two spy agencies and a hack at the Treasury Department. (Reuters)\n\nEdited by Raymond Yeung",
-      "imageUrl": null,
-      "publishedAt": "2026-11-27T14:38:11.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879538-20261127.htm"
     },
     {
       "id": "dc03af86f70477a0",
