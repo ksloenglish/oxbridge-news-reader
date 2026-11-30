@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T02:00:28.380Z",
-  "checkedAt": "2026-11-30T02:03:21.754Z",
+  "generatedAt": "2026-11-30T02:15:19.860Z",
+  "checkedAt": "2026-11-30T02:15:19.860Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 5
+      "articleCount": 6
     },
     {
       "id": "rfa-english",
@@ -101,8 +101,8 @@
       "fullText": "The leader of the Democratic Republic of Korea (DPRK) Kim Jong-un will travel to China on a state visit at the invitation of President Xi Jinping.\n\nA spokesperson for the International Department of the Communist Party of China (CPC) Central Committee confirmed on Monday that the visit would go ahead, with DPRK state media also confirming the visit would proceed.\n\nThe actual dates of the visit is to be confirmed.\n\nThe visit would mark Kim's second meeting with Xi this year, following his visit to Pyongyang in June, when they agreed to expand cooperation and strengthen strategic communication.\n\nKim also undertook a single-day visit to the border city of Dandong in October, crossing the recently opened New Yalu River Bridge and meeting Wang Huning, China's fourth-highest-ranking official. (Xinhua/Reuters)\n\nEdited by Altis Wong",
       "imageUrl": null,
       "publishedAt": "2026-11-30T01:50:01.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879732-20261130.htm"
     },
     {
@@ -1558,17 +1558,6 @@
       "link": "https://www.foxnews.com/tech/what-really-happens-when-you-need-help-restoring-your-identity"
     },
     {
-      "id": "0776aed07c5c2607",
-      "title": "Cruise industry sails into new era with vessel's debut",
-      "excerpt": "China's second domestically built large cruise ship, Adora Flora City, embarked on its maiden voyage on Sunday, marking a new…",
-      "fullText": "China's second domestically built large cruise ship, Adora Flora City, embarked on its maiden voyage on Sunday, marking a new step in the country's efforts to expand cruise tourism and boost consumption.\n\nCarrying more than 3,800 passengers, the ship departed from Guangzhou on a six-day, five-night journey to Hong Kong and Hue, Vietnam.\n\nMeasuring 341 metres in length and with a gross tonnage of 141,900, the vessel has 2,130 cabins and can accommodate up to 5,232 passengers.\n\nConstruction of Adora Flora City began in August 2022. Operated by Adora Cruises under China Tourism Group, it was delivered in Shanghai on November 6 and embarked on its first trial voyage on November 9.\n\nShi Dai, chairperson of China Tourism Group, said the company is using cruise operations to drive the development of integrated cultural tourism products and travel experiences, aiming to set a new benchmark for vacations at sea.\n\nAdora Flora City is larger and features a more streamlined design than its sister ship, Adora Magic City, China's first domestically built large cruise ship.\n\nAdora Magic City began commercial operations in January 2024 and has since completed about 250 voyages.\n\nHu Zhenyu, deputy director of the Qianhai branch of the China Development Institute, said the entry into service of two domestically built large cruise ships marks a new phase for China's cruise industry.\n\nThe development will not only expand the range of high-quality marine tourism products but also create new drivers of consumption in coastal areas, Hu said.\n\nIn 2027, Adora Flora City is scheduled to undertake over 50 international voyages from its home port in Guangzhou, offering both short getaways and longer itineraries to destinations including Vietnam, Malaysia and Brunei.\n\nThe ship will also offer voyages with no scheduled port calls, allowing passengers to enjoy the cruise ship as a destination in itself.\n\nOn Sunday, the vessel departed from the Guangzhou Nansha International Cruise Home Port, one of China's largest integrated cruise port complexes.\n\nA duty-free store at the terminal also opened, adding a fresh shopping option for cruise passengers.\n\nThe maiden voyage comes as China seeks to expand tourism consumption.\n\nA 15th Five-Year Plan (2026-2030) for cultural and tourism development calls for boosting spending on cruise and yacht tours, among other specialised tourism offerings. (Reporting by Xinhua)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-22T12:12:30.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1878806-20261122.htm"
-    },
-    {
       "id": "c5b148c74c21e782",
       "title": "$500M investment could bring AI robots to your workplace",
       "excerpt": "Genesis AI raised $500 million to expand its general-purpose robot Eno, which learns physical skills from workers wearing special electronic…",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261117/20261117_163139_927.html"
+    },
+    {
+      "id": "82d83b459164b524",
+      "title": "Mainland uni applications to open",
+      "excerpt": "Candidates planning to enrol in the Scheme for Admission of Hong Kong Students to Mainland Higher Education Institutions can apply…",
+      "fullText": "Candidates planning to enrol in the Scheme for Admission of Hong Kong Students to Mainland Higher Education Institutions can apply online from December 1 to 31, the Education Bureau said today.\n\nThe number of Chinese Mainland institutions participating in the scheme will increase to 169 for the 2027/28 academic year. Located in 21 provinces or municipalities and two autonomous regions, they will accept applications from candidates taking the Hong Kong Diploma of Secondary Education (HKDSE) Examination in 2027.\n\nThe Education Bureau encourages Hong Kong students to study on the Chinese Mainland via the scheme, thereby seizing opportunities to learn about the country’s social, economic and cultural landscape, and to bolster their own development.\n\nThe bureau said it will continue discussions to enable more renowned Mainland institutions to participate in the scheme, with a view to providing students with multiple higher education pathways and opportunities to connect with the country’s development.\n\nStudents should review their submitted application details online before January 10, 2027, while those providing supplementary information should do so before January 23. Students who pass the application verification process should pay the enrolment fee by January 31.\n\nInstitutions will announce admission results in late July next year. They may also arrange for supplementary enrolment depending on the enrolment situation.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261116/20261116_131421_792/images/20261116145800291.jpg",
+      "publishedAt": "2026-11-15T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261116/20261116_131421_792.html"
     }
   ]
 }
