@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T11:55:39.633Z",
-  "checkedAt": "2026-11-30T12:30:38.393Z",
+  "generatedAt": "2026-11-30T12:45:33.008Z",
+  "checkedAt": "2026-11-30T12:45:33.008Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "8556e2804b92e6d7",
+      "title": "Evening News on TV32 - Nov 30",
+      "excerpt": "Top stories for Monday, Nov 30, 2026 - Hong Kong astronaut Lai Ka-ying returns to Earth. - Interpol's general assembly…",
+      "fullText": "Top stories for Monday, Nov 30, 2026\n\n- Hong Kong astronaut Lai Ka-ying returns to Earth.\n\n- Interpol's general assembly begins in Wan Chai.\n\n- The government says it's come up with a host of measures to prevent data breaches.",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T12:34:05.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879818-20261130.htm"
+    },
     {
       "id": "2277aede09ec71e2",
       "title": "Duterte pleads not guilty in ICC trial",
@@ -632,17 +643,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879645-20261129.htm"
-    },
-    {
-      "id": "9e6d43728fd09174",
-      "title": "Tuen Mun scaffolding fire 'likely caused by cigarette'",
-      "excerpt": "Security chief Chris Tang said the fire that broke out along a scaffolding net on the exterior wall of a…",
-      "fullText": "Security chief Chris Tang said the fire that broke out along a scaffolding net on the exterior wall of a Tuen Mun industrial building on Saturday was likely caused by a cigarette butt.\n\nThe No. 1 alarm fire at Raton Industrial Building started at around 2pm, forcing some 200 people to evacuate the facility.\n\nSpeaking on a Commercial Radio programme on Sunday, Tang said fire-retardant scaffolding nets could still catch fire if an ignition source persists.\n\n\"There were many cigarette butts at the scene,\" he said.\n\n\"Since there was no construction work involving fire on site, we believe the fire on the scaffolding net might be caused by a cigarette butt.\n\n\"The net had met required standards under our relevant regulations, but we will conduct further inspections as a large area of the net was on fire. Preliminary findings also ruled out the possibility of arson.\"\n\nTang added the fire safety system at the building was functioning normally.\n\nThe secretary for security also said the establishment of a joint task force that comprises the police, the ICAC and the Competition Commission could combat big-rigging activities more effectively.\n\nA hotline against bid-rigging had received nearly 150 reports since it began operations over two weeks ago, Tang said.\n\nHe added that most calls were from homeowners, while others included professionals unwilling to get involved in bid-rigging and those who used to participate in these activities and wished to reduce their liability by providing information.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T03:54:57.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879644-20261129.htm"
     },
     {
       "id": "195920bfd8d758ba",
