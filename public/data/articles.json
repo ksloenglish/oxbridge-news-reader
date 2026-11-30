@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T14:45:20.994Z",
-  "checkedAt": "2026-11-30T14:45:20.994Z",
+  "generatedAt": "2026-11-30T15:00:40.219Z",
+  "checkedAt": "2026-11-30T15:00:40.219Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "f408d8c790d3b94c",
+      "title": "6.8-magnitude earthquake hits southern Mexico",
+      "excerpt": "A powerful 6.8-magnitude earthquake rocked southern Mexico on Monday morning, according to the United States Geological Survey. The quake shook…",
+      "fullText": "A powerful 6.8-magnitude earthquake rocked southern Mexico on Monday morning, according to the United States Geological Survey.\n\nThe quake shook Mexico’s southern Chiapas state, with the epicentre located 5 miles (8 kilometres) southwest of the town of Julián Grajales. It struck at a depth of 70 miles (112km) under the earth’s surface.\n\nResidents in southern Mexico reported strong shaking, and the earthquake was also felt in neighbouring Guatemala and Mexico City.\n\nMexico’s President Claudia Sheinbaum and state authorities said there were no immediate reports of deaths or damage in Chiapas or the capital.\n\nChiapas Governor Eduardo Ramírez, who said he spoke to Sheinbaum after the quake, called for calm on social media while authorities carried out a wider assessment of the earthquake's effects. (AP)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T14:43:08.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879830-20261130.htm"
+    },
     {
       "id": "4a4209222582757a",
       "title": "Quality HealthCare reports data breach",
@@ -863,17 +874,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879566-20261128.htm"
-    },
-    {
-      "id": "610adc002bc1e9e6",
-      "title": "Hamas accuses Israel of attack on son of Hamas chief",
-      "excerpt": "Hamas said Israel tried to kill an adult son of the Palestinian movement's chief Khalil al-Hayya in an overnight strike…",
-      "fullText": "Hamas said Israel tried to kill an adult son of the Palestinian movement's chief Khalil al-Hayya in an overnight strike on Friday, with a Gaza security source telling AFP he survived.\n\nThe strike follows a series of killings by the Israeli military in recent days that have targeted Hamas officials, despite a ceasefire in the war-shattered Palestinian territory.\n\nSeparately, Gaza's civil defence agency said Israeli forces killed seven people across the territory on Friday.\n\n\"Izz al-Din al-Hayya, the youngest surviving son of Hamas political bureau chief Khalil al-Hayya, along with his family and the family of his late brother Azzam, survived an Israeli assassination attempt early on Friday targeting a residential apartment in the Rimal neighbourhood, west of Gaza City,\" a security source in Gaza told AFP.\n\nWhen asked by AFP, the Israeli military said it was looking into the incident.\n\nBassem Naim, a member of the Palestinian Islamist movement's political bureau, said \"Israel's attempt to target the youngest son of Hamas political bureau chief Khalil al-Hayya... constitutes 'state terrorism,'\" while Hamas issued a statement calling the targeting \"cowardly\".\n\nFour of al-Hayya's sons have already been killed in Israeli attacks, including one in May and another in an Israeli strike targeting Hamas leaders in Doha in September 2025.\n\nTwo others were killed before the Gaza war, which was triggered by Hamas's October 7, 2023 attack on Israel.\n\nGaza's civil defence agency, a rescue force which operates under Hamas authority, said an Israeli drone strike west of Rafah city in southern Gaza killed three people on Friday, with nearby Nasser Hospital confirming it received three bodies following the strike.\n\nThe Israeli military said it had struck \"three terrorists in the area\".\n\nAnother drone strike west of Jabalia refugee camp in northern Gaza killed one person, the civil defence and Al-Shifa Hospital said.\n\nThe Israeli military said it was checking the incident.\n\nThe civil defence agency said two more people were killed in an Israeli drone strike near Gaza City's Al-Shifa Hospital, with the medical facility confirming it received two bodies.\n\nThe Israeli military told AFP it struck \"a terrorist in the area,\" adding that there was \"no harm to the hospital or any medical practice\" in the vicinity.\n\nIsraeli gunfire in the Rafah area killed another person, the civil defence said. The Israeli military said it was checking that incident.\n\nIsrael and Hamas regularly accuse each other of violating the ceasefire that came into effect in October 2025, after two years of devastating war.\n\nMore than 1,650 Palestinians have been killed since the start of the truce, according to an AFP tally based on data from the Gaza health ministry, which also operates under Hamas authority and whose figures are considered reliable by the United Nations.\n\nIn the same period, the Israeli military says seven of its soldiers have been killed, as well as one civilian contractor. (AFP)\n\nEdited by Robert Kemp",
-      "imageUrl": null,
-      "publishedAt": "2026-11-27T21:30:44.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879558-20261128.htm"
     },
     {
       "id": "c45759baab4ba08b",
