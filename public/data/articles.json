@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T16:00:39.453Z",
-  "checkedAt": "2026-11-30T16:00:39.453Z",
+  "generatedAt": "2026-11-30T16:15:19.786Z",
+  "checkedAt": "2026-11-30T16:15:19.786Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -511,6 +511,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_200601_388.html"
+    },
+    {
+      "id": "a7a2200034233c5a",
+      "title": "94th INTERPOL assembly opens",
+      "excerpt": "The 94th session of the INTERPOL General Assembly opened in Hong Kong, marking the third time the annual meeting has…",
+      "fullText": "The 94th session of the INTERPOL General Assembly opened in Hong Kong, marking the third time the annual meeting has been held in China and the first time in the city.\n\nGathering around 740 delegates from some 160 countries, the four-day assembly strengthens global law enforcement partnerships while showcasing Hong Kong's ability to host major international summits.\n\nSpeaking at the opening ceremony today, Chief Executive John Lee described the assembly as a historic occasion that places the city at the heart of international dialogue on security and law enforcement co-operation. He also thanked the central government for entrusting Hong Kong with hosting the event.\n\nHighlighting Hong Kong's role as a \"super connector\" and \"super value-adder\", Mr Lee said the city’s law enforcement agencies maintain an exemplary record within INTERPOL, regularly seconding officers to share frontline expertise and manage key platforms.\n\n“The Hong Kong Police Force has gone beyond traditional co-ordination, pioneering cutting-edge technical solutions. One example is an advanced artificial intelligence analysis engine called ‘Rapid’.” He noted that the operation scanned tens of thousands of malicious domains, taking down or blocking more than 50,000 phishing links worldwide.\n\nHe added that the force also spearheaded the creation of “FRONTIER+”, an international anti-scam platform.\n\nThe Chief Executive emphasised that no single jurisdiction on its own can tackle threats that cross borders in an instant, especially as rapidly advancing technology accelerates these risks. He also noted that Hong Kong recently established the Hong Kong International Academy of Policing.\n\nMr Lee said Hong Kong hopes to share financial intelligence insights during discussions on the Silver Notice pilot programme to help international law enforcement map and intercept the illicit proceeds of transnational syndicates.\n\nApart from approving the organisation's programme of activities, strategic framework and budget, the agenda addresses key global security issues including identifying and disrupting transnational organised crime, developing new policing capabilities and conducting fugitive investigations. Delegates will also discuss the Silver Notice pilot project, safeguarding child victims of crime, and AI-enabled crime and terrorism.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_203532_972/images/20261130231709846.jpg",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_203532_972.html"
     },
     {
       "id": "bb3ba004871c5209",
@@ -1072,17 +1083,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/11/20261127/20261127_193618_305.html"
-    },
-    {
-      "id": "7499d9a98c605429",
-      "title": "Industry park CEO appointed",
-      "excerpt": "The Hung Shui Kiu Industry Park Company announced today the appointment of Yiu Hing-leung as its first Chief Executive Officer…",
-      "fullText": "The Hung Shui Kiu Industry Park Company announced today the appointment of Yiu Hing-leung as its first Chief Executive Officer, following an open recruitment exercise and after obtaining the approval of the Chief Executive. Mr Yiu will assume duty on December 1 for a term of three years.\n\nMr Yiu has more than 30 years of experience in the technology and industrial sectors. He previously served at the Hong Kong Science & Technology Parks Corporation (HKSTPC), where he held several key leadership positions, including Chief Corporate Development Officer and Head of Innofacturing. He spearheaded the transformation of industrial estates to “InnoParks”, and led projects including technology and industry clusters, and incubation programmes, to drive the development of a sustainable and vibrant innovation and technology ecosystem.\n\nPrior to joining the HKSTPC, Mr Yiu held senior executive roles at a technology startup and a multinational corporation.\n\nThe park company is wholly owned by the Government through The Financial Secretary Incorporated. It is responsible for the development and operation of the Hung Shui Kiu Industry Park, which spans approximately 27.5 hectares, and will capitalise on the park's locational advantages, including its proximity to Qianhai in Shenzhen, to drive the development of a diverse range of industries. These include high value-added and smart production such as pharmaceutical manufacturing and food processing.\n\nSince the appointment of its board of directors in middle of this year, the park company has commenced operations and is working to attract enterprises and investment.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261127/20261127_150849_490/images/20261127163404405.jpg",
-      "publishedAt": "2026-11-26T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261127/20261127_150849_490.html"
     },
     {
       "id": "6cdac1aa023b21b4",
