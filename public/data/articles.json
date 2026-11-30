@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T11:15:28.800Z",
-  "checkedAt": "2026-11-30T11:30:25.738Z",
+  "generatedAt": "2026-11-30T11:45:34.233Z",
+  "checkedAt": "2026-11-30T11:45:34.233Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "4803161b8a08dd89",
+      "title": "Outgoing HA chair says development goals achieved",
+      "excerpt": "The outgoing chairman of the Hospital Authority, Henry Fan, said the HA had made great progress in developing smart hospitals…",
+      "fullText": "The outgoing chairman of the Hospital Authority, Henry Fan, said the HA had made great progress in developing smart hospitals, enhancing patient-centred services and improving manpower during his seven-year term.\n\nFan, who has been leading the authority since 2019, will be succeeded by former lawmaker Chan Kin-por whose two-year term starts on Tuesday.\n\nSpeaking to reporters on his last day in office, Fan said the biggest challenge he encountered was to change the \"negative attitude\" in HA.\n\n\"For instance, when I tried to introduce reforms to, say, reduce waiting time, I was told that I shouldn't touch this sensitive subject,\" he said.\n\n\"The reason is they say the current long waiting queue is one reason why some patients decided to choose the private sector. 'If you attempt to reduce the waiting time, more from the private sector would then switch back to public, so you end up probably with a longer queue, so don't do anything about it,' which I think was a very negative attitude. So I worked very hard to change the mentality.\"\n\nFan said things have since improved with staff in favour of reform.\n\nHe also recalled the challenges faced by the HA during the Covid-19 pandemic, with public hospitals overwhelmed by the large number of patients.\n\nDespite all the challenges, Fan said the goals he'd set when taking office in 2019 were mostly achieved.\n\nThese included boosting the development of smart hospitals, as the mobile app HA Go recorded more than 4.7 million downloads while AI had been introduced to facilitate clinical work.\n\nThe HA also improved its patient-centred services by cutting waiting time, and eased a manpower shortage by offering incentives to employees and introducing non-locally trained doctors and nurses, he said.\n\nBut Fan said certain reforms had yet to be completed, such as the introduction of a performance-based remuneration mechanism.\n\nHe said he hopes reforms will continue under the new chairman.\n\nFan said while Hong Kong offers world-class public healthcare services, an ageing population would put pressure on the system so the HA must maintain sustainable development.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T11:24:07.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879802-20261130.htm"
+    },
     {
       "id": "05bf01668dcdba73",
       "title": "Govt beefs up cybersecurity through 18 new measures",
@@ -753,17 +764,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879620-20261128.htm"
-    },
-    {
-      "id": "5040045f85aa2e51",
-      "title": "Evening News on TV32 - Nov 28",
-      "excerpt": "Top stories for Saturday, Nov 28, 2026 - Fallen firefighter Ho Wai-ho is awarded the Gold Medal for Bravery at…",
-      "fullText": "Top stories for Saturday, Nov 28, 2026\n\n- Fallen firefighter Ho Wai-ho is awarded the Gold Medal for Bravery at the annual Honours and Awards Presentation Ceremony.\n\n- The Construction Industry Council announces a data leak involving some 500,000 workers.\n\n- The mainland prepares for the return of the Shenzhou-23 spacecraft.",
-      "imageUrl": null,
-      "publishedAt": "2026-11-28T12:40:28.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879614-20261128.htm"
     },
     {
       "id": "a47ec4aadfa3e8df",
