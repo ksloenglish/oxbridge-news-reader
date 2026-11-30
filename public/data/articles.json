@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T00:45:18.615Z",
-  "checkedAt": "2026-11-30T01:00:36.592Z",
+  "generatedAt": "2026-11-30T01:15:21.674Z",
+  "checkedAt": "2026-11-30T01:15:21.674Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "667aa08444bea7c7",
+      "title": "Taxi driver killed in secondary accident in Kwun Tong",
+      "excerpt": "A series of accidents on Lung Cheung Road in Kwun Tong early on Monday morning has left a taxi driver…",
+      "fullText": "A series of accidents on Lung Cheung Road in Kwun Tong early on Monday morning has left a taxi driver dead and a motorcyclist injured.\n\nPolice say the taxi driver, 74, stopped his vehicle on an eastbound lane by Ping Shek Estate at around 5am to discuss issues about the route he was taking with his passenger.\n\nA motorcyclist was apparently unable to brake in time and crashed into the back of the taxi.\n\nThe driver then got out of his vehicle in an apparent attempt to help the injured motorcyclist, when both men were struck by another taxi.\n\nThe taxi driver was rushed unconscious to United Christian Hospital but later succumbed to his injuries. The motorcyclist was treated at the same hospital for a leg injury.\n\nBoth the motorcyclist and the 28-year-old driver of the second taxi passed breathalyser tests.\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T00:56:18.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879720-20261130.htm"
+    },
     {
       "id": "3fe70f62694bf158",
       "title": "Kowloon East cancer centre to begin trial run",
@@ -775,17 +786,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879538-20261127.htm"
-    },
-    {
-      "id": "0329374cf6ca1d87",
-      "title": "Personal data of 7,500 Octopus users leaked",
-      "excerpt": "Some 7,500 Octopus users have had their personal data leaked following a cyberattack, the company has said, though it stressed…",
-      "fullText": "Some 7,500 Octopus users have had their personal data leaked following a cyberattack, the company has said, though it stressed that it has not detected any financial loss by customers.\n\nIn a statement, the operator of the electronic payment system said it detected abnormal activity from a cyberattack on Friday morning.\n\nThe compromised customer data included personal information such as names and photographs.\n\nOctopus said some users of its \"Automatic Add Value Service\" also had their bank codes and top-up amounts accessed, but stressed that no credit card or bank account information was leaked.\n\nIn addition, data belonging to about 22,000 merchants was compromised in the incident, involving the names, titles, email addresses, and the phone numbers of merchants' contact persons.\n\nThe company said core Octopus services continue to operate normally, with only a small number of features temporarily affected as a precautionary measure.\n\nA thorough investigation is under way, Octopus said, adding that affected customers will be contacted directly.\n\nMembers of the public are urged to watch for unusual account activity and stay alert for suspicious calls, SMS messages, emails, or links.\n\nEdited by Raymond Yeung",
-      "imageUrl": null,
-      "publishedAt": "2026-11-27T13:53:13.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879534-20261127.htm"
     },
     {
       "id": "dc03af86f70477a0",
