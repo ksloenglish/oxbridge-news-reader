@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T05:15:20.155Z",
-  "checkedAt": "2026-11-30T05:45:26.958Z",
+  "generatedAt": "2026-11-30T06:00:30.859Z",
+  "checkedAt": "2026-11-30T06:00:30.859Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "8f220f90e68aead8",
+      "title": "Lai Ka-ying 'has blazed trail for HK researchers'",
+      "excerpt": "The completion of the mission by the SAR’s first astronaut Lai Ka-ying marks an “inspiring new era for space science…",
+      "fullText": "The completion of the mission by the SAR’s first astronaut Lai Ka-ying marks an “inspiring new era for space science and technology” in the city, the University of Hong Kong said on Monday.\n\nThat came in a congratulatory message the university extended to Lai, an HKU alumna, upon her return to Earth.\n\n“By successfully completing her mission, Ka-ying has done more than making history – she has blazed a trail for future generations of Hong Kong researchers,” HKU president Xiang Zhang said.\n\n“Her journey proves that the boundary of what Hong Kong’s scientific talent can achieve is limitless.”\n\nThe university is committed to nurturing pioneering scientific talent, Zhang said, expressing hope that more researchers and students will follow in Lai’s footsteps.\n\nLingnan University also extended its congratulations to Lai on completing her Shenzhou-23 mission.\n\nThe university said it had participated in a scientific research project led by the Hong Kong University of Science and Technology that had brought together research on Earth and in space.\n\nIt said the project, Multi-Spectral Imaging Carbon Observatory, combines the camera’s space-based observations with the carbon emissions database developed by Lingnan’s research team to help analyse discharges from major resources.\n\nLingnan University Shenzhen Research Institute director Li Jia, who led the development of the database, said she and Lai are both mothers of three children and built their careers in fields in which women are under-represented.\n\n“For a researcher working on the ground, it is remarkable to have a friend in orbit, about 400 kilometres above the Earth, operating an instrument that I have helped to develop,” she said of the observatory, also known as the Tianyun Camera.\n\n“As this is also the first instrument of its kind on China’s space station, we particularly value this opportunity.\n\n“At this stage, what matters most to me is how the data will be used once they are transmitted back to Earth, and whether they can help us capture more carbon dioxide,” Li said.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T05:40:41.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879757-20261130.htm"
+    },
     {
       "id": "3ee9e6daa2f494ae",
       "title": "'China willing to deepen global policing cooperation'",
@@ -687,17 +698,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879587-20261128.htm"
-    },
-    {
-      "id": "150cbccaae214fbe",
-      "title": "200 flee building scaffolding fire in Tuen Mun",
-      "excerpt": "A scaffolding net caught fire on the exterior wall of an industrial building in Tuen Mun on Saturday afternoon, forcing…",
-      "fullText": "A scaffolding net caught fire on the exterior wall of an industrial building in Tuen Mun on Saturday afternoon, forcing about 200 people to evacuate.\n\nThe Fire Services Department said the blaze started at around 2pm at the building on Kin Fat Lane and classified it as a No 1 alarm fire.\n\nOne jet and one breathing apparatus team were sent to fight the fire, which has since been largely extinguished.\n\nNo injuries have been reported so far.\n\nThe incident occurred on a day when the Observatory had issued the red fire danger warning, indicating extreme risks.\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-11-28T08:49:06.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879595-20261128.htm"
     },
     {
       "id": "a52b647aac101c05",
