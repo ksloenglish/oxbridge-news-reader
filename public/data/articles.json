@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T10:45:21.106Z",
-  "checkedAt": "2026-11-30T11:00:35.201Z",
+  "generatedAt": "2026-11-30T11:15:28.800Z",
+  "checkedAt": "2026-11-30T11:15:28.800Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "05bf01668dcdba73",
+      "title": "Govt beefs up cybersecurity through 18 new measures",
+      "excerpt": "The government has rolled out a raft of cybersecurity measures amid a recent spate of personal data breaches at public…",
+      "fullText": "The government has rolled out a raft of cybersecurity measures amid a recent spate of personal data breaches at public and private organisations.\n\nThe 18 measures include arranging AI-powered scans for government departments’ systems from Tuesday, as well as one-off scans for SMEs and NGOs free of charge.\n\nAt a press conference, technology minister Sun Dong said that dozens of public and private organisations were hacked in the past two months, with the personal data of more than a million people at risk of being leaked.\n\nHe noted AI has made cyberattacks much more easier than before.\n\n“Hackers make use of agentic AI technology for round-the-clock batch scanning and exploitation, to infiltrate networks in an extremely short period of time,” Sun said.\n\n“The time needed has been drastically shortened from weeks to months, or even to within half an hour. The penetration capability and speed are unprecedented.”\n\nHe said about 3,000 private organisations will benefit from the one-time scans over the next three months.\n\n“We hope to have a good start, and then many organisations… can continue such exercise. We want to implement a normalised digital health check-up mechanism and shift the focus of cybersecurity risk management to an earlier stage.”\n\nSun added that those found to have system vulnerabilities have to take immediate actions to fix them.\n\nThe government is also looking to amend the legislation to make it mandatory for data users and processors involved to report any breaches.\n\nIt plans to step up the privacy commissioner’s enforcement and sanctioning powers by imposing administrative fines for those who are non-compliant.\n\nThe watchdog is working with the government on details of the proposals, including the levels of penalties as well as the implementation schedule.\n\nPrivacy Commissioner Ada Chung said as of Sunday, her office had been notified of nearly 340 data breaches so far this year, representing an increase of 51 percent year-on-year.\n\nCases that involved hacking have more than doubled to 165 compared with the same period last year, she added.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T10:55:02.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879804-20261130.htm"
+    },
     {
       "id": "d1a6a18784dd42ec",
       "title": "Hang Seng Index climbs up with return of risk appetite",
@@ -764,17 +775,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/transportation-secretary-sean-duffy-flies-148k-jetson-one-nasa"
-    },
-    {
-      "id": "4dae326d16cae852",
-      "title": "App breach may expose 500,000 construction workers",
-      "excerpt": "The personal data of some 500,000 registered construction workers was potentially exposed on Saturday after unauthorised access was discovered on…",
-      "fullText": "The personal data of some 500,000 registered construction workers was potentially exposed on Saturday after unauthorised access was discovered on the Construction Industry Council (CIC) app server.\n\nThe information that may have been accessed includes names, dates of birth and ID numbers, though no financial data was involved.\n\nThe CIC app is used by workers for registration, attendance checks as well as job searches.\n\nThe council has suspended the app's operation and reported the incident to the police.\n\nIt said it has called in a third-party cybersecurity forensics expert and notified the Office of the Privacy Commissioner for Personal Data as well as the Digital Policy Office.\n\nIt apologised for the incident, vowing to continue strengthening its cybersecurity measures and adding that it would notify affected workers as soon as possible.\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-11-28T11:13:31.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879607-20261128.htm"
     },
     {
       "id": "10985f789bef1c63",
