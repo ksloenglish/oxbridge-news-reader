@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T08:15:18.775Z",
-  "checkedAt": "2026-11-30T08:15:18.775Z",
+  "generatedAt": "2026-11-30T08:30:24.805Z",
+  "checkedAt": "2026-11-30T08:30:24.805Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 14
+      "articleCount": 13
     },
     {
       "id": "rthk-world",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "9cdd0dc0bedb24d9",
+      "title": "Officials praise Lai Ka-ying on Shenzhou-23 return",
+      "excerpt": "Officials have extended their congratulations to SAR payload specialist Lai Ka-ying on the successful completion of the Shenzhou-23 mission. In…",
+      "fullText": "Officials have extended their congratulations to SAR payload specialist Lai Ka-ying on the successful completion of the Shenzhou-23 mission.\n\nIn a Facebook post, Secretary for Innovation, Technology and Industry Sun Dong said Lai's operation of the greenhouse gas detector \"Tianyun Camera\" and her in-space experiments demonstrated the nation's high recognition and support for Hong Kong's innovation and technology talent.\n\nThis also marks a major milestone in the city's transition from a \"supporter\" to a \"participant\" in the nation's aerospace endeavours, he said.\n\nThe SAR government, Sun said, will organise more activities after Lai returns to Hong Kong to carry forward the publicity momentum.\n\nSecretary for Education Christine Choi, for her part, watched footage of the return of Shenzhou-23 to Earth alongside students and teachers at a secondary school.\n\nChoi shared the major achievements of China's space programmes with the students and encouraged them to follow Lai's example \"by fostering a sense of affection for the country, having the courage to pursue their dreams and studying hard.\"\n\n\"The complete success of this mission is not only a major milestone in the development of the nation's aerospace industry, but also a historic moment that fills all Hong Kong citizens with pride,\" she said.\n\nPeter Lui, president of the Hong Kong Aerospace Society, called for the establishment of a dedicated science centre to strengthen aerospace education for young people.\n\nHe said the facility could also host international aerospace conferences, attracting global experts to gather in Hong Kong and helping to develop the city into an international platform for aerospace scientific research.\n\nAs for when Lai will be able to meet the public, the aerospace expert estimated that she may not make public appearances until the middle of next year as she recovers from calcium loss and potential muscle atrophy caused by her extended stay in space.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:18:59.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879782-20261130.htm"
+    },
     {
       "id": "54bd34618d70a46e",
       "title": "Modi in new push to create 50pc more legislative seats",
@@ -742,17 +753,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879605-20261128.htm"
-    },
-    {
-      "id": "8f4359cdab2774cb",
-      "title": "'Europe keen to learn from HK digital finance'",
-      "excerpt": "The European Union is keen to learn from Hong Kong's policies and regulations on tokenisation, Secretary for Financial Services and…",
-      "fullText": "The European Union is keen to learn from Hong Kong's policies and regulations on tokenisation, Secretary for Financial Services and the Treasury Christopher Hui said following his four-day trip to Germany, Belgium and Luxembourg.\n\nSpeaking on a Commercial Radio programme on Saturday, he said the bloc had expressed great interest in the city's capital market and green finance development, as well as its connectivity with the mainland.\n\n\"They hope to learn from us to some extent, and then see whether they can use similar measures at home to drive their own development,\" Hui said.\n\nFinance officials from Belgium and Luxembourg were, he added, keen to study the city's latest financial initiatives, such as its digital green bonds.\n\nBack in 2023, Hong Kong was among the first few governments to have issued tokenised green bond.\n\nEarlier this year, it set a record for the world's largest digital bond issuance, worth around HK$20 billion.\n\nHui said a European think tank he met had begun researching the internationalisation of the yuan as it looked at how the region's firms could get more involved in the development of China and Asia.\n\n\"Europe in particular has a very strong interest in Asia,\" he said.\n\n\"At the same time, they really want to know what advice or methods Hong Kong has to help them take a bigger part in that development.\"\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-11-28T09:10:16.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879587-20261128.htm"
     },
     {
       "id": "a52b647aac101c05",
@@ -1404,17 +1404,6 @@
       "link": "https://www.foxnews.com/tech/apple-tightens-mac-security-ai-agents-seek-your-files"
     },
     {
-      "id": "ed9a4078c1858e2d",
-      "title": "FM calls on UK to uphold principle of free trade",
-      "excerpt": "China hopes that Britain will uphold the principle of free trade and adopt an open approach, providing Chinese enterprises with…",
-      "fullText": "China hopes that Britain will uphold the principle of free trade and adopt an open approach, providing Chinese enterprises with stable policy expectations and a favourable business environment for cooperation in Britain, Foreign Minister Wang Yi said on Tuesday.\n\nWang made the remarks during a phone conversation with British Foreign Secretary Ed Miliband.\n\nChina stands ready to work with Britain to promote the mature, steady and sustainable development of bilateral relations, Wang added.\n\nThe foreign minister also said he hopes that London will earnestly abide by the one-China principle and uphold the political foundation of bilateral relations. (Reporting by Xinhua)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-24T15:23:25.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879129-20261124.htm"
-    },
-    {
       "id": "b8fbaa9ee59e3bc7",
       "title": "Bougainville independence from PNG could change geopolitical landscape: experts",
       "excerpt": "Papua New Guinea faces a crucial vote in parliament that would create another sovereign state in the Pacific.",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/myanmar/2026/11/10/starlink-burma-civil-war-scam-center/"
+    },
+    {
+      "id": "6cfaccc0821ecc5e",
+      "title": "Overseas university heads eye NM",
+      "excerpt": "The World Class University Presidents Forum was held at the Hong Kong University of Science & Technology on November 4…",
+      "fullText": "The World Class University Presidents Forum was held at the Hong Kong University of Science & Technology on November 4 and 5, drawing presidents and senior management from around 50 world-leading institutions.\n\nThe Hong Kong Special Administrative Region Government is dedicated to transforming the city into an international education hub, a vision that includes developing three university towns within the Northern Metropolis (NM).\n\nThis initiative has garnered significant attention from participating universities, with university presidents from the UK, Spain and South Africa expressing interest in exploring various models of participation.\n\nStuart Croft, University of Warwick Vice Chancellor & President, said the Hong Kong SAR Government is being very strategic, future-oriented and globally oriented.\n\n\"With the whole concept of economic growth being driven with universities, with industry, facilitated by government, the triple helix model, where else in the world is there something of this scale and ambition?\"\n\nProfessor Croft predicted that over the next decade, the world's top universities will transform their partnership model to embedding activities.\n\n\"That is what is going to make the difference, and of course the Northern Metropolis gives a fantastic opportunity for Hong Kong universities to build that embedding process, possibly earlier, possibly more deeply than elsewhere in the world, \" he said.\n\nIn the latest QS Asia University Rankings, Hong Kong has five universities in Asia’s top ten.\n\nMosa Moshabela, Vice Chancellor & Principal of the University of Cape Town in South Africa noted that Hong Kong’s high concentration of top-tier universities, paired with its convenient transport and lifestyle, promotes student and faculty mobility while bolstering the \"Study in Hong Kong\" initiative.\n\n\"I think it can really offer a good place for brain circulation. For my university, for example, it would be of interest for students and faculty to come in, especially for a relatively short stay of six months. A relatively short stay would be really good for exposure, in-depth exposure to what's happening in Hong Kong, especially if it is linked to industry.\"\n\nParticipating presidents also highlighted the flow of talent, which they said tends to gravitate toward places with strong innovation and research ecosystems.\n\nThey expressed hope that the Hong Kong SAR Government would proactively offer incentives to attract and retain talent and support the development of the university town project.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_124445_933/images/20261105182838364.jpg",
+      "publishedAt": "2026-11-05T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_124445_933.html"
     }
   ]
 }
