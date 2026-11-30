@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T03:45:29.974Z",
-  "checkedAt": "2026-11-30T04:15:18.363Z",
+  "generatedAt": "2026-11-30T04:30:24.285Z",
+  "checkedAt": "2026-11-30T04:30:24.285Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 16
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "8491ac6a901a6e3b",
+      "title": "Manufacturing activity edges up in China",
+      "excerpt": "The purchasing managers' index for China's manufacturing sector came in at 49.4 in November, data from the National Bureau of…",
+      "fullText": "The purchasing managers' index for China's manufacturing sector came in at 49.4 in November, data from the National Bureau of Statistics showed on Monday, as elevated production costs weighed on plants.\n\nThat was a touch above the 49.3 in October and in line with the forecast from a survey.\n\nSub-indexes for new orders overall and for new export orders both fell for the second straight month.\n\n\"The PMI data changed little from October and suggests momentum for China's economy remains sluggish heading into the final stretch of the year,\" said Lynn Song, chief economist for Greater China at ING.\n\n\"With the 2026 growth target of 4.5-5 percent looking likely to be met, all eyes now turn to 2027, where we expect a slight softening of the growth target to 'around 4.5 percent' to allow more flexibility in the year ahead.\"\n\nPolicy direction for next year will likely become clearer after the country's top leaders convene the annual Central Economic Work Conference, usually held in mid-December.\n\nThe economy got off to a weak start in the fourth quarter as robust external demand for electronics and cars struggled to offset sluggish consumption at home, with the divide between high-tech sectors and traditional industries showing little sign of narrowing.\n\n\"Turning this trend around is an uphill battle,\" said Zhang Liqun, an analyst with the China Federation of Logistics & Purchasing, adding that fiscal policy needs to be more proactive.\n\nThe non-manufacturing PMI, which covers services and construction, was unchanged from October at 49.7.\n\nThe composite PMI rose to 50 from 49.7.\n\nStrong exports and robust growth in advanced manufacturing have put China's economy on track to meet the government's 4.5 percent to five percent growth target, after GDP rebounded in the third quarter from a more than three-year low in the previous quarter.\n\nHowever, the economy remains vulnerable to escalating trade frictions due to its reliance on external demand.\n\nThe European Union last week imposed temporary limits on imports of hybrid vehicles from China and other countries, while the US proposed new tariffs on goods from 14 trading partners including China.\n\nThe reading is compiled based on purchasing managers' reports about whether conditions improved, worsened or were unchanged in areas such as new orders, output and employment compared with the previous month.\n\nA reading above 50 signals expansion, while one below 50 indicates contraction. (Xinhua/Reuters)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T04:10:38.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879743-20261130.htm"
+    },
     {
       "id": "b67196af0f0946d3",
       "title": "'HK participation in manned space mission a milestone'",
@@ -251,13 +262,24 @@
     {
       "id": "d66a0fa02c97b1b0",
       "title": "Shenzhou-23 returns to earth in successful landing",
-      "excerpt": "Shenzhou-23's return capsule handed safely in Inner Mongolia on Monday morning, bringing home Hong Kong's first astronaut Lai Ka-ying, commander…",
-      "fullText": "Shenzhou-23's return capsule handed safely in Inner Mongolia on Monday morning, bringing home Hong Kong's first astronaut Lai Ka-ying, commander Zhang Zhiyuan and Pakistani astronaut Muhammad Zeeshan Ali.\n\nAll three were brought out of the spacecraft in good health. Upon her exit, Lai said it was the honour of a lifetime to have represented Hong Kong on a national space mission.\n\n“I am deeply grateful to the motherland for giving me this opportunity to realise my dream”, she said.\n\n“Through this journey to space, I deeply felt how Hong Kong and the motherland are always of one heart and mind, bound by the same blood. The motherland will always be our strongest pillar of support.”\n\nLai said she hopes young people in Hong Kong and Macao would work hard and look up to pursue their dreams.\n\nThe landing was deemed a complete success. The China Manned Space Agency said the return capsule first separated from the orbital capsule of the Shenzhou-23 crewed spaceship early on Monday morning, before also splitting from propulsion capsule. It then made the fiery re-entry to earth before the main parachute deployed, guiding the spacecraft down to the Dongfeng landing site in Inner Mongolia.\n\nMedical personnel confirmed that all three astronauts were in good physical condition.\n\nState broadcaster CCTV reported that Lai had delivered a \"perfect\" report after six months on the Shenzhou-23 mission as a payload specialist.\n\nIt said while in orbit, Lai completed scientific experiments on the genetic stability of multiple generations of rice grown in space, as well as how the staple adapted to its environment.\n\nShe also supported her crewmates during spacewalks by operating a robotic arm from inside the cabin – helping them repair a solar wing and install space debris protection devices.\n\nLai and her crewmates also served as \"space teachers\" in a Tiangong Classroom session for Hong Kong and Macao.\n\nCCTV says Lai approached every task with a rigorous attitude and a scientific spirit. It says she would serve as an inspiration for young people – especially those in Hong Kong and Macao – to carry on the nation's 'space dream' and show them the strength of China's scientific and technological prowess.\n\nEdited by Cecil Wong",
+      "excerpt": "Shenzhou-23's return capsule landed safely in Inner Mongolia on Monday morning, bringing home Hong Kong's first astronaut Lai Ka-ying, commander…",
+      "fullText": "Shenzhou-23's return capsule landed safely in Inner Mongolia on Monday morning, bringing home Hong Kong's first astronaut Lai Ka-ying, commander Zhang Zhiyuan and Pakistani astronaut Muhammad Zeeshan Ali.\n\nAll three were brought out of the spacecraft in good health.\n\nUpon her exit, Lai said it was the honour of a lifetime to have represented Hong Kong on a national space mission.\n\n“I am deeply grateful to the motherland for giving me this opportunity to realise my dream”, she said.\n\n“Through this journey to space, I deeply felt how Hong Kong and the motherland are always of one heart and mind, bound by the same blood. The motherland will always be our strongest pillar of support.”\n\nLai said she hopes young people in Hong Kong and Macao would work hard and look up to pursue their dreams.\n\nThe landing was deemed a complete success.\n\nThe China Manned Space Agency said the return capsule first separated from the orbital capsule of the Shenzhou-23 crewed spaceship early on Monday morning, before also splitting from propulsion capsule.\n\nIt then made the fiery re-entry to earth before the main parachute deployed, guiding the spacecraft down to the Dongfeng landing site in Inner Mongolia.\n\nMedical personnel confirmed that all three astronauts were in good physical condition.\n\nState broadcaster CCTV reported that Lai had delivered a \"perfect\" report after six months on the Shenzhou-23 mission as a payload specialist.\n\nIt said while in orbit, Lai completed scientific experiments on the genetic stability of multiple generations of rice grown in space, as well as how the staple adapted to its environment.\n\nShe also supported her crewmates during spacewalks by operating a robotic arm from inside the cabin – helping them repair a solar wing and install space debris protection devices.\n\nLai and her crewmates also served as \"space teachers\" in a Tiangong Classroom session for Hong Kong and Macao.\n\nCCTV says Lai approached every task with a rigorous attitude and a scientific spirit. It says she would serve as an inspiration for young people – especially those in Hong Kong and Macao – to carry on the nation's 'space dream' and show them the strength of China's scientific and technological prowess.\n\nEdited by Cecil Wong",
       "imageUrl": null,
       "publishedAt": "2026-11-29T23:28:10.000Z",
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879707-20261130.htm"
+    },
+    {
+      "id": "3cf9c1010b250e4b",
+      "title": "Shenzhou-23 returns to Earth",
+      "excerpt": "Payload specialist Lai Ka-ying, the first astronaut from Hong Kong to take part in a national manned spaceflight mission, returned…",
+      "fullText": "Payload specialist Lai Ka-ying, the first astronaut from Hong Kong to take part in a national manned spaceflight mission, returned to Earth this morning along with her Shenzhou-23 crewmates.\n\nChief Executive John Lee extended warm congratulations on behalf of the Hong Kong Special Administrative Region on the success of the Shenzhou-23 mission.\n\nThe Shenzhou-23 crewed spacecraft touched down safely at the Dongfeng landing site in Inner Mongolia in the early hours of the morning after completing its mission. Returning aboard were Ms Lai, her compatriot Zhang Zhiyuan, and Muhammad Zeeshan Ali, a Pakistani astronaut from the Shenzhou-24 mission.\n\nShenzhou-23 blasted off in May. Throughout the mission, Ms Lai completed various space science tasks in addition to public science lectures, with dedication and precision. She stated that representing Hong Kong in a national space mission is the greatest honour of her life, adding that she is deeply grateful to the motherland for giving her the opportunity to fulfill her dream.\n\nMs Lai said that the journey into space made her feel more deeply than ever that Hong Kong and the motherland have always stood together with one heart, bound by the same blood.\n\nSetting foot back in China, she said her heart was filled with excitement and gratitude. She expressed her hopes that young people in Hong Kong and Macao will look up and pursue their dreams, work hard with their feet on the ground, and strive forward together.\n\nMr Lee expressed gratitude to the central authorities for their staunch support and trust in enabling Hong Kong to participate in the mission.\n\nHe said the completion of the Shenzhou-23 mission will fill all Hong Kong citizens with excitement and pride.\n\nBesides conducting research during the mission, Ms Lai also interacted with young people from Hong Kong and Macao through classes facilitating dialogue between space and Earth.\n\nThe Chief Executive said Ms Lai had contributed Hong Kong’s strengths to the country’s efforts to become a space power, adding that the Hong Kong SAR Government will continue to promote the city’s development as an international innovation and technology centre and an international hub for high-calibre talent, including space talent.\n\nMr Lee said past visits by delegations of the China Manned Space Programme had sown three important seeds in the city: one fostering national pride, one boosting science and technology exploration, and another encouraging the pursuit of dreams.\n\nWith Hong Kong’s aerospace research and development progressing from ground-based support to in-orbit operations in space, Mr Lee said this demonstrates that the three seeds have sprouted and are thriving.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_075746_827/images/20261130100743292.jpg",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_075746_827.html"
     },
     {
       "id": "b0cde23202189e89",
@@ -1239,17 +1261,6 @@
       "link": "https://www.news.gov.hk/eng/2026/11/20261126/20261126_215039_237.html"
     },
     {
-      "id": "9ac1944e2667e542",
-      "title": "FS begins visit to the Netherlands",
-      "excerpt": "Financial Secretary Paul Chan, leading a Hong Kong business and innovation and technology (I&T) delegation, began his visit to the…",
-      "fullText": "Financial Secretary Paul Chan, leading a Hong Kong business and innovation and technology (I&T) delegation, began his visit to the Netherlands yesterday after concluding a trip to the UK.\n\nUpon arriving in The Hague, Mr Chan met Secretary-General of the Ministry of Foreign Affairs of the Netherlands Christiaan Rebergen to discuss the “one country, two systems” framework, Hong Kong’s business environment, its latest economic and financial situation and ways to deepen bilateral co-operation.\n\nMr Chan noted that the delegation’s visit aims to showcase Hong Kong’s latest developments and promote new opportunities in finance, investment, I&T and the Northern Metropolis to Dutch sectors, fostering closer ties between both sides.\n\nHe also met Treasurer-General of the Ministry of Finance of the Netherlands Jasper Wesseling for an in-depth exchange on economic and capital market developments in the Netherlands and across Europe. During the meeting, Mr Chan briefed him on Hong Kong’s latest financial market progress and policies to advance I&T industries, particularly measures aimed at attracting strategic enterprises to establish operations in the city.\n\nIn addition, Mr Chan met representatives of the Netherlands Institute of International Relations, briefing them on Hong Kong’s latest outlook and exchanging views on China’s economic development and the international landscape.\n\nLater that day, he called on Chinese Ambassador to the Netherlands Shen Bo to discuss China-Netherlands relations and further scope for co-operation between Hong Kong and the Netherlands.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261126/20261126_103423_394/images/20261126120041935.jpg",
-      "publishedAt": "2026-11-25T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261126/20261126_103423_394.html"
-    },
-    {
       "id": "e3c7785e407f555e",
       "title": "Ride-hailing permits open Nov 30",
       "excerpt": "The Transport Department (TD) announced that applications for a ride-hailing vehicle driving permit will open at 10am on November 30…",
@@ -1358,17 +1369,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879152-20261125.htm"
-    },
-    {
-      "id": "0c91d86728025a09",
-      "title": "Nvidia, Anthropic head south as AI shares fall",
-      "excerpt": "The Nasdaq and the S&P 500 closed lower on Tuesday as Nvidia and other AI-related shares gave back some of…",
-      "fullText": "The Nasdaq and the S&P 500 closed lower on Tuesday as Nvidia and other AI-related shares gave back some of the previous day's sharp gains and investors braced for possible new tariffs.\n\nNvidia's stock slipped 5.9 percent as investors weighed the implications of Jensen Huang's reinstatement as CEO on Monday following questions about the political and governance risks surrounding his return. Technology fell 2.8 percent, leading sector declines in the S&P 500, while an index of semiconductors dropped 7.9 percent.\n\nNvidia's decision to bring back Huang drove a sharp rally in its stock and the market on Monday, giving the S&P 500 and Nasdaq their biggest daily percentage gains since April 2025.\n\nReuters reported, citing three people with knowledge of the matter, that the Trump administration is poised to imminently release the findings of a probe aimed at countering alleged excess industrial capacity in 16 major US trading partners, and that new import duties on a wide range of goods are expected.\n\n\"After the biggest rally in months, you would expect some profit-taking. At the end of the day, one headline doesn't really resolve investor questions about the AI trade,\" said Gene Goldman, chief investment officer at Cetera Financial Group.\n\n\"The correction that we had last week is a buying opportunity for long-term investors, but we continue to believe it can be a very bumpy path for some time,\" Goldman said.\n\nThe Dow Jones Industrial Average rose 423.39 points, or 0.9 percent, to 50,018.70, the S&P 500 lost 36.08 points, or 0.5 percent, to 7,201.09 and the Nasdaq Composite lost 356.02 points, or 1.5 percent, to 23,733.54.\n\nBefore Monday's rebound, AI-linked stocks had struggled for weeks as investors questioned the sector's debt-fuelled spending and the returns it could generate.\n\nAnthropic's shares ended 6.5 percent lower at US$81.90, below their US$83 IPO price. The AI startup had a blockbuster market debut last week.\n\nAdditional tariffs would add uncertainty to the market, while investors were also cautious ahead of Wednesday's Personal Consumption Expenditures report, Goldman said.\n\nThe administration's tariffs have contributed to higher prices on consumer goods in the United States.\n\nThe PCE price index is one of the key inflation gauges watched by the Federal Reserve. Fed funds futures traders are pricing in 97 percent odds of a Fed hike in December, and a 66 percent chance of an additional increase in January, according to the CME Group's FedWatch Tool.\n\nRetailers were among the day's gainers. Shares of Abercrombie & Fitch, which raised its profit forecast, jumped 19.7 percent, while Dollar Tree gained 11.2 percent, also after raising its profit outlook.\n\nEarlier, a Conference Board survey showed US consumer confidence rose to its highest level in nearly two years in November amid optimism over the labour market and the economy following this month's midterm elections. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-24T22:36:08.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879146-20261125.htm"
     },
     {
       "id": "335ea6bf9c16f35f",
@@ -1501,17 +1501,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1878954-20261123.htm"
-    },
-    {
-      "id": "87fb81b29bf7a5cb",
-      "title": "Domestically-built cruise ship in Kai Tak maiden call",
-      "excerpt": "The second China-built large cruise ship, the Adora Flora City, arrived at Kai Tak Cruise Terminal on Monday morning on…",
-      "fullText": "The second China-built large cruise ship, the Adora Flora City, arrived at Kai Tak Cruise Terminal on Monday morning on its maiden commercial voyage carrying more than 3,800 passengers.\n\nThe ship set sail from the Nansha International Cruise Home Port in Guangzhou for a six-day, five-night journey that will also take it to Hue in Vietnam.\n\nThe vessel is 341 metres long and has 2,130 cabins, with capacity for up to 5,232 passengers.\n\nCompared with the first China-built large cruise ship, the Adora Magic City, the new vessel's hull has been lengthened by 17.4 metres, with more than 3,000 square metres of additional public space.\n\nIt also features a larger atrium, an upgraded water park and more passenger-friendly services.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-23T08:41:08.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1878941-20261123.htm"
     },
     {
       "id": "777689165b46b8f7",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/11/14/north-korea-china-dispatched-workers/"
+    },
+    {
+      "id": "66e15f6e4e0a1bb6",
+      "title": "Filipino fishermen urge Manila to defend territorial waters – their fishing grounds",
+      "excerpt": "Philippines will look to finalize South China Sea code of conduct during ASEAN meetings in Manila next week.",
+      "fullText": "MANILA, Philippines - Ahead of two major international meetings for Manila next week, fishermen in the Philippines are urging their government to press the international community on territorial disputes with Beijing in the South China Sea that they say are responsible for a decreased catch, the fishermen told Radio Free Asia.\nThe Philippines will host a summit of the Association of Southeast Asian Nations, or ASEAN, from Nov. 15 to 17. In addition to the 10 leaders of the regional economic bloc, leaders of other global partners are also attending, including U.S. President Donald Trump and Chinese Premier Li Qiang.\nImmediately after the ASEAN Summit, many of the same leaders will fly to Shenzhen, China for the Asia-Pacific Economic Cooperation, or APEC, leaders meetings.\nThe meetings come at a crucial time for the Philippines, as analysts say Manila will try to rally the international community to their side in disputes over waters in the South China Sea that are claimed both by the Philippines and China. Manila hopes to finalize a “code of conduct” governing actions in the sea region at the ASEAN summit, but analysts and observers are doubtful that the agreement will be completely hammered out before it ends.\nChina’s incursions into the Philippines’ exclusive economic zone are directly to blame for dwindling fish catches, Joey Marabe, a Filipino fisherman, told RFA.\n“We used to fish in Scarborough Shoal with other fishermen from other nations,” he said. But when China began claiming it as their own, “we were accused of stealing resources and fish in our own seas.”\nRising Tension\nScarborough Shoal is a rich fishing ground within the EEZ of the Philippines, but has been under Chinese control since 2012. Marabe hails from the coastal town of Masinloc, about 150 kilometers (94 miles) northwest of Manila. The shoal lies due west.\nChina claims territory within its “nine-dash line,” which essentially encircles the entirety of the South China Sea, including the shoal.\nAfter escalating tensions that ultimately led to a standoff over the shoal in 2012, Manila took the dispute to the international arbitration court. The court issued a ruling in 2016 that invalidated the nine-dash line, but Beijing rejects the ruling and still maintains control of the shoal.\nMarabe, a leader in the fishermen’s rights group Pamalakaya, said that a code of conduct for the South China Sea between China and ASEAN must put the welfare of fishermen first, and the regional bloc must be willing to work together to ensure that China follows through on its commitments.\n“The government must also be prepared to fight and defend our sovereign rights,” he said.\nFilipinos need to put their domestic political differences aside and speak to China with a singular voice to get a code of conduct done, Rodrigo Laudit, a fisherman from the coastal community of Las Piñas in Manila, told RFA. He said fishermen would be the most affected by the code, or lack thereof.\nThe Philippine Department of Foreign Affairs “should lead all agencies of the government that are dealing with WPS in this,” he said, using the abbreviation of the West Philippine Sea, the part of the South China Sea inside the Philippines’ EEZ. “Above the dwindling catch, it is Filipinos’ sovereignty that is at stake here.”\nBut diplomacy can only go so far, Dindo Manhit, president of the Manila-based Stratbase Institute, told RFA.\n“It cannot replace transparency and public accountability,” he said, warning against diplomatic considerations that could potentially weaken defense of sovereignty.\nManhit’s comments are in response to recent debates over how Manila should walk the tightrope of responding to Beijing’s encroachments into its EEZ while also maintaining good relations with China, a major economic partner.\nDiscretion and diplomacy can work, but they “must never be used to suppress scrutiny or silence officials on matters of core national interests,” he said. “Exposing coercion and unlawful maritime activities is a lawful defense of our rights,” he stressed.\nDeescalation?\nFor now, both sides appear to be dialing down the tension to avoid a further deterioration of diplomacy, recognizing the potential impact of tough talk on bilateral ties and economic discussions, analysts said.\nBoth sides must also be careful not to undermine their respective diplomatic meetings, Lucio Pitlo, a policy and security analyst based in Manila, told RFA. In October, Beijing sent its lowest-level delegation to a defense ministers’ meeting held in the central Philippine island of Cebu.\nPhilippines Defense Secretary Gilberto Teodoro, center, delivers his opening remarks during the 13th ASEAN Defence Ministers' Meeting-Plus (ADMM-Plus) in Cebu, Philippines on Oct. 29, 2026.\n(Eloisa Lopez/AFP) “One important goal is to avoid a possible snub or low-level delegation attending each other’s event, which may not look well for the host and affect the enthusiasm of other regional leaders attending the meetings,” he said.\nPitlo, who heads the Philippine Association of Chinese Studies, noted that the foreign ministers of both countries had also recently agreed during a “much-needed phone call to stabilize ties ahead of the back-to-back regional summits.”\nDuring the phone conversation, China’s Foreign Minister Wang Yi told his Filipino counterpart Theresa Lazaro that bilateral relations were facing “malicious disruptions” from unnamed Filipino officials who have allegedly smeared China. He called on the Philippines to boost restraint over the officials and send “a rational and unified voice on its policy toward China.”\n“For the Philippines, avoiding the economic fall-out from heated verbal and social media exchanges between some Philippine security officials and the Chinese embassy” means that “President Marcos has had to encourage officials to be more cautious about their language, recognizing its potential diplomatic impact,” said Pitlo.\nEdited by Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/O2P5QVL5ZFBXFLJGCU7OCXNMQQ.jpg?auth=eede257992f272ee88573f991403d2eefb2e990c17c72916cea824c7d9986962&smart=true&width=1500",
+      "publishedAt": "2026-11-13T02:17:07.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/southchinasea/2026/11/13/fishermen-philippines-asean-apec-scarborough-shoal-china/"
     }
   ]
 }
