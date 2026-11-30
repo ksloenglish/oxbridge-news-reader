@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T12:45:33.008Z",
-  "checkedAt": "2026-11-30T13:15:21.361Z",
+  "generatedAt": "2026-11-30T13:30:35.682Z",
+  "checkedAt": "2026-11-30T13:30:35.682Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a826a121b98391f3",
+      "title": "Students' physical activity remains low, study finds",
+      "excerpt": "A report released on Monday by the Chinese University of Hong Kong (CUHK) revealed that students' overall physical activity levels…",
+      "fullText": "A report released on Monday by the Chinese University of Hong Kong (CUHK) revealed that students' overall physical activity levels have remained low over the past decade, with fewer children and adolescents engaging in indoor or outdoor activities or commuting on foot or by bike.\n\nAnalysing data from academic articles, surveys and documents from government and non-governmental organisations, the report found that while more than 80 percent of children and adolescents participate in school-organised sports programmes, only about 10 percent engage in active outdoor play on their own.\n\nStephen Wong, a professor in CUHK’s Department of Sports Science and Physical Education, attributed the findings to high academic pressure and the culture of favouring grades over health.\n\n\"It is common for parents to have high expectations for the academic achievement of their children,\" he said, adding that parents often prioritise academic performance over physical fitness, particularly during examination periods.\n\nHe also urged parents to lead by example by staying active and exercising outdoors with their children.\n\nFor schools, Wong said it's more important to implement a well-rounded, structured physical education curriculum.\n\n\"If you want to change the behaviour and see the positive result, simply organising more sport at school may not be as conducive as a more balanced approach like a very good PE curriculum, but at the same time parents also become more willing to be physically active with their children and use the facilities in the community.\"\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T13:19:18.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879800-20261130.htm"
+    },
     {
       "id": "8556e2804b92e6d7",
       "title": "Evening News on TV32 - Nov 30",
@@ -632,17 +643,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879648-20261129.htm"
-    },
-    {
-      "id": "fded87f04f1c30c8",
-      "title": "'Over 1k tests done ahead of full opening of bypass'",
-      "excerpt": "Transport secretary Mable Chan on Sunday said that more than 1,000 system management tests had been carried out ahead of…",
-      "fullText": "Transport secretary Mable Chan on Sunday said that more than 1,000 system management tests had been carried out ahead of the commissioning of the Kowloon Bay section of the Central Kowloon Bypass.\n\nHer remarks came as the approximately 3.4-kilometre dual two-lane trunk road – the finishing piece of Route 6 – will be fully commissioned on December 6.\n\nThe bypass is expected to slash peak-hour journeys between Tseung Kwan O town centre and Yau Ma Tei to about 12 minutes from the current 65 minutes.\n\nSpeaking on a Commercial Radio programme, Chan said officers will be able to make use of artificial intelligence and big data to respond to incidents more efficiently.\n\n“Generally speaking, they may already be able to arrive at the scene within one minute,” she said.\n\n“But through AI, under certain situations, with the accumulate experience and data, it can detect the situation within 10 seconds and respond accordingly.”\n\nOn the Yau Ma Tei section of the bypass that was opened almost a year ago, the secretary for transport and logistics said that traffic volume now stands at about 76,000 vehicles per day from the initial 50,000.\n\nRush-hour traffic flow on Lung Cheung Road had dropped by about 18 percent, while on Gascoigne Road, traffic flow had been reduced by about 13 percent.\n\nThe minister expects with the opening of the Kowloon Bay section, it could further reduce the traffic volume of the Kwun Tong Bypass by 10 percent, so that the diversion effect on Route 6 would reach 20 percent.\n\nShe said the bypass’ saturation level is forecast to grow to 0.95 from the existing 0.75 when the Kowloon Bay section is fully commissioned, adding that a flat toll of HK$8 for the entire bypass is necessary to lower the saturation level to 0.85, so as to leave excess capacity for traffic to continue to grow amid future economic and social development.\n\nSeparately, Chan noted that the government had received eight applications for ride-hailing service licences, saying that was better than expected.\n\nShe said authorities aimed to issue approvals around the end of this month or next month for the first batch of platforms.\n\nChan said more than 21,000 people had signed up for the combined written test for taxi and ride-hailing vehicles since its launch in August.\n\nAmong the more than 15,000 people who sat the test, more than 9,000 of them passed, she added.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T04:48:19.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879645-20261129.htm"
     },
     {
       "id": "195920bfd8d758ba",
