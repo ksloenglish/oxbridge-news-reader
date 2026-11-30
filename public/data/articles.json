@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T16:16:41.423Z",
-  "checkedAt": "2026-11-30T16:45:18.835Z",
+  "generatedAt": "2026-11-30T17:00:34.885Z",
+  "checkedAt": "2026-11-30T17:00:34.885Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -489,6 +489,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_123551_158.html"
+    },
+    {
+      "id": "6c995af63a8b4632",
+      "title": "QMHS eHealth access suspended",
+      "excerpt": "The Health Bureau has immediately suspended Quality HealthCare Medical Services’ (QHMS) connection to the eHealth system after unauthorised access was…",
+      "fullText": "The Health Bureau has immediately suspended Quality HealthCare Medical Services’ (QHMS) connection to the eHealth system after unauthorised access was detected in one of the company’s databases.\n\nQHMS today notified the Health Bureau’s Electronic Health Record Office (eHRO) that it recently discovered a cybersecurity incident involving unauthorised access to names, dates of birth, Hong Kong Identity Card numbers and telephone numbers.\n\nThe company said its investigation is ongoing and it has reported the incident to the relevant law enforcement and regulatory authorities. It will also notify the affected individuals.\n\nThe Health Bureau said it is highly concerned about the incident, noting that while QHMS is a registered healthcare provider on eHealth, the affected database has no direct connection to the eHealth system.\n\nIt added that eHealth’s overall operation remains normal, with no evidence that the system has been compromised or that any personal data within it has been leaked.\n\nThe eHRO has asked QHMS to confirm that no medical records were leaked and to submit a detailed investigation report.\n\nDuring the suspension, QHMS cannot access or upload electronic health records of registered recipients through eHealth. The bureau has instructed QHMS to immediately activate its contingency plan and work closely with the bureau to make suitable arrangements for individual cases, ensuring patient care is not disrupted.\n\nTo minimise the impact on the continuity of patient care, the eHRO will fast-track its follow-up work and security risk assessment of the eHealth system once it receives QHMS’s report.\n\nQHMS's connection to eHealth will be restored as soon as possible once officials confirm that the security risks are under control.\n\nThe bureau stressed that it places the highest priority on cybersecurity and personal data protection, monitoring its information systems around the clock while continuously strengthening eHealth’s security.\n\nMeanwhile, the Department of Health sent staff to QHMS to gather more details, urging the company to notify all affected individuals promptly and ensure the incident does not disrupt its operations or clinical services. It has also ordered QHMS to submit a detailed investigation report within four weeks.\n\nThe department added that it will continue investigating the incident to assess whether QHMS breached the Private Healthcare Facilities Ordinance or its code of practice, and will take regulatory action if necessary.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_213805_869/images/20261130232901674.jpg",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_213805_869.html"
     },
     {
       "id": "a019dc161042f8fa",
@@ -1072,17 +1083,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/housefishing-could-fool-you-ai-real-estate-photos"
-    },
-    {
-      "id": "3235dca747e71f47",
-      "title": "LCSD probing SmartPLAY incident",
-      "excerpt": "The Leisure & Cultural Services Department confirmed today that, as reported by the SmartPLAY system contractor yesterday, the system was…",
-      "fullText": "The Leisure & Cultural Services Department confirmed today that, as reported by the SmartPLAY system contractor yesterday, the system was illegally accessed in a hacking incident involving personal data linked to around 90,000 Leisure Link accounts.\n\nUpon discovering the incident, the contractor said it took immediate measures to stop the hack and reviewed the system to ensure its normal operation.\n\nSmartPLAY provides services for users to book leisure facilities and enrol in activities, and replaced the old Leisure Link system in 2023.\n\nTo allow Leisure Link users to become SmartPLAY users, Leisure Link account data was transferred to the new SmartPLAY platform when the latter launched.\n\nTo speed up the process, SmartPLAY offers a “Reactivate Leisure Link Account” function that enables Leisure Link users, when applying to become SmartPLAY users, to retrieve their personal data from the old system automatically.\n\nPreliminary findings suggest that SmartPLAY's “Reactivate Leisure Link Account” function was hacked. The personal data involved includes dates of birth, telephone numbers, addresses, gender details and email addresses, along with the names of about 1,500 users.\n\nThe incident does not involve information on users' identity documents, and SmartPLAY does not store any payment information such as credit card details.\n\nAs most Leisure Link users have already created SmartPLAY accounts, the “Reactivate Leisure Link Account” function has been cancelled. The relevant Leisure Link data will be permanently removed from the SmartPLAY system.\n\nSmartPLAY's “forget patron number or password” function was also used by hackers, leading to the system sending out emails containing verification codes to affected users. This breach does not involve personal data.\n\nSmartPLAY users who did not use the function but received an emails from the system should ignore it. Users who have forgotten their password and intend to reset it may do so using their Hong Kong identity card at a leisure venue or a District Leisure Services Office with a Smart Self-Service Station.\n\nSmartPLAY has disabled the function for detailed checks, and a separate announcement will be made when it resumes.\n\nThe department said it is highly concerned about the incident and has asked the contractor to conduct a detailed investigation and submit a report. It has also reported the matter to the Police Force, the Security Bureau, the Digital Policy Office (DPO) and the Office of the Privacy Commissioner for Personal Data (PCPD).\n\nAdditionally, the department and the contractor are making arrangements to inform people affected, conduct a comprehensive review and strengthen protective measures on the system, with a view to preventing the recurrence of similar incidents. The department is also consulting the PCPD and the DPO in the process.\n\nWith the URBTIX and SmartPLAY systems having been illegally accessed by hackers in the past few days, the department will invite the force to determine if serious illegal activities are involved.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261127/20261127_193618_305/images/20261127203239777.jpg",
-      "publishedAt": "2026-11-26T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261127/20261127_193618_305.html"
     },
     {
       "id": "6cdac1aa023b21b4",
