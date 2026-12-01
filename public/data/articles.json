@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T08:45:21.977Z",
-  "checkedAt": "2026-12-01T08:45:21.977Z",
+  "generatedAt": "2026-12-01T09:00:31.051Z",
+  "checkedAt": "2026-12-01T09:00:31.051Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -401,6 +401,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_111444_213.html"
+    },
+    {
+      "id": "c15a30219ea40864",
+      "title": "GBA ambulance transfers extended",
+      "excerpt": "The Hong Kong Special Administrative Region Government announced the extension of the two-way transfer arrangement of the Pilot Scheme for…",
+      "fullText": "The Hong Kong Special Administrative Region Government announced the extension of the two-way transfer arrangement of the Pilot Scheme for Direct Cross-boundary Ambulance Transfer in the Greater Bay Area to Nansha starting today.\n\nThe pilot scheme will also be extended for one year until November 29 next year, with a view to exploring its regularisation in collaboration with the governments of Guangdong and Macao.\n\nIn March this year, the two-way transfer arrangement with Shenzhen, Zhuhai, and Macao was implemented.\n\nFollowing a drill on November 25, eligible patients can now be transferred from designated public hospitals in Hong Kong to the Nansha Division of the First Affiliated Hospital, Sun Yat-sen University, for treatment.\n\nIn addition, customs and immigration clearance drills were conducted on November 27 and 30 to test the transfer arrangements for a Hong Kong St John Ambulance vehicle during the simulated cross-boundary transfer of patients.\n\nThe St John Ambulance drills were conducted by the Hong Kong SAR Government in collaboration with the People’s Governments of Guangdong, Zhuhai, Guangzhou’s Nansha District, and Shenzhen, as well as the Macao SAR Government.\n\nThe Hong Kong St John Ambulance vehicle currently meets the basic requirements for participating in the pilot scheme. It is expected to formally join the scheme next year, enabling Hong Kong ambulances to participate in two-way transfers.\n\nSecretary for Health Prof Lo Chung-mau said that the extension of the pilot scheme is one of the measures under Hong Kong’s First Five-Year Plan.\n\nWith the extension of the two-way transfer arrangement to Nansha and the Hong Kong St John Ambulance’s preparations to participate in the pilot scheme next year, the initiative will further address the healthcare needs of patients in the Greater Bay Area (GBA).\n\nApart from offering a safer, more timely, and more convenient point-to-point cross-boundary transfer arrangement for patients with specific needs, the extended scheme will continue to deepen GBA healthcare collaboration, he added.\n\nThe overall operation of the pilot scheme has been smooth since its implementation on November 30, 2024.\n\nAs of late November this year, 30 patients have been transferred from designated hospitals in Shenzhen, Zhuhai, Nansha, and Macao to designated public hospitals in Hong Kong for treatment.\n\nThe four designated hospitals across the boundary are the University of Hong Kong-Shenzhen Hospital, Zhuhai People’s Hospital, the Nansha Division of the First Affiliated Hospital, Sun Yat-sen University, and the Conde S Januario Hospital of Macao.\n\nMeanwhile, three patients have been transferred from designated public hospitals in Hong Kong to designated hospitals in Shenzhen and Zhuhai.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_150210_054/images/20261201161355326.jpg",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_150210_054.html"
     },
     {
       "id": "d1c129031a3a91ab",
@@ -1105,17 +1116,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/11/20261128/20261128_201227_918.html"
-    },
-    {
-      "id": "655720f34da003aa",
-      "title": "CE presents honours awards",
-      "excerpt": "Chief Executive John Lee today recognised 302 recipients on the first day of the 2026 Honours & Awards Presentation Ceremony…",
-      "fullText": "Chief Executive John Lee today recognised 302 recipients on the first day of the 2026 Honours & Awards Presentation Ceremony, held at Government House.\n\nAmong the recipients , three individuals - Chan Kin-por, Prof Lawrence Lau, and Lam Kwong-siu - received the Grand Bauhinia Medal, eight others received the Gold Bauhinia Star, and one was posthumously awarded the Medal for Bravery (Gold), which was accepted on their behalf by family members.\n\nIn addition, 19 people received the Silver Bauhinia Star, 12 were awarded Distinguished Service Medals, which recognise members of the disciplined services and the Independent Commission Against Corruption (ICAC). Meanwhile, 38 received the Bronze Bauhinia Star, and six received the Medal for Bravery (Bronze).\n\nForty-six people received the Meritorious Service Medal, which is also awarded to members of the disciplined services and the ICAC. A further 98 received the Medal of Honour, and 71 received the Chief Executive's Commendation for Community Service.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261128/20261128_182906_595/images/20261128192311814.jpg",
-      "publishedAt": "2026-11-27T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261128/20261128_182906_595.html"
     },
     {
       "id": "dc03af86f70477a0",
