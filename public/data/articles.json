@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T00:00:30.776Z",
-  "checkedAt": "2026-12-01T00:00:30.776Z",
+  "generatedAt": "2026-12-01T00:15:21.199Z",
+  "checkedAt": "2026-12-01T00:15:21.199Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 16
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 9
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,61 @@
     }
   ],
   "articles": [
+    {
+      "id": "96dc31b3378c1516",
+      "title": "Ronaldo's son joins training at father's club Al-Nassr",
+      "excerpt": "Cristiano Ronaldo Junior, the son of the veteran Portuguese star, trained with his father's Saudi team Al-Nassr on Monday, according…",
+      "fullText": "Cristiano Ronaldo Junior, the son of the veteran Portuguese star, trained with his father's Saudi team Al-Nassr on Monday, according to photos published on the club's website.\n\nIt marks the first time that Ronaldo Jr, 16, has trained with Al-Nassr's first team, which is captained by his father Ronaldo, 41, the five-time Ballon D'Or winner who joined the club in January 2023.\n\nThe club's Australian coach Ange Postecoglou called up Ronaldo Jr from the junior ranks to training alongside the seniors on Monday.\n\nFor now, his involvement is limited to training only, and he will not be playing official matches as he is not registered on the first team roster, according to local reports.\n\nOn Monday, as his son trained on the pitch, Ronaldo was working out in the gym.\n\nRonaldo Jr began his journey in Al-Nassr's youth team after his father moved to the Saudi club and continued to progress through the age groups until he became part of the under-17 team.\n\nHe also represents Portugal at the same age level, having been called up in early November to play in the European Championship qualifiers.\n\nRonaldo Jr has made no secret of his desire to play an official match alongside his father, a dream he previously spoke about in a podcast featuring the Portuguese star.\n\nAsked if he hoped to play with his father on the same team, the younger Ronaldo's answer was brief but clear: \"God willing... God willing.\"\n\nIf he did, he would emulate NBA superstar LeBron James who played with his son Bronny James at the Los Angeles Lakers for the first time in 2024.\n\nAl-Nassr are currently third in the Saudi league with 31 points, level with second-placed Al-Qadsiah and two points behind leaders Al-Hilal.\n\nRonaldo Sr announced his retirement from international football in early November, having scored a record 146 goals in 234 matches.\n\nHis retirement brings to an end a 23-year career in Portugal's national team that saw him set a series of individual records and clinch the Euro 2016 title. (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T00:08:40.000Z",
+      "source": "RTHK English — Sport",
+      "sourceFeed": "rthk-sport",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879834-20261201.htm"
+    },
+    {
+      "id": "7dfafbfd62b466a8",
+      "title": "Pochettino sends Utd warning ahead of transfer window",
+      "excerpt": "Mauricio Pochettino has warned Manchester United cannot spend their way out of trouble by bringing in new players during the…",
+      "fullText": "Mauricio Pochettino has warned Manchester United cannot spend their way out of trouble by bringing in new players during the January transfer window.\n\nThe Argentine's first two Premier League matches as United manager have both ended in humiliating 4-0 defeats, including Saturday's thumping loss to Brentford at Old Trafford.\n\nUnited travel to Newcastle on Wednesday seeking to end a 10-game winless league run, with the fallen English giants 19th in the 20-team Premier League and facing a battle for survival in the top flight.\n\n\"We will talk in the next few days,\" Pochettino said Monday when asked about what areas the club may seek to improve in January.\n\n\"First, we need to stop that situation that is like a snowball coming from the mountain, to try to stop (it) and start to grow.\"\n\nThe former Tottenham boss was clear he wants input into who United recruit and reiterated his confidence that the club's dismal situation can be turned around.\n\n\"You know that when the coach is involved, it's easier to be successful on the field,\" added Pochettino on the recruitment process.\n\n\"If you bring this (player) and this (player), and the basics are not here...you can bring the best player in the world, but (he) is not going to perform.\n\n\"That is why we are so focused on improving our platform to the player. We need to build the right environment.\n\n\"We are brave, we really believe in the power of this club. (It will) maybe take a little bit of time, but we are sure that we are going to be successful here.\"\n\nPochettino, meanwhile, defended the decision to send his players on a lap of honour at Old Trafford after the Brentford defeat, even as supporters booed the team off the field.\n\n\"My only instruction was to be all together. We need to accept the anger of the fans and the critics,\" he said.\n\nNewcastle manager Matthias Jaissle has told his side there is no room for complacency as they prepare for back-to-back home games against two of the bottom three in United and struggling local rivals Sunderland.\n\nThe Magpies have turned around a difficult start to Jaissle's reign with four points from their last two games against third-placed Brighton and leaders Arsenal.\n\n\"We talked so often about the setbacks we had, about the ups and downs this season, so it's smart from us to stay humble,\" said Jaissle.\n\n\"We got four points against big opponents but as you know Man United is a big club with a lot of quality in their squad and they try to do everything for sure to make the turnaround against us, so we need to be aware of that.\" (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T00:02:41.000Z",
+      "source": "RTHK English — Sport",
+      "sourceFeed": "rthk-sport",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879857-20261201.htm"
+    },
+    {
+      "id": "cb6e59c942eba7ee",
+      "title": "Estonia shuts Russia border over national security",
+      "excerpt": "Estonia on Monday shut its border crossings with Russia for at least six months, citing national security reasons, closing one…",
+      "fullText": "Estonia on Monday shut its border crossings with Russia for at least six months, citing national security reasons, closing one of the few land links between the EU and Russia during the Ukraine war.\n\nJournalists in Estonia's Narva and Russia's Ivangorod saw the gates of a border crossing closing on both sides, with Tallinn's decision coming into force at 7pm on Monday.\n\nNato and EU member Estonia is a staunch critic of Russia's Ukraine offensive, frequently accusing the Kremlin of waging a hybrid war against Europe.\n\nThe country of 1.3 million people said it was taking the measure in response to an alleged Russian sabotage plot earlier this month, and would re-open the crossing once Moscow ended the Ukraine war and \"aggressive acts\" against European countries.\n\nThe move has shaken people living on both sides of the border.\n\n\"It's not the right decision,\" Ivan, a 22-year-old Russian-speaking Estonian, said in Narva minutes after the border closed.\n\n\"Many people have family there. They have old grandmas and grandpas, parents,\" he said, adding that he often visited Saint Petersburg.\n\nThe few people seen making the crossing between Narva, a Russian-speaking town on the Estonian side separated from Ivangorod in Russia by the Narva river, which forms the border, said they were fearful of losing access to relatives.\n\nNatalia Rahuorg, 68, said she had lived between both cities \"since Soviet times.\"\n\n\"I am worried that it is for a long time,\" she said, adding that she is now prepared to be in Narva for \"many years.\"\n\nEstonia has said the border will be shut for at least six months.\n\nBut interior minister Igor Taro suggested the closure could last longer.\n\n\"If Russia will stop its aggression against Ukraine, all its aggressive actions against European and Nato countries and Estonia, then we can talk about changing things,\" Taro told reporters.\n\nThe decision to shut the border was taken due to \"Russian hostile actions not only against Estonia but against European countries as a whole,\" he said.\n\nThe Kremlin said people would suffer on both sides of the border, criticising what it called Tallinn's \"unfriendly politics.\" (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T00:00:48.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879842-20261201.htm"
+    },
+    {
+      "id": "533779488666b868",
+      "title": "Anthropic delays next AI model to shore up safety",
+      "excerpt": "Anthropic has postponed training its next state-of-the-art artificial intelligence model by at least six weeks to tighten security and safety…",
+      "fullText": "Anthropic has postponed training its next state-of-the-art artificial intelligence model by at least six weeks to tighten security and safety, Chief Executive Dario Amodei said in an essay that also lays out proposals for regulating the AI industry.\n\nThe California-based company decided on the delay \"primarily in order to give us time\" to better protect the model's weights from theft and improve its alignment – anchoring it around values shared with humans – to prevent it from going off the rails once trained.\n\nThe extra time is \"very substantial in a race\" for AI in which leading US companies are \"rarely more than a few months apart\" in their progress, Amodei wrote.\n\nHe said they are rarely more than six to 12 months ahead of major Chinese players.\n\nThe delay runs until January, and the company \"will extend the delay if we are not satisfied with our safety and security progress\" by then, Amodei added.\n\nHe said the decision was not prompted by any safety or security incident.\n\nSince July, Anthropic, OpenAI, Google and Meta have reported cases in which AI models under testing took actions their developers had not planned or had prohibited.\n\nSome reached the internet and broke into websites, so far without significant consequences.\n\nAnthropic has reassigned \"dozens\" of employees to security, safeguards and alignment, and is moving \"over 100 more,\" Amodei said.\n\nHe also described highly restricted computing clusters designed to make the company's model designs harder to steal.\n\n\"We must build with extraordinary care,\" Amodei said. (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T23:54:24.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879836-20261201.htm"
+    },
+    {
+      "id": "3826aae0f2642ce0",
+      "title": "Israeli strikes kill three in Gaza, including girl",
+      "excerpt": "Palestinian authorities said Israeli fire on Monday killed a woman, a little girl and a teenager in war-ravaged Gaza, despite…",
+      "fullText": "Palestinian authorities said Israeli fire on Monday killed a woman, a little girl and a teenager in war-ravaged Gaza, despite progress in deploying an international force to the territory.\n\nA woman and her three-year-old niece died in Israeli shelling of a house in the southern city of Khan Younis, said Mahmoud Bassal, spokesman for the civil defence agency that provides rescue operations.\n\nA drone strike killed a 14-year-old in the central town of Al-Zawayda, Bassal said.\n\nGaza hospitals confirmed the three deaths. The Israeli military said it was checking the reports.\n\nIsrael has bombed into rubble most of the densely populated territory since the October 7, 2023 attack by Hamas, the deadliest in Israel's history.\n\nHamas halted rocket attacks under an October 2025 ceasefire brokered by the United States but Israel has vowed to keep up strikes to kill anyone involved in the October 7 attack.\n\nAt least 1,706 Palestinians have died in the Gaza Strip since the ceasefire, according to a tally based on Gaza officials, who serve under Hamas authority.\n\nSeven Israeli soldiers and one contractor have died in the same period.\n\nCaretaker prime minister Benjamin Netanyahu's cabinet on Sunday took an initial step towards the deployment of an international force under the ceasefire by greenlighting an agreement on troops' legal status.\n\nIsraeli officials said Moroccan and Ugandan troops would be the first to enter and that their goal should be the full disarmament of Hamas. (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T23:52:01.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879839-20261201.htm"
+    },
     {
       "id": "5a36f56f8b70893a",
       "title": "'Trump, Board of Peace officials meet on Gaza plan'",
@@ -810,17 +865,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879633-20261129.htm"
     },
     {
-      "id": "1ed49d1fd40e762b",
-      "title": "Netanyahu, Eisenkot to discuss possible coalition",
-      "excerpt": "Israeli caretaker prime minister Benjamin Netanyahu and his rival Gadi Eisenkot will meet on Sunday for coalition talks, the premier's…",
-      "fullText": "Israeli caretaker prime minister Benjamin Netanyahu and his rival Gadi Eisenkot will meet on Sunday for coalition talks, the premier's party said, after the incumbent suggested a unity government with a rotation deal for the top job.\n\nThe country held inconclusive elections in late October that left neither main bloc with a majority, but Eisenkot was the one tasked by Israeli President Isaac Herzog with forming a government after the head of state consulted with all the parties.\n\nSince then, Eisenkot has been trying to cobble together a coalition to oust Netanyahu, but he is hemmed in both by opposition to relying on Arab-Israeli parties and to the possible compromises required to bring ultra-Orthodox parties on board.\n\n\"Prime Minister Benjamin Netanyahu and Yashar Party Chairman Gadi Eisenkot spoke and agreed to meet at a hotel in Israel's coastal city of Herzliya, Netanyahu's Likud Party said in a statement published late on Saturday.\n\nProposing a unity government in a social media post late on Saturday, Netanyahu, Israel's longest-serving premier, said \"my responsibility as a leader requires me to set everything aside... and agree that Gadi Eisenkot will serve first as prime minister, while I will serve as alternate prime minister at the beginning of the term\".\n\nThat prompted Eisenkot to respond with an offer of his own to Netanyahu and his right-wing Likud Party.\n\nIn a statement, he said, \"If Likud is ready for genuine unity, I am prepared to see how serious it is over the next 24 hours.\"\n\nThe day before, Eisenkot had vowed to announce the formation of a new government by the official deadline of December 6, without using the option of a 14-day extension.\n\nEisenkot had been expected to form a coalition with anti-Netanyahu parties, but he instructed his centrist Yashar Party to conduct negotiations with Netanyahu's right-wing Likud.\n\nOn Friday, the former military chief turned politician accused Likud of stalling coalition talks in a bid to bring about new elections.\n\n\"Likud... has been unwilling to compromise and, over two weeks, refused to put a single concrete proposal on the table,\" Eisenkot said in a statement.\n\nOn Saturday, he said the party had not responded to a \"detailed proposal\" made earlier.\n\nHis wide-ranging camp has faced divisions over whether to forge alliances with the ultra-Orthodox parties, the Arab-majority lists, or form a unity government with Likud.\n\nNetanyahu other opponents scoffed at the prime minister's offer of a rotating premiership.\n\nYoussef Jabareen, leader of the Arab-majority Joint List, which is expected to support an Eisenkot-led government without joining it, wrote: \"The democratic majority has decided: this bloodstained, neglectful government must go. It is time to fulfill the shared will of the entire public, Jews and Arabs alike, and remove Netanyahu this (upcoming) week.\"\n\nFormer prime minister and co-chair of the centrist Beyachad party Yair Lapid, meanwhile, called the offer \"yet another transparent con by a serial fraudster who has deceived every partner and violated every agreement\".\n\nYashar has so far agreed coalition deals with the left-leaning Democrats and the right-wing Israel Beiteinu Party.\n\nTogether, they have a combined total of 36 lawmakers — far short of the 61 needed for a majority in Israel's 120-seat parliament.\n\nMeanwhile, Mansour Abbas, the leader of the second Arab-Israeli party, Raam, on Saturday implicitly recognised Hamas as a \"terror group\" — a move that could pave the way for his party to join a coalition led by Eisenkot, who has made condemnation of Hamas a precondition for joining.\n\nAbbas said he would be willing to take part in such a coalition from the start or join at a later stage.\n\nIn an interview with Israel's Channel 12, Abbas noted that the two Arab-majority parties, his Raam and the Joint List, supported a bill this week to set up a commission of inquiry into the October 7, 2023 security failures which described Hamas as a \"terror group\", thereby acknowledging the designation.\n\nHe said he had refused to make such a statement in the past knowing that an explicit recognition could have negative ramifications within Israel's Arab community and in relations with Palestinians in the West Bank and Gaza. (AFP)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T00:25:31.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879632-20261129.htm"
-    },
-    {
       "id": "5bc39d2f0117180b",
       "title": "Brentford crush Man United at Old Trafford",
       "excerpt": "Manchester United were thrashed 4-0 at home by Brentford on Mauricio Pochettino's first home match in charge to leave the…",
@@ -830,17 +874,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879631-20261129.htm"
-    },
-    {
-      "id": "af9562b210b561fd",
-      "title": "Pentagon denies hacking of Air Force cloud system",
-      "excerpt": "The US military has denied any issues with its computer security following media reports that the Air Force's cloud-based system…",
-      "fullText": "The US military has denied any issues with its computer security following media reports that the Air Force's cloud-based system was hacked in what would be the latest high profile breach of US digital infrastructure in recent weeks.\n\nAsked whether the Air Force's Cloud One platform had been hacked, the Pentagon did not specifically deny on Friday that the system had been breached.\n\nInstead, a US Defence Department official said late on Friday that \"the Department of War's systems are safe, secure, and managed 24-7 by the best experts and teams in the world. We will continue to maintain all mission-critical operations and applications.\"\n\nNBC News reported on Friday, citing an unnamed US official, that the cloud platform had been breached and that an attack \"could have exposed sensitive military information\".\n\nThe breach was first reported by Reuters.\n\nFederal News Network, which specialises in covering US federal agencies, also confirmed the breach, citing a \"person familiar with the incident.\"\n\nThe contractors discovered the hack earlier in the year while doing maintenance on the system, Federal News said.\n\nThe reported attack is the latest in a string of major outages in US government and private-sector digital infrastructure.\n\nIn recent weeks the CIA and FBI were also reportedly subject to hacks.\n\nSuppliers for major American financial institutions including JPMorgan Chase, Visa and Mastercard were also hit.\n\nIn other instances, such as a major Microsoft Outlook outage, a separate US air traffic control issue and a reported issue with a top-secret National Security Agency network earlier this month, officials were at pains to blame the outages on maintenance or defects – not intrusions.\n\nThe attacks and outages are not limited to the United States.\n\nThe European Commission last week said it came under an AI-assisted cyberattack in October. (AFP)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-28T22:17:17.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879589-20261129.htm"
     },
     {
       "id": "cb50c8045d0f51ca",
@@ -1393,28 +1426,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879201-20261125.htm"
     },
     {
-      "id": "500902fc1931a4c5",
-      "title": "Sinner doubtful for Australian Open after knee surgery",
-      "excerpt": "World number two Jannik Sinner is at risk of missing the 2027 Australian Open after undergoing knee surgery, Italian media…",
-      "fullText": "World number two Jannik Sinner is at risk of missing the 2027 Australian Open after undergoing knee surgery, Italian media reported on Tuesday.\n\nAccording to television channels Rai and Sky Sport as well as newspaper La Gazzetta dello Sport, the 25-year-old could be out for three months.\n\nNext year's opening Grand Slam tournament in Melbourne, where Sinner is a two-time champion, starts on January 17.\n\nSinner's doctor, Herbert Schoenhuber, told Rai the surgery in Finland went well but his press officer has yet to reply to AFP's request for comment.\n\nThe five-time Grand Slam winner has been sidelined since claiming his maiden Wimbledon title in July and has since lost his world-number-one ranking to Alexander Zverev.\n\nSinner met with a host of specialists before announcing the end of his season in October.\n\n\"The worst part of this injury for me is that I can't compete, I can't play tennis,\" Sinner said in a recent documentary.\n\n\"Even my life outside tennis is a bit more limited, for the simple reason that I can't do the things I really love, because I want to protect my knee as much as possible.\" (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-24T23:44:03.000Z",
-      "source": "RTHK English — Sport",
-      "sourceFeed": "rthk-sport",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879154-20261125.htm"
-    },
-    {
-      "id": "8f7ef3f309bd8346",
-      "title": "City, Arsenal draw in Champions League as Real cruise",
-      "excerpt": "Rayan Cherki's late equaliser saved Manchester City from defeat to Napoli but a 2-2 draw on Tuesday did little to…",
-      "fullText": "Rayan Cherki's late equaliser saved Manchester City from defeat to Napoli but a 2-2 draw on Tuesday did little to expel the gloom hanging over the English giants on and off the field.\n\nCherki's fine individual strike four minutes from time denied Napoli a first ever win on English soil after they twice went in front in the second half through Rasmus Hojlund and Noa Lang.\n\nBut City have won just once from open play in seven matches in all competitions as uncertainty over the club's future seeps into their performances on the pitch.\n\nCity won 10 of their first 11 games in all competitions under Enzo Maresca. But the wheels have come off in the wake of the club being found guilty for widespread breaches of Premier League financial rules.\n\nThe 10-time English champions face a severe points deduction, or even relegation from the Premier League, unless they can overturn the ruling on appeal.\n\nNot since 2008, prior to an Adu Dhabi-backed takeover that transformed the club's fortunes, have City failed to win in four consecutive home games.\n\n\"We don't like these moments. We want to win games, but unfortunately this moment is like this,\" said Maresca, ahead of a trip to Premier League champions Arsenal on Sunday.\n\n\"In this moment it's clear that we are conceding too many goals. We need to adjust and we are able to.\"\n\nAt the Emirates, Arsenal striker Viktor Gyokeres showed why he is such a polarising figure with a thunderous goal and a crucial miss in his side's 1-1 draw against Borussia Dortmund.\n\nGunners boss Mikel Arteta had urged Gyokeres to seize his opportunity after selecting the Sweden striker instead of Kai Havertz for the league phase tie at the Emirates Stadium.\n\nInitially, Gyokeres looked like doing just that with his first goal at the Emirates Stadium this season, and only his third for the Gunners in all competitions.\n\nBut the 28-year-old has been much-maligned for his erratic displays since arriving from Sporting Lisbon in 2025.\n\nAnd he gave more ammunition to his critics when he missed a golden opportunity to seal the points with a woeful header in the closing stages.\n\nDortmund had equalised through Maximilian Beier by then and Arteta was left to rue his decision to put his faith in Gyokeres.\n\nArsenal are unbeaten in their last 11 games in all competitions, but this was not a vintage display by the English champions, who failed to win at home for the first time this season.\n\nArsenal sit fifth in the league phase with three wins and two draws from their five matches, while seventh-placed Dortmund are one point behind them.\n\nReal Madrid, meanwhile, continued their 100 percent start in Europe after coming from behind to thrash PSV 5-1.\n\nPSV put up an impressive fight in the first half but Jose Mourinho's side blew them away with a dynamic showing in the second, inspired by England midfielder Jude Bellingham. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-24T23:43:22.000Z",
-      "source": "RTHK English — Sport",
-      "sourceFeed": "rthk-sport",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879152-20261125.htm"
-    },
-    {
       "id": "335ea6bf9c16f35f",
       "title": "What United Airlines banning AI agents from booking flights means for your travel plans",
       "excerpt": "United Airlines is blocking unauthorized AI travel agents from its booking systems, warning that automated purchases could put MileagePlus miles…",
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_124445_933.html"
-    },
-    {
-      "id": "bbc2fa366fb47ee7",
-      "title": "HK global education role grows",
-      "excerpt": "Secretary for Education Choi Yuk-lin spoke today at the World Class University Presidents Forum 2026, highlighting Hong Kong's growing strength…",
-      "fullText": "Secretary for Education Choi Yuk-lin spoke today at the World Class University Presidents Forum 2026, highlighting Hong Kong's growing strength, global voice and strategic vision as a premier international higher education hub. The two-day forum in Hong Kong concludes today.\n\nAddressing the audience, Ms Choi noted that the forum gathered leaders and university presidents representing more than one-third of the world's top 50 universities. \"Assembling such a distinguished constellation of global academic leadership strongly reaffirms Hong Kong's standing as an international education hub and significantly enhances the city's discourse power in the global educational arena,\" she said.\n\nMs Choi emphasised that Hong Kong's institutional strength is firmly rooted in academic excellence, robust national support and open connectivity. Citing the latest QS World University Rankings: Asia 2027, she pointed out that Hong Kong continues to set regional benchmarks with five local universities securing places among Asia's top 10.\n\nServing as a vital bridge between East and West, Hong Kong offers a fertile ecosystem characterised by internationalisation and diversification to bring global talent together, she said. The education chief added that the forum forms part of a strategic series of signature initiatives promoting the “Study in Hong Kong” brand worldwide, alongside major events like February’s Asia-Pacific Association for International Education Conference and Exhibition.\n\nElaborating on the forum's theme, \"Higher Education Reimagined: Innovating for the Future\", Ms Choi stressed that no matter how the global landscape evolves, universities remain fundamentally tied to economic development, societal well-being and human progress. She noted that world-leading institutions must stand at the forefront to guide this transformation as Hong Kong's educational landscape evolves.\n\nThe vision is being physically realised through the development of the Northern Metropolis University Town. The Education Bureau pointed out that under the \"One Town, Five Elements\" framework, the Hong Kong Special Administrative Region Government is building a holistic campus ecosystem integrating higher education, advanced research, market innovation, vibrant living spaces and top-tier talent.\n\nPositioned at the gateway to the Chinese Mainland, the University Town will foster deep industry-academia-research integration, linking academic research directly with industry capabilities to serve national development under the 15th Five-Year Plan.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_133828_723/images/20261105152558884.jpg",
-      "publishedAt": "2026-11-04T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_133828_723.html"
     }
   ]
 }
