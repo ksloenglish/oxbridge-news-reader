@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T00:30:34.381Z",
-  "checkedAt": "2026-12-01T02:42:12.483Z",
+  "generatedAt": "2026-12-01T02:45:18.553Z",
+  "checkedAt": "2026-12-01T02:45:18.553Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "141ca943ef21e5ef",
+      "title": "India's Tata Sons pushes ahead with listing plan",
+      "excerpt": "India's Tata Sons is moving ahead with a plan to publicly list itself, a move that escalates a spat between…",
+      "fullText": "India's Tata Sons is moving ahead with a plan to publicly list itself, a move that escalates a spat between its board and majority shareholder.\n\nThe US$185 billion Tata Group, which makes everything from Jaguar Land Rover cars to Tetley tea, has over the last few months seen a power struggle play out between the board of Tata Sons and its biggest shareholder Tata Trusts.\n\nThe trusts are a collective of philanthropic institutions that own about 66 percent of Tata Sons and are headed by founding-family patriarch Noel Tata.\n\nTata Sons is the principal holding firm of the Tata Group and the single-largest shareholder in companies like TCS or Tata Motors.\n\nThe two parties have clashed over a range of issues, including a plan to list Tata Sons.\n\nIndia's central bank wants Tata Sons to push ahead with an IPO – an outcome that experts say would offer shareholders of group firms greater transparency into the conglomerate's workings but also reduce the influence of the Tata Trusts.\n\nOn Monday, sources said the board of Tata Sons approved the submission of a \"listing implementation plan\" to the Reserve Bank of India.\n\n\"Noel Tata's dissent [was] recorded ... Tata Sons listing all set to commence,\" a source familiar with the matter said.\n\nThe Press Trust of India news agency reported an alternative proposal presented by Noel to prevent an IPO was rejected over concerns that it would limit Tata Sons' \"ability to finance existing group businesses.\"\n\nBoth Tata Sons and Tata Trusts did not immediately respond to requests for comment.\n\nThe board's decision, however, may be constrained by an ongoing lawsuit filed by Tata Trusts that disputes a voting procedure used to override Noel's objections when N Chandrasekaran was re-appointed as Tata Sons chairman in September.\n\nThe Mumbai High Court last week allowed Monday's board meeting to take place, but clarified that the proceedings would be subject to the hearing's final outcome. (AFP)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T02:34:49.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879841-20261201.htm"
+    },
     {
       "id": "0f7cff579f4d6e32",
       "title": "Judge pauses execution of Fort Hood shooter",
@@ -1380,17 +1391,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/tech-billionaire-plans-1000-year-floating-city-sea"
-    },
-    {
-      "id": "a48bc422be6b9f7b",
-      "title": "China, HK stocks end the day with losses",
-      "excerpt": "Stocks on the mainland and in Hong Kong ended lower on Wednesday, with the Shanghai benchmark logging its steepest one-day…",
-      "fullText": "Stocks on the mainland and in Hong Kong ended lower on Wednesday, with the Shanghai benchmark logging its steepest one-day decline in three months, pressured by overnight losses on Wall Street and weakness across regional peers.\n\nBy the close, the benchmark Shanghai Composite dropped two percent to its lowest closing level since July 2025.\n\nThe blue-chip CSI300 index fell 1.7 percent to book its softest close in more than 17 months.\n\nIn Hong Kong, the stock market ended lower, with the benchmark Hang Seng Index down 1.14 percent to close at 21,966 points.\n\nThe Hang Seng China Enterprises Index retreated 0.91 percent, and the Hang Seng Tech Index shed 2.56 percent.\n\nMeanwhile, the Trump administration is poised to imminently release the findings of\na probe aimed at countering alleged excess industrial capacity in 16 major US trading partners.\n\nMedia reports say the probe could recommend a new round of import duties on a wide range of goods from trading partners such as China, the European Union, Japan, and South Korea.\n\n\"Even if the overall tariff rates remain within previously negotiated limits, changes to product coverage and exemptions could have significant implications for individual industries and regional supply chains,\" Commerzbank analysts said in a note.\n\nBeijing urged the United States on Wednesday to \"uphold the stable development\" of trade relations, following reports about a potential new round of tariffs from Washington.\n\n\"Tariff wars and trade wars are not in anyone's interest,\" Foreign Ministry spokesman Guo Jiakun said, when asked about Washington's reported plans.\n\nGuo added the world's two top economies, which in 2025 agreed a truce in their trade dispute, \"should resolve relevant issues through consultation\".\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-25T09:57:57.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879241-20261125.htm"
     },
     {
       "id": "771eee1fed10bbc4",
