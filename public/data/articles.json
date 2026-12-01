@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T14:30:25.398Z",
-  "checkedAt": "2026-12-01T15:00:38.453Z",
+  "generatedAt": "2026-12-01T15:15:21.044Z",
+  "checkedAt": "2026-12-01T15:15:21.044Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 13
+      "articleCount": 12
     },
     {
       "id": "rthk-finance",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "rthk-sport",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "1a51dc3447c669d2",
+      "title": "Xi, Kim highlight cooperation in talks in Beijing",
+      "excerpt": "President Xi Jinping on Tuesday told the visiting leader of the Democratic People's Republic of Korea, Kim Jong Un, that…",
+      "fullText": "President Xi Jinping on Tuesday told the visiting leader of the Democratic People's Republic of Korea, Kim Jong Un, that China and the DPRK should work to unleash their potential for practical cooperation.\n\nXi made the remarks during talks with Kim who's on a state visit to China.\n\nThe president called on Beijing and Pyongyang to advance cross-border infrastructure development, facilitate the movement of people and goods, and promote the sound and steady development of bilateral economic and trade relations.\n\nXi, who's also general secretary of the Communist Party of China (CPC) Central Committee, added that the firm position of the CPC and Chinese government to attach great importance to the traditional friendship between the two countries will remain unchanged.\n\nXi stressed the firm support for Kim in leading the DPRK's socialist cause will remain unchanged, and the determination to safeguard the common interests of both sides and maintain a favourable strategic environment will remain unchanged.\n\nPrior to the talks, Xi held a welcoming ceremony for the DPRK leader at the Great Hall of the People in Beijing.\n\nKim said developing ties with China was his most steadfast strategic choice and pledged to build “the most special, most consolidated and most sincere relationship,” CCTV reported.\n\nHe also described Beijing as Pyongyang's most trusted neighbour and congratulated China on its domestic and international achievements.\n\nThe meeting is Kim's second with Xi this year, and the visit his seventh to China since 2018.\n\nThe DPRK leader had arrived in China earlier on Tuesday aboard his private train.\n\nHe was accompanied by Foreign Minister Choe Son Hui, party secretary Jo Yong Won and other senior officials, state news agency KCNA said.\n\nAnalysts see Kim's visit as an opportunity to bolster his leverage before any potential renewed diplomacy with the United States. (Xinhua and agencies)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T15:09:59.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879956-20261201.htm"
+    },
     {
       "id": "ac953023865c374b",
       "title": "Tougher laws mooted over dog control, animal cruelty",
@@ -513,6 +524,17 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_111444_213.html"
     },
     {
+      "id": "58d834692905a43f",
+      "title": "Oncology Centre opens",
+      "excerpt": "The Kowloon East Oncology Centre officially commenced services today, becoming the first and only centre in the district to provide…",
+      "fullText": "The Kowloon East Oncology Centre officially commenced services today, becoming the first and only centre in the district to provide comprehensive, integrated public cancer services.\n\nThe centre's first day of operation went smoothly, the Kowloon East Cluster announced.\n\nSpanning a gross floor area of approximately 11,200 square metres, the centre is located on Basement 2 of the Ambulatory Care Block at United Christian Hospital. Equipped with advanced medical technology, including three linear accelerators and a positron emission tomography-computed tomography scanner, it provides integrated cancer services covering radiotherapy and chemotherapy, with a projected maximum capacity of nearly 34,000 low-complexity radiotherapy attendances per year.\n\nThe cluster said that with the centre's launch, cancer patients in the district can receive treatment within the community. It can provide around 8,000 additional cancer-related attendances in 2026–27 and will gradually expand service volume in line with future demand. This will effectively shorten overall waiting times and comprehensively address the growing clinical demand for oncology services in the district.\n\nBreaking down traditional boundaries between departments, the centre adopts a highly integrated service model in which patients can complete their entire care journey on the same floor—from registration and payment to radiotherapy, day chemotherapy, and psychosocial support—sparing them the need to shuttle between departments. This new model significantly enhances the patient experience and fosters coordination among multidisciplinary teams to achieve holistic care.\n\nThe centre is also the first in the Hospital Authority equipped with two dedicated lifts providing direct access. This effectively segregates patient flows and minimises infection risk, protecting cancer patients with weakened immune systems.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_211624_207/images/20261201225419179.jpg",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_211624_207.html"
+    },
+    {
       "id": "c0861fff04893992",
       "title": "Govt to sign new water supply pact",
       "excerpt": "The Hong Kong and Guangdong governments will sign a new three-year agreement on the supply of Dongjiang water from 2027…",
@@ -843,17 +865,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879713-20261130.htm"
     },
     {
-      "id": "a0eba5bb3271b7bc",
-      "title": "Israel approves deployment of Gaza stabilisation force",
-      "excerpt": "Israel announced on Sunday it has decided to authorise an \"initial pilot\" deployment of the International Stabilization Force in Gaza…",
-      "fullText": "Israel announced on Sunday it has decided to authorise an \"initial pilot\" deployment of the International Stabilization Force in Gaza, with the goal of disarming Hamas.\n\nThe multinational peacekeeping force forms part of the US-brokered October 2025 ceasefire deal in the Gaza war and was given various goals including facilitating aid and training police as well as demilitarising the territory.\n\n\"The cabinet decided this evening to allow an initial pilot of the International Stabilization Force (ISF) to enter Gaza with one defined mission: disarming Hamas,\" the Israeli government said in its statement without providing further details.\n\n\"Israel's goal is clear and has not changed: the disarmament of Hamas,\" it added.\n\nThat appeared to limit the ISF's scope compared to what was outlined in a November 2025 Security Council resolution authorising the establishing of the multinational force.\n\nAlong \"ensuring the process of demilitarising\" Gaza, the International Stabilization Force was also tasked with helping secure border areas, protecting civilians and humanitarian operations, and train a new Palestinian civilian police force.\n\nThe approval comes amid mounting pressure from US President Donald Trump's Board of Peace on Israel to allow some progress on the president's plan to end the war, announced more than a year ago.\n\nTrump's son-in-law Jared Kushner, who is also a senior Board of Peace official, warned in a New York magazine interview this month that Israel was heading towards global pariah status, while another official publicly expressed frustration at Benjamin Netanyahu's government over the lack of progress.\n\nWhile Trump's plan, announced in September 2025, halted major fighting, the wider plan, which calls for Hamas to disarm, Israeli troops to withdraw and reconstruction to begin, has effectively stalled since soon after it came into effect.\n\nGaza has been left devastated by more than two years of war, with most buildings destroyed and the vast majority of its more than two million people displaced.\n\nDespite the ceasefire, which was backed by the UN Security Council, no reconstruction work has begun and Israel still enforces strict controls on the entry of goods to the Gaza Strip.\n\nIn its statement, the government said: \"No reconstruction in Gaza will begin before Hamas is disarmed and the entire Strip is demilitarised.\"\n\nThe Israeli military controls more than 60 percent of the territory, with the civilian population crammed into the remainder.\n\nThe war was sparked by Hamas's unprecedented October 7, 2023 attack on southern Israel. (Agencies)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T00:12:06.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879712-20261130.htm"
-    },
-    {
       "id": "5810125714a1b4c4",
       "title": "Shenzhou mission fills Hong Kong with pride: CE",
       "excerpt": "Chief Executive John Lee on Monday congratulated the success of the Shenzhou-23 mission on behalf of the SAR, expressing heartfelt…",
@@ -885,17 +896,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_173304_558.html"
-    },
-    {
-      "id": "3cf9c1010b250e4b",
-      "title": "Shenzhou-23 returns to Earth",
-      "excerpt": "Payload specialist Lai Ka-ying, the first astronaut from Hong Kong to take part in a national manned spaceflight mission, returned…",
-      "fullText": "Payload specialist Lai Ka-ying, the first astronaut from Hong Kong to take part in a national manned spaceflight mission, returned to Earth this morning along with her Shenzhou-23 crewmates.\n\nChief Executive John Lee extended warm congratulations on behalf of the Hong Kong Special Administrative Region on the success of the Shenzhou-23 mission.\n\nThe Shenzhou-23 crewed spacecraft touched down safely at the Dongfeng landing site in Inner Mongolia in the early hours of the morning after completing its mission. Returning aboard were Ms Lai, her compatriot Zhang Zhiyuan, and Muhammad Zeeshan Ali, a Pakistani astronaut from the Shenzhou-24 mission.\n\nShenzhou-23 blasted off in May. Throughout the mission, Ms Lai completed various space science tasks in addition to public science lectures, with dedication and precision. She stated that representing Hong Kong in a national space mission is the greatest honour of her life, adding that she is deeply grateful to the motherland for giving her the opportunity to fulfill her dream.\n\nMs Lai said that the journey into space made her feel more deeply than ever that Hong Kong and the motherland have always stood together with one heart, bound by the same blood.\n\nSetting foot back in China, she said her heart was filled with excitement and gratitude. She expressed her hopes that young people in Hong Kong and Macao will look up and pursue their dreams, work hard with their feet on the ground, and strive forward together.\n\nMr Lee expressed gratitude to the central authorities for their staunch support and trust in enabling Hong Kong to participate in the mission.\n\nHe said the completion of the Shenzhou-23 mission will fill all Hong Kong citizens with excitement and pride.\n\nBesides conducting research during the mission, Ms Lai also interacted with young people from Hong Kong and Macao through classes facilitating dialogue between space and Earth.\n\nThe Chief Executive said Ms Lai had contributed Hong Kong’s strengths to the country’s efforts to become a space power, adding that the Hong Kong SAR Government will continue to promote the city’s development as an international innovation and technology centre and an international hub for high-calibre talent, including space talent.\n\nMr Lee said past visits by delegations of the China Manned Space Programme had sown three important seeds in the city: one fostering national pride, one boosting science and technology exploration, and another encouraging the pursuit of dreams.\n\nWith Hong Kong’s aerospace research and development progressing from ground-based support to in-orbit operations in space, Mr Lee said this demonstrates that the three seeds have sprouted and are thriving.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_075746_827/images/20261130100743292.jpg",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_075746_827.html"
     },
     {
       "id": "634d692227e5e02c",
@@ -1201,8 +1201,8 @@
       "fullText": "Profit growth at China's industrial firms accelerated in October, supported by improving conditions in parts of the manufacturing sector, although broader economic momentum remained subdued.\n\nWith domestic demand yet to gain meaningful traction and continuing to weigh on corporate earnings, many firms have increasingly relied on overseas markets for growth, leaving them vulnerable to trade tensions and geopolitical risks.\n\nProfits at industrial firms rose 20.1 percent from a year earlier last month, versus a 14.4 percent gain in September, data from the National Bureau of Statistics showed on Friday.\n\nProfits were up 16 percent in the first 10 months, accelerating from a 15.5 percent increase in the January-September period,\n\nIndustrial earnings continued to show a sharp split, with profits in computer, telecommunications and other electronic equipment manufacturing doubling in the first 10 months, while furniture manufacturing posted a decline of 52.4 percent.\n\nThe uneven performance comes as Beijing has introduced a series of policy measures in recent months aimed at supporting economic activity, including steps to lower borrowing costs, increase liquidity in the financial system and channel financing to sectors such as technology, manufacturing and infrastructure.\n\nStill, analysts say the impact of the policy support has been mixed, with weak household demand and lingering strains in the property sector continuing to drag on the broader recovery.\n\nThe outlook for exports, a key source of support for manufacturers this year, has meanwhile become less certain.\n\nConcerns over potential tariff increases and other trade restrictions, particularly in the United States and the European Union, have raised questions about the sustainability of export-driven growth and the earnings prospects of firms dependent on overseas demand.\n\nIndustrial profit figures cover firms with annual revenue of at least 20 million yuan from main operations. (Reuters)\n\nEdited by Tony Sabine",
       "imageUrl": null,
       "publishedAt": "2026-11-27T04:15:42.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879466-20261127.htm"
     },
     {
