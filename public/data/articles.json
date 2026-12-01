@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T12:45:23.490Z",
-  "checkedAt": "2026-12-01T13:15:22.353Z",
+  "generatedAt": "2026-12-01T13:30:44.638Z",
+  "checkedAt": "2026-12-01T13:30:44.638Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 16
     },
     {
       "id": "rthk-world",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 11
+      "articleCount": 10
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "cac229e6c1e95d5f",
+      "title": "Adventist Hospital reports data breach",
+      "excerpt": "Adventist Hospital has reported a data breach, with the personal information of 1,244 patients and individuals exposed. In a statement…",
+      "fullText": "Adventist Hospital has reported a data breach, with the personal information of 1,244 patients and individuals exposed.\n\nIn a statement, the private hospital on Stubbs Road said it detected unusual network activity on its website portal on November 18, involving attempts at unauthorised access to personal data.\n\nThe potentially compromised information includes pre-admission registration details, such as names, patient numbers, gender, attending doctors' names, payment methods, identity card and passport numbers, dates of birth and remarks.\n\nHowever, the hospital stressed that there is no evidence the data was downloaded, used, further accessed or publicly disclosed.\n\nIt added that no clinical records, diagnostic reports, treatment notes, credit card details or payment details were compromised.\n\nThe hospital said it has gradually restored its website functions after system stability and security were confirmed.\n\nIt also said overall operations and clinical services remained normal and unaffected.\n\nThe hospital said affected individuals would be notified, and urged them to stay vigilant against any suspicious calls, SMS messages, emails or WhatsApp messages claiming to represent the hospital and requesting personal information.\n\nA cross-departmental response team has been set up to follow up, and the incident has been reported to the Office of the Privacy Commissioner for Personal Data and the police.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T13:17:00.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879946-20261201.htm"
+    },
     {
       "id": "78de8efc0b07bb1b",
       "title": "Evening News on TV32 - Dec 1",
@@ -706,8 +717,8 @@
       "fullText": "Chief Executive John Lee on Monday called for enhanced cooperation between jurisdictions to tackle rising security threats driven by technological advancements.\n\nHe made the remarks at the opening ceremony of the Interpol general assembly, which is being held in Hong Kong for the first time.\n\nThe ceremony at the Convention and Exhibition Centre kicked off with Lee entering the venue alongside State Councillor Wang Xiaohong, Interpol President Lucas Philippe and Secretary-General Valdecy Urquiza.\n\nThe national anthem was played, followed by that of Interpol.\n\nAttendees then observed a minute of silence in memory of police officers who have lost their lives in the line of duty.\n\nIn delivering his opening remarks, Lee noted that the Hong Kong police force had pioneered an artificial intelligence analysis tool that helped take down and block more than 50,000 phishing links worldwide in an Interpol operation involving nearly 50 jurisdictions.\n\nThe force, he added, also spearheaded the creation of an international anti-scam platform, intercepting millions in criminal proceeds, and established the Hong Kong International Academy of Policing to provide hands-on training in emerging enforcement technologies.\n\nLee stressed that cross-jurisdictional cooperation must become the norm, saying no single jurisdiction can manage complex, cross-border security threats driven by rapidly advancing technology on its own.\n\n“Over the coming days of the general assembly, let's remember that our greatest strength is cooperation and collaboration built on trust,” he said.\n\n“Let's make the assembly a defining moment for Interpol and the world, a moment when jurisdictional divides are bridged through shared purpose, and when our common commitment to the rule of law secures a safer world for generations to come.”\n\nThe four-day police conference brings together more than 700 delegates from about 160 member countries.\n\nEdited by Tony Sabine",
       "imageUrl": null,
       "publishedAt": "2026-11-30T04:27:16.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879744-20261130.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_120342_663.html"
-    },
-    {
-      "id": "e5c7d448dbef211a",
-      "title": "Top Uni presidents forum opens",
-      "excerpt": "The World Class University Presidents Forum 2026 opened today on the Hong Kong University of Science and Technology campus. The…",
-      "fullText": "The World Class University Presidents Forum 2026 opened today on the Hong Kong University of Science and Technology campus.\n\nThe two-day forum, themed “Higher Education Reimagined: Innovating for the Future”, brings together in Hong Kong presidents and senior leadership figures from around 50 world-leading universities to explore strategic directions for the development of global higher education.\n\nAs a premier event in the global education community fully supported by the Hong Kong Special Administrative Region Government and hosted by the HKUST, the forum highlights Hong Kong’s unique strengths and its pivotal status as a bridge connecting the Chinese Mainland with the global higher education system.\n\nOfficiating at the opening ceremony, Acting Chief Executive Chan Kwok-ki noted in his speech that higher education has long been a vital pillar of Hong Kong’s success and a cornerstone of its role as a hub for global talent and academic exchange.\n\nHe highlighted that Hong Kong is the only city in the world to host five universities in the global top 100 – a testament to the strength of its higher education sector, which is further underscored by the latest QS World University Rankings: Asia 2027.\n\nThe Hong Kong SAR Government will continue to align closely with national strategies, accelerate the integrated development of education, technology and talent, and further consolidate Hong Kong’s status as an international hub for post-secondary education through initiatives such as the development of the Northern Metropolis University Town.\n\nSeveral heavyweight interuniversity co-operation signing ceremonies took place during the event, marking important strategic co-operation agreements between leading institutions and organisations at home and abroad. These included a Memorandum of Understanding (MOU) on deepening collaboration between Central South University and Monash University; an MOU between Zhejiang University and the HKUST on establishing a joint innovation centre; a Trilateral Joint Seed Fund agreement among the University of Warwick, Nanyang Technological University and Shanghai Jiao Tong University; and a student exchange agreement between Trinity College Dublin and Nanjing University, marking a new milestone in global higher education and research collaborative innovation.\n\nToday’s topics include “The University and the Century Ahead”, “Educating the Human: The Generation Shaping the Intelligent Age”, and “From Ideas to Innovation: Universities Driving the Future Economy”.\n\nA number of prominent leaders from the political, business and academic sectors addressed the forum either in person or via video message, including the eighth Secretary-General of the United Nations Ban Ki-moon, President of the 43rd session of the General Conference of UNESCO Khondker M Talha, President of the China Association of Higher Education Lin Huiqing, HKUST Council Chairman Harry Shum, and HKUST President Nancy Ip.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261104/20261104_122505_002/images/20261104155715713.jpg",
-      "publishedAt": "2026-11-03T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261104/20261104_122505_002.html"
     }
   ]
 }
