@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T07:45:21.813Z",
-  "checkedAt": "2026-12-01T08:00:35.540Z",
+  "generatedAt": "2026-12-01T08:15:21.321Z",
+  "checkedAt": "2026-12-01T08:15:21.321Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 14
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 10
+      "articleCount": 11
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "8886ab6d25d83ee0",
+      "title": "Beijing levies robot export curbs on security grounds",
+      "excerpt": "China said it would impose export controls on certain types of legged robots and related items to safeguard national security…",
+      "fullText": "China said it would impose export controls on certain types of legged robots and related items to safeguard national security, sending shares in Unitree and other major robot makers sharply lower on Tuesday.\n\nChina and the United States are locked in a battle for tech supremacy and the move comes just two weeks before President Xi Jinping is set to be hosted by his US counterpart, Donald Trump, in Miami for the G20 summit.\n\nWhile American companies lead in some advanced robot AI systems, Chinese developers hope their manufacturing strength and access to real-world training data will give them an advantage.\n\nCertain types of robots, particularly ones that may have military applications, will be added to China's dual-use item export control list and exporters must apply for licences before they can ship those goods overseas.\n\nThe measures extend Beijing's growing use of export controls beyond rare earths and critical minerals.\n\nChina is also expected to soon finalise restrictions on exports of some AI and biotech products, part of a broader effort to regulate the transfer of strategically important technology overseas.\n\nThe robotics controls will take effect on December 29, the commerce ministry and customs administration said in a joint statement late on Monday.\n\nShares in Unitree, which has drawn global attention for its humanoid robots that can run, dance and perform martial arts, plunged eight percent in Tuesday trade.\n\nThe company, which listed in Shanghai this year, could be among the firms hardest hit as overseas markets account for 40 percent of its revenue, according to Citi analysts.\n\nUnitree's B2 four-legged industrial robot, for example, exceeds the new controls' speed thresholds, according to the company's published specifications.\n\nShares in Leader Harmonious Drive Systems dropped 5.2 percent.\n\nUBTech Robotics fell 3.8 percent, though Citi analysts said the impact on the firm could be manageable as most of its humanoid robots are sold in China.\n\nThe Citi analysts also said in their note to clients that there was \"no immediate impact to China's humanoid robot supply chain, we still see escalating geopolitical risks to China's humanoid robot space\".\n\nThe rules exempt certain robots with one or two legs from hardware restrictions, potentially excluding many humanoids.\n\nHowever, they also cover specialised software and technologies used across all types of legged robots, including navigation, motion control and AI model training.\n\nLegged robots subject to the controls include those capable of moving at speeds of at least 20 kilometres per hour, while wheel-legged robots face a threshold of 25 kmh.\n\nOther criteria include specified radio or satellite communication capabilities and stable operation at temperatures above 55 degrees Celsius or below minus 30 degrees.\n\nSuch robots can be used for military purposes, including reconnaissance and bomb disposal, a separate commerce ministry statement said.\n\nBeijing has informed countries and regions that have established export control dialogue mechanisms with China about the measures, according to the ministry. (Reuters)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T07:50:10.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879911-20261201.htm"
+    },
     {
       "id": "c93450402ad238a4",
       "title": "Kim Jong-un arrives in Beijing on first state visit",
@@ -876,17 +887,6 @@
       "link": "https://www.foxnews.com/tech/uber-kids-lets-10-year-olds-ride-alone"
     },
     {
-      "id": "382c8d22e7071ae4",
-      "title": "Pakistan sends troops to S Arabia amid Yemen fighting",
-      "excerpt": "Pakistan sent army troops for deployment in Saudi Arabia on Saturday, a day after a high-level meeting of the Mecca…",
-      "fullText": "Pakistan sent army troops for deployment in Saudi Arabia on Saturday, a day after a high-level meeting of the Mecca Alliance for Defence in Islamabad, the Pakistani army said in a statement on Sunday.\n\nThe deployment “reflects Pakistan’s unwavering commitment to the security, sovereignty and territorial integrity\" of Saudi Arabia, the army statement said.\n\nThe statement about the send-off ceremony for the soldiers is the first public comment from the Pakistani military on deployments to Saudi Arabia.\n\nThe troops will operate within Saudi territory under agreed commitments and the existing framework of defence cooperation, the statement said, adding the deployment aims to further strengthen Saudi Arabia’s defensive capabilities amid emerging security concerns.\n\nThe send-off follows the second meeting of the Mecca Alliance for Defence’s Strategic Political and Defence Committee, held on Friday in Islamabad and attended by top civil and military leaders from Pakistan, Saudi Arabia and Türkiye.\n\nThe Mecca Joint Defence Agreement was signed in August after the escalation in fighting between the Iran-aligned Houthi militia and Saudi-backed forces in Yemen and attacks on Saudi Arabia by the Houthis.\n\nReuters reported in May that Pakistan deployed thousands of troops, a squadron of jets and other military equipment during the US-Israeli war with Iran under a previous defence pact with Saudi Arabia.\n\nIn October, Reuters reported, citing a Pakistani official, that Pakistan has deployed 30,000 to 40,000 soldiers to help Saudi Arabia defend its land borders and stop drone and missile attacks.\n\nMeanwhile, the Saudi-led coalition fighting the Houthis warned civilians to evacuate a Yemeni port on Sunday, prompting the Iran-backed group to threaten a swathe of Saudi targets in retaliation.\n\nThe coalition has made a string of similar announcements in recent weeks, warning civilians in Houthi-controlled territory to evacuate ahead of presumed strikes.\n\n\"The Joint Forces Command of the Coalition is asking civilians to evacuate Ras Isa port, as shown on the location map, for their safety,\" spokesperson Turki al-Malki posted on X, along with a picture of the port.\n\nMinutes later, the Houthis threatened to strike back against Saudi ports, including Jeddah, along the Red Sea coast.\n\n\"The armed forces announce that the port of Jeddah and all enemy Saudi ports along the Red Sea coast will be targeted by our forces,\" military spokesman Yahya Saree posted on X, urging their immediate evacuation.\n\nThe coalition warning came hours after it said it shot down a ballistic missile targeting the kingdom's capital Riyadh.\n\nYemen's Houthis have been targeting Saudi Arabia almost daily in response to strikes on areas under their control.\n\nThe coalition is fighting in support of Yemen's internationally recognised government, in a long-running conflict that lay quiet for years before reigniting in July.\n\n\"Air defences intercepted and destroyed a ballistic missile launched by the Houthi terrorist militia towards Riyadh,\" the coalition spokesperson wrote on X.\n\nHours earlier, he said coalition forces had destroyed Houthi military targets used to conduct attacks in Yemen and Saudi Arabia, \"as well as to threaten freedom of navigation in the southern Red Sea and the Bab al-Mandab Strait\".\n\nYemen's government forces withdrew from areas near the strategic Bab al-Mandab strait in the Red Sea earlier this month, ceding territory following a sweeping Houthi offensive. (Reuters/AFP)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T10:27:30.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879664-20261129.htm"
-    },
-    {
       "id": "f339e56b5da98e55",
       "title": "Pakistani astronaut completes space experiment",
       "excerpt": "Pakistani astronaut Muhammad Zeeshan Ali completed his assigned experiment involving photosynthetic cyanobacteria aboard China's Tiangong space station on Saturday, his…",
@@ -1393,17 +1393,6 @@
       "link": "https://www.foxnews.com/tech/tech-billionaire-plans-1000-year-floating-city-sea"
     },
     {
-      "id": "771eee1fed10bbc4",
-      "title": "China, Pakistan exchange Shenzhou-24 congratulations",
-      "excerpt": "President Xi Jinping and his Pakistani counterpart Asif Ali Zardari have exchanged congratulations on the joint spaceflight mission carried out…",
-      "fullText": "President Xi Jinping and his Pakistani counterpart Asif Ali Zardari have exchanged congratulations on the joint spaceflight mission carried out by astronauts from the two countries.\n\nChina's Shenzhou-24 spacecraft successfully blasted off on Wednesday morning, carrying two Chinese astronauts Tang Hongbo and Wu Yi, along with Muhammad Zeeshan Ali from Pakistan, to Tiangong space station.\n\nAli is the first foreign astronaut to board the space station.\n\nIn his message, Xi said the joint space exploration of astronauts from China and Pakistan is a vivid embodiment of the deep-rooted friendship between the two countries, as well as another important achievement in bilateral cooperation, according to Xinhua News Agency.\n\nThe president said China stands ready to work with Pakistan and other countries to champion the peaceful use of outer space and deepen space cooperation.\n\nThe Shenzhou-24 spaceship docked with the Tiangong space station more than three hours after it blasted off.\n\nThe crew later entered the space station.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-25T08:36:54.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879230-20261125.htm"
-    },
-    {
       "id": "bdd0545747e46ce8",
       "title": "China pushes sovereignty claims through patriotic cruises to disputed Paracel Islands",
       "excerpt": "Soft power play in South China Sea comes as rival claimant Vietnam seeks closer ties with China.",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_120342_663.html"
+    },
+    {
+      "id": "e5c7d448dbef211a",
+      "title": "Top Uni presidents forum opens",
+      "excerpt": "The World Class University Presidents Forum 2026 opened today on the Hong Kong University of Science and Technology campus. The…",
+      "fullText": "The World Class University Presidents Forum 2026 opened today on the Hong Kong University of Science and Technology campus.\n\nThe two-day forum, themed “Higher Education Reimagined: Innovating for the Future”, brings together in Hong Kong presidents and senior leadership figures from around 50 world-leading universities to explore strategic directions for the development of global higher education.\n\nAs a premier event in the global education community fully supported by the Hong Kong Special Administrative Region Government and hosted by the HKUST, the forum highlights Hong Kong’s unique strengths and its pivotal status as a bridge connecting the Chinese Mainland with the global higher education system.\n\nOfficiating at the opening ceremony, Acting Chief Executive Chan Kwok-ki noted in his speech that higher education has long been a vital pillar of Hong Kong’s success and a cornerstone of its role as a hub for global talent and academic exchange.\n\nHe highlighted that Hong Kong is the only city in the world to host five universities in the global top 100 – a testament to the strength of its higher education sector, which is further underscored by the latest QS World University Rankings: Asia 2027.\n\nThe Hong Kong SAR Government will continue to align closely with national strategies, accelerate the integrated development of education, technology and talent, and further consolidate Hong Kong’s status as an international hub for post-secondary education through initiatives such as the development of the Northern Metropolis University Town.\n\nSeveral heavyweight interuniversity co-operation signing ceremonies took place during the event, marking important strategic co-operation agreements between leading institutions and organisations at home and abroad. These included a Memorandum of Understanding (MOU) on deepening collaboration between Central South University and Monash University; an MOU between Zhejiang University and the HKUST on establishing a joint innovation centre; a Trilateral Joint Seed Fund agreement among the University of Warwick, Nanyang Technological University and Shanghai Jiao Tong University; and a student exchange agreement between Trinity College Dublin and Nanjing University, marking a new milestone in global higher education and research collaborative innovation.\n\nToday’s topics include “The University and the Century Ahead”, “Educating the Human: The Generation Shaping the Intelligent Age”, and “From Ideas to Innovation: Universities Driving the Future Economy”.\n\nA number of prominent leaders from the political, business and academic sectors addressed the forum either in person or via video message, including the eighth Secretary-General of the United Nations Ban Ki-moon, President of the 43rd session of the General Conference of UNESCO Khondker M Talha, President of the China Association of Higher Education Lin Huiqing, HKUST Council Chairman Harry Shum, and HKUST President Nancy Ip.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261104/20261104_122505_002/images/20261104155715713.jpg",
+      "publishedAt": "2026-11-03T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261104/20261104_122505_002.html"
     }
   ]
 }
