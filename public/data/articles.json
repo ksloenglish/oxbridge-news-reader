@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T06:45:21.734Z",
-  "checkedAt": "2026-12-01T07:00:39.295Z",
+  "generatedAt": "2026-12-01T07:15:21.673Z",
+  "checkedAt": "2026-12-01T07:15:21.673Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 9
+      "articleCount": 10
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "c93450402ad238a4",
+      "title": "Kim Jong-un arrives in Beijing on first state visit",
+      "excerpt": "Kim Jong-un, general secretary of the Workers' Party of Korea and President of State Affairs of the Democratic People's Republic…",
+      "fullText": "Kim Jong-un, general secretary of the Workers' Party of Korea and President of State Affairs of the Democratic People's Republic of Korea (DPRK), arrived in Beijing on Tuesday.\n\nHe is on a state visit to China at the invitation of President Xi Jinping.\n\nKim arrived in his signature green armoured train, which offers a safer and more comfortable space for a large entourage, security guards, food and amenities, and room to discuss agendas ahead of meetings, experts say.\n\nThe official Korean Central News Agency reported that he left Pyongyang on Monday evening with top officials, including senior Workers' Party official Jo Yong-won and DPRK Foreign Minister Choe Son-hui.\n\nSince becoming the DPRK leader in late 2011, Kim has used a train to visit China, Vietnam and Russia.\n\nThe Ministry of Foreign Affairs in Beijing said on Monday that Xi and Kim would exchange views on bilateral ties and unspecified issues of mutual concern.\n\nJohn Delury, a professor of international politics at the Hopkins-Nanjing Centre in China, said relations between China and the DPRK “have been on the up” over the past couple of years, pointing to their leaders’ annual meetings as one indication.\n\n“Beijing does not like to be flying blind when it comes to Pyongyang, so there is value in keeping the channel open at the highest level, to get a read on Kim’s intentions,” he said.\n\nThis is Kim's seventh visit to China since taking office in late 2011.\n\nState media on the mainland has described Kim's arrival as “a state visit”, making it his first trip to be categorised as the highest form of diplomatic visit and suggesting Beijing would provide a pomp-filled lavish welcome for the DPRK leader.\n\nKim last visited China in late October this year, making a one-day trip to the border town of Dandong via a newly opened bridge.\n\nIn Dandong, Kim paid his respects at a memorial marking China’s support of the DPRK during the 1950-53 Korean War and said the DPRK would carry forward “the invincible” friendship between the two nations. (Agencies)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T07:04:05.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879903-20261201.htm"
+    },
     {
       "id": "2903e76b2f67296e",
       "title": "North Korea unveils AI chatbot, but puts ideological control before innovation",
@@ -887,17 +898,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879661-20261129.htm"
     },
     {
-      "id": "0ae48846e53525dd",
-      "title": "Voting under way in Spain general election",
-      "excerpt": "Millions of Spaniards on Sunday are voting in a national election dominated by concerns over housing affordability and which could…",
-      "fullText": "Millions of Spaniards on Sunday are voting in a national election dominated by concerns over housing affordability and which could provide an opening for the far right to enter the national government for the first time in Spain's post-dictatorship democracy.\n\nThe election is widely seen as a referendum on incumbent Prime Minister Pedro Sánchez. The leader of the left-wing Socialist party has governed Spain for eight years through numerous crises, but also a period of economic growth that, for many voters, has been eclipsed by cost-of-living concerns.\n\nNo issue has galvanised Spaniards in recent years quite like access to affordable housing. Soaring home and rental costs in cities and tourism hot spots have caused widespread discontent, especially among the young.\n\nLast month, Sánchez announced an early election for November 29 after right-wing parties in parliament voted down measures that his left-wing government introduced to alleviate housing pressures.\n\nHe has warned voters that a conservative government wouldn't make their lives more affordable, and has frequently said his opponents would take Spain backward.\n\nSánchez's decision to hold the vote followed nationwide protests that sprang up around the country of 50 million after the dramatic eviction of an 87-year-old woman from her apartment in Madrid.\n\nOpposition leader Alberto Núñez Feijóo of the conservative Popular Party, or PP, has excoriated Sánchez's record, promising voters more stability and better governance.\n\nHe has criticised Sánchez not just for his government's failure to improve Spaniards' housing woes during eight years in office, but also for two fatal train crashes this year on Spain's high-speed rail network, a nationwide blackout in April 2025 and a border crisis in Spain's North African exclave.\n\nFeijóo also pilloried Sánchez – who relied on backing from far-left and separatist parties to cling to power in 2023 – for not being able to pass a budget in nearly four years, because of a lack of parliamentary support.\n\n“It's not that Spain is failing, it's its government,” Feijóo said after the October train crash south of Madrid in which 69 people were killed.\n\nIt's widely expected that Feijóo would attempt to form a coalition with the far-right Vox party, led by its bearded and barrel-chested leader Santiago Abascal, who has campaigned almost entirely on an immigration crackdown.\n\nVox is betting its hard-line stance will win over voters and enable it to play kingmaker with the PP.\n\nSpain in recent years has welcomed millions of people mainly from Latin America but also from Africa and elsewhere in Europe. One in five residents was born outside Spain, according to census data. Earlier this year, the Spanish government legalised the status of nearly 1.2 million immigrants living in the country without authorisation.\n\nBoth Feijóo and Abascal have portrayed Sánchez's immigration-friendly policies as harmful to ordinary Spaniards, often connecting the issue to the housing supply-and-demand imbalance and strained public services. Both candidates have condemned the migrant legalisation measure.\n\nIf Vox entered a new government as a junior member with the PP, it would mark the return of an ultranationalist, far-right party to power for the first time since the death of Spain's military dictator, General Francisco Franco, in 1975.\n\nThe result will also be closely watched across Europe before an election-packed 2027, in which voters will head to the polls in France, Italy, Greece and Poland.\n\nA Spanish prime minister is elected by parliament. A candidate needs the support of an absolute majority – or at least 176 lawmakers – in the first parliamentary vote, often relying on coalition agreements or support from other parties.\n\nIf an absolute majority isn't secured in the first parliamentary vote, a second vote is held in which a candidate needs more votes in favour than against.\n\nSeveral opinion polls conducted before Sunday showed Sánchez’s Socialist Party behind the combined support of the PP and Vox. Sánchez will likely need backing from smaller parties to the left of the socialists. However, infighting between those parties in the lead-up to the election is expected to weaken Sánchez's chance at forming a progressive coalition like he did in 2023.\n\nTraditional regionalist parties in Catalonia, the Basque region, Galicia and the Canary Islands, the Spanish archipelago off the coast of western Africa, could also play a role in forming a governing coalition if results are close.\n\nAbout 38 million people are eligible to cast ballots. Voting started at 9am and closes on the mainland at 8pm and an hour later in the Canary Islands. Votes are tallied quickly and the result is usually known within hours. (AP)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T08:35:38.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879658-20261129.htm"
-    },
-    {
       "id": "e5c3703b286e6fc4",
       "title": "NZ down England to clinch 3rd in Nations Championship",
       "excerpt": "New Zealand eased the pressure on coach Dave Rennie with a 26-8 win over England in their Nations Championship finale…",
@@ -1415,17 +1415,6 @@
       "link": "https://rfa.org/english/vietnam/2026/11/25/vietnam-china-paracels-south-china-sea/"
     },
     {
-      "id": "d6eb9f5431f220d5",
-      "title": "Shenzhou-24 docks with Tiangong space station",
-      "excerpt": "The Shenzhou-24 crewed spaceship successfully docked with the Tiangong space station at 11.56am on Wednesday, according to the China Manned…",
-      "fullText": "The Shenzhou-24 crewed spaceship successfully docked with the Tiangong space station at 11.56am on Wednesday, according to the China Manned Space Agency (CMSA).\n\nThe spaceship made a fast, automated rendezvous and docking with the front port of Tiangong's core module Tianhe.\n\nThe whole docking process took approximately 3.5 hours, said the CMSA.\n\nThe astronaut trio aboard the spaceship – Chinese astronauts Tang Hongbo, Wu Yi and Pakistani astronaut Muhammad Zeeshan Ali, the first foreigner to visit Tiangong – will then enter the Tianhe module.\n\nThe Shenzhou-23 crew members in the space station are ready to receive the new arrivals.\n\nThe Shenzhou-24 spaceship, atop a Long March-2F carrier rocket, blasted off at 8.18am from the Jiuquan Satellite Launch Center in northwest China on Wednesday. The CMSA described the launch as \"a complete success\". (Xinhua)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-25T05:29:14.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879201-20261125.htm"
-    },
-    {
       "id": "335ea6bf9c16f35f",
       "title": "What United Airlines banning AI agents from booking flights means for your travel plans",
       "excerpt": "United Airlines is blocking unauthorized AI travel agents from its booking systems, warning that automated purchases could put MileagePlus miles…",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_133828_723.html"
+    },
+    {
+      "id": "e229c087f76cfd6d",
+      "title": "Student assessment report released",
+      "excerpt": "The Hong Kong Examinations & Assessment Authority (HKEAA) has submitted the 2026 Territory-wide System Assessment (TSA) report to the Education…",
+      "fullText": "The Hong Kong Examinations & Assessment Authority (HKEAA) has submitted the 2026 Territory-wide System Assessment (TSA) report to the Education Bureau, the Government announced today.\n\nThe report said that the performance of Primary 3 and Secondary 3 students in the three major subjects ­– Chinese Language, English Language and Mathematics – remained generally steady this year, aligning closely with results from previous assessments.\n\nThe Education Bureau welcomed the findings, noting that schools broadly agree that the TSA report provides practical data and analysis regarding student performance. Combined with internal assessment results, this information enables schools to tailor their curriculum plans and instructional strategies to enhance learning effectiveness, fully reflecting the \"Assessment for Learning\" ethos.\n\nExpressing its gratitude to the school sector, the bureau commended educators for continuously adopting diversified teaching strategies to cater to the varied needs of students and raise instructional effectiveness.\n\nThe HKEAA will soon distribute school-level data directly to primary and secondary schools for feedback on learning and teaching. Meanwhile, the bureau will host thematic seminars on \"Promoting Assessment for Learning\" next month to support schools in making effective use of assessment data to enhance outcomes.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_120342_663/images/20261105124150748.jpg",
+      "publishedAt": "2026-11-04T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_120342_663.html"
     }
   ]
 }
