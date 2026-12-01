@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T04:15:21.150Z",
-  "checkedAt": "2026-12-01T04:15:21.150Z",
+  "generatedAt": "2026-12-01T04:30:26.585Z",
+  "checkedAt": "2026-12-01T04:30:26.585Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "68aa7779f92d40ef",
+      "title": "Shue Yan University hit by cyberattacks",
+      "excerpt": "Shue Yan University has reported two cyberattacks on its systems, affecting more than 700 users, and has notified the Privacy…",
+      "fullText": "Shue Yan University has reported two cyberattacks on its systems, affecting more than 700 users, and has notified the Privacy Commissioner for Personal Data as well as lodged a report with police.\n\nThe university said it discovered on Monday that its student information system, WebSIMS, had been hacked, with the passwords of 227 users changed and data compromised.\n\nThe leaked information included names, partial identity card numbers, addresses, student and emergency contact telephone numbers, as well as their departments of study.\n\nSeparately, the university's research postgraduate admission application system was attacked the same day, affecting 490 users.\n\nThe data disclosed included names and contact details, but no financial information such as credit card data was involved.\n\nThe university said it had notified all staff and students by email, providing cyber security advice, and activated an emergency response mechanism.\n\nIt is reviewing its computer security systems to prevent further attacks and is carrying out a thorough investigation and maintenance work, pledging to do its utmost to safeguard cyber security.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T04:17:03.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879892-20261201.htm"
+    },
     {
       "id": "b141ee9a251cfd77",
       "title": "AI cyber scans being mulled for high-risk institutions",
@@ -819,17 +830,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879672-20261129.htm"
-    },
-    {
-      "id": "b276d037911d4e96",
-      "title": "No. 3 alarm fire sweeps through Tsing Yi warehouse",
-      "excerpt": "A No. 3 alarm fire at a warehouse in Tsing Yi raged for almost four hours on Sunday. The fire…",
-      "fullText": "A No. 3 alarm fire at a warehouse in Tsing Yi raged for almost four hours on Sunday.\n\nThe fire broke out at a metal hut of the junction of Tsing Nam Street and Tsing Yi Road in Tsing Yi South at 5.36pm, and was upgraded to a No. 3 alarm less than 20 minutes later.\n\nTo prevent the blaze from spreading to a nearby oil depot, the Fire Services Department deployed 19 fire engines to spray water at the warehouse, while activating its water curtain system and water cannon as a precaution.\n\nFirefighters used 13 jets and mobilised nine breathing apparatus teams to fight the blaze.\n\nOfficers said about 10 people evacuated on their own.\n\nThe fire was surrounded at 7.09pm and was largely put out at 9.26pm.\n\nNo casualties were reported.\n_____________________________\nLast updated: 2026-11-29 HKT 22:42\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T11:13:18.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879669-20261129.htm"
     },
     {
       "id": "382c8d22e7071ae4",
