@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T04:45:23.541Z",
-  "checkedAt": "2026-12-01T05:00:41.315Z",
+  "generatedAt": "2026-12-01T05:15:24.018Z",
+  "checkedAt": "2026-12-01T05:15:24.018Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -50,7 +50,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "news-gov-hk-top",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 8
+      "articleCount": 9
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "c5259990e4f5eb6e",
+      "title": "Jockey Club unveils Sha Tin racing tourism facility",
+      "excerpt": "The Hong Kong Jockey Club unveiled a new arrival hub at Sha Tin Racecourse on Tuesday as part of efforts…",
+      "fullText": "The Hong Kong Jockey Club unveiled a new arrival hub at Sha Tin Racecourse on Tuesday as part of efforts to develop racing tourism in the city.\n\nThe hub, located in the Grandstand II concourse, is built around a “House of Champions” theme and divided into three zones: Turf World Champions, Racing Tourism and Hall of Winners.\n\nThe zones pay tribute to Hong Kong’s racing achievements, the sport’s role in the city’s tourism sector, and the horses, jockeys and achievements that have shaped racing in the SAR.\n\nIt features life-size sculptures of champion horses Ka Ying Rising and Romantic Warrior, along with digital displays and a large LED wall that the club said would be used for live racing coverage, storytelling and event programming.\n\nThe space is designed to host racing-related events, exhibitions and community programmes on both racedays and non-racedays.\n\nThe opening comes as the club seeks to build on recent growth in racing tourism.\n\nThe club said its racecourses recorded more than 400,000 visits from the mainland and overseas tourists last season, more than double the previous season’s figure.\n\nTourist visits rose by around 30 percent in the first three months of this season, reaching 100,000 by mid-November — almost a month earlier than last season.\n\nThe club’s chief executive officer Winfried Engelbrecht-Bresges said the entrance is a completely new presentation of horse racing as a sport.\n\n“We see with the new venues we have, which are tailor made for the younger audience, and this helps us in a way to create a completely new customer base,” he said.\n\n“When you see the significant increase in younger customers who come to the racecourse and who enjoy racing, we see a very positive metric, but normally all these programmes take two to three years to have a really lasting effect, and then you can see how your fan base has gone.”\n\nHe said the club had invested more than HK$10 billion since 2009 through its Racecourse Master Plan — a long-term programme to upgrade its racecourses — and had accelerated the work over the past two years, transforming more than 10 facilities, most of them at Sha Tin.\n\nThe opening also precedes the Longines Hong Kong International Races Week, which begins next week.\n\nThe club said the new hub would host an inaugural curtain-raiser carnival for the international race week on December 12, and is expected to draw about 3,000 people.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T04:53:03.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879895-20261201.htm"
+    },
     {
       "id": "68aa7779f92d40ef",
       "title": "Shue Yan University hit by cyberattacks",
@@ -821,17 +832,6 @@
       "link": "https://www.foxnews.com/tech/uber-kids-lets-10-year-olds-ride-alone"
     },
     {
-      "id": "7d5f85f2818709b0",
-      "title": "700+ Interpol delegates in HK for general assembly",
-      "excerpt": "More than 700 delegates, including dozens of police chiefs across Interpol member countries, will gather in Hong Kong for the…",
-      "fullText": "More than 700 delegates, including dozens of police chiefs across Interpol member countries, will gather in Hong Kong for the organisation's general assembly.\n\nSpeaking to the media on the eve of the four-day event, Interpol said more than 80 percent, or about 160 of its 196 member countries, will attend the annual conference.\n\n\"In this general assembly, we are going to review the annual activity plans, and also how we are going to use our budget, and also some directions where we are going to improve and develop our new capabilities that will support law enforcement officers in their fight against crime on a daily basis,\" said Wu Ying, Interpol's executive director of capacity building and innovation.\n\nShe noted that there will be panel discussions on new policing capabilities, including Interpol's Silver Notice pilot project that was launched last year that helps trace criminals' assets and a new task force model targeting transnational organised crime.\n\nThe event also features two days of bilateral meetings and breakout sessions covering a new global model on fugitive apprehension, among other topics.\n\nWu added that member countries will also vote on a number of resolutions covering issues such as AI-enabled crime and terrorism, as well as protecting child crime victims.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T11:38:51.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879672-20261129.htm"
-    },
-    {
       "id": "382c8d22e7071ae4",
       "title": "Pakistan sends troops to S Arabia amid Yemen fighting",
       "excerpt": "Pakistan sent army troops for deployment in Saudi Arabia on Saturday, a day after a high-level meeting of the Mecca…",
@@ -1316,17 +1316,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879300-20261126.htm"
     },
     {
-      "id": "7f4506c999ea9b42",
-      "title": "Sporting deny Pochettino first win with Man United",
-      "excerpt": "Mauricio Pochettino must wait for his first win as Manchester United coach after a wild 2-2 Champions League draw at…",
-      "fullText": "Mauricio Pochettino must wait for his first win as Manchester United coach after a wild 2-2 Champions League draw at Sporting Lisbon on Wednesday, with the hosts equalising thanks to a goalkeeping error from Senne Lammens.\n\nThe Belgian stopper's poor handling allowed Luis Suarez to complete a brace for the hosts, cancelling out United playmaker Bruno Fernandes's double against his former side.\n\nUnited gave away two penalties in the first half, the second converted by Suarez, before Fernandes equalised from the spot early in the second half.\n\nFernandes sent United ahead with a lucky bounce taking his effort over the Sporting goalkeeper, before Suarez's acrobatic effort levelled the game.\n\nUnited midfielder Youri Tielemans was sent off in stoppage time for a second yellow card to end a compelling and often erratic match.\n\nA crushing 4-0 defeat by rivals Liverpool in the Premier League at the weekend, leaving United 19th, was a disastrous first game at the helm for Pochettino after replacing Michael Carrick.\n\nPochettino brought Harry Maguire into the three-man defence as he shuffled his pack, as well as starting Joshua Zirkzee in place of the suspended Matheus Cunha.\n\nNeither side took many risks in the opening stages, with few chances of note until the game burst into life midway through the first half as United lost control.\n\nLisandro Martinez brought down Geny Catamo in the area and Sporting were awarded a penalty.\n\nThe hosts blew their chance from the spot, with Suarez's scuffed effort easily saved by Lammens, but the Red Devils gave away another spot kick just a couple of minutes later.\n\nGoalkeeper Lammens came flying off his line and clattered Maxi Araujo, and this time Colombian striker Suarez made no mistake from the spot.\n\nUnited thought they had equalised when Amad Diallo hit the crossbar and then nodded home the rebound, but the goal was disallowed to their dismay.\n\nYouri Tielemans was ruled to have fouled Goncalo Inacio, although he seemed to win the ball, upsetting United further after Leny Yoro's controversial red card against Liverpool on Sunday that was later rescinded.\n\nFernandes pulled United level early in the second half from the spot after Eduardo Quaresma brought down Martinez.\n\nThe former Sporting playmaker calmly stroked his penalty beyond the dive of Kaique Pereira into the bottom left corner.\n\nFernandes said on the eve of the game he had stopped contract talks because he wanted to focus on helping United improve their form after a dire start to the season.\n\nThe midfielder soon had his second goal, with the help of a bizarre bounce off a divot on the pitch.\n\nFernandes's low effort from distance seemed bound for Pereira's hands, but suddenly bounced up off a patch of uneven turf and fortuitously over the goalkeeper's head.\n\nThe Portugal international bent a free-kick narrowly off target as he looked to complete his hat-trick.\n\nLammens saved well from Sergi Altimira to protect United's lead as Sporting battled to find an equaliser.\n\nIt eventually came from a howler from Lammens, who failed to claim a cross dropping out of the sky, spilling the ball in front of Suarez, who produced a hooked acrobatic effort to score.\n\nMoments later United had the ball in the net at the other end after another goalkeeping error by Pereira, who mishandled Fernandes's corner, pushing the ball into his own net.\n\nHowever what would have been the winner was disallowed for an elbow by Patrick Dorgu on the goalkeeper, a decision the visitors were also unhappy about. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-26T00:00:03.000Z",
-      "source": "RTHK English — Sport",
-      "sourceFeed": "rthk-sport",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879299-20261126.htm"
-    },
-    {
       "id": "e3f62553ecb4db4c",
       "title": "Brazil, EU slam proposed US tariffs",
       "excerpt": "Brazil's government on Wednesday slammed \"unacceptable\" US proposals to impose tariffs on Brazilian aircraft and sugar, as part of a…",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_124445_933.html"
+    },
+    {
+      "id": "bbc2fa366fb47ee7",
+      "title": "HK global education role grows",
+      "excerpt": "Secretary for Education Choi Yuk-lin spoke today at the World Class University Presidents Forum 2026, highlighting Hong Kong's growing strength…",
+      "fullText": "Secretary for Education Choi Yuk-lin spoke today at the World Class University Presidents Forum 2026, highlighting Hong Kong's growing strength, global voice and strategic vision as a premier international higher education hub. The two-day forum in Hong Kong concludes today.\n\nAddressing the audience, Ms Choi noted that the forum gathered leaders and university presidents representing more than one-third of the world's top 50 universities. \"Assembling such a distinguished constellation of global academic leadership strongly reaffirms Hong Kong's standing as an international education hub and significantly enhances the city's discourse power in the global educational arena,\" she said.\n\nMs Choi emphasised that Hong Kong's institutional strength is firmly rooted in academic excellence, robust national support and open connectivity. Citing the latest QS World University Rankings: Asia 2027, she pointed out that Hong Kong continues to set regional benchmarks with five local universities securing places among Asia's top 10.\n\nServing as a vital bridge between East and West, Hong Kong offers a fertile ecosystem characterised by internationalisation and diversification to bring global talent together, she said. The education chief added that the forum forms part of a strategic series of signature initiatives promoting the “Study in Hong Kong” brand worldwide, alongside major events like February’s Asia-Pacific Association for International Education Conference and Exhibition.\n\nElaborating on the forum's theme, \"Higher Education Reimagined: Innovating for the Future\", Ms Choi stressed that no matter how the global landscape evolves, universities remain fundamentally tied to economic development, societal well-being and human progress. She noted that world-leading institutions must stand at the forefront to guide this transformation as Hong Kong's educational landscape evolves.\n\nThe vision is being physically realised through the development of the Northern Metropolis University Town. The Education Bureau pointed out that under the \"One Town, Five Elements\" framework, the Hong Kong Special Administrative Region Government is building a holistic campus ecosystem integrating higher education, advanced research, market innovation, vibrant living spaces and top-tier talent.\n\nPositioned at the gateway to the Chinese Mainland, the University Town will foster deep industry-academia-research integration, linking academic research directly with industry capabilities to serve national development under the 15th Five-Year Plan.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_133828_723/images/20261105152558884.jpg",
+      "publishedAt": "2026-11-04T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_133828_723.html"
     }
   ]
 }
