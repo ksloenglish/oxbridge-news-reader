@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T00:15:21.199Z",
-  "checkedAt": "2026-12-01T00:15:21.199Z",
+  "generatedAt": "2026-12-01T00:30:34.381Z",
+  "checkedAt": "2026-12-01T00:30:34.381Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "0f7cff579f4d6e32",
+      "title": "Judge pauses execution of Fort Hood shooter",
+      "excerpt": "A US federal judge on Monday temporarily halted the planned execution this week of convicted military base shooter Nidal Hasan…",
+      "fullText": "A US federal judge on Monday temporarily halted the planned execution this week of convicted military base shooter Nidal Hasan.\n\nDistrict Judge Anthony Mattivi put Thursday's firing squad execution of Hasan on hold to give the former US Army officer an opportunity to challenge his death sentence.\n\nHasan, a military psychiatrist, killed 13 people, including 12 soldiers, and wounded 30 others in a November 2009 rampage at Fort Hood in Texas.\n\nHe was shot by a civilian police officer and is paralysed from the waist down.\n\nDefence Secretary Pete Hegseth initially said that Hasan's execution would be \"public\" but President Donald Trump cancelled the plan to broadcast it after a fierce backlash at home and abroad.\n\nHasan was sentenced to death by a military jury in 2013 for carrying out the Al-Qaeda inspired attack. He chose to conduct his own defence during the trial but called no witnesses and gave no testimony, and made no attempt to deny the charges.\n\nMattivi, in his order pausing the execution, gave Hasan until June 1 to file a petition contesting his death sentence.\n\nThe military \"shall not carry out the sentence of death imposed on Petitioner Nidal Malik Hasan, including the execution scheduled for December 3, 2026, while this stay remains in effect,\" the judge wrote.\n\n\"We are a nation of laws,\" the judge added. \"Those laws protect everyone who comes before a court, including people convicted of the worst crimes.\n\n\"The Court will apply the law to Hasan's motion as it would to any other.\"\n\nProsecutors filed an immediate appeal of the judge's ruling to a circuit court.\n\nHasan's execution at Fort Hood, where the shooting occurred, would have been the first by a US military firing squad since 1945. The last US military execution was carried out in 1961, when John Bennett was hanged for rape and attempted murder.\n\nThe court that convicted Hasan was told he was opposed to the US military's occupations of Iraq and Afghanistan, and that he had spoken online with an alleged Al-Qaeda figure, radical cleric Anwar al-Awlaki, an American citizen subsequently killed in a US drone strike in Yemen. (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T00:13:56.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879861-20261201.htm"
+    },
     {
       "id": "96dc31b3378c1516",
       "title": "Ronaldo's son joins training at father's club Al-Nassr",
@@ -830,17 +841,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879650-20261129.htm"
-    },
-    {
-      "id": "195920bfd8d758ba",
-      "title": "Earthquake, multiple aftershocks rattle Los Angeles",
-      "excerpt": "A magnitude 5.0 earthquake struck off the southern California coast on Saturday, rattling windows in the Los Angeles area and…",
-      "fullText": "A magnitude 5.0 earthquake struck off the southern California coast on Saturday, rattling windows in the Los Angeles area and forcing an airliner to abort landing at the city's airport.\n\nThe quake was centred off the coast of Manhattan Beach, a city near Los Angeles, the US Geological Survey reported, and was followed by a series of aftershocks.\n\nThe quake triggered car alarms, shattered windows at the airport and sent smoke billowing from a refinery as automated safety procedures were activated, but there were no immediate reports of injuries or major damage.\n\nThe California governor's Office of Emergency Services said on Facebook it was \"actively working with local officials to assess any impacts.\"\n\n\"Earthquakes are unpredictable, so be prepared for aftershocks,\" it added.\n\nThe initial quake forced a Delta Airlines plane to abort landing just as it approached Los Angeles airport, according to footage from the area.\n\nThe airliner was on the point of touching down when the quake struck, prompting the crew to be ordered to abort in case a crack had appeared in the runway.\n\nCity Mayor Karen Bass told Fox News \"that was absolutely the right thing to do, because how would they know until the runways have been checked?\"\n\nAn aftershock knocked out a white ceiling panel at Los Angeles airport where windows in one of the terminals were also shattered.\n\n\"People were scared,\" Kenna Cramer, 27, an attorney from Maryland who was boarding a flight home to Washington, told local media.\n\n\"There was a minor scream coming from a woman, then everyone calmed down.\"\n\nReferring to the scene at the airport, one comment under the California governor's post read: \"Some people acted as if nothing happened, others were in tears, others were lying on the floor.\"\n\nAfter the initial quake, a Chevron refinery in southern California activated safety flaring to guard against potential dangers in the system.\n\nThe company said the intermittent shoots of fire and smoke were controlled and did \"not pose a safety risk to the community.\"\n\nThe Los Angeles Fire Department (LAFD) said it was in \"earthquake mode,\" as personnel from more than 100 fire stations conducted an assessment of critical infrastructure under its jurisdiction by land, air and sea.\n\n\"No significant infrastructure damage or injuries have been noted within the city of Los Angeles,\" the department said on its website after the exercise was completed.\n\nCalifornia is no stranger to earthquakes, but the first jolt was \"one of the larger ones we've had in the Los Angeles area in quite a while,\" seismologist Lucy Jones, a Caltech research associate, told local media.\n\nThe US West Coast is the confluence of several of the Earth's tectonic plates, and tremors are not uncommon.\n\nThe majority are small, barely noticed by inhabitants, including the more than 18 million living in the greater Los Angeles area.\n\nBut the area has been struck by a number of major earthquakes, including a 1994 quake that hit Northridge, in the Los Angeles area, killing dozens of people and injuring thousands more, as it wrought billions of dollars of damage to homes and infrastructure.\n\nThe San Francisco earthquake of 1906, which also caused a tsunami, is thought to have killed upwards of 3,000 people, some of whom died in fires that erupted after the powerful tremor. (AFP)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T03:24:59.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879642-20261129.htm"
     },
     {
       "id": "e5c3703b286e6fc4",
