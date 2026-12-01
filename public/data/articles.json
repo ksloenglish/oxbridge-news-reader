@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T07:30:28.543Z",
-  "checkedAt": "2026-12-01T07:30:28.543Z",
+  "generatedAt": "2026-12-01T07:45:21.813Z",
+  "checkedAt": "2026-12-01T07:45:21.813Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 12
+      "articleCount": 13
     },
     {
       "id": "rthk-world",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "rthk-finance",
@@ -285,7 +285,7 @@
       "id": "176a6b95b5816bd1",
       "title": "'Kim Jong Un en route to Beijing for state visit'",
       "excerpt": "Democratic People’s Republic of Korea leader Kim Jong Un departed Pyongyang by private train on Monday evening for a visit…",
-      "fullText": "Democratic People’s Republic of Korea leader Kim Jong Un departed Pyongyang by private train on Monday evening for a visit to China at the invitation of President Xi Jinping, state news agency KCNA reported on Tuesday.\n\nKim is accompanied by Foreign Minister Choe Son Hui and other senior party and government officials, KCNA said.\n\n\"Comrade Kim Jong Un left here by his private train on the evening of November 30,\" KCNA reported.\n\nKim is paying a state visit to China, the Xinhua new agency said, the first by a DPRK leader since his grandfather, state founder Kim Il Sung, visited in 1982.\n\nA special train believed to be carrying Kim crossed a bridge over the border between the DPRK and China at around 1.00 am on Tuesday, Japan's Fuji News Network reported, citing unnamed local security sources.\n\nOn previous trips to China, Kim Jong Un has taken an armoured train for the 1,300-kilometre journey to Beijing, taking around 20 hours.\n\nThe Foreign Ministry said on Monday that Xi will greet Kim with a welcome ceremony for the state visit, as well as a banquet and talks on \"issues of common concern\".\n\nForeign ministry spokesman Guo Jiakun told a regular news briefing on Monday that in recent years, China-DPRK relations have entered a new historic era, and exchanges and cooperation across various fields maintain positive momentum.\n\n\"This has contributed to the socialist cause in both countries, and to peace, stability, development and prosperity in the region and beyond,\" he added.\n\nXi and Kim last met in June in Pyongyang, when the two sides agreed to expand cooperation and strengthen strategic communication.\n\nIn October, Kim made an unannounced, one-day visit to Dandong, crossing a new bridge linking the countries, a symbol of their deepening economic ties.\n\nKim last travelled to Beijing in September 2025 by armoured train for a military parade, appearing alongside Xi and Russian President Vladimir Putin. (Agencies)\n\nEdited by Cecil Wong",
+      "fullText": "Democratic People’s Republic of Korea leader Kim Jong Un departed Pyongyang by private train on Monday evening for a visit to China at the invitation of President Xi Jinping, state news agency KCNA reported on Tuesday.\n\nKim is accompanied by Foreign Minister Choe Son Hui and other senior party and government officials, KCNA said.\n\n\"Comrade Kim Jong Un left here by his private train on the evening of November 30,\" KCNA reported.\n\nKim is paying a state visit to China, the Xinhua new agency said, the first by a DPRK leader since his grandfather, state founder Kim Il Sung, visited in 1982.\n\nA special train believed to be carrying Kim crossed a bridge over the border between the DPRK and China at around 1.00 am on Tuesday, Japan's Fuji News Network reported, citing unnamed local security sources.\n\nOn previous trips to China, Kim Jong Un has taken an armoured train for the 1,300-kilometre journey to Beijing, taking around 20 hours.\n\nThe Foreign Ministry said on Monday that Xi will greet Kim with a welcome ceremony for the state visit, as well as a banquet and talks on \"issues of common concern\".\n\nMinistry spokesman Guo Jiakun told a regular news briefing on Monday that in recent years, China-DPRK relations have entered a new historic era, and exchanges and cooperation across various fields maintain positive momentum.\n\n\"This has contributed to the socialist cause in both countries, and to peace, stability, development and prosperity in the region and beyond,\" he added.\n\nXi and Kim last met in June in Pyongyang, when the two sides agreed to expand cooperation and strengthen strategic communication.\n\nIn October, Kim made an unannounced, one-day visit to Dandong, crossing a new bridge linking the countries, a symbol of their deepening economic ties.\n\nKim last travelled to Beijing in September 2025 by armoured train for a military parade, appearing alongside Xi and Russian President Vladimir Putin. (Agencies)\n\nEdited by Cecil Wong",
       "imageUrl": null,
       "publishedAt": "2026-11-30T23:41:07.000Z",
       "source": "RTHK English — Greater China",
@@ -604,11 +604,11 @@
       "id": "116303e37bd8b0c2",
       "title": "DPRK leader Kim Jong-un to visit China: state media",
       "excerpt": "The leader of the Democratic People's Republic of Korea (DPRK) Kim Jong-un will travel to China on a state visit…",
-      "fullText": "The leader of the Democratic People's Republic of Korea (DPRK) Kim Jong-un will travel to China on a state visit at the invitation of President Xi Jinping.\n\nA spokesperson for the International Department of the Communist Party of China (CPC) Central Committee confirmed on Monday that the visit would go ahead, with DPRK state media also confirming the visit would proceed.\n\nThe actual dates of the visit is to be confirmed.\n\nThe visit would mark Kim's second meeting with Xi this year, following his visit to Pyongyang in June, when they agreed to expand cooperation and strengthen strategic communication.\n\nKim also undertook a single-day visit to the border city of Dandong in October, crossing the recently opened New Yalu River Bridge and meeting Wang Huning, China's fourth-highest-ranking official. (Xinhua/Reuters)\n\nEdited by Altis Wong",
+      "fullText": "The leader of the Democratic People's Republic of Korea (DPRK) Kim Jong-un will travel to China on a state visit at the invitation of President Xi Jinping.\n\nA spokesperson for the International Department of the Communist Party of China (CPC) Central Committee confirmed on Monday that the visit would go ahead, with DPRK state media also confirming the visit would proceed.\n\nThe actual date of the visit is to be confirmed.\n\nThe visit would mark Kim's second meeting with Xi this year, following his visit to Pyongyang in June, when they agreed to expand cooperation and strengthen strategic communication.\n\nKim also undertook a single-day visit to the border city of Dandong in October, crossing the recently opened New Yalu River Bridge and meeting Wang Huning, China's fourth-highest-ranking official. (Xinhua/Reuters)\n\nEdited by Altis Wong",
       "imageUrl": null,
       "publishedAt": "2026-11-30T01:50:01.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879732-20261130.htm"
     },
     {
