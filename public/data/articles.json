@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T09:00:31.051Z",
-  "checkedAt": "2026-12-01T09:15:21.617Z",
+  "generatedAt": "2026-12-01T09:30:28.554Z",
+  "checkedAt": "2026-12-01T09:30:28.554Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 10
+      "articleCount": 11
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "e812f64a6c507a08",
+      "title": "Retail sales edge up for 18th consecutive month",
+      "excerpt": "Hong Kong's retail sales rose slightly by 0.3 percent year on year to HK$35.3 billion in October, marking the 18th…",
+      "fullText": "Hong Kong's retail sales rose slightly by 0.3 percent year on year to HK$35.3 billion in October, marking the 18th straight month of expansion, according to provisional government data released on Tuesday.\n\nFor the first 10 months of the year, retail sales were estimated to have risen by 7.4 percent from a year ago.\n\nOnline retail sales fell by 22.5 percent year on year to HK$4 billion in October, accounting for 11.3 percent of the month's total value.\n\nBy category, sales of jewellery, watches and clocks as well as valuable gifts increased by 8.9 percent to reach HK$5.3 billion.\n\nThere was also an 11.5 percent rise in sales of medicines and cosmetics, a 9.1 percent jump at optical shops and a 5.2 percent increase for books, newspapers, stationery and gifts.\n\nCommenting on the figures, a government spokesman said the slower pace of growth reflected the dissipation of a seasonal boost from the earlier arrival of the Mid-Autumn Festival in September, as well as a more spread-out launch pattern of some new popular smartphone models compared with last year.\n\nLooking ahead, he said, sustained economic expansion and rising labour earnings should help support consumption sentiment and spending.\n\n\"A series of upcoming mega-events and festive celebrations in various districts, as well as the sustained growth in inbound tourism, will provide further support to retail businesses,\" the spokesman added.\n\n\"Nevertheless, the volatile asset market of late may affect local consumption sentiment somewhat. The government will continue to monitor closely.\"\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T09:18:17.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879925-20261201.htm"
+    },
     {
       "id": "d0a614527cef8fd9",
       "title": "HK to sign new Dongjiang water supply pact",
@@ -403,6 +414,17 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_111444_213.html"
     },
     {
+      "id": "c0861fff04893992",
+      "title": "Govt to sign new water supply pact",
+      "excerpt": "The Hong Kong and Guangdong governments will sign a new three-year agreement on the supply of Dongjiang water from 2027…",
+      "fullText": "The Hong Kong and Guangdong governments will sign a new three-year agreement on the supply of Dongjiang water from 2027 to 2029 before the current deal expires on December 31. The Development Bureau today submitted an information paper to the Legislative Council’s Panel on Development outlining the features of the new arrangement.\n\nContinuing to adopt the nine-year framework as agreed by the Hong Kong Special Administrative Region Government and the Guangdong Provincial Government in 2020 to guide water supply from 2021 to 2029, the new agreement retains the “package deal deductible sum” approach. This mechanism enables Hong Kong to import Dongjiang water based on the city’s actual need.\n\nIn years with higher local yield when the volume of Dongjiang water required falls below the guaranteed annual supply ceiling, the annual ceiling price will be reduced according to the actual amount of water supplied. This approach provides greater flexibility in managing reservoir storage, preventing water wastage while saving on resource and delivery energy costs.\n\nThe new agreement will also maintain the current supply benchmarks, keeping the guaranteed annual supply ceiling unchanged at 820 million cubic metres. Annual ceiling water prices will be adjusted under a pre-agreed mechanism that accounts for changes in Hong Kong and Guangdong price indices, fluctuations in the exchange rate between the renminbi and the Hong Kong dollar, and increases in operating costs over the past three years.\n\nFollowing negotiations, the annual ceiling water price will decrease by 1.27% annually over the three-year period, remaining broadly stable with moderate fluctuations from these factors. Meanwhile, the quality of the Dongjiang water supplied to Hong Kong will remain at Type II under the Environmental Quality Standards for Surface Water, which is the highest national standard for surface water suitable for human consumption.\n\nTo align with the First Five-Year Plan, which promotes settling more government expenditure in renminbi where suitable, both governments have agreed in principle to settle Dongjiang water payments in renminbi starting in 2028. However, water prices will continue to be calculated and specified in Hong Kong dollars and reflected in the Hong Kong SAR Government’s annual expenditure estimates.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_150019_568/images/20261201164404478.jpg",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_150019_568.html"
+    },
+    {
       "id": "c15a30219ea40864",
       "title": "GBA ambulance transfers extended",
       "excerpt": "The Hong Kong Special Administrative Region Government announced the extension of the two-way transfer arrangement of the Pilot Scheme for…",
@@ -676,17 +698,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879720-20261130.htm"
-    },
-    {
-      "id": "3fe70f62694bf158",
-      "title": "Kowloon East cancer centre to begin trial run",
-      "excerpt": "A new public cancer treatment centre serving Kowloon East residents will commence trial operations on Tuesday, eliminating the need for…",
-      "fullText": "A new public cancer treatment centre serving Kowloon East residents will commence trial operations on Tuesday, eliminating the need for patients in the region to travel far away for appointments.\n\nSimon, a Kwun Tong resident who recovered from nasopharyngeal cancer, used to travel to Queen Elizabeth Hospital in Yau Ma Tei for follow-up treatment, a journey that used to take him more than an hour.\n\n\"It's not easy, both for me as a patient and for my family's support and cooperation,\" he said.\n\n\"Cross-district transportation was quite a struggle for me since receiving treatment worsened my stamina.\"\n\nSpanning around 11,000 square metres, the new facility inside United Christian Hospital in Kwun Tong features advanced radiation machines and a high-end CT scanner to offer well-rounded care.\n\nAdditionally, infusion chairs will be separated by partitions to give patients added privacy, while dedicated lifts facilitate direct access by cancer patients to the centre to minimise infection risks.\n\nKwan Chung-kong, the head of oncology at the Hospital Authority's Kowloon East Cluster, said the cluster will be able to handle around 8,000 additional cancer patient visits in the 2026-27 financial year.\n\n\"All the patients can do the usual process of receiving treatment in a single place - registration, payment, also the different kinds of treatment such as chemotherapy and radiotherapy,\" he said.\n\nWaiting times for an appointment are also expected to drop.\n\n\"We hope that we can shorten the waiting time step by step, starting from, say, one to two months currently, to say one to two weeks or less in the coming years,\" he said.\n\nThe centre can handle 3,000 new cases in its first year of operation, while more doctors, nurses and radiologists will be recruited to meet growing service demand.\n\nKwan said a review will be conducted in three to six months to see whether service adjustments are needed.\n\nEdited by Raymond Yeung",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T00:33:28.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879673-20261130.htm"
     },
     {
       "id": "6a9a931d426c8a1c",
@@ -1107,17 +1118,6 @@
       "link": "https://www.foxnews.com/tech/ai-bionic-eye-breakthrough-restore-sight"
     },
     {
-      "id": "034bd0da2106b80a",
-      "title": "Hawker staff probed over leave fraud",
-      "excerpt": "The Food & Environmental Hygiene Department said today that it has initiated a disciplinary investigation into several hawker control officers…",
-      "fullText": "The Food & Environmental Hygiene Department said today that it has initiated a disciplinary investigation into several hawker control officers suspected of fraudulently obtaining approval for temporary absence from duty, purportedly to participate in staff union affairs.\n\nThe department noted that any false declarations or abusive acts will not be tolerated, and that it will take stern disciplinary actions against those found to have committed acts of misconduct.\n\nAs criminal offences may be involved, the department has reported the case to the Police.\n\nThe department emphasised that officers granted approval for temporary absence from duty must comply with all relevant requirements and approval conditions, and that all staff members, including union representatives, must abide by the discipline and integrity standards applicable to civil servants.\n\nApart from initiating a disciplinary investigation into this case, the department will also review the existing mechanism governing the application for and monitoring of staff taking temporary absence from duty to handle union affairs, with a view to preventing abuses without hindering normal union activities.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261128/20261128_201227_918/images/20261128221304143.jpg",
-      "publishedAt": "2026-11-27T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261128/20261128_201227_918.html"
-    },
-    {
       "id": "dc03af86f70477a0",
       "title": "Google Gemini may expose private emails to reviewers",
       "excerpt": "A researcher claims Google Gemini pulled private Gmail billing details into chats, and Google confirms some connected-app data may face…",
@@ -1358,17 +1358,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879282-20261126.htm"
-    },
-    {
-      "id": "cdd49bf1d3b246bf",
-      "title": "Wall Street mixed as slide saved by bargain hunters",
-      "excerpt": "The S&P 500 and the Nasdaq retreated on Wednesday amid an AI-related selloff, but finished well off the day's lows…",
-      "fullText": "The S&P 500 and the Nasdaq retreated on Wednesday amid an AI-related selloff, but finished well off the day's lows as bargain hunters stepped in ahead of the US Thanksgiving holiday.\n\nThe Dow finished higher.\n\nThe Nasdaq fell more than 4 percent early in the session as the selloff in AI-related stocks and new US tariff proposals hit sentiment.\n\n\"There are all these potential headwinds, but then there's also a certain amount of conditioning of buying on the dip, and that's part of what we're seeing,\" said Oliver Pursche, senior vice president and adviser for Wealthspire Advisors in Westport, Connecticut.\n\n\"The broad selloffs tend to kind of throw the baby out with the bathwater. Investors are taking advantage of some of those discrepancies,\" he said.\n\nWall Street has been roiled this month, partly because of worries about AI leader Nvidia. Jensen Huang resigned as CEO earlier this month, but the company's board reinstated him on Monday. The Nasdaq Composite is down 7.3 percent for the month.\n\n\"This has broadly been a more sentiment-driven type of selloff,\" said Charlie Ripley, senior investment strategist at Allianz Investment Management.\n\nAt the same time, for some companies from a price-to-earnings perspective, \"things are starting to look more attractive,\" he said.\n\nThe Dow Jones Industrial Average rose 164.25 points, or 0.3 percent, to 50,182.95, the S&P 500 lost 18.31 points, or 0.3 percent, to 7,182.78 and the Nasdaq Composite lost 147.73 points, or 0.6 percent, to 23,585.80.\n\nThe US market will be closed on Thursday and will close early on Friday.\n\nNvidia shares fell 3.9 percent and an index of semiconductors was off 0.7 percent, while shares of Amazon fell 3.1 percent. On the plus side, PC maker HP gained 11.5 percent after it reported fourth-quarter revenue and profit above analysts' estimates.\n\nFears of increased regulatory scrutiny of the AI sector following the Democratic sweep in the US midterm elections have added to worries about AI stocks. Early in the day, the Nasdaq 100 briefly fell 20 percent from its record closing high, flirting with bear-market territory.\n\nNew tariffs could cloud the outlook for investors grappling with the prospect of interest rates staying higher for longer, as inflation has accelerated and oil prices have risen steadily due to the Iran war.\n\nThe US proposed tariffs on goods from 14 trading partners to combat what it calls structural excess industrial capacity, reviving global trade tensions.\n\nIn addition, investors digested data showing the US economy grew much faster than initially estimated in the third quarter, while inflation increased further in October, reinforcing expectations that the Federal Reserve will raise rates next month and again in early 2027.\n\n\"Tariffs are somewhat responsible for inflation... so that's actually being counterproductive to what the Fed is trying to do,\" said Peter Cardillo, chief market economist at Spartan Capital Securities in New York. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-25T23:05:25.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879289-20261126.htm"
     },
     {
       "id": "b72463da961715ad",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_120342_663.html"
+    },
+    {
+      "id": "e5c7d448dbef211a",
+      "title": "Top Uni presidents forum opens",
+      "excerpt": "The World Class University Presidents Forum 2026 opened today on the Hong Kong University of Science and Technology campus. The…",
+      "fullText": "The World Class University Presidents Forum 2026 opened today on the Hong Kong University of Science and Technology campus.\n\nThe two-day forum, themed “Higher Education Reimagined: Innovating for the Future”, brings together in Hong Kong presidents and senior leadership figures from around 50 world-leading universities to explore strategic directions for the development of global higher education.\n\nAs a premier event in the global education community fully supported by the Hong Kong Special Administrative Region Government and hosted by the HKUST, the forum highlights Hong Kong’s unique strengths and its pivotal status as a bridge connecting the Chinese Mainland with the global higher education system.\n\nOfficiating at the opening ceremony, Acting Chief Executive Chan Kwok-ki noted in his speech that higher education has long been a vital pillar of Hong Kong’s success and a cornerstone of its role as a hub for global talent and academic exchange.\n\nHe highlighted that Hong Kong is the only city in the world to host five universities in the global top 100 – a testament to the strength of its higher education sector, which is further underscored by the latest QS World University Rankings: Asia 2027.\n\nThe Hong Kong SAR Government will continue to align closely with national strategies, accelerate the integrated development of education, technology and talent, and further consolidate Hong Kong’s status as an international hub for post-secondary education through initiatives such as the development of the Northern Metropolis University Town.\n\nSeveral heavyweight interuniversity co-operation signing ceremonies took place during the event, marking important strategic co-operation agreements between leading institutions and organisations at home and abroad. These included a Memorandum of Understanding (MOU) on deepening collaboration between Central South University and Monash University; an MOU between Zhejiang University and the HKUST on establishing a joint innovation centre; a Trilateral Joint Seed Fund agreement among the University of Warwick, Nanyang Technological University and Shanghai Jiao Tong University; and a student exchange agreement between Trinity College Dublin and Nanjing University, marking a new milestone in global higher education and research collaborative innovation.\n\nToday’s topics include “The University and the Century Ahead”, “Educating the Human: The Generation Shaping the Intelligent Age”, and “From Ideas to Innovation: Universities Driving the Future Economy”.\n\nA number of prominent leaders from the political, business and academic sectors addressed the forum either in person or via video message, including the eighth Secretary-General of the United Nations Ban Ki-moon, President of the 43rd session of the General Conference of UNESCO Khondker M Talha, President of the China Association of Higher Education Lin Huiqing, HKUST Council Chairman Harry Shum, and HKUST President Nancy Ip.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261104/20261104_122505_002/images/20261104155715713.jpg",
+      "publishedAt": "2026-11-03T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261104/20261104_122505_002.html"
     }
   ]
 }
