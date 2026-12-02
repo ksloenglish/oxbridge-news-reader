@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T09:30:31.650Z",
-  "checkedAt": "2026-12-02T09:30:31.650Z",
+  "generatedAt": "2026-12-02T09:45:20.824Z",
+  "checkedAt": "2026-12-02T09:45:20.824Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 14
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "929ff7c6a8a034f9",
+      "title": "Xi, Kim 'hold fruitful talks, reach new consensus'",
+      "excerpt": "President Xi Jinping said he held fruitful talks with Kim Jong Un during the Democratic People's Republic of Korea (DPRK)…",
+      "fullText": "President Xi Jinping said he held fruitful talks with Kim Jong Un during the Democratic People's Republic of Korea (DPRK) leader's state visit to China.\n\nXi said the two leaders reached \"new and important common understandings on continuing to maintain high-level exchanges, deepening and expanding practical cooperation, and strengthening people-to-people exchanges to enhance mutual understanding between the two peoples\" in their talks on Tuesday, according to Xinhua News Agency.\n\nThe president made the comments as he and First Lady Peng Liyuan had a tea chat with Kim and his wife, Ri Sol Ju, in Beijing on Wednesday.\n\nXi stressed that both sides attach great importance to the exchanges and cooperation between the Communist Party of China and the Workers' Party of Korea.\n\nKim said he engaged in in-depth exchanges with Xi and expressed his hope that ties between Beijing and Pyongyang would reach \"a new historical height\".\n\nAnalysts said Kim's first state visit to China at the invitation of Xi placed him in the same tier as the leaders of superpowers such as Russia and the United States. (Xinhua and agencies)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T09:39:43.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880078-20261202.htm"
+    },
+    {
+      "id": "73fc2980535a54cd",
+      "title": "DAB urges closer collaboration to weed out blackspots",
+      "excerpt": "The DAB on Wednesday called for more joint collaboration between government departments to tackle what it called \"blackspots\" in Southern…",
+      "fullText": "The DAB on Wednesday called for more joint collaboration between government departments to tackle what it called \"blackspots\" in Southern District, after residents logged 109 complaints in three months.\n\nThe party launched the campaign in September — saying routine government patrols could not cover all corners of the district and some problems were left unattended.\n\nIt set up a hotline for residents to report issues, then checked each case and passed it on to the departments responsible.\n\nThese included the Food and Environmental Hygiene Department, the Highways Department, the Leisure and Cultural Services Department and the Housing Department.\n\nSpeaking to RTHK, district councillor Li Ka-ying, who chairs the DAB's Southern District branch, said the approach made it easier for residents to raise concerns with government departments.\n\n\"We are familiar with the government [departments] and we know what they want, and [what] evidence is useful,\" Li said.\n\nThe party said 43 of the complaints involved uneven road surfaces and 35 were about environmental hygiene.\n\nThe rest concerned weeds and debris, tree care, drains and blocked passageways.\n\nThe party said the various departments had responded positively, and fixed the problems in just a few days.\n\nThe party has put forward three proposals, including periodic meetings between various departments, more responsibility for owners of private land as well as and an electronic database to keep track of recurring problems.\n\nDAB vice-chairman Chan Hok-fung said the campaign could help the government improve how districts are run.\n\n\"This is the start of a new way of working together, which we hope can help the SAR government improve district governance,\" he said.\n\n\"We hope to gradually extend it to other districts… so together we can improve our community and give our residents a better place to live.\"\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T09:27:20.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880071-20261202.htm"
+    },
     {
       "id": "b7ea0b68b33e3011",
       "title": "HK shares close slightly lower",
@@ -612,17 +634,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879889-20261201.htm"
     },
     {
-      "id": "d99df2b1d63805fd",
-      "title": "HK committed to good governance: CE",
-      "excerpt": "Chief Executive John Lee said Hong Kong remains firmly committed to multilateral engagement and international cooperation, as he told the…",
-      "fullText": "Chief Executive John Lee said Hong Kong remains firmly committed to multilateral engagement and international cooperation, as he told the Asian Ombudsman Association's international summit held in Hong Kong on Tuesday.\n\nSpeaking at the opening ceremony, Lee welcomed delegates from across the region and noted the Association had grown from 15 founding members — including the National Commission of Supervision of China and the Office of the Ombudsman of the SAR — to 47 members today, a more than threefold increase now covering two-thirds of the world's population.\n\n\"Public trust remains the keystone of effective, fair and just administration,\" he said, adding that ombudsman institutions provide an independent and reliable avenue for redress and help keep governance rooted in the public good.\n\nLee said he was particularly pleased that eight memoranda of understanding on bilateral cooperation would be exchanged between the Office of the Ombudsman of the SAR and counterpart institutions in Asia and beyond, describing them as embodying a shared determination to deepen collaboration and share best practices.\n\nHe also noted that this year marks the launch of the SAR's first five-year plan, which aligns with the national 15th Five-Year Plan and includes the promotion of good governance and addressing the everyday concerns of Hong Kong people.\n\nHe said the summit's theme, \"30 Years of AOA's Leadership — Strengthening Accountability, Partnership and Good Governance\", reflected the association's role in shaping the standards citizens expect from public services.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T03:26:28.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879886-20261201.htm"
-    },
-    {
       "id": "5900d105f45a743e",
       "title": "Canada latest to detect unauthorised cyber intrusions",
       "excerpt": "The Canadian government said it had detected unauthorised activity in its networks apparently involving artificial intelligence tools, warning that some…",
@@ -709,17 +720,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879836-20261201.htm"
-    },
-    {
-      "id": "3826aae0f2642ce0",
-      "title": "Israeli strikes kill three in Gaza, including girl",
-      "excerpt": "Palestinian authorities said Israeli fire on Monday killed a woman, a little girl and a teenager in war-ravaged Gaza, despite…",
-      "fullText": "Palestinian authorities said Israeli fire on Monday killed a woman, a little girl and a teenager in war-ravaged Gaza, despite progress in deploying an international force to the territory.\n\nA woman and her three-year-old niece died in Israeli shelling of a house in the southern city of Khan Younis, said Mahmoud Bassal, spokesman for the civil defence agency that provides rescue operations.\n\nA drone strike killed a 14-year-old in the central town of Al-Zawayda, Bassal said.\n\nGaza hospitals confirmed the three deaths. The Israeli military said it was checking the reports.\n\nIsrael has bombed into rubble most of the densely populated territory since the October 7, 2023 attack by Hamas, the deadliest in Israel's history.\n\nHamas halted rocket attacks under an October 2025 ceasefire brokered by the United States but Israel has vowed to keep up strikes to kill anyone involved in the October 7 attack.\n\nAt least 1,706 Palestinians have died in the Gaza Strip since the ceasefire, according to a tally based on Gaza officials, who serve under Hamas authority.\n\nSeven Israeli soldiers and one contractor have died in the same period.\n\nCaretaker prime minister Benjamin Netanyahu's cabinet on Sunday took an initial step towards the deployment of an international force under the ceasefire by greenlighting an agreement on troops' legal status.\n\nIsraeli officials said Moroccan and Ugandan troops would be the first to enter and that their goal should be the full disarmament of Hamas. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T23:52:01.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879839-20261201.htm"
     },
     {
       "id": "176a6b95b5816bd1",
@@ -1272,17 +1272,6 @@
       "link": "https://www.foxnews.com/tech/transportation-secretary-sean-duffy-flies-148k-jetson-one-nasa"
     },
     {
-      "id": "10985f789bef1c63",
-      "title": "All systems go: mainland ready for Shenzhou-23 return",
-      "excerpt": "The astronauts from the Shenzhou-23 and Shenzhou-24 missions on Saturday completed their in-orbit handover at the nation's Tiangong Space Station…",
-      "fullText": "The astronauts from the Shenzhou-23 and Shenzhou-24 missions on Saturday completed their in-orbit handover at the nation's Tiangong Space Station.\n\nThose returning are two Shenzhou-23 astronauts, Zhang Zhiyuan, the SAR's Lai Ka-ying, together with Pakistani astronaut Muhammad Zeeshan Ali from the Shenzhou-24 mission.\n\nBack on earth, mainland authorities said the Dongfeng landing site completed its final safety drill ahead of Shenzhou-23's return in the coming days.\n\nThe drill simulated key mission procedures, including aerial search and rescue and ground handling, while testing the technical status of equipment such as measurement and communication devices.\n\nMeanwhile, Pakistani Prime Minister Shehbaz Sharif and army chief Syed Asim Munir held a space-ground call with Pakistan's first-ever astronaut Ali on Saturday.\n\nAccording to the China Manned Space Agency, Sharif and Munir were at the headquarters of the Pakistan Space and Upper Atmosphere Research Commission for the call with Ali, the first foreign astronaut to board Tiangong. (With contributions from Xinhua)\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-11-28T10:44:21.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879605-20261128.htm"
-    },
-    {
       "id": "e9c1c34063835fa3",
       "title": "Italy make Davis Cup final as Musetti aces his matches",
       "excerpt": "Singles and doubles wins by Lorenzo Musetti allowed defending champion Italy to edge the Czech Republic 2-1 in a Davis…",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261118/20261118_182002_711.html"
+    },
+    {
+      "id": "ee3c36d14a72e573",
+      "title": "Villagers in northern Laos are afraid to use river water after rare-earth pond spill",
+      "excerpt": "Government and Chinese-financed mining company say water is safe, but residents are skeptical after animal deaths.",
+      "fullText": "Read a version of this story in Lao .\nAfter ponds at a Chinese-financed rare-earth mining operation burst and potentially contaminated two rivers in northern Laos, villagers living downstream told Radio Free Asia they don’t think the water is safe.\nVillagers in northern Laos fear using river water after drainage ponds at a Chinese-financed rare earth mine burst upstream from their communities.\nOn Nov. 1, several drainage ponds began to overflow at the Laos-China Rare Mineral Development Company North 2 Ltd. in Houaphanh province’s Xam Neua district. The water from the ponds drained into the Nam Vaen River, which flows into the Nam Xam River, which crosses the border into Vietnam.\nThere are approximately 18 affected villages that rely on the two rivers for agriculture, and this is the third rare-earth spill in the area after similar incidents in February 2024 and April 2026.\nAuthorities began an investigation on Nov. 4, consulting with officials from the mining company, who assured the government that the water was safe. But as early as Nov. 6, residents living downstream from the mining operation reported that fish were dying. Later, reports surfaced that birds and livestock like cows and pigs had also died. Authorities suspended mining indefinitely on Nov. 13.\nA dead cow lies in the waters of the Nam Xam river in Houaphanh province, Laos, Nov. 13, 2026.\n(Samakhom Khet 4) The local government should have visited the affected villages instead of just talking to the company, a resident of Muang Vaen village told RFA on condition of anonymity for security reasons.\n“They say there is no contamination, telling the people to be confident that nothing is wrong, but right now, fish are dying in massive numbers,” the villager said. “They didn’t go inspect the downstream area where the incident happened – they didn’t come at all. They went to the site up at the top, listening to them, listening to the company at the project site saying ‘nothing is wrong, this and that.’ They’re just trying to keep people from panicking.”\nDuring the investigation, the mining company told the government that the pond that burst was a natural water storage pond, not a chemical waste storage pond. The company stated it has repaired the water pipes and will compensate damages to two families whose rice fields were damaged, in accordance with the law.\nThe villager said the people still do not dare consume the water or even use it for household chores, despite the assurances from the provincial government that there is no issue and they can use the water as usual.\nA map showing the location of the spill in Houaphanh Province, Laos.\n(RFA) Shortly after the incident, an official of the Houaphanh Provincial Department of Agriculture and Environment told RFA that residents living downstream should temporarily stop using the water until inspection results are available and the problem is resolved.\nLater, on Nov. 15, another official of the same department told RFA that authorities are currently investigating why the animals are dying.\n“Right now, they have fixed it,” the second official said. “Currently, agricultural production can proceed, and the water can be used normally. As for the dead fish and other dead animals, they are still analyzing it.”\nForeign-invested farming, mining and development projects in Laos have sparked friction over cases of environmental pollution and land often taken without proper compensation, leaving villagers fearing retaliation if they speak out.\nSkeptical residents\nResidents have raised questions and demanded that relevant authorities conduct a serious investigation following state media reports clarifying that there was no chemical contamination of the water.\nThey also told RFA that they do not trust the Nov. 4 investigation, after which authorities announced that they found no severe impact and no dead aquatic animals, though there was still an issue with water concentration that might be caused by saltwater seepage from an old mining pit. The authorities at that time said they were waiting for official confirmation test results from the National Water Quality Research Institute.\nBut some of the residents have turned to mountain spring water, which is more difficult to collect, and is insufficient for their livelihoods, they told RFA. They do not trust the government because a similar incident occurred at the same mining operation in 2024. At that time the villagers tested the water themselves and found it was contaminated.\nThe rare earth mine developed by the Laos-China Rare Mineral Development Company North 2 Limited in Xam Neua district, Houaphanh province, Laos, is seen Feb. 27, 2024.\n(Airbus) “Many villages are indirectly affected, so to speak – all 18 or 19 villages here,” a second villager told RFA on condition of anonymity to speak freely. “We cannot use the main river, the Nam Vaen.”\nThe villagers are demanding that authorities help them find replacement water to use for watering vegetables and agricultural production.\n“Right now, for drinking and living water, it’s just mountain spring water and tiny streams, which isn’t enough to water vegetables and other crops,” the second villager said. “We are facing many hardships. They came to inspect and said nothing was wrong, yet we see so many dead fish there. Just like the previous time—when we took the water to get tested and we found contamination. When they took it to get tested, they didn’t find anything.”\nEdited by Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/YCXPLJLJOVFSXLOCKSFWNXD5XY.jpg?auth=7e40cf5785b34206c5ebed02fb62c13061c37bf63e24f4db0bbfa3eb4d8b081f&smart=true&width=1500",
+      "publishedAt": "2026-11-16T23:11:43.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/laos/2026/11/16/laos-water-rare-earth-contamination-china/"
     }
   ]
 }
