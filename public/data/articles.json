@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T05:30:27.855Z",
-  "checkedAt": "2026-12-02T05:30:27.855Z",
+  "generatedAt": "2026-12-02T05:45:20.467Z",
+  "checkedAt": "2026-12-02T05:45:20.467Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a48b366c78cb8c02",
+      "title": "Data-leak clinics given four weeks to submit report",
+      "excerpt": "The government has ordered three private healthcare institutions involved in recent patient data leaks to submit reports to the Department…",
+      "fullText": "The government has ordered three private healthcare institutions involved in recent patient data leaks to submit reports to the Department of Health within four weeks.\n\nSecretary for Health Lo Chung-mau said authorities were very concerned about the data leakage incidents involving Gleneagles Hospital, Quality Healthcare Medical Services and Adventist Hospital.\n\nSpeaking to reporters on Wednesday, after a Legislative Council Ante Chamber exchange session, he said the Department of Health immediately sent staff to the institutions to investigate.\n\n\"Their leakage mainly involved some services provided outside the institution on websites, and did not involve medical records inside the institution. Therefore, most of the leaked data was not related to medical records,\" he said.\n\n\"Of course, although this involves other services provided on the internet, especially through mobile applications, for risk management we immediately suspended their connection to our eHealth system.\"\n\nLo said Department of Health staff also inspected the three institutions on site to identify vulnerabilities, and the institutions are required to report their findings to the department.\n\nHe said the government had already put forward 18 items for reviewing cybersecurity issues.\n\nOn medical records and information, the health chief said existing legislation and codes of practice — such as the Electronic Health Record Sharing System Ordinance and the Private Healthcare Facilities Ordinance — are in place, and the department would investigate whether the three institutions violated these codes.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T05:31:52.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880040-20261202.htm"
+    },
     {
       "id": "3394daccce6f1a88",
       "title": "Insurers scan systems after 'ferocious' cyberattacks",
@@ -324,6 +335,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/police-drone-network-beat-deputies-911-calls"
+    },
+    {
+      "id": "f49dd6b767a245d6",
+      "title": "Civil service rules to be amended",
+      "excerpt": "The Public Service (Administration) Order (Amendment) Order 2026 and the Public Service (Disciplinary) (Amendment) Regulation 2026 will be published in…",
+      "fullText": "The Public Service (Administration) Order (Amendment) Order 2026 and the Public Service (Disciplinary) (Amendment) Regulation 2026 will be published in the Government Gazette on Friday and take effect on the same day.\n\nThe Civil Service Bureau stated today that the amendments aim to enhance the civil service disciplinary mechanism and strengthen governance by streamlining proceedings and enhancing interdiction arrangements, thereby improving case-handling efficiency.\n\nIt outlined that the amendments will streamline disciplinary proceedings through various measures: eliminating repetitive hearing procedures; allowing hearings to proceed in the absence of subject officers who fail to show up or who walk out without reasonable grounds; empowering adjudicating officer or the adjudication committee to maintain order during hearings; and allowing the disciplinary authority to impose penalties on officers convicted of a criminal charge without necessarily waiting for all court documents.\n\nThe amendments to interdiction arrangements as follows: extending the scope of interdiction to cover officers facing compulsory retirement due to persistent substandard performance; expanding arrangements for withholding emoluments during interdiction; and expanding arrangements for the forfeiture of emoluments withheld during interdiction.\n\nThe bureau said the current-term Government has already implemented various enhancement measures to improve the efficiency and effectiveness of the civil service disciplinary mechanism. Earlier this year, the Government established a heads of department accountability system and a related administrative responsibility two-tier investigation mechanism, along with an enhanced civil service performance appraisal system.\n\nThe bureau stressed that the measures together support two objectives outlined in the city’s First Five-Year Plan: building a civil service management system that administers rewards and punishments; and strengthening the overall governance of the civil service.\n\nIn this year’s Policy Address, the Chief Executive said he proposed to strengthen the civil service system and enhance the efficacy of civil service governance, with a target of implementing amendments this year. The Public Service Commission, the Legislative Council Panel on Public Service, and staff representatives expressed general support for the amendments.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_113553_561/images/20261202131452444.jpg",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_113553_561.html"
     },
     {
       "id": "1a51dc3447c669d2",
@@ -854,17 +876,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879818-20261130.htm"
     },
     {
-      "id": "4803161b8a08dd89",
-      "title": "Outgoing HA chair says development goals achieved",
-      "excerpt": "The outgoing chairman of the Hospital Authority, Henry Fan, said the HA had made great progress in developing smart hospitals…",
-      "fullText": "The outgoing chairman of the Hospital Authority, Henry Fan, said the HA had made great progress in developing smart hospitals, enhancing patient-centred services and improving manpower during his seven-year term.\n\nFan, who has been leading the authority since 2019, will be succeeded by former lawmaker Chan Kin-por whose two-year term starts on Tuesday.\n\nSpeaking to reporters on his last day in office, Fan said the biggest challenge he encountered was to change the \"negative attitude\" in HA.\n\n\"For instance, when I tried to introduce reforms to, say, reduce waiting time, I was told that I shouldn't touch this sensitive subject,\" he said.\n\n\"The reason is they say the current long waiting queue is one reason why some patients decided to choose the private sector. 'If you attempt to reduce the waiting time, more from the private sector would then switch back to public, so you end up probably with a longer queue, so don't do anything about it,' which I think was a very negative attitude. So I worked very hard to change the mentality.\"\n\nFan said things have since improved with staff in favour of reform.\n\nHe also recalled the challenges faced by the HA during the Covid-19 pandemic, with public hospitals overwhelmed by the large number of patients.\n\nDespite all the challenges, Fan said the goals he'd set when taking office in 2019 were mostly achieved.\n\nThese included boosting the development of smart hospitals, as the mobile app HA Go recorded more than 4.7 million downloads while AI had been introduced to facilitate clinical work.\n\nThe HA also improved its patient-centred services by cutting waiting time, and eased a manpower shortage by offering incentives to employees and introducing non-locally trained doctors and nurses, he said.\n\nBut Fan said certain reforms had yet to be completed, such as the introduction of a performance-based remuneration mechanism.\n\nHe said he hopes reforms will continue under the new chairman.\n\nFan said while Hong Kong offers world-class public healthcare services, an ageing population would put pressure on the system so the HA must maintain sustainable development.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T11:24:07.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879802-20261130.htm"
-    },
-    {
       "id": "d1a6a18784dd42ec",
       "title": "Hang Seng Index climbs up with return of risk appetite",
       "excerpt": "Asian stocks built on a tech-led global rebound on Monday as investors welcomed market-stabilisation measures and snapped up beaten-down chipmakers…",
@@ -1105,17 +1116,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_203532_972.html"
-    },
-    {
-      "id": "bb3ba004871c5209",
-      "title": "Cybersecurity measures rolled out",
-      "excerpt": "The Government will introduce 18 measures to tackle cybersecurity vulnerabilities revealed by recent personal data breaches caused by hacker attacks…",
-      "fullText": "The Government will introduce 18 measures to tackle cybersecurity vulnerabilities revealed by recent personal data breaches caused by hacker attacks.\n\nThe measures are across four areas: reinforcing defences against hacker attacks; tightening requirements for the collection and retention of personal data; strengthening post-incident handling mechanisms; and enhancing public education.\n\nTo bolster defences against hacks, the Government will arrange for AI-powered security scans of systems used by government departments from December. It will also provide free, one-off AI-powered security scans for high-risk systems used by small and medium-sized enterprises and non-governmental organisations to identify system vulnerabilities at an early stage.\n\nIn the first half of next year, a cybersecurity defence programme will be launched to offer local organisations cybersecurity certification, develop shared defence tools and establish a mechanism for sharing threat intelligence, thereby strengthening society’s overall digital security and resilience.\n\nTo tighten requirements on the collection and retention of personal data, publicity will be stepped up to ensure data users do not collect or retain excessive personal data. Legislation will be amended so that data users will be required to formulate policies on personal data retention periods. The amendments will also directly regulate data processors and empower the Privacy Commissioner for Personal Data to obtain information from them.\n\nTo strengthen post-incident response mechanisms, legislative amendments will introduce a mandatory personal data breach notification mechanism. Data users and data processors involved will be required to report breaches within a specified timeframe and notify affected members of the public.\n\nFurther legislative amendments will strengthen the Privacy Commissioner’s enforcement and sanctioning powers, introducing administrative fines for non-compliant data users and data processors.\n\nThe Constitutional & Mainland Affairs Bureau and the Office of the Privacy Commissioner will consult the Legislative Council Panel on Constitutional Affairs on amendments to the Personal Data (Privacy) Ordinance on December 21.\n\nRegarding public education, seminars and training to raise cybersecurity awareness will be arranged for organisations affected by recent cybersecurity incidents starting from December.\n\nPublic education on fraud risks arising from data breaches will continue through various channels, including the Police Force’s Scameter and Scameter+, the Anti-Deception Coordination Centre hotline (18222), and the “CyberDefender” one-stop information platform.\n\nThe Government stressed that it attaches great importance to cybersecurity and remains fully committed to protecting public privacy.\n\nFollowing instructions from Chief Executive John Lee, Deputy Chief Secretary Cheuk Wing-hing held meetings with relevant bureaus, departments and organisations on November 28 and 30 to review cybersecurity issues, strengthen response protocols, and formulate enhanced measures.\n\nMr Cheuk stated that the Government is committed to strengthening its risk-prevention and management systems, improving the monitoring and defence of government information systems and networks, and developing an information technology safety net for society. He said it will guide and assist enterprises and organisations to fulfil their responsibilities in relation to personal data protection, cybersecurity and safeguarding privacy.\n\nOfficials attending the meetings included Secretary for Security Tang Ping-keung, Secretary for Innovation, Technology & Industry Sun Dong, and representatives from the relevant policy bureaus, departments and organisations.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_123735_684/images/20261130165741558.jpg",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_123735_684.html"
     },
     {
       "id": "b0cde23202189e89",
