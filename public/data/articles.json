@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T12:00:38.802Z",
-  "checkedAt": "2026-12-02T12:30:29.587Z",
+  "generatedAt": "2026-12-02T12:45:24.104Z",
+  "checkedAt": "2026-12-02T12:45:24.104Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "840e063aacd37b12",
+      "title": "Evening News on TV32 - Dec 2",
+      "excerpt": "Top stories for Wednesday, Dec 2, 2026 - Insurers are hit as Hong Kong's wave of cyberattacks continues. - Authorities…",
+      "fullText": "Top stories for Wednesday, Dec 2, 2026\n\n- Insurers are hit as Hong Kong's wave of cyberattacks continues.\n\n- Authorities vow action after claims some hawker control officers have been skiving off work.\n\n- Tributes are paid to Warren Buffett who's died at the age of 96.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T12:37:36.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880100-20261202.htm"
+    },
     {
       "id": "f08e5c72d621787f",
       "title": "Shooting star lights up night sky",
@@ -665,17 +676,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879892-20261201.htm"
-    },
-    {
-      "id": "b141ee9a251cfd77",
-      "title": "AI cyber scans being mulled for high-risk institutions",
-      "excerpt": "Secretary for Innovation, Technology and Industry Sun Dong on Tuesday said the government would consider arranging for institutions at higher…",
-      "fullText": "Secretary for Innovation, Technology and Industry Sun Dong on Tuesday said the government would consider arranging for institutions at higher risk of cyberattacks to undergo regular AI-powered scans.\n\nThis came after the government announced a day earlier that it would roll out 18 cybersecurity measures, including arranging such checks for systems in its departments and one-off scans for small and medium enterprises as well as non-governmental organisations.\n\nSpeaking on an RTHK programme, Sun said high-risk institutions, those holding large amounts of customer information, had become targets for criminals.\n\n“The scans will use the most advanced AI technologies,” Sun said.\n\n“Whatever methods hackers use, we will use the same.\n\n“By using AI-driven technologies, we can try to carry out simulated attacks on systems to uncover any vulnerabilities.\n\n\"This is all part of our AI-powered scans with the aim of identifying loopholes within our current IT systems so that they can be patched as soon as possible.”\n\nThe government, Sun said, aims to offer the scans to some 3,000 institutions in the coming three months.\n\nDetailed arrangements will be rolled out in days, he said, adding that firms can sign up for the checks while authorities would also take the initiative to approach those in need of scans.\n\nSun said the government would provide only one-time scans for high-risk institutions for the time being as they involved the use of public funds.\n\nBut he said authorities would actively consider calls by institutions as well as organisations to make such scans regular.\n\nSun stressed that safeguarding cybersecurity is a responsibility of society as a whole, with there still being room for improvements in investments made by Hong Kong institutions and firms in cyber safety.\n\nHe noted that cybersecurity risks that had been identified in the past included technology issues as well as management issues.\n\nA comprehensive AI-driven scan could help detect all vulnerabilities that should be fixed, Sun said.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T03:52:57.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879883-20261201.htm"
     },
     {
       "id": "5900d105f45a743e",
