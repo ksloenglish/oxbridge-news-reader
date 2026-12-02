@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T08:30:28.559Z",
-  "checkedAt": "2026-12-02T08:45:19.852Z",
+  "generatedAt": "2026-12-02T08:54:23.587Z",
+  "checkedAt": "2026-12-02T08:54:23.587Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 5
+      "articleCount": 6
     },
     {
       "id": "rfa-english",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -368,6 +368,28 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/police-drone-network-beat-deputies-911-calls"
+    },
+    {
+      "id": "52801ccb4351c5d5",
+      "title": "WTT Finals awarded ‘M’ Mark status",
+      "excerpt": "The Major Sports Events Committee has awarded “M” Mark status to the upcoming WTT Finals Hong Kong 2026, scheduled for…",
+      "fullText": "The Major Sports Events Committee has awarded “M” Mark status to the upcoming WTT Finals Hong Kong 2026, scheduled for December 9 to 13 at Kai Tak Arena.\n\nCommittee Chairman Wilfred Ng highlighted that the event will be staged for the first time at Kai Tak Arena. An annual highlight on the table tennis calendar, it brings together the world’s top singles players and mixed doubles pairs for an end-of-season showdown.\n\n“We believe that hosting this world-class table tennis competition in Hong Kong will not only help enhance the city’s international image, but also fully demonstrate Hong Kong’s outstanding capability in staging top-level international sports events,” he added.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_150921_658/images/20261202161604844.jpg",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_150921_658.html"
+    },
+    {
+      "id": "c06b27179d7dc7be",
+      "title": "Property sales up 6% in November",
+      "excerpt": "The Land Registry received 6,143 sale and purchase agreements for registration for all building units in November, up 6% compared…",
+      "fullText": "The Land Registry received 6,143 sale and purchase agreements for registration for all building units in November, up 6% compared with October but down 13.7% year on year.\n\nThe total consideration for building unit sale and purchase agreements in November dropped 10.3% from the previous month to $44.9 billion, representing a 23.2% year-on-year decrease.\n\nA total of 4,706 agreements were for residential units, a 4.3% increase from the previous month but down 15.8% from a year ago.\n\nThe total consideration for residential unit agreements was $38.6 billion, a decrease of 8.9% compared with the previous month and a 25.4% drop year on year.\n\nThere were 458,978 land register searches in November.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_154057_019/images/20261202162046911.jpg",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_154057_019.html"
     },
     {
       "id": "f49dd6b767a245d6",
@@ -1063,17 +1085,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879707-20261130.htm"
     },
     {
-      "id": "2284da3e86675cf2",
-      "title": "Views sought on transparency",
-      "excerpt": "The Financial Services & the Treasury Bureau today announced the start of a two-month public consultation on legislative proposals aimed…",
-      "fullText": "The Financial Services & the Treasury Bureau today announced the start of a two-month public consultation on legislative proposals aimed at enhancing the beneficial ownership transparency of companies and express trusts.\n\nIn light of the latest international anti-money laundering standards, the proposals cover local companies, registered non-Hong Kong companies and express trusts.\n\nThe consultation document also proposes enhanced supervision of certified public accountants providing trust or company services.\n\nSpecific proposals include extending the existing requirement for local companies to keep a significant controllers register to registered non-Hong Kong companies, and requiring such information to be reported to the Companies Registry.\n\nRegarding express trusts, Hong Kong will continue with the existing system, under which trust registration is not required.\n\nThe Government aims to introduce an amendment bill into the Legislative Council next year, with a view to implementing the new arrangements progressively, tentatively starting from around mid-2028.\n\nMembers of the public can submit their views by email , or by mail to 15/F, Queensway Government Offices, 66 Queensway, Hong Kong.\n\nThe public consultation will end on January 29.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_173304_558/images/20261130182701961.jpg",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_173304_558.html"
-    },
-    {
       "id": "634d692227e5e02c",
       "title": "SED, students watch landing",
       "excerpt": "Secretary for Education Choi Yuk-lin today watched footage of the landing of the Shenzhou-23 manned spacecraft return capsule together with…",
@@ -1102,8 +1113,8 @@
       "fullText": "The Labour Department has launched an on-site investigation to identify the cause of a November 28 fire at a Tuen Mun industrial building maintenance site, suspending all work on the external wall scaffolding.\n\nIn a statement, the department said it is deeply concerned about the incident and is targeting high-fire-risk sites to protect workers.\n\nIt has issued suspension notices to the contractors involved, barring them from resuming work until adequate safety measures are in place to reduce the hazards.\n\nThe department also plans to prosecute the contractors for failing to take all reasonable steps to enforce the site’s smoking ban.\n\nToday, the department began a special enforcement operation at high-fire-risk sites, inspecting fire prevention, smoking ban enforcement and emergency arrangements at building maintenance projects with large-scale scaffolding. It stressed that strict enforcement action will follow if fire risk controls are not properly implemented.\n\nThe department noted that the Construction Sites (Safety) Regulations and other related anti-smoking laws prohibit anyone from smoking on construction sites, with offenders facing a $3,000 fixed penalty. Principal contractors and subcontractors must take all reasonable measures to enforce the ban, or face a maximum fine of $400,000 for any breaches.",
       "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_200601_388/images/20261130220822042.jpg",
       "publishedAt": "2026-11-29T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_200601_388.html"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261118/20261118_182002_711.html"
-    },
-    {
-      "id": "ee3c36d14a72e573",
-      "title": "Villagers in northern Laos are afraid to use river water after rare-earth pond spill",
-      "excerpt": "Government and Chinese-financed mining company say water is safe, but residents are skeptical after animal deaths.",
-      "fullText": "Read a version of this story in Lao .\nAfter ponds at a Chinese-financed rare-earth mining operation burst and potentially contaminated two rivers in northern Laos, villagers living downstream told Radio Free Asia they don’t think the water is safe.\nVillagers in northern Laos fear using river water after drainage ponds at a Chinese-financed rare earth mine burst upstream from their communities.\nOn Nov. 1, several drainage ponds began to overflow at the Laos-China Rare Mineral Development Company North 2 Ltd. in Houaphanh province’s Xam Neua district. The water from the ponds drained into the Nam Vaen River, which flows into the Nam Xam River, which crosses the border into Vietnam.\nThere are approximately 18 affected villages that rely on the two rivers for agriculture, and this is the third rare-earth spill in the area after similar incidents in February 2024 and April 2026.\nAuthorities began an investigation on Nov. 4, consulting with officials from the mining company, who assured the government that the water was safe. But as early as Nov. 6, residents living downstream from the mining operation reported that fish were dying. Later, reports surfaced that birds and livestock like cows and pigs had also died. Authorities suspended mining indefinitely on Nov. 13.\nA dead cow lies in the waters of the Nam Xam river in Houaphanh province, Laos, Nov. 13, 2026.\n(Samakhom Khet 4) The local government should have visited the affected villages instead of just talking to the company, a resident of Muang Vaen village told RFA on condition of anonymity for security reasons.\n“They say there is no contamination, telling the people to be confident that nothing is wrong, but right now, fish are dying in massive numbers,” the villager said. “They didn’t go inspect the downstream area where the incident happened – they didn’t come at all. They went to the site up at the top, listening to them, listening to the company at the project site saying ‘nothing is wrong, this and that.’ They’re just trying to keep people from panicking.”\nDuring the investigation, the mining company told the government that the pond that burst was a natural water storage pond, not a chemical waste storage pond. The company stated it has repaired the water pipes and will compensate damages to two families whose rice fields were damaged, in accordance with the law.\nThe villager said the people still do not dare consume the water or even use it for household chores, despite the assurances from the provincial government that there is no issue and they can use the water as usual.\nA map showing the location of the spill in Houaphanh Province, Laos.\n(RFA) Shortly after the incident, an official of the Houaphanh Provincial Department of Agriculture and Environment told RFA that residents living downstream should temporarily stop using the water until inspection results are available and the problem is resolved.\nLater, on Nov. 15, another official of the same department told RFA that authorities are currently investigating why the animals are dying.\n“Right now, they have fixed it,” the second official said. “Currently, agricultural production can proceed, and the water can be used normally. As for the dead fish and other dead animals, they are still analyzing it.”\nForeign-invested farming, mining and development projects in Laos have sparked friction over cases of environmental pollution and land often taken without proper compensation, leaving villagers fearing retaliation if they speak out.\nSkeptical residents\nResidents have raised questions and demanded that relevant authorities conduct a serious investigation following state media reports clarifying that there was no chemical contamination of the water.\nThey also told RFA that they do not trust the Nov. 4 investigation, after which authorities announced that they found no severe impact and no dead aquatic animals, though there was still an issue with water concentration that might be caused by saltwater seepage from an old mining pit. The authorities at that time said they were waiting for official confirmation test results from the National Water Quality Research Institute.\nBut some of the residents have turned to mountain spring water, which is more difficult to collect, and is insufficient for their livelihoods, they told RFA. They do not trust the government because a similar incident occurred at the same mining operation in 2024. At that time the villagers tested the water themselves and found it was contaminated.\nThe rare earth mine developed by the Laos-China Rare Mineral Development Company North 2 Limited in Xam Neua district, Houaphanh province, Laos, is seen Feb. 27, 2024.\n(Airbus) “Many villages are indirectly affected, so to speak – all 18 or 19 villages here,” a second villager told RFA on condition of anonymity to speak freely. “We cannot use the main river, the Nam Vaen.”\nThe villagers are demanding that authorities help them find replacement water to use for watering vegetables and agricultural production.\n“Right now, for drinking and living water, it’s just mountain spring water and tiny streams, which isn’t enough to water vegetables and other crops,” the second villager said. “We are facing many hardships. They came to inspect and said nothing was wrong, yet we see so many dead fish there. Just like the previous time—when we took the water to get tested and we found contamination. When they took it to get tested, they didn’t find anything.”\nEdited by Eugene Whong.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/YCXPLJLJOVFSXLOCKSFWNXD5XY.jpg?auth=7e40cf5785b34206c5ebed02fb62c13061c37bf63e24f4db0bbfa3eb4d8b081f&smart=true&width=1500",
-      "publishedAt": "2026-11-16T23:11:43.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/laos/2026/11/16/laos-water-rare-earth-contamination-china/"
     }
   ]
 }
