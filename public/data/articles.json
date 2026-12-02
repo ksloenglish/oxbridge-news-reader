@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T15:00:40.775Z",
-  "checkedAt": "2026-12-02T15:00:40.775Z",
+  "generatedAt": "2026-12-02T15:15:25.793Z",
+  "checkedAt": "2026-12-02T15:15:25.793Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 6
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -101,8 +101,8 @@
       "fullText": "Premier Li Qiang on Wednesday expressed confidence that China would achieve its economic and social development targets for the year.\n\nThe premier also said Beijing remains committed to integrating its economy with the world economy and pursuing common development with the rest of the world at the \"1+10\" Dialogue with heads of major international economic organisations in Xiamen.\n\nLi said the world's second-largest economy has withstood pressure and maintained steady growth, playing an important role in strengthening global innovation momentum and maintaining the stability of international industrial and supply chains.\n\nChina will maintain supportive macroeconomic policies, step up countercyclical adjustments as needed and place greater emphasis on improving policy effectiveness to support economic growth, he said.\n\nThe premier added Beijing will remain committed to its strategy of expanding domestic demand, closely integrating efforts to improve people's well-being and boost consumption with investment in both physical assets and people.\n\nLi also said China stands ready to work with all parties to uphold the right direction of openness and cooperation.\n\n\"China will continue to be an active promoter and contributor to common development, firmly uphold the multilateral trading system, properly handle differences and deepen cooperation with its trading partners, and advance high-standard opening up,\" he said.\n\nNew Development Bank president Dilma Rousseff, World Bank president Ajay Banga and World Trade Organization director-general Ngozi Okonjo-Iweala were among those attending the dialogue. (Xinhua and agencies)\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-02T14:36:10.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880111-20261202.htm"
     },
     {
@@ -1261,17 +1261,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879623-20261128.htm"
     },
     {
-      "id": "5768bfd09661b56c",
-      "title": "Sichuan zoo ends diet for ageing, pudgy star leopard",
-      "excerpt": "An ageing, overweight leopard that shot to social media stardom on the mainland is no longer being kept on a…",
-      "fullText": "An ageing, overweight leopard that shot to social media stardom on the mainland is no longer being kept on a diet due to its advanced years, the zoo where the animal is kept said.\n\nThe pot-bellied leopard Pan Baobao, which is estimated to be 18 or 19 years old, has become a star resident of the Panzhihua Park Zoo in China's southwestern Sichuan province.\n\nVideos of the chubby feline went viral in early 2024 because of his striking resemblance to the character Officer Clawhauser, a chubby cheetah from the 2016 Disney animated film Zootopia.\n\nHis stardom boosted visitors to the zoo, which expanded the feline's enclosure and placed him on a diet.\n\nLeopards in captivity can live more than 20 years.\n\nBut the beloved cat \"is old now, and it is difficult for him to lose weight\", a zoo employee told AFP by phone on Friday.\n\n\"Getting him to lose weight is no longer the primary goal,\" the employee said, adding that the zoo was now focused on ensuring his overall health and quality of life.\n\nLoose skin, also due to age, had made the cat appear chubbier, too, said the zoo employee.\n\n\"Continuing to try to make him lose weight could actually harm his health.\"\n\nUnlike Pan Baobao's Zootopia lookalike - who enjoys eating doughnuts - the cat in Sichuan sticks to a meal plan made by a veterinarian.\n\nThe leopard eats around a pound of beef daily, along with some chicken, the zoo employee said.\n\n\"He needs to eat enough to be satisfied, and it has to be nutritious,\" the employee said.\n\n\"We're no longer going to make him lose weight just for the sake of it.\" (AFP)\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-11-28T14:10:03.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879620-20261128.htm"
-    },
-    {
       "id": "a47ec4aadfa3e8df",
       "title": "Transportation secretary Sean Duffy flies $148K Jetson One at NASA",
       "excerpt": "Sean Duffy flew a $148,000 Jetson One solo over NASA's Kennedy Space Center. Two days later, five eVTOLs flew in…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/laos/2026/11/16/laos-water-rare-earth-contamination-china/"
+    },
+    {
+      "id": "3906c31aeea1c326",
+      "title": "Unemployment rate drops to 3.8%",
+      "excerpt": "The seasonally adjusted unemployment rate decreased from 3.9% in the three months from July to September to 3.8% in the…",
+      "fullText": "The seasonally adjusted unemployment rate decreased from 3.9% in the three months from July to September to 3.8% in the period from August to October, the Census & Statistics Department announced today.\n\nThe underemployment rate remained at 2%.\n\nTotal employment was 3,653,800, down 1,200 from the previous three-month period, while the labour force dropped by around 5,800 to 3,804,200.\n\nLooking ahead, Secretary for Labour & Welfare Chris Sun said that the ongoing expansion of the local economy, solid consumption sentiment and continued growth in inbound tourism should render support to the overall labour market conditions.\n\n“The Government will continue to closely monitor the evolving external uncertainties for their potential implications on corporate hiring sentiments and provide job-seekers with appropriate support,\" Mr Sun said.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261117/20261117_163139_927/images/20261117171521395.jpg",
+      "publishedAt": "2026-11-16T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261117/20261117_163139_927.html"
     }
   ]
 }
