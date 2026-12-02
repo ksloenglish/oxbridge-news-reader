@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T10:15:23.278Z",
-  "checkedAt": "2026-12-02T10:30:28.824Z",
+  "generatedAt": "2026-12-02T10:45:21.179Z",
+  "checkedAt": "2026-12-02T10:45:21.179Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "f08e5c72d621787f",
+      "title": "Shooting star lights up night sky",
+      "excerpt": "A shooting star that lit up Hong Kong's night sky in the early hours of Wednesday was a fireball –…",
+      "fullText": "A shooting star that lit up Hong Kong's night sky in the early hours of Wednesday was a fireball – which means a very bright meteor.\n\nDashcam video from a taxi heading towards the airport captured a bright white light with a long white tail, which briefly burst into bluish-green light before fading away.\n\nHuey Pang from Astrolink, a local group of astronomy enthusiasts, said it's rare to observe a fireball near the airport's heavy light pollution.\n\n\"So theoretically, every night you can see meteors. Usually on average, it's about six meteors every hour,\" Pang told RTHK.\n\n\"But when we talk about fireball, the chance is much much much smaller. So it may be once every week, or even a month. Again it's a random event, so it's hard to say. But I have to say, it's quite rare.\"\n\nHe said the colour of the fireball reflects its composition, which may contain different kinds of metal or substances.\n\nPang also suggested that the meteror might either be a sporadic fireball – which means it's a completely random event – or is associated with the annual Northern Taurid meteror shower.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T10:38:16.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880087-20261202.htm"
+    },
     {
       "id": "929ff7c6a8a034f9",
       "title": "Xi, Kim 'hold fruitful talks, reach new consensus'",
@@ -414,6 +425,17 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_150921_658.html"
     },
     {
+      "id": "793f373cda865ea8",
+      "title": "Govt to publish transit systems bill",
+      "excerpt": "The Government will publish the Land-based Mass Transit Systems Bill in the Gazette on Friday and introduce it to the…",
+      "fullText": "The Government will publish the Land-based Mass Transit Systems Bill in the Gazette on Friday and introduce it to the Legislative Council for first reading next Wednesday. The bill aims to establish a universal regulatory regime for operating land-based mass transit systems under franchise.\n\nThe Transport & Logistics Bureau noted that the Government is introducing new land-based mass transit systems to drive economic growth, improve livelihoods and align with national strategies. These include Smart & Green Mass Transit Systems in Kai Tak, East Kowloon and the Hung Shui Kiu/Ha Tsuen New Development Area, alongside railway projects such as the Hong Kong-Shenzhen Western Rail.\n\nIndependent from the existing railway network, these projects will select operators through open tender to boost service quality via competition. Current public transport regulations are specific to modes or operators and do not cover these new systems.\n\nThe bill introduces a technology-neutral, universal and standardised regulatory framework for eligible transport systems, providing a clear legal basis for future open tenders. It proposes a four-tiered framework covering primary legislation, subsidiary legislation, basic franchise terms and franchise agreements.\n\nThe legislation rests on three pillars: establishing the legal basis for operating franchised land-based mass transit systems; regulating franchisees, public transport services and system safety; and providing for related matters.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_155441_317/images/20261202180140221.jpg",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_155441_317.html"
+    },
+    {
       "id": "c06b27179d7dc7be",
       "title": "Property sales up 6% in November",
       "excerpt": "The Land Registry received 6,143 sale and purchase agreements for registration for all building units in November, up 6% compared…",
@@ -621,17 +643,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879883-20261201.htm"
-    },
-    {
-      "id": "9e023be15ea29a81",
-      "title": "Health Bureau restores Gleneagles' eHealth connection",
-      "excerpt": "The Health Bureau said on Tuesday that Gleneagles Hospital's connection to the government's eHealth system has been restored, after authorities…",
-      "fullText": "The Health Bureau said on Tuesday that Gleneagles Hospital's connection to the government's eHealth system has been restored, after authorities said they were satisfied that security risks arising from an earlier incident were under control.\n\nThe Electronic Health Record Office suspended the hospital's eHealth connection on November 23, immediately after being notified of unauthorised activity involving the security infrastructure supporting the hospital's mobile application.\n\nThe office said the hospital submitted investigation reports on November 25 and 26, including security assessments of the incident and its internal systems carried out by independent cybersecurity experts. With technical support from the Information Technology and Health Informatics Division of the Hospital Authority, the office met the hospital and made inquiries to assess the potential risks, it said.\n\nAccording to the assessments, the incident involved a server holding basic personal data of some patients. The hospital's systems connected to eHealth were not affected, and there was no evidence that medical records or data stored in the public health record system were leaked.\n\nThe office also carried out its own review, it said, including checking the hospital's data access and upload logs in eHealth, and found no abnormal activity originating from the hospital's systems. It confirmed the hospital has added real-time monitoring and multi-layered security measures.\n\nUnder the restored arrangement, the hospital can again access or provide patients' electronic health records through eHealth, and will retrospectively upload records generated during the suspension to keep health records complete. The office said it will keep monitoring the connection and the hospital's activities.\n\nThe Health Bureau stressed the assessment and decision apply only to the hospital's eHealth connection and do not affect any legal or other liabilities the hospital may face, nor investigations by other law enforcement or regulatory bodies.\n\nIt said the eHealth system is monitored around the clock, and the connection of any healthcare provider could be suspended again if abnormal or suspicious activity is detected.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T03:44:05.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879889-20261201.htm"
     },
     {
       "id": "5900d105f45a743e",
@@ -1127,17 +1138,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_200601_388.html"
-    },
-    {
-      "id": "a7a2200034233c5a",
-      "title": "94th INTERPOL assembly opens",
-      "excerpt": "The 94th session of the INTERPOL General Assembly opened in Hong Kong, marking the third time the annual meeting has…",
-      "fullText": "The 94th session of the INTERPOL General Assembly opened in Hong Kong, marking the third time the annual meeting has been held in China and the first time in the city.\n\nGathering around 740 delegates from some 160 countries, the four-day assembly strengthens global law enforcement partnerships while showcasing Hong Kong's ability to host major international summits.\n\nSpeaking at the opening ceremony today, Chief Executive John Lee described the assembly as a historic occasion that places the city at the heart of international dialogue on security and law enforcement co-operation. He also thanked the central government for entrusting Hong Kong with hosting the event.\n\nHighlighting Hong Kong's role as a \"super connector\" and \"super value-adder\", Mr Lee said the city’s law enforcement agencies maintain an exemplary record within INTERPOL, regularly seconding officers to share frontline expertise and manage key platforms.\n\n“The Hong Kong Police Force has gone beyond traditional co-ordination, pioneering cutting-edge technical solutions. One example is an advanced artificial intelligence analysis engine called ‘Rapid’.” He noted that the operation scanned tens of thousands of malicious domains, taking down or blocking more than 50,000 phishing links worldwide.\n\nHe added that the force also spearheaded the creation of “FRONTIER+”, an international anti-scam platform.\n\nThe Chief Executive emphasised that no single jurisdiction on its own can tackle threats that cross borders in an instant, especially as rapidly advancing technology accelerates these risks. He also noted that Hong Kong recently established the Hong Kong International Academy of Policing.\n\nMr Lee said Hong Kong hopes to share financial intelligence insights during discussions on the Silver Notice pilot programme to help international law enforcement map and intercept the illicit proceeds of transnational syndicates.\n\nApart from approving the organisation's programme of activities, strategic framework and budget, the agenda addresses key global security issues including identifying and disrupting transnational organised crime, developing new policing capabilities and conducting fugitive investigations. Delegates will also discuss the Silver Notice pilot project, safeguarding child victims of crime, and AI-enabled crime and terrorism.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_203532_972/images/20261130231709846.jpg",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_203532_972.html"
     },
     {
       "id": "b0cde23202189e89",
