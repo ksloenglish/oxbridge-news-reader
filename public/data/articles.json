@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T02:15:19.545Z",
-  "checkedAt": "2026-12-02T02:45:20.412Z",
+  "generatedAt": "2026-12-02T03:00:31.491Z",
+  "checkedAt": "2026-12-02T03:00:31.491Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "d6e7eaecaae3d737",
+      "title": "Hong Kong opens down after Wall Street rally",
+      "excerpt": "Hong Kong's Hang Seng Index fell 165.87 points, or 0.73 percent, to open at 22,635.02 points on Wednesday, after three…",
+      "fullText": "Hong Kong's Hang Seng Index fell 165.87 points, or 0.73 percent, to open at 22,635.02 points on Wednesday, after three main US stock indexes closed higher on the previous day.\n\nSouth Korea's benchmark Kospi was up 130.48 points or nearly 2.5 percent at midday, while Japan's Nikkei share average rose to a near three-week high.\n\nMeanwhile, stocks on the mainland opened higher with the Shanghai Composite Index up 0.06 percent to open at 3,655. The Shenzhen Component Index opened 0.41 percent higher at 11,046.\n\nIt comes as AI and chip stocks rallied on investors' return to risk-on sentiment.\n\nWall Street closed higher overnight as Nvidia and other AI-linked shares extended their recovery, reflecting growing confidence in AI stocks after a steep drop in November over circular financing, a leadership crisis at Nvidia and strong gains by Democrats in the US midterm elections. (Reuters/Xinhua)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T02:42:17.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880014-20261202.htm"
+    },
     {
       "id": "440ffb8cd74825b4",
       "title": "Macron tells Trump 'not to interfere' in French polls",
@@ -1391,17 +1402,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879349-20261126.htm"
-    },
-    {
-      "id": "ce5830667d0fe2c9",
-      "title": "Home prices edge lower but rents scale new highs",
-      "excerpt": "Private home prices have eased, ending two months of gains. Latest data from the Rating and Valuation Department showed prices…",
-      "fullText": "Private home prices have eased, ending two months of gains.\n\nLatest data from the Rating and Valuation Department showed prices fell 0.6 percent in October from the month before.\n\nThe private home price index had gone up by 0.2 percent in September and 0.1 percent in August.\n\nStill, the index last month were 8.2 percent higher than a year ago.\n\nFor the first 10 months of the year, prices were up 6.5 percent year on year.\n\nThe index had fallen in July, the first monthly decline in more than a year.\n\nBy unit size, prices of small and medium flats dropped 0.6 percent in October from the month earlier, whereas luxury homes recorded a 0.3 percent drop.\n\nOn the other hand, rents hit new highs.\n\nRental levels rose 0.5 percent in October from the month before and 6.7 percent from a year ago for the 12 straight month of gains.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-26T04:48:28.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879345-20261126.htm"
     },
     {
       "id": "c117c2033c37e62e",
