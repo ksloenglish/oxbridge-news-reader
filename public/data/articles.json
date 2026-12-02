@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T23:00:31.980Z",
-  "checkedAt": "2026-12-02T23:00:31.980Z",
+  "generatedAt": "2026-12-02T23:15:26.366Z",
+  "checkedAt": "2026-12-02T23:15:26.366Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -95,6 +95,17 @@
   ],
   "articles": [
     {
+      "id": "5da362dac89b857e",
+      "title": "Rain floods 20,000 tents for displaced Gazans: Hamas",
+      "excerpt": "Heavy rains flooded 20,000 tents housing displaced Gazans, Hamas said on Wednesday, while video footage showed Palestinians attempting to protect…",
+      "fullText": "Heavy rains flooded 20,000 tents housing displaced Gazans, Hamas said on Wednesday, while video footage showed Palestinians attempting to protect their makeshift shelters from water.\n\nResidents of Gaza are facing their fourth season of heavy rain since the start of the war that ravaged the Palestinian territory, most of them still living in displacement, in tents or makeshift shelters.\n\nAfter heavy downpours began in the Gaza Strip on Tuesday evening, Palestinian Islamist movement Hamas, which rules the territory, reported \"the flooding of more than 20,000 tents this morning, accompanied by the suffering of families, children and the elderly.\"\n\nFootage filmed in a refugee camp in Gaza City showed families standing in water up to their calves, digging trenches to protect their shelters, just metres from torrents of water gushing out of sewers.\n\nOne man tried to plug holes in his tent, while a woman was wringing out a mattress and a pillow.\n\n\"People are suffering, the children are soaked, the food supplies we were saving are spoiled now, and the clothes and mattresses are all drenched,\" said Mohammed Jneid, a displaced Palestinian in the camp.\n\nHamas accuses Israel, which controls border crossings to the territory, of obstructing \"the entry of necessary relief supplies and the immediate steps to shelter the displaced.\"\n\nA military official from Cogat, the Israeli body responsible for civilian affairs in the Palestinian territories, on Sunday acknowledged that \"tents are not the best for winter.\"\n\nHe nonetheless blamed Hamas's refusal to disarm for obstacles to reconstruction, citing the risk that materials could be used for military purposes.\n\nHe also said that more than 103,000 tents and 9,400 truckloads of winter supplies had entered the territory in recent months.\n\nAccording to the United Nations, around 1.4 million displaced Palestinians, out of a population of 2.1 million, are living in tents or makeshift shelters offering only minimal protection.\n\nDuring severe weather in early November, a nine-month-old baby died of hypothermia in a tent in Khan Younis, in southern Gaza, and five Palestinians, including three children, were killed in torrential rains. (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T23:01:13.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880121-20261203.htm"
+    },
+    {
       "id": "0e4054e1ea2ca81f",
       "title": "For retired Tibetans, a sacred pilgrimage risks costing them their pensions",
       "excerpt": "Chinese restrictions mean former government employees must choose between their faith and financial security.",
@@ -185,8 +196,8 @@
     {
       "id": "f08e5c72d621787f",
       "title": "Shooting star lights up night sky",
-      "excerpt": "A shooting star that lit up Hong Kong's night sky in the early hours of Wednesday was a fireball –…",
-      "fullText": "A shooting star that lit up Hong Kong's night sky in the early hours of Wednesday was a fireball – which means a very bright meteor.\n\nDashcam video from a taxi heading towards the airport captured a bright white light with a long white tail, which briefly burst into bluish-green light before fading away.\n\nHuey Pang from Astrolink, a local group of astronomy enthusiasts, said it's rare to observe a fireball near the airport's heavy light pollution.\n\n\"So theoretically, every night you can see meteors. Usually on average, it's about six meteors every hour,\" Pang told RTHK.\n\n\"But when we talk about fireball, the chance is much much much smaller. So it may be once every week, or even a month. Again it's a random event, so it's hard to say. But I have to say, it's quite rare.\"\n\nHe said the colour of the fireball reflects its composition, which may contain different kinds of metal or substances.\n\nPang also suggested that the meteor might either be a sporadic fireball – which means it's a completely random event – or is associated with the annual Northern Taurid meteor shower.\n\nEdited by Edmond Fong",
+      "excerpt": "A shooting star that lit up Hong Kong's night sky in the early hours of Wednesday was a very bright…",
+      "fullText": "A shooting star that lit up Hong Kong's night sky in the early hours of Wednesday was a very bright meteor known as a fireball – according to an astronomy enthusiast.\n\nDashcam video from a taxi heading towards the airport captured a bright white light with a long white tail, which briefly burst into bluish-green light before fading away.\n\nHuey Pang from Astrolink, a local group of astronomy enthusiasts, said it's rare to observe a fireball near the airport's heavy light pollution.\n\n\"So theoretically, every night you can see meteors. Usually on average, it's about six meteors every hour,\" Pang told RTHK.\n\n\"But when we talk about fireball, the chance is much much much smaller. So it may be once every week, or even a month. Again it's a random event, so it's hard to say. But I have to say, it's quite rare.\"\n\nHe said the colour of the fireball reflects its composition, which may contain different kinds of metal or substances.\n\nPang also suggested that the meteor might either be a sporadic fireball – which means it's a completely random event – or is associated with the annual Northern Taurid meteor shower.\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-02T10:38:16.000Z",
       "source": "RTHK English — Local",
@@ -819,17 +830,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879857-20261201.htm"
-    },
-    {
-      "id": "cb6e59c942eba7ee",
-      "title": "Estonia shuts Russia border over national security",
-      "excerpt": "Estonia on Monday shut its border crossings with Russia for at least six months, citing national security reasons, closing one…",
-      "fullText": "Estonia on Monday shut its border crossings with Russia for at least six months, citing national security reasons, closing one of the few land links between the EU and Russia during the Ukraine war.\n\nJournalists in Estonia's Narva and Russia's Ivangorod saw the gates of a border crossing closing on both sides, with Tallinn's decision coming into force at 7pm on Monday.\n\nNato and EU member Estonia is a staunch critic of Russia's Ukraine offensive, frequently accusing the Kremlin of waging a hybrid war against Europe.\n\nThe country of 1.3 million people said it was taking the measure in response to an alleged Russian sabotage plot earlier this month, and would re-open the crossing once Moscow ended the Ukraine war and \"aggressive acts\" against European countries.\n\nThe move has shaken people living on both sides of the border.\n\n\"It's not the right decision,\" Ivan, a 22-year-old Russian-speaking Estonian, said in Narva minutes after the border closed.\n\n\"Many people have family there. They have old grandmas and grandpas, parents,\" he said, adding that he often visited Saint Petersburg.\n\nThe few people seen making the crossing between Narva, a Russian-speaking town on the Estonian side separated from Ivangorod in Russia by the Narva river, which forms the border, said they were fearful of losing access to relatives.\n\nNatalia Rahuorg, 68, said she had lived between both cities \"since Soviet times.\"\n\n\"I am worried that it is for a long time,\" she said, adding that she is now prepared to be in Narva for \"many years.\"\n\nEstonia has said the border will be shut for at least six months.\n\nBut interior minister Igor Taro suggested the closure could last longer.\n\n\"If Russia will stop its aggression against Ukraine, all its aggressive actions against European and Nato countries and Estonia, then we can talk about changing things,\" Taro told reporters.\n\nThe decision to shut the border was taken due to \"Russian hostile actions not only against Estonia but against European countries as a whole,\" he said.\n\nThe Kremlin said people would suffer on both sides of the border, criticising what it called Tallinn's \"unfriendly politics.\" (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T00:00:48.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879842-20261201.htm"
     },
     {
       "id": "176a6b95b5816bd1",
