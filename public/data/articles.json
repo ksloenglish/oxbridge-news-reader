@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:15:49.611Z",
-  "checkedAt": "2026-12-02T00:15:49.611Z",
+  "generatedAt": "2026-12-02T00:30:28.272Z",
+  "checkedAt": "2026-12-02T00:30:28.272Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "d3f70ed17cbff9f2",
+      "title": "Canadian government data stolen in cyberattack",
+      "excerpt": "Canada’s defence minister said on Tuesday that data was stolen in a cyberattack on government networks, as Prime Minister Mark…",
+      "fullText": "Canada’s defence minister said on Tuesday that data was stolen in a cyberattack on government networks, as Prime Minister Mark Carney warned that advances in artificial intelligence posed a growing threat to national security and called for international cooperation.\n\nForeign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach of the foreign ministry’s online export permit system. She said the ministry had notified all of the roughly 4,600 people and organisations it had identified as affected by the breach.\n\nDefense Minister David McGuinty said several websites had been temporarily shut down, including a military recruitment site. He did not say whether recruitment data had been stolen. Authorities have not identified the attackers.\n\nThe Canadian government said on Monday evening that it had detected unauthorised activity in its networks over the past several weeks. Anand said the activity appeared to involve attackers using AI-enabled tools.\n\nThe foreign ministry discovered the export permit system breach on November 25, Anand said. The system was temporarily shut down and restored on Saturday.\n\n“This type of a threat to our national security, to our security, is only going to increase because of the developments in AI,” Carney said.\n\nMcGuinty cited similar incidents in Europe and the United States. He said the Communications Security Establishment, Canada’s electronic intelligence and cybersecurity agency, was working with domestic and international partners to investigate and apply security patches.\n\nOfficials warned Monday that some public websites and services could temporarily go offline while the patches were installed.\n\n“The vulnerabilities worldwide to cyberattacks necessitate a series of patches and fixes. Countries, Canada very much at the forefront, are doing those patches and fixes,\" Carney said. “While that happens, it often leads to some denial of service or suspension of service as those are being put in place because the speed in which you have to act is much faster than it was in the past.”\n\nAnand said she would discuss a joint response to cyber and hybrid threats with other Nato foreign ministers on Wednesday.\n\nCarney backed Britain’s plans to prioritise AI safeguards during its Group of 20 presidency next year.\n\n“This is something that Canada has been pushing,” Carney said. “I’m very pleased to see that, and we look forward to working with them.”\n\nBritish Prime Minister Andy Burnham said on Monday that AI tools had enabled an attack that disrupted his government’s welfare and pensions department, forcing some services offline last week. He warned that AI capabilities could outpace the ability to oversee and control them.\n\nThe Canadian Centre for Cyber Security said automated and AI-enabled tools increasingly allow attackers to connect and repeat stages of an attack across many targets.\n\nThe European Commission said last month that it had been dealing with an AI-assisted attack first detected October 22. Several applications were temporarily shut down, although most had been restored by November 19. (AP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T00:17:44.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1879990-20261202.htm"
+    },
     {
       "id": "78ab1db2d185e431",
       "title": "US House passes bill to release more Epstein files",
@@ -709,17 +720,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/ai-spot-hidden-changes-way-you-walk"
-    },
-    {
-      "id": "f408d8c790d3b94c",
-      "title": "6.8-magnitude earthquake hits southern Mexico",
-      "excerpt": "A powerful 6.8-magnitude earthquake rocked southern Mexico on Monday morning, according to the United States Geological Survey. The quake shook…",
-      "fullText": "A powerful 6.8-magnitude earthquake rocked southern Mexico on Monday morning, according to the United States Geological Survey.\n\nThe quake shook Mexico’s southern Chiapas state, with the epicentre located 5 miles (8 kilometres) southwest of the town of Julián Grajales. It struck at a depth of 70 miles (112km) under the earth’s surface.\n\nResidents in southern Mexico reported strong shaking, and the earthquake was also felt in neighbouring Guatemala and Mexico City.\n\nMexico’s President Claudia Sheinbaum and state authorities said there were no immediate reports of deaths or damage in Chiapas or the capital.\n\nChiapas Governor Eduardo Ramírez, who said he spoke to Sheinbaum after the quake, called for calm on social media while authorities carried out a wider assessment of the earthquake's effects. (AP)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T14:43:08.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879830-20261130.htm"
     },
     {
       "id": "4a4209222582757a",
