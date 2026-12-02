@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T03:00:31.491Z",
-  "checkedAt": "2026-12-02T03:30:27.691Z",
+  "generatedAt": "2026-12-02T03:45:22.600Z",
+  "checkedAt": "2026-12-02T03:45:22.600Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "rthk-world",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 8
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "b6ededc14caa2f88",
+      "title": "Privacy watchdog consults Legco on data breach rules",
+      "excerpt": "Privacy Commissioner Ada Chung on Wednesday said she plans to consult lawmakers this month on proposed amendments to the Personal…",
+      "fullText": "Privacy Commissioner Ada Chung on Wednesday said she plans to consult lawmakers this month on proposed amendments to the Personal Data (Privacy) Ordinance amid a recent wave of data leaks in Hong Kong.\n\nSpeaking on an RTHK radio programme, Chung said that one of the key proposals would make data breach notifications mandatory.\n\n\"We want to make personal data breach notification mandatory because at present it is not mandatory. We have noticed that some organisations have had incidents; for example, they notify us only after a few days or a whole week. This is not ideal,\" she said.\n\n\"We also want to directly regulate data processors such as outsourced vendors because at present they are not directly regulated.\n\n\"If, for example, a data processor like an outsourced vendor leaks data, we still have to ask the organisation who hired the vendor to obtain the information and how they will handle the data. That is indirect regulation.\"\n\nShe added that other proposed amendments would require organisations to adopt data-retention policies and introduce administrative fines to strengthen deterrence.\n\nChung said the wave of incidents reflected increasingly intense global cyberattacks, which had also hit the United States, Britain, Japan and Singapore.\n\nHong Kong, as an open economy, was inevitably affected, she said, adding that the government had already introduced 18 measures covering short, medium and long-term responses.\n\nThe remarks come amid a recent rise in cyberattacks in Hong Kong, with the latest incidents involving Shue Yan University and Adventist Hospital.\n\nThe privacy commissioner said this wave of attacks had been aided by artificial intelligence, making them more complex and broader in scope.\n\nChung said regulators in the region had agreed to strengthen collaboration, information exchange and enforcement cooperation, since a breach in one jurisdiction could affect users elsewhere.\n\nShe advised the public to be more vigilant against scams that may use leaked data for targeted fraud, advising people not to provide personal data, transfer money or verify accounts in response to unknown emails or calls and to confirm a caller’s identity through official channels.\n\nChung also reminded organisations that they have a statutory responsibility to protect customers’ personal data.\n\nShe urged them to update passwords, enable two-factor authentication, install software updates and ensure proper access controls over cloud and third-party services, noting that many such steps are low-cost.\n\nThe proposed amendments will be tabled at the Legislative Council on December 21.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T03:25:20.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880013-20261202.htm"
+    },
+    {
+      "id": "6f886c75487fbc6a",
+      "title": "MLB enters lockout amid salary cap impasse",
+      "excerpt": "Major League Baseball on Tuesday said it will lock out players after months-long negotiations with the players' union failed to…",
+      "fullText": "Major League Baseball on Tuesday said it will lock out players after months-long negotiations with the players' union failed to produce a new collective bargaining agreement, creating a high-stakes standoff that could put the 2027 season at risk.\n\nThe widely expected announcement halts all player activity relating to their clubs, including free-agent signings, trades and use of team facilities.\n\n\"I deeply regret to inform you that, after months of negotiations with the Major League Baseball Players Association (MLBPA), and despite the 30 Clubs proposing significant gains for Major League players, our Collective Bargaining Agreement will expire tonight without a new agreement in place,\" MLB Commissioner Rob Manfred said.\n\n\"Our latest negotiation took place today, and there are no further meetings scheduled this evening.\"\n\nThe main point of contention is whether to create a salary cap that would limit how much MLB's teams can spend on player wages, potentially reducing the spending disparity between large- and small-market teams.\n\nBaseball is the only major US team sport that does not have a cap.\n\nThe players' union is vehemently opposed to a salary cap and considers the idea a non-starter in any negotiations. (Reuters)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T03:06:21.000Z",
+      "source": "RTHK English — Sport",
+      "sourceFeed": "rthk-sport",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880008-20261202.htm"
+    },
     {
       "id": "d6e7eaecaae3d737",
       "title": "Hong Kong opens down after Wall Street rally",
@@ -849,8 +871,8 @@
       "fullText": "China is willing to deepen policing and security cooperation with other jurisdictions to uphold a collective, cooperative and sustainable approach under the Interpol framework, State Councillor Wang Xiaohong said.\n\nIn officially opening the 94th Interpol general assembly in Hong Kong on Monday, he stressed that security challenges and threats are unprecedented in a world undergoing rapid and profound changes unseen in a century.\n\nIn addition to traditional transnational crimes such as drug and human trafficking, smuggling and money laundering, Wang, also the minister of public security, noted that emerging offences like telecommunications fraud and online gambling are also spreading rapidly worldwide.\n\nHe said security is a major issue on which the future and destiny of mankind hinges and urged jurisdictions to join hands in ensuring it.\n\nWang outlined four Chinese proposals: adhering to cooperation as the path to meet challenges; using innovation as the driving force to strengthen security governance; upholding the rule of law to promote fairness and justice; and sticking to the principle of win-win cooperation to share the fruits of development.\n\nTo contribute to global security, he said China would provide training opportunities for 10,000 law enforcement officers from developing countries, while strengthening cooperation with and supporting the development of Interpol.\n\nHe also expressed confidence that Hong Kong's hosting of the Interpol general assembly would be a complete success.\n\n\"Backed by the motherland and connected to the world, Hong Kong has a solid foundation for the rule of law and is known as one of the safest cities in the world,\" Wang said.\n\n\"Its development is full of vitality and has a promising future. We believe the 94th session of the Interpol general assembly, held in Hong Kong, China, will be a complete success.\"\n\nEdited by Tony Sabine",
       "imageUrl": null,
       "publishedAt": "2026-11-30T04:48:19.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879753-20261130.htm"
     },
     {
@@ -1415,17 +1437,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879323-20261126.htm"
     },
     {
-      "id": "314738d9bb0d8152",
-      "title": "Steelers cut Rodgers after fiery coach criticism",
-      "excerpt": "Four-time NFL Most Valuable Player Aaron Rodgers was released by the Pittsburgh Steelers on Wednesday after ripping head coach Mike…",
-      "fullText": "Four-time NFL Most Valuable Player Aaron Rodgers was released by the Pittsburgh Steelers on Wednesday after ripping head coach Mike McCarthy in a television interview.\n\nRodgers, a Super Bowl champion quarterback who turns 43 next Wednesday, rejected any idea he could return to the Steelers, saying, \"That ship has sailed.\"\n\nRodgers, who had already said this was his final NFL campaign, had been benched by the Steelers for Friday's game against Denver, with backup Mason Rudolph elevated to the starting role and Rodgers deactivated for the contest.\n\nThe shocking call came hours after McCarthy had said Rodgers would be the starter despite struggling in a loss to Philadelphia last Sunday.\n\nRodgers went on \"The Pat McAfee Show\" on ESPN on Wednesday and said he only found out about his benching when told by Steelers tight end Pat Freiermuth in a phone call.\n\n\"This has been months of conversation leading up to the last couple days when things went to a different place,\" Rodgers said.\n\nRodgers also accused McCarthy of falling asleep and snoring in team meetings – calling it \"not an abnormal week\" – and missing team events.\n\nRodgers said his benching came after he spoke to McCarthy about his complaints in a tense conversation where he sought McCarthy to have someone else call offensive plays.\n\n\"If you try and bench me or don't change the play calling then you should just release me, because I feel like at this point I'm doing what's right for the organisation,\" Rodgers said he told McCarthy.\n\n\"He responded with, 'I'm going to do what's right by the organisation,' which in his mind was getting rid of me.\"\n\nMcCarthy spoke briefly just before the Steelers confirmed reports of releasing Rodgers, saying he saw Rodgers's remarks as an \"ultimatum\" for McCarthy to give up play calling or release him.\n\n\"We got to a point, we had talked about some things, communication, things like that, and there was an ultimatum made that was clearly outside his job description,\" McCarthy said.\n\n\"It was my decision to bench him,\" McCarthy said, adding it also was his call to release Rodgers with the support of Steelers management.\n\n\"It was my decision, clearly, and they have fully supported me,\" he said.\n\nRodgers also said McCarthy, who was the long-time Green Bay Packers coach during Rodgers' time there, broke a halftime huddle last Sunday by saying, \"1-2-3, Packers.\"\n\nMcCarthy, 63, admitted to the moment, saying it was \"embarrassing\" but an honest mistake after coaching the Packers from 2006-2018.\n\nAsked why he should be considered the right man to lead the Steelers, McCarthy replied, \"Because I know how to win and that's the facts.\"\n\nMcCarthy attended a player council meeting that he said could lead to change.\n\n\"Very direct. Very honest, I appreciated the opportunity to talk through numerous things that have been on their mind,\" he said.\n\nRodgers said McCarthy \"had already lost a lot of\" the defensive unit by not paying enough attention to defensive schemes and skipped or was late to watch films of opponents, adding it was \"not what I signed up for.\"\n\nMcCarthy coached Dallas for five seasons before sitting out the 2025 campaign and taking over the Steelers in January to replace Mike Tomlin.\n\nRodgers signed a one-year deal to play for the Steelers in 2025 and inked another one-year contract this past May, reuniting with McCarthy but saying four days later that 2026 would be his last NFL season.\n\nHe will be available to be claimed by any other team and if he clears waivers would be a free agent.\n\nRodgers has completed 220 of 361 passes for 2,241 yards and 16 touchdowns this season.\n\nIn 22 NFL seasons he has thrown for 68,515 yards and 543 touchdowns – third most in league history. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-26T00:04:06.000Z",
-      "source": "RTHK English — Sport",
-      "sourceFeed": "rthk-sport",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879297-20261126.htm"
-    },
-    {
       "id": "b72463da961715ad",
       "title": "Can hackers still read Gmail after a password change?",
       "excerpt": "Remus Stealer malware developers claim Gmail access survives a password change, but Google says the attack targets infected devices, not…",
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261112/20261112_120723_089.html"
-    },
-    {
-      "id": "6cfaccc0821ecc5e",
-      "title": "Overseas university heads eye NM",
-      "excerpt": "The World Class University Presidents Forum was held at the Hong Kong University of Science & Technology on November 4…",
-      "fullText": "The World Class University Presidents Forum was held at the Hong Kong University of Science & Technology on November 4 and 5, drawing presidents and senior management from around 50 world-leading institutions.\n\nThe Hong Kong Special Administrative Region Government is dedicated to transforming the city into an international education hub, a vision that includes developing three university towns within the Northern Metropolis (NM).\n\nThis initiative has garnered significant attention from participating universities, with university presidents from the UK, Spain and South Africa expressing interest in exploring various models of participation.\n\nStuart Croft, University of Warwick Vice Chancellor & President, said the Hong Kong SAR Government is being very strategic, future-oriented and globally oriented.\n\n\"With the whole concept of economic growth being driven with universities, with industry, facilitated by government, the triple helix model, where else in the world is there something of this scale and ambition?\"\n\nProfessor Croft predicted that over the next decade, the world's top universities will transform their partnership model to embedding activities.\n\n\"That is what is going to make the difference, and of course the Northern Metropolis gives a fantastic opportunity for Hong Kong universities to build that embedding process, possibly earlier, possibly more deeply than elsewhere in the world, \" he said.\n\nIn the latest QS Asia University Rankings, Hong Kong has five universities in Asia’s top ten.\n\nMosa Moshabela, Vice Chancellor & Principal of the University of Cape Town in South Africa noted that Hong Kong’s high concentration of top-tier universities, paired with its convenient transport and lifestyle, promotes student and faculty mobility while bolstering the \"Study in Hong Kong\" initiative.\n\n\"I think it can really offer a good place for brain circulation. For my university, for example, it would be of interest for students and faculty to come in, especially for a relatively short stay of six months. A relatively short stay would be really good for exposure, in-depth exposure to what's happening in Hong Kong, especially if it is linked to industry.\"\n\nParticipating presidents also highlighted the flow of talent, which they said tends to gravitate toward places with strong innovation and research ecosystems.\n\nThey expressed hope that the Hong Kong SAR Government would proactively offer incentives to attract and retain talent and support the development of the university town project.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_124445_933/images/20261105182838364.jpg",
-      "publishedAt": "2026-11-05T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261105/20261105_124445_933.html"
     }
   ]
 }
