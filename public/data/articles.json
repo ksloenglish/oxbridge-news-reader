@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T05:00:34.372Z",
-  "checkedAt": "2026-12-02T05:02:05.574Z",
+  "generatedAt": "2026-12-02T05:15:24.230Z",
+  "checkedAt": "2026-12-02T05:15:24.230Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "rthk-world",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 5
     },
     {
       "id": "rfa-english",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "f4d6465936ab2448",
+      "title": "Kim’s rare state visit to China raises prospects of renewed talks with Trump",
+      "excerpt": "The timing, format, and prior disclosure of the trip convey urgency ahead of G20 in Miami, experts told RFA.",
+      "fullText": "Chinese President Xi Jinping on Tuesday expressed Beijing’s “steadfast support” for Pyongyang during a rare state visit by North Korean leader Kim Jong Un that experts said was unusual in its timing, format and openness and could lay the groundwork for a future summit between Kim and U.S. President Donald Trump.\nKim arrived in Beijing at around 2 p.m. after a long train ride from Pyongyang. After an opening ceremony that included marching Chinese soldiers and cheering children holding flowers, the two sides sat down for discussions.\n“Our steadfast support for General Secretary Kim Jong Un as he leads the socialist cause … remains unchanged,” AFP reported that Xi told Kim, citing portions of their conversation broadcast by China’s CCTV.\nKim said that Pyongyang’s relationship with Beijing was “the most special, solid and sincere one” and characterized China as North Korea’s “most friendly, trustworthy and reliable neighbor,” the state-run Xinhua news agency reported.\nNorth Korean leader Kim Jong Un is welcomed by Chinese President Xi Jinping with military honors at the Great Hall of the People in Beijing, China, Dec. 1, 2026 in this photo released by North Korea's official Korean Central News Agency.\n(KCNA/via Reuters) Both leaders said that their countries should develop their economic and trade relationship, encourage the flow of personnel and goods across their shared border, and develop cross-border infrastructure.\nThough it was Kim’s seventh official visit to China since becoming North Korea’s leader in 2011, it was the first to be characterized as a state visit since a visit in 1982, by his grandfather, national founder Kim Il Sung. A visit of this level is therefore very “unusual,” Hong Min, a senior research fellow at the Seoul-based Korea Institute for National Unification (KINU), told RFA Korean.\n“Given that Chinese President Xi Jinping was treated as a state guest during his visit to North Korea in June, it was possible to expect that Chairman Kim Jong Un’s return visit would also take the form of a state visit,” said Hong. “This visit is a symbolic measure demonstrating a change in the nature of North Korea-China relations.”\nAdvance disclosure\nIn North Korea, whenever Kim Jong Un travels internationally, state media usually report on it after the fact, with few exceptions. The last time Kim’s travels to China were disclosed in advance was in September 2025. During that visit Kim, Xi, and Russian President Vladimir Putin attended celebrations of the 80th anniversary of Japan’s surrender in World War II.\nNorth Korean leader Kim Jong Un meets with Chinese President Xi Jinping at the Great Hall of the People in Beijing, China, Dec. 1, 2026.\n(KCNA/via Reuters) Hong explained that announcing the schedule in advance in accordance with the official diplomatic format of a state visit is a “general diplomatic practice between nations,” and suggested the practice is intended to outwardly demonstrate that North Korea-China relations are evolving beyond existing informal meetings into an official and equal strategic cooperative relationship.\nBeijing as a bridge to Washington\nThe upcoming G20 summit, scheduled for mid-December in Miami, could provide an opportunity for Kim to communicate with U.S. President Donald Trump through Xi, Jeong Seong-jang, deputy director of the Seoul-based Sejong Institute think tank, told RFA Korean.\nHe suggested that China may have sought to persuade North Korea to return to the negotiating table to seek progress in U.S.-North Korea dialogue given President Trump’s stated openness to continue diplomacy with Kim.\nShin Sung-ho, a professor at Seoul National University’s Graduate School of International Studies, also told RFA Korean that Kim’s visit to China could be a move aimed at a future North Korea-U.S. summit.\nThe North Korean flag flies at the Tiananmen Square during a state visit by North Korean leader Kim Jong Un in Beijing, Tuesday, Dec. 1, 2026.\n(Ng Han Guan/AP) Shin said that North Korea may also have intended to enhance its standing in future negotiations with the U.S. by highlighting its strategic value.\nKim’s return to China just over a month after his one-day visit to Dandong in October, and within six months since he and Xi met face to face in Pyongyang indicates a certain sense of urgency, Park Hyeong Jung, a former senior research fellow at KINU, told RFA Korean.\nHe said that it was rare to find a precedent for a North Korean supreme leader to engage in public activities at the end of the year when internal meetings and decisions on policy directions for the coming year loom.\n“Even though both sides are extremely busy, one cannot help but speculate that there is something they absolutely must meet for,” said Park. “The most likely candidates for the agenda are probably how messages from Kim Jong Un will be conveyed when Xi Jinping and Trump meet at the G20 summit, or how future meetings between the U.S. and North Korea are coordinated.”\nEdited by Yi Yongin in Korean and Taejun Kang and Eugene Whong in English.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/ENG3UGLM3RFCRDFAF6PRXBU2AY.JPG?auth=f4afb07b4aa4d5f5dceb467cfe8414abec091a9a98aa7142239d3bbbed0cbe1a&smart=true&width=1500",
+      "publishedAt": "2026-12-02T05:02:07.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/korea/2026/12/02/north-korea-china-xi-kim-jong-un-state-visit/"
+    },
+    {
+      "id": "bba3ecbfeb2f9f32",
+      "title": "More Wang Fuk Court residents retrieve belongings",
+      "excerpt": "Authorities on Wednesday said about 80 households at Wang Fuk Court have been allowed back into their units to pack…",
+      "fullText": "Authorities on Wednesday said about 80 households at Wang Fuk Court have been allowed back into their units to pack and collect belongings, following two rounds of return visits earlier this year.\n\nThe government arranged phased return visits in April and May for residents to retrieve personal belongings after the deadly Tai Po fire in November of last year.\n\nSpeaking to reporters, Deputy Chief Secretary Warner Cheuk said arrangements had also been made for over 140 more households to access their units this month.\n\n\"We will schedule return arrangements according to residents' respective move-in timelines. Under the special sales exercise, the earliest estates to be handed over are Shing Chi Court in Kowloon Bay and Fanling's Sierra Terrace,\" he said.\n\n\"Some residents in these locations have already received their keys as early as November. We will give priority to residents who purchased these two estates, and residents who accepted the cash acquisition option to return to their units before the Lunar New Year.\"\n\nFor households that bought units in other developments under the exercise, Cheuk said the government aims to arrange return visits within the first quarter of next year.\n\nSecretary for Home and Youth Affairs Alice Mak said government departments had been present at Wang Fuk Court over the past week to assist and support people who laid flowers to mark the tragedy.\n\nShe stressed that the government respects the sentiments of every resident.\n\nHowever, as the flowers had been placed there for a week and the weather could change, authorities have had to take actions to manage the site.\n\nMak thanked Fung Ying Seen Koon, a temple in Fanling, for agreeing to provide a space to house the flowers, honouring the public’s desire to pay their respects.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T04:58:12.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880032-20261202.htm"
+    },
     {
       "id": "3d27c8d1daba80a3",
       "title": "Heavy rain slams southern California with floods",
@@ -860,8 +882,8 @@
       "fullText": "Officials have extended their congratulations to SAR payload specialist Lai Ka-ying on the successful completion of the Shenzhou-23 mission.\n\nIn a Facebook post, Secretary for Innovation, Technology and Industry Sun Dong said Lai's operation of the greenhouse gas detector \"Tianyun Camera\" and her in-space experiments demonstrated the nation's high recognition and support for Hong Kong's innovation and technology talent.\n\nThis also marks a major milestone in the city's transition from a \"supporter\" to a \"participant\" in the nation's aerospace endeavours, he said.\n\nThe SAR government, Sun said, will organise more activities after Lai returns to Hong Kong to carry forward the publicity momentum.\n\nSecretary for Education Christine Choi, for her part, watched footage of the return of Shenzhou-23 to Earth alongside students and teachers at a secondary school.\n\nChoi shared the major achievements of China's space programmes with the students and encouraged them to follow Lai's example \"by fostering a sense of affection for the country, having the courage to pursue their dreams and studying hard.\"\n\n\"The complete success of this mission is not only a major milestone in the development of the nation's aerospace industry, but also a historic moment that fills all Hong Kong citizens with pride,\" she said.\n\nPeter Lui, president of the Hong Kong Aerospace Society, called for the establishment of a dedicated science centre to strengthen aerospace education for young people.\n\nHe said the facility could also host international aerospace conferences, attracting global experts to gather in Hong Kong and helping to develop the city into an international platform for aerospace scientific research.\n\nAs for when Lai will be able to meet the public, the aerospace expert estimated that she may not make public appearances until the middle of next year as she recovers from calcium loss and potential muscle atrophy caused by her extended stay in space.\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-11-30T08:18:59.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879782-20261130.htm"
     },
     {
@@ -1721,28 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/laos/2026/11/16/laos-water-rare-earth-contamination-china/"
-    },
-    {
-      "id": "3906c31aeea1c326",
-      "title": "Unemployment rate drops to 3.8%",
-      "excerpt": "The seasonally adjusted unemployment rate decreased from 3.9% in the three months from July to September to 3.8% in the…",
-      "fullText": "The seasonally adjusted unemployment rate decreased from 3.9% in the three months from July to September to 3.8% in the period from August to October, the Census & Statistics Department announced today.\n\nThe underemployment rate remained at 2%.\n\nTotal employment was 3,653,800, down 1,200 from the previous three-month period, while the labour force dropped by around 5,800 to 3,804,200.\n\nLooking ahead, Secretary for Labour & Welfare Chris Sun said that the ongoing expansion of the local economy, solid consumption sentiment and continued growth in inbound tourism should render support to the overall labour market conditions.\n\n“The Government will continue to closely monitor the evolving external uncertainties for their potential implications on corporate hiring sentiments and provide job-seekers with appropriate support,\" Mr Sun said.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261117/20261117_163139_927/images/20261117171521395.jpg",
-      "publishedAt": "2026-11-16T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261117/20261117_163139_927.html"
-    },
-    {
-      "id": "82d83b459164b524",
-      "title": "Mainland uni applications to open",
-      "excerpt": "Candidates planning to enrol in the Scheme for Admission of Hong Kong Students to Mainland Higher Education Institutions can apply…",
-      "fullText": "Candidates planning to enrol in the Scheme for Admission of Hong Kong Students to Mainland Higher Education Institutions can apply online from December 1 to 31, the Education Bureau said today.\n\nThe number of Chinese Mainland institutions participating in the scheme will increase to 169 for the 2027/28 academic year. Located in 21 provinces or municipalities and two autonomous regions, they will accept applications from candidates taking the Hong Kong Diploma of Secondary Education (HKDSE) Examination in 2027.\n\nThe Education Bureau encourages Hong Kong students to study on the Chinese Mainland via the scheme, thereby seizing opportunities to learn about the country’s social, economic and cultural landscape, and to bolster their own development.\n\nThe bureau said it will continue discussions to enable more renowned Mainland institutions to participate in the scheme, with a view to providing students with multiple higher education pathways and opportunities to connect with the country’s development.\n\nStudents should review their submitted application details online before January 10, 2027, while those providing supplementary information should do so before January 23. Students who pass the application verification process should pay the enrolment fee by January 31.\n\nInstitutions will announce admission results in late July next year. They may also arrange for supplementary enrolment depending on the enrolment situation.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261116/20261116_131421_792/images/20261116145800291.jpg",
-      "publishedAt": "2026-11-15T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261116/20261116_131421_792.html"
     }
   ]
 }
