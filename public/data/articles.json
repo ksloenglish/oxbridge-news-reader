@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T12:45:48.529Z",
-  "checkedAt": "2026-12-03T12:45:48.529Z",
+  "generatedAt": "2026-12-03T13:05:08.378Z",
+  "checkedAt": "2026-12-03T13:05:08.378Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "57206a41a3cd0e9f",
+      "title": "Hong Kong police eye stronger Africa ties",
+      "excerpt": "Police Commissioner Joe Chow said the Hong Kong police force is seeking to strengthen collaboration with its African counterparts following…",
+      "fullText": "Police Commissioner Joe Chow said the Hong Kong police force is seeking to strengthen collaboration with its African counterparts following a series of bilateral meetings at the Interpol General Assembly.\n\nSpeaking to reporters at the end of the four-day event on Thursday, Chow said the force held 38 bilateral meetings with countries worldwide.\n\nHe noted that Hong Kong's engagement with African countries had previously been limited by geographical distance, but stressed the importance of deepening cooperation now that transnational crime is borderless.\n\n\"We touched on how either our partners or the Hong Kong police tackle cybercrimes and financial crimes, money laundering, [these kinds] of transnational crimes and also how to combat the criminal networks,\" he said.\n\n\"At the same time, we also touch on the capacity building and professional training because we see the importance of sharing our experience, expertise or knowledge amongst each other.\"\n\nChow said a number of participants agreed to maintain exchange, and possibly sign memoranda of understanding in the future.\n\nOn the signing of a training agreement for the Hong Kong International Academy of Policing to join the Interpol Global Academy Network, Chow said he hopes to invite member countries to the academy for training.\n\nHe said the academy will host more than 20 training programmes and several leadership forums.\n\nThe police chief believes the training agreement will allow police leaders from around the world to come to the SAR to share and learn from one another.\n\nEdited by Raymond Yeung",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T12:44:56.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880212-20261203.htm"
+    },
     {
       "id": "208ec2e7a6b19e47",
       "title": "Evening News on TV32 - Dec 3",
@@ -610,17 +621,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880023-20261202.htm"
-    },
-    {
-      "id": "b6ededc14caa2f88",
-      "title": "Privacy watchdog consults Legco on data breach rules",
-      "excerpt": "Privacy Commissioner Ada Chung on Wednesday said she plans to consult lawmakers this month on proposed amendments to the Personal…",
-      "fullText": "Privacy Commissioner Ada Chung on Wednesday said she plans to consult lawmakers this month on proposed amendments to the Personal Data (Privacy) Ordinance amid a recent wave of data leaks in Hong Kong.\n\nSpeaking on an RTHK radio programme, Chung said that one of the key proposals would make data breach notifications mandatory.\n\n\"We want to make personal data breach notification mandatory because at present it is not mandatory. We have noticed that some organisations have had incidents; for example, they notify us only after a few days or a whole week. This is not ideal,\" she said.\n\n\"We also want to directly regulate data processors such as outsourced vendors because at present they are not directly regulated.\n\n\"If, for example, a data processor like an outsourced vendor leaks data, we still have to ask the organisation that hired the vendor to obtain the information and how they will handle the data. That is indirect regulation.\"\n\nShe added that other proposed amendments would require organisations to adopt data-retention policies and introduce administrative fines to strengthen deterrence.\n\nChung said the wave of incidents reflected increasingly intense global cyberattacks, which had also hit the United States, Britain, Japan and Singapore.\n\nHong Kong, as an open economy, was inevitably affected, she said, adding that the government had already introduced 18 measures covering short, medium and long-term responses.\n\nThe remarks come amid a recent rise in cyberattacks in Hong Kong, with the latest incidents involving Shue Yan University and Adventist Hospital on Stubbs Road.\n\nThe privacy commissioner said this wave of attacks had been aided by artificial intelligence, making them more complex and broader in scope.\n\nChung said regulators in the region had agreed to strengthen collaboration, information exchange and enforcement cooperation, since a breach in one jurisdiction could affect users elsewhere.\n\nShe advised the public to be more vigilant against scams that may use leaked data for targeted fraud, advising people not to provide personal data, transfer money or verify accounts in response to unknown emails or calls and to confirm a caller’s identity through official channels.\n\nChung also reminded organisations that they have a statutory responsibility to protect customers’ personal data.\n\nShe urged them to update passwords, enable two-factor authentication, install software updates and ensure proper access controls over cloud and third-party services, noting that many such steps are low-cost.\n\nThe proposed amendments will be tabled at the Legislative Council on December 21.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T03:25:20.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880013-20261202.htm"
     },
     {
       "id": "6f886c75487fbc6a",
