@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T00:30:28.831Z",
-  "checkedAt": "2026-12-03T00:30:28.831Z",
+  "generatedAt": "2026-12-03T00:45:20.567Z",
+  "checkedAt": "2026-12-03T00:45:20.567Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 14
+      "articleCount": 15
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 6
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "767e68460cd905f0",
+      "title": "Eisenkot ally throws doubt on new Israeli government",
+      "excerpt": "A key ally of Israeli prime ministerial hopeful Gadi Eisenkot on Wednesday threw last-minute doubt on his bid to unseat…",
+      "fullText": "A key ally of Israeli prime ministerial hopeful Gadi Eisenkot on Wednesday threw last-minute doubt on his bid to unseat Benjamin Netanyahu by ruling out a minority government reliant on the largest Israeli-Arab party.\n\nEisenkot, a former military chief attempting to unite a broad left-to-right bloc, called for \"patience and composure\" and vowed that he would still form a government to end Netanyahu's divisive tenure.\n\nBut Eisenkot now faces an even more complicated path to a government, which he had promised to present before a Sunday deadline, with Netanyahu looking for opportunities to pull away lawmakers and stay in power.\n\nNaftali Bennett, a right-wing former prime minister who controls a critical seven seats, said he would not back an Eisenkot government if its only way to top Netanyahu's bloc was through outside support of the largest of the two parties of Israel's Arab minority.\n\nArab-Israeli parties surged to a record performance in the October 27 election on the back of anger over Netanyahu's hard-right government, which has pursued a relentless war in Gaza, rapidly expanded settlements in the West Bank and questioned the rights inside Israel of the community descended from Palestinians who stayed after the state's creation in 1948.\n\nThe larger of the two Israeli-Arab parties, the Joint List, has declined to clearly denounce Hamas as a terrorist group although it condemned the Palestinian group's killing of civilians in its October 7, 2023 attack, the deadliest day in Israel's history, which triggered the retaliatory war in Gaza.\n\n\"I have been accused of supposedly trying to torpedo a government. This is a lie. I am in favour of a government, just not a government that rests on haters of Israel,\" Bennett told reporters.\n\n\"A government that rests on the Joint List will fall within a short time,\" he said.\n\nBennett's public ultimatum makes Eisenkot's task even harder.\n\nThe prospective premier hinted that he could initially present a minority government to unseat Netanyahu, Israel's longest-serving prime minister who has been in and out of power for three decades.\n\nEisenkot is seeking to partner not with Israeli-Arabs but with the ultra-Orthodox United Torah Judaism (UTJ) – but Bennett also made clear his hard line on a coalition with the religious party.\n\nEisenkot's bloc has held marathon talks to reach a compromise on the UTJ's main demand – preserving an exemption from Israel's mandatory military service for students at religious seminaries.\n\nBennett has been outspoken in demanding an end to the exemption, which has faced mounting criticism at a time that Israeli reservists are serving multiple tours due to the multi-front war.\n\n\"How disappointed we were that in the days after the massacre of October 7 our ultra-Orthodox brothers did not run to us and say, 'We are joining you,'\" Bennett said.\n\nWithout UTJ, Eisenkot's bloc would need external support from both the Joint List and the other major Arab party, Raam, to survive as a minority government.\n\nBennett did not rule out an alliance with Raam, whose leader Mansour Abbas has publicly called Hamas a terrorist organisation.\n\nBennett himself teamed up with Raam during a short-lived 2021-22 government in which a motley group of parties removed Netanyahu.\n\nYair Lapid, a centrist former prime minister who campaigned alongside Bennett, brushed aside his partner's threat and said in turn that his own red line was getting rid of Netanyahu.\n\n\"I believe we will soon be able to form a government of change and reform led by Gadi Eisenkot,\" Lapid said.\n\nYair Golan, head of the centre-left Democrats, urged Bennett's lawmakers to desert him and join to \"put an end to Netanyahu's rule and begin to repair the country\".\n\nPresident Isaac Herzog has given Eisenkot until Sunday to form a government. He could offer an extension, although Eisenkot has vowed to meet the deadline.\n\nIf Eisenkot fails, Herzog can give the mandate to Netanyahu, who has been in and out of power for three decades. Failing a coalition, Israel would head to new elections. (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T00:22:39.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880142-20261203.htm"
+    },
     {
       "id": "fc3d339d8b5faf8a",
       "title": "Appeals court allows execution of Fort Hood shooter",
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261118/20261118_182002_711.html"
-    },
-    {
-      "id": "3906c31aeea1c326",
-      "title": "Unemployment rate drops to 3.8%",
-      "excerpt": "The seasonally adjusted unemployment rate decreased from 3.9% in the three months from July to September to 3.8% in the…",
-      "fullText": "The seasonally adjusted unemployment rate decreased from 3.9% in the three months from July to September to 3.8% in the period from August to October, the Census & Statistics Department announced today.\n\nThe underemployment rate remained at 2%.\n\nTotal employment was 3,653,800, down 1,200 from the previous three-month period, while the labour force dropped by around 5,800 to 3,804,200.\n\nLooking ahead, Secretary for Labour & Welfare Chris Sun said that the ongoing expansion of the local economy, solid consumption sentiment and continued growth in inbound tourism should render support to the overall labour market conditions.\n\n“The Government will continue to closely monitor the evolving external uncertainties for their potential implications on corporate hiring sentiments and provide job-seekers with appropriate support,\" Mr Sun said.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261117/20261117_163139_927/images/20261117171521395.jpg",
-      "publishedAt": "2026-11-16T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261117/20261117_163139_927.html"
     }
   ]
 }
