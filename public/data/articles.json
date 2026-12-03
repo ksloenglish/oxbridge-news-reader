@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T13:05:08.378Z",
-  "checkedAt": "2026-12-03T13:15:25.194Z",
+  "generatedAt": "2026-12-03T13:30:29.570Z",
+  "checkedAt": "2026-12-03T13:30:29.570Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -423,6 +423,28 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_172231_390.html"
+    },
+    {
+      "id": "c9a6729a022fd7d9",
+      "title": "QHMS access to eHealth restored",
+      "excerpt": "The Health Bureau today announced that the system connection between Quality HealthCare Medical Services (QHMS) and eHealth has resumed. Following…",
+      "fullText": "The Health Bureau today announced that the system connection between Quality HealthCare Medical Services (QHMS) and eHealth has resumed.\n\nFollowing a recent incident of unauthorised access to certain personal data held in one of QHMS's databases, the Electronic Health Record Office (eHRO) reviewed the investigation report submitted by QHMS and completed an independent security risk assessment of the eHealth system.\n\nAfter confirming that the security risks associated with QHMS's connection to eHealth are under control, and taking into account the practical need for eHealth to support patient continuity of care, the eHRO decided to restore QHMS's access effective today.\n\nUpon receiving notification of the incident from QHMS on November 30, the eHRO immediately suspended the provider's system connection with eHealth to safeguard the system’s security and integrity. QHMS submitted a detailed investigation report to the eHRO yesterday, which included security assessments of the incident and its internal systems conducted by independent cybersecurity experts.\n\nThe assessment report submitted by QHMS, prepared by independent cybersecurity experts, confirmed that the incident involved a database containing only the basic personal data of certain patients. It verified that QHMS's systems connected to eHealth were not affected, and that the incident did not result in the leak of any QHMS medical records or eHealth data.\n\nIn addition, the eHRO conducted an independent review – including a verification of QHMS's system connection with eHealth and eHealth's data access and upload logs – which detected no abnormal activity originating from QHMS's systems. It was also confirmed that QHMS has implemented additional real-time monitoring and multi-layered system security measures.\n\nSatisfied that the security risks are under control, the eHRO has allowed QHMS to resume accessing and providing patients’ electronic health records through eHealth in accordance with existing mechanisms. This includes retrospectively uploading records generated during the suspension period to ensure the completeness of citizens' health records. Meanwhile, the eHRO will continue to closely monitor QHMS's system connection and activities to safeguard the security of the eHealth system.\n\nThe Bureau stressed that the eHRO carefully balanced the security and integrity of the eHealth system against the impact on patient continuity of care. It noted that this assessment and decision pertain solely to QHMS's connection to eHealth. They do not affect any legal or other liabilities that QHMS may incur as a result of the incident, nor do they affect investigations into the incident by other law enforcement or regulatory authorities.\n\nThe eHRO will monitor the eHealth system continuously. If any abnormal or suspicious activity is detected, immediate precautionary measures will be taken where necessary, including suspending healthcare providers' system connections.\n\nIn view of the series of recent personal data breach incidents in Hong Kong arising from cyberattacks and other causes, the Bureau will disseminate relevant information security guidelines to registered healthcare providers on eHealth. These guidelines will cover potential cybersecurity risks and recommended system security protection measures, while reminding providers to stay vigilant.\n\nThe Bureau also plans to provide registered healthcare providers on eHealth with tailored cybersecurity support measures in accordance with their risk levels. This will strengthen the protection of eHealth and the security of medical data, with the aim of building a safer and more reliable healthcare information environment.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_190650_594/images/20261203205815771.jpg",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_190650_594.html"
+    },
+    {
+      "id": "d2b8c5915ac8f931",
+      "title": "INTERPOL assembly closes in HK",
+      "excerpt": "The 94th session of the INTERPOL General Assembly concluded in Hong Kong today. During the four-day event, delegates addressed pressing…",
+      "fullText": "The 94th session of the INTERPOL General Assembly concluded in Hong Kong today. During the four-day event, delegates addressed pressing and emerging security concerns and approved a series of resolutions designed to deepen international law enforcement collaboration and strengthen the global response to cross-border crime and security challenges.\n\nThe event brought together delegates, including police chiefs and senior law enforcement leaders from around the world, to advance dialogue on international policing and security co-operation.\n\nIt featured a number of panels and nearly 400 bilateral meetings and exchanges, where delegates discussed a host of global security issues covering new policing capabilities, fugitive investigations, transnational crime, and the Silver Notice, which helps member countries identify, track, and recover criminal assets.\n\nToday, delegates endorsed a number of key resolutions, including establishing a unified global framework for fugitive apprehension, revising INTERPOL's National Central Bureau Quality Standards, strengthening law enforcement's safeguarding approaches for child victims of crime, and addressing AI-enabled cybercrime and terrorism.\n\nState Councilor Wang Xiaohong, INTERPOL President Lucas Philippe, and Chief Executive John Lee spoke at the closing ceremony.\n\nMr Lee said that throughout the General Assembly, delegates had worked together to turn shared challenges into co-ordinated plans and actions.\n\n“You reviewed vital measures to reinforce global security. You advanced digital threat strategies, applied targeted tools such as the Silver Notice, and welcomed new avenues for capacity building,” he added.\n\nMr Lee also highlighted the signing of a training agreement for the Hong Kong International Academy of Policing to join the INTERPOL Global Academy Network.\n\nOther guests included INTERPOL Secretary General Valdecy Urquiza, Director of the Liaison Office of the Central People's Government in the Hong Kong Special Administrative Region, Zhou Ji, Head of the Office for Safeguarding National Security of the Central People's Government in the Hong Kong SAR, Dong Jingwei, and Commissioner of the Ministry of Foreign Affairs of the People's Republic of China in the Hong Kong SAR, Cui Jianchun.\n\nAt the closing ceremony, the INTERPOL flag was officially handed over to representatives of Qatar, marking the transition to the 95th session of the INTERPOL General Assembly, which will take place in Doha next year.\n\nAt a media session after the ceremony, Commissioner of Police Chow Yat-ming said that about 100 ministerial-level officials or heads of police organisations from 164 countries attended the General Assembly. The Hong Kong Police Force held 38 bilateral meetings with representatives from 38 countries, yielding fruitful results.\n\nHe also noted that the delegates expressed gratitude towards the Force for its hospitality and arrangements over the past four days.\n\nBeyond the formal meetings, cultural activities were arranged for the delegates to experience Hong Kong's culture and heritage. The itinerary covered an evening cruise on Victoria Harbour and visits to iconic landmarks, including the West Kowloon Cultural District and the Hong Kong Palace Museum.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_192350_882/images/20261203204636027.jpg",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_192350_882.html"
     },
     {
       "id": "d8131bebad8b034a",
@@ -1083,28 +1105,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_102329_130.html"
-    },
-    {
-      "id": "58d834692905a43f",
-      "title": "Oncology Centre opens",
-      "excerpt": "The Kowloon East Oncology Centre officially commenced services today, becoming the first and only centre in the district to provide…",
-      "fullText": "The Kowloon East Oncology Centre officially commenced services today, becoming the first and only centre in the district to provide comprehensive, integrated public cancer services.\n\nThe centre's first day of operation went smoothly, the Kowloon East Cluster announced.\n\nSpanning a gross floor area of approximately 11,200 square metres, the centre is located on Basement 2 of the Ambulatory Care Block at United Christian Hospital. Equipped with advanced medical technology, including three linear accelerators and a positron emission tomography-computed tomography scanner, it provides integrated cancer services covering radiotherapy and chemotherapy, with a projected maximum capacity of nearly 34,000 low-complexity radiotherapy attendances per year.\n\nThe cluster said that with the centre's launch, cancer patients in the district can receive treatment within the community. It can provide around 8,000 additional cancer-related attendances in 2026–27 and will gradually expand service volume in line with future demand. This will effectively shorten overall waiting times and comprehensively address the growing clinical demand for oncology services in the district.\n\nBreaking down traditional boundaries between departments, the centre adopts a highly integrated service model in which patients can complete their entire care journey on the same floor—from registration and payment to radiotherapy, day chemotherapy, and psychosocial support—sparing them the need to shuttle between departments. This new model significantly enhances the patient experience and fosters coordination among multidisciplinary teams to achieve holistic care.\n\nThe centre is also the first in the Hospital Authority equipped with two dedicated lifts providing direct access. This effectively segregates patient flows and minimises infection risk, protecting cancer patients with weakened immune systems.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_211624_207/images/20261201225419179.jpg",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_211624_207.html"
-    },
-    {
-      "id": "81f8c7ab74ed8ee0",
-      "title": "Stern action eyed in hawker fraud",
-      "excerpt": "The Environment & Ecology Bureau announced today that it has demanded strict disciplinary action against any Food & Environmental Hygiene…",
-      "fullText": "The Environment & Ecology Bureau announced today that it has demanded strict disciplinary action against any Food & Environmental Hygiene Department (FEHD) Hawker Control Officer grade staff found guilty of misconduct over suspected fraudulent leave applications.\n\nUpon learning that these FEHD staff members were suspected of fraudulently obtaining approval for temporary absence from duty, the bureau immediately instructed the FEHD to report the case to the Police and initiate a disciplinary investigation. The investigation is underway, and the department will report its progress to the bureau.\n\nThe Environment & Ecology Bureau stressed that the acts concerned are abhorrent and completely unacceptable. It said the case involves not only fraud, but the FEHD staff’s misconduct has also fallen short of public expectations for public officers’ integrity. The case has also severely undermined the reputation of the vast majority of their colleagues who are dedicated to their duties.\n\nThe FEHD must also review its arrangements for approving and monitoring applications for temporary absence from duty to handle union affairs to prevent abuses. Furthermore, the department must conduct a broader review of its approach to managing and monitoring the work of frontline staff.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_212643_593/images/20261201225620694.jpg",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_212643_593.html"
     },
     {
       "id": "d1c129031a3a91ab",
