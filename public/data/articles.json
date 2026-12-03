@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T06:45:21.991Z",
-  "checkedAt": "2026-12-03T06:45:21.991Z",
+  "generatedAt": "2026-12-03T07:00:45.065Z",
+  "checkedAt": "2026-12-03T07:00:45.065Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 17
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "9029b008189051ea",
+      "title": "Tech giants push for urgent advanced encryption takeup",
+      "excerpt": "A coalition of US tech companies has issued an extraordinary late-night call for organisations to \"accelerate the migration\" to advanced…",
+      "fullText": "A coalition of US tech companies has issued an extraordinary late-night call for organisations to \"accelerate the migration\" to advanced encryption \"as soon as possible,\" with one executive saying online: \"Do not ignore this. Do not underestimate it.\"\n\nIn messages posted online, OpenAI, Anthropic, and Cloudflare said they were among a group of big tech firms that were \"urging organisations\" to adopt post-quantum cryptography – a standard meant to resist potential efforts to decode data by advanced quantum computers – \"and to accelerate the migration as soon as possible.\"\n\nOther signatories include Microsoft, Alphabet's Google, Oracle and Apple, according to the statements. Microsoft confirmed that it was among the signatories.\n\nGoogle, Oracle and Apple did not immediately return messages.\n\nThe unusual joint statement follows a statement from the National Security Agency saying that unspecified discoveries by leading AI companies pose \"a significant threat to ⁠cryptographic systems protecting sensitive information\".\n\nOn X, Cloudflare chief executive Matthew Prince said, \"Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\" (Reuters)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T06:45:48.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880179-20261203.htm"
+    },
     {
       "id": "a46c5b968bc8b270",
       "title": "Seven nabbed over HK$12m robbery of 221 Rolex watches",
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399.html"
-    },
-    {
-      "id": "34bc936c474b3930",
-      "title": "Smiles and hugs ahead of Trump, Xi and Putin’s highly anticipated meeting",
-      "excerpt": "Shenzhen – China’s tech capital – rolls out the red carpet for the 33rd APEC summit.",
-      "fullText": "SHENZHEN, China – U.S. President Donald Trump was greeted by Chinese President Xi Jinping at the bottom of the stairs of Air Force One upon landing in China on Wednesday for this week’s APEC summit.\nTrump, Xi, Putin at APEC in Shenzhen\nBoth leaders embraced on the red carpet at Shenzhen Bao’an International Airport as a crowd of women waved American flags and chanted “warm welcome” in Mandarin. Trump had just flown in from Manila where he had attended the ASEAN summit. The scene echoed Trump’s welcome at Joint Base Andrews at the start of Xi’s state visit to the United States in September.\nChinese President Xi Jinping welcomes U.S. President Donald Trump as he arrives at Shenzhen Airport to attend the Asia-Pacific Economic Cooperation (APEC) Leaders Summit in Shenzhen, China Nov. 18, 2026.\n(Carlos Barria/Reuters) Shenzhen is hosting leaders from 21 Asia-Pacific economies during the two-day summit, but the scheduled meeting between Trump, Xi and Russian President Vladimir Putin on Thursday is the highly anticipated event.\nThe planned talks – to be held at Shenzhen’s lakeside Kylin Villa – echo the February 1945 summit of Britain’s Winston Churchill, the Soviet Union’s Joseph Stalin and U.S. President Franklin Delano Roosevelt in Yalta, months before the end of World War II.\n“He will discuss the reduction of nuclear weapons in the world, whose proliferation President Trump believes is very dangerous,” Olivia Wales, a White House spokeswoman, said on a call with reporters about the meeting last week.\nTrump later arrived at the venue of the APEC dinner, pausing to enjoy a rendition of “America the Beautiful” by a Chinese string and woodwind ensemble before being greeted by Xi and Chinese First Lady Peng Liyuan.\nServers prepare for a welcome banquet at the Asia-Pacific Economic Cooperation Economic Leaders' Meeting at the Shenzhen International Communication Center in Shenzhen, China, Nov. 18, 2026.\n(Maxim Shemetov/AFP) As leaders gathered for the APEC family photo ahead of the dinner, a smiling Putin walked up to Trump and extended his hand as Xi looked on.\nAt the dinner, Xi took the stage and offered a toast to the “shared prosperity” of the Asia-Pacific region.\nShenzhen sparkles\nAs host city to the 33rd meeting of APEC economic leaders, China’s tech capital was on full display Wednesday. Promotional signage adorned the airport, many buildings and roadways. Flags decorated the trees and lampposts, giving the entire city a festive atmosphere.\nA woman walks past a decorative sign for the Asia-Pacific Economic Cooperation summit in Shenzhen, China, Nov. 16, 2026.\n(Pedro Pardo/AFP) The streets were pristine, with everything meticulously organized, as if the city was eager to showcase its rapid development.\nAt the same time, police were stationed throughout the city to control traffic and ensure security. A heavy police presence was also evident around the International Media Center, where journalists from across the globe had gathered.\nTo enter the center, journalists passed through security checkpoints and were subject to rigorous screening; their photographs automatically appeared on a screen as they underwent baggage inspections and body searches, reflecting a strict emphasis on security protocols.\nSecurity agents guard the hotel where U.S. President Donald Trump will stay during the Asia-Pacific Economic Cooperation summit in Shenzhen, China, Nov 18, 2026.\n(Pedro Pardo/AFP) Amid these measures, numerous volunteers were stationed on the shuttle buses connecting hotels to the media center, as well as inside the hotels and the media center itself, to assist journalists and other attendees.\nThe two-day summit ends Thursday, after which Trump is scheduled to immediately return to the U.S.\nEdited by Eugene Whong.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/DN4WD5RUHFFFRC2OBIGLBU7YQQ.JPG?auth=34642af4ee63f64f83ede1f3ba2f865de2bbc9056e5b1fad07cdaf8ec127fe53&smart=true&width=1500",
-      "publishedAt": "2026-11-18T15:36:49.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/china/2026/11/18/china-trump-xi-putin-apec-shenzhen/"
     }
   ]
 }
