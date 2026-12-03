@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T07:45:20.056Z",
-  "checkedAt": "2026-12-03T09:30:26.940Z",
+  "generatedAt": "2026-12-03T09:45:22.052Z",
+  "checkedAt": "2026-12-03T09:45:22.052Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 17
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 5
+      "articleCount": 4
     },
     {
       "id": "rfa-english",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "ced1da5e9e723ace",
+      "title": "HK stocks retreat as interest rate hike looms large",
+      "excerpt": "Mainland share benchmarks edged lower on Thursday as optimism from a sharp rally triggered by Beijing's call for \"national team\"…",
+      "fullText": "Mainland share benchmarks edged lower on Thursday as optimism from a sharp rally triggered by Beijing's call for \"national team\" state investors to buy stocks faded.\n\nIn Hong Kong, the benchmark Hang Seng Index ended 126 points, or 0.6 percent, in the red at 22,536 on turnover of HK$174.25 billion.\n\nThe tech index fell 22 points, or 0.6 percent, to 3,517 while the China enterprises index lost 73 points, or one percent, to end at 7,532.\n\nOn the mainland, the Shanghai Composite Index edged down three points, or 0.1 percent, to close at 3,664, on turnover of 728.72 billion yuan.\n\nThe Shenzhen Component Index fell 27 points, or 0.25 percent, to 11,035 on turnover of 899.55 billion yuan while the ChiNext Index lost 19 points, or 0.8 percent, to end at 2,464 on turnover of 421.72 billion yuan.\n\nThe losses came as investors instead cast their eyes on the prospect of slower domestic growth next year, and the impact of higher US interest rates on Chinese assets.\n\nThey also came after the gauges surged the most in two years on Friday after Beijing pledged a bigger role for state-backed investors, and jumped further on Monday.\n\n\"Beijing's firmer pledges to rescue its stock market through the newly formalised 'national team' look more like a market safety net than the start of significant stimulus,\" Louise Loo, economist at Oxford Economics, wrote in a note.\n\n\"Over time, onshore equities may come to resemble the managed renminbi from a macro perspective, with the state leaning against one-way bets in either direction.\"\n\nGoldman Sachs said, in a report, that \"China should slow from 4.6 percent in 2026 to 4.2 percent in 2027 as weak domestic demand and excess capacity persist, keeping China a source of goods deflation.\"\n\n\"The US should continue growing slightly above potential and outpacing other developed economies,\" Goldman said, expecting two more US rate hikes.\n\nOn Thursday, stocks of Chinese chip-making equipment and material makers rose on news that tighter US scrutiny of Nvidia's business in China is boosting demand for local chips.\n\nBut shares of Chinese AI companies fell on concerns restricted access to advanced chips may slow their AI model development and business expansion.\n\nIn Tokyo, the Nikkei ended trading up 977 points, or 1.61 percent, at 61,609 in a winning streak that has lasted sixth consecutive days, with gains of 6.53 percent for Advantest, 4.48 percent for Tokyo Electron and 8.74 percent for technology investor SoftBank Group.\n\nThe broader Topix climbed 68 points, or 1.74 percent, to 3,985.\n\nIn Seoul, the Kospi closed up 169 points, or 3.17 percent, at 5,518, with gains of 2.81 percent for Samsung Electronics and 3.56 percent for SK Hynix as the two chipmakers shrugged off overnight Wall Street losses in AI-related stocks. (Agencies)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T09:33:27.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880197-20261203.htm"
+    },
+    {
+      "id": "5117466d8d4cddc8",
+      "title": "3,915 missing in floods declared dead by Nepal",
+      "excerpt": "Nepal has declared dead thousands of people missing since August's devastating floods, the head of the country's disaster authority said…",
+      "fullText": "Nepal has declared dead thousands of people missing since August's devastating floods, the head of the country's disaster authority said on Thursday, raising the toll in the country's worst disaster since the 2015 earthquake.\n\nThe National Disaster Risk Reduction and Management Authority said 3,915 of the missing, including 623 foreigners from 19 countries, had now been declared dead after completing due legal processes.\n\n\"This will enable victims' families to get the death certificates required to get the financial assistance,\" said the authority's chief Dharam Raj Uprety.\n\nThousands of people near the border with China were caught up in the floods after a glacial collapse on August 26 unleashed a torrent of mud and water onto the communities below, with many thought buried beneath the debris.\n\nAfter the Himalayan nation ended its search-and-rescue mission in October, the government changed the law to allow those missing in the disaster to be declared dead after verification with families, local authorities and diplomatic missions.\n\nThe law previously required a person to have been missing for 12 years before a declaration of death could be made, leaving families in limbo.\n\nThe authorities said more of the missing would be declared dead after further verification.\n\nAuthorities recovered 1,464 bodies after the initial collapse and have been using DNA testing to identify recovered bodies, with 112 formally identified and handed over to their families, the authority's spokesperson Ram Bahadur KC said.\n\nAuthorities have yet to match DNA samples with hundreds of bodies buried at marked sites. The locations of the graves have been recorded so families can claim their relatives’ remains if they are identified later.\n\nThe floods also destroyed 12 hydroelectric projects, roads, bridges, farms and settlements. Authorities estimate reconstruction could cost about US$5 billion, nearly a tenth of Nepal's economy. (Reuters)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T09:31:54.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880207-20261203.htm"
+    },
+    {
+      "id": "342cd090cf05649a",
+      "title": "AI lowers entry barrier for cybercrime: Interpol",
+      "excerpt": "An Interpol official on Thursday cautioned against rapid technological advancements, saying artificial intelligence had made it easier to commit cybercrime…",
+      "fullText": "An Interpol official on Thursday cautioned against rapid technological advancements, saying artificial intelligence had made it easier to commit cybercrime.\n\nNeal Jetton, director of cybercrime at Interpol, described AI as a force multiplier for criminals to increase the scale, efficiency and scope of their activities, lowering the barrier to entry into cybercrime.\n\nHe stressed that collaborating with private partners to leverage expertise and tools that law enforcement may not possess is crucial.\n\nOn collaboration with the Hong Kong police force, Jetton said the SAR had been playing a vital role in its cybercrime expert group, known as CyberEX.\n\n\"In there, we have roughly 200 law enforcement officers from about 100 countries and we also have private partners. With that group, we want to bring them exposure to companies and tools that they may not have,\" he said.\n\n\"And about CyberEX and why it's connected to the Hong Kong police force: the chair is actually from the Hong Kong police force; their leadership comes from the very top there.\"\n\nInterpol, he said, also leveraged the Hong Kong police force's expertise and knowledge in combating AI-related crimes during its year-long cybercrime operation \"Rapid Strike\", which took down or blocked over 50,000 phishing links worldwide.\n\nHe added that Interpol welcomed more Hong Kong police officers to be seconded to the organisation to further strengthen cooperation.\n\nMaría Carmen Muñoz González, director of counter-terrorism at Interpol, meanwhile, said AI, if used properly, could also be a major asset for law enforcement officers.\n\nShe said that in an operation involving 11 countries, the use of AI helped officers process more than 100,000 images, leading to the identification of 126 suspected terrorists.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T09:27:57.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880205-20261203.htm"
+    },
     {
       "id": "1b574bffe30ac4f9",
       "title": "Ukraine hits back at Russia after deadly Kyiv attack",
@@ -640,8 +673,8 @@
       "fullText": "Nvidia CEO Jensen Huang told US lawmakers on Tuesday he did not believe he had shared sensitive information with Chinese businesswoman Alice Huang, nor does he believe disputed allegations that she is a spy.\n\nIn an opening statement to lawmakers, released ahead of his closed-door hearing with lawmakers on the House Foreign Affairs Committee and the Select Committee on the Chinese Communist Party, the 63-year-old insisted he had not damaged US security interests during the affair with Alice Huang, who is not a relative.\n\n\"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else,\" he said, adding he \"did not believe she was a Chinese intelligence asset or a spy.\"\n\nBeijing has repeatedly denied allegations that Alice Huang was a spy, with Ministry of Foreign Affairs spokesman Guo Jiakun calling the narrative an \"entirely baseless vilification\".\n\nJensen Huang also said Nvidia had not knowingly leaked its top-of-the-line technology to Beijing.\n\n\"Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China,\" Huang said, adding that the company had complied with all export control laws.\n\nHe said Megaspeed, the Singapore-based company formerly led by Alice Huang, had not diverted chips to China \"to the best of my knowledge.\"\n\nHuang also apologised for his other extramarital affairs.\n\n\"I made serious mistakes in my personal life. I was unfaithful to my wife. My actions hurt her, our children, and our families,\" he said. \"I am working to repair the damage to my family.\"\n\nNvidia's board reinstated Huang just 11 days after he resigned over the sex scandals.\n\nUS President Donald Trump told reporters Huang's opening statement \"sounded to me to be a very truthful statement\" and \"assuming everything's OK, we have to let him get back to business.\"\n\nMeanwhile, Nvidia's finance chief struck an upbeat tone on the chipmaker's business outlook despite tighter export controls.\n\nShares of the world's leading AI chipmaker rose 3 percent after Chief Financial Officer Colette Kress said growth plans remain intact despite new US export controls and the recent leadership upheaval, with demand continuing to outstrip supply.\n\nThe remarks were Kress' first since Huang returned as CEO last week, days after he resigned following reports of multiple affairs.\n\n\"Everything is completely still intact,\" Kress said at the UBS Global Technology and AI Conference, referring to the company's plans. She served as interim CEO while Huang was out, including during Nvidia's latest earnings.\n\nHer remarks offered investors some reassurance about Nvidia's growth prospects as the company grapples with mounting political scrutiny and restrictions on sales to China, a key market for advanced semiconductors.\n\nShares lost about a quarter of their value in November while the fall from their October peak wiped out about US$2 trillion in market value. S&P Global Ratings placed Nvidia's credit rating on watch for a possible downgrade last week.\n\nThe CFO said there was no evidence that capital spending on artificial intelligence infrastructure by major cloud computing companies would peak in 2027 or 2028, pushing back against concerns that the AI investment boom could be approaching a slowdown.\n\nThat is still a question for many. Thomas Hayes, chairman at Great Hill Capital, described a rise in AI stocks as a technical bounce. \"I think that nothing has changed with the underlying concerns that caused the group to be sold off in October, even when Jensen Huang was still the CEO. All those things still exist; they're just not going to be issues until next year,\" he said. (Agencies)\n\nEdited by Cecil Wong",
       "imageUrl": null,
       "publishedAt": "2026-12-01T22:51:26.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879982-20261202.htm"
     },
     {
@@ -849,8 +882,8 @@
       "fullText": "Hong Kong's retail sales rose slightly by 0.3 percent year on year to HK$35.3 billion in October, marking the 18th straight month of expansion, according to provisional government data released on Tuesday.\n\nFor the first 10 months of the year, retail sales were estimated to have risen by 7.4 percent from a year ago.\n\nOnline retail sales fell by 22.5 percent year on year to HK$4 billion in October, accounting for 11.3 percent of the month's total value.\n\nBy category, sales of jewellery, watches and clocks as well as valuable gifts increased by 8.9 percent to reach HK$5.3 billion.\n\nThere was also an 11.5 percent rise in sales of medicines and cosmetics, a 9.1 percent jump at optical shops and a 5.2 percent increase for books, newspapers, stationery and gifts.\n\nCommenting on the figures, a government spokesman said the slower pace of growth reflected the dissipation of a seasonal boost from the earlier arrival of the Mid-Autumn Festival in September, as well as a more spread-out launch pattern of some new popular smartphone models compared with last year.\n\nLooking ahead, he said, sustained economic expansion and rising labour earnings should help support consumption sentiment and spending.\n\n\"A series of upcoming mega-events and festive celebrations in various districts, as well as the sustained growth in inbound tourism, will provide further support to retail businesses,\" the spokesman added.\n\n\"Nevertheless, the volatile asset market of late may affect local consumption sentiment somewhat. The government will continue to monitor closely.\"\n\nEdited by Tony Sabine",
       "imageUrl": null,
       "publishedAt": "2026-12-01T09:18:17.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879925-20261201.htm"
     },
     {
@@ -1492,17 +1525,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879466-20261127.htm"
     },
     {
-      "id": "54a3e351f6c3c434",
-      "title": "HK and regional markets steadier amid AI uncertainty",
-      "excerpt": "Asian shares were set to end a bruising month on a steadier note as a holiday lull offered some respite…",
-      "fullText": "Asian shares were set to end a bruising month on a steadier note as a holiday lull offered some respite from AI jitters, while the US dollar reigned supreme, riding a wave of safe-haven demand and rate hike bets towards a third month of gains.\n\nIn Hong Kong, the benchmark Hang Seng Index opened up 36 points, or 0.2 percent, at 22,263.\n\nThe China enterprises index inched seven points, or 0.1 percent, higher to 7,501 while the tech index was 16 points, or 0.5 percent, up at 3,433.\n\nUp north, the Shanghai Composite Index opened up five points, or 0.2 percent, at 3,482.\n\nThe Shenzhen Component Index was 37 points, or 0.37 percent, higher at 10,121 while the ChiNext Index rose 13 points, or 0.59 percent, to 2,202.\n\nIn Tokyo, the Nikkei opened 170 points, or 0.3 percent, up at 57,669 before gaining more ground to put the 225 benchmark 538 points up at one stage before lunch as the latest data on Friday showed core inflation in Tokyo hit a 16-month high in November, bolstering the case for an interest rate hike from the Bank of Japan as soon as next month.\n\nIn Seoul, the Kospi opened 17 points, or 0.37 percent, up at 4,728 and rose after a brief dip to be 94 points higher at one stage before noon, led by a rebound in chipmakers after the country's central bank raised interest rates as expected and sharply upgraded its growth forecasts.\n\nThe gains came as oil prices were headed for the first weekly rise in four on renewed concerns about supply disruptions.\n\nBrent crude futures slipped 0.4 percent on Friday to US$96.14 a barrel, but were still up 3.9 percent for the week.\n\nFor the month, they were down 18 percent.\n\n\"Barring a big shock that severely rattles a thin market, November is practically in the books and the markets limp into December where a seasonal 'Santa Rally' currently appears elusive,\" said Kyle Rodda, a senior analyst at Capital.com.\n\n\"For as long as the markets remain unsure about the growth trajectory for AI and lack clarity about where US rates may peak, uncertainty and therefore volatility is liable to remain elevated.\"\n\nTech giant Nvidia remained a source of unease after S&P put its credit rating on watch for a possible downgrade.\n\nThe chipmaker told manufacturing partners to stop shipping servers containing its chips to Malaysia, Singapore, Thailand and Indonesia, the Financial Times reported.\n\nThe US dollar was headed to its third monthly gain on Friday, up 1.8 percent against its major peers at 103.8.\n\nIt has been supported by expectations that the Federal Reserve is almost certain to lift interest rates in December, as well as safe-haven flows from the selloff in equities.\n\nFutures imply a 99 percent chance the Fed will raise rates by 25 basis points in December, but speculation of a half-point increase has faded. (Agencies)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-27T03:03:40.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879462-20261127.htm"
-    },
-    {
       "id": "e3bededf5215c85e",
       "title": "Bournemouth, AC Milan rally to wins in Europa League",
       "excerpt": "Ten-man Bournemouth fought back to maintain their 100-percent record in the Europa League with a 2-1 victory at Celta Vigo…",
@@ -1721,28 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/myanmar/2026/11/18/icj-prepares-rule-myanmar-genocide-case/"
-    },
-    {
-      "id": "058cf430457bde58",
-      "title": "Trump-Xi-Putin summit puts nuclear arms control, North Korea in focus",
-      "excerpt": "Analysts see little prospect of a nuclear deal, while Pyongyang hopes its allies will press its case with the US.",
-      "fullText": "When U.S. President Donald Trump, Chinese President Xi Jinping and Russian President Vladimir Putin hold their first trilateral summit on Thursday in Shenzhen, China, on the sidelines of the APEC summit , a concrete agreement on nuclear arms control would be an unlikely result, analysts told Radio Free Asia.\nThe meeting comes as Washington seeks to bring Beijing into nuclear discussions with Moscow, while China maintains that its smaller arsenal makes participation in such negotiations unreasonable. North Korea, meanwhile, is closely monitoring the meeting for any implications it might have for its own nuclear weapons program.\nThough a deal is not likely, the summit could open channels for further consultations on nuclear risks, Cheng Xiaonong, a U.S.-based Chinese scholar, told RFA Mandarin.\n“My understanding is that Trump is essentially trying to use Putin to teach Xi Jinping a lesson,” he said. “Of course, Putin will want to negotiate something in return.”\nU.S. President Donald Trump shakes hands with Russian President Vladimir Putin as China’s President Xi Jinping stands beside, before the welcome banquet at the Asia-Pacific Economic Cooperation summit in Shenzhen, China, Nov. 18, 2026.\n(Iori Sagisawa/Reuters) Trump is scheduled to meet Xi bilaterally before joining Putin for trilateral talks. Discussions are expected to include nuclear disarmament or the wars in Ukraine and Iran, although China has not released a detailed agenda.\nNorth Korea, which maintains close ties with both Beijing and Moscow, has not publicly commented on the summit, but analysts say Pyongyang may hope its allies will use the meeting to advance its longstanding demands for recognition as a nuclear-armed state and relief from international sanctions.\nCompeting nuclear interests\nThe United States and Russia have decades of experience negotiating nuclear arms control agreements, but China has resisted joining similar negotiations, arguing that its nuclear arsenal remains substantially smaller.\nCheng said that China’s continued nuclear expansion and reliance on strategic deterrence would make a trilateral agreement difficult.\nHe said Washington would seek a commitment from Xi to restrain China’s nuclear arsenal, while Beijing and Moscow would pursue their own objectives in negotiations with Trump.\n“All three have their own calculations, and they can’t work together,” Cheng said. “Under those circumstances, a joint statement would be meaningless.”\nSpectators wave Chinese flags as military vehicles carrying DF-41 nuclear ballistic missiles roll during a parade to commemorate the 70th anniversary of the founding of Communist China in Beijing, Oct. 1, 2019.\n(Mark Schiefelbein/AP) Xi will likely use the summit to demonstrate China’s status as a major power and strengthen his domestic political authority, Song Guocheng, a Taiwanese international relations scholar, told RFA Mandarin.\nHe also considered a concrete nuclear arms control agreement unlikely but said the leaders could still make progress on reducing nuclear risks.\nThe leaders “could establish what we call a nuclear weapons communication mechanism, with emergency procedures or arrangements between them,” Song said. “That could at least help prevent nuclear miscalculations.”\nChina’s Foreign Ministry said Monday that the leaders would exchange views on maintaining world peace and promoting strategic stability among major powers.\nBeijing has previously said requiring China to participate in trilateral nuclear disarmament negotiations at this stage would be neither reasonable nor realistic.\nNorth Korea seeks recognition, fears concessions\nFor North Korea, analysts say the summit could provide an opportunity to seek diplomatic support for its nuclear ambitions, although Pyongyang is not participating in the talks.\nNorth Korea likely hopes that China and Russia will convey Pyongyang’s demands to Trump, Kim Tae-woo, a former president of the Seoul-based Korea Institute for National Unification, told RFA Korean.\n“North Korea essentially has two demands and expectations when it comes to nuclear weapons,” Kim said. “The first is recognition of its status as a nuclear-armed state. The second is that any nuclear talks with the United States must be conducted as arms reduction negotiations between nuclear powers on an equal footing.”\nAnalysts said an explicit endorsement of North Korea’s nuclear status was unlikely, but the absence of calls for denuclearization could still be welcomed by Pyongyang.\nThis image distributed by the North Korean government on March 24, 2022, and not independently verifiable shows leader Kim Jong Un walking away from what state media reports as a \"new type\" of intercontinental ballistic missile.\n(KCNA via Reuters) “North Korea will hope that there are no statements about stability on the Korean Peninsula or North Korea’s denuclearization,” Shin Beom-chul, South Korea’s former vice minister of national defense, told RFA Korean. “They will be satisfied as long as denuclearization is not discussed.”\nNorth Korea may also hope Beijing and Moscow will press Washington to ease sanctions, analysts said.\nIn December 2017, the U.N. Security Council – which includes Russia and China – adopted Resolution 2397, which imposed tighter restrictions on North Korea’s petroleum supplies, exports and overseas workers.\nThe summit could present risks for Pyongyang if China or Russia uses their relationships with North Korea as leverage.\nRecent high-level diplomatic exchanges between North Korea and its neighbors might be showing Pyongyang’s concerns about being sidelined, Ko Young-hwan, a former president of South Korea’s National Institute for Unification Education, told RFA Korean.\n“The war in Ukraine won’t go on forever,” Ko said. “North Korea is probably worried that China and Russia might do something with the United States behind its back.”\nSouth Korea’s presidential office has said Seoul’s position and interests must be fully reflected in discussions among the three powers.\nProspects for further talks\nBeyond nuclear arms control, analysts differ on whether the summit could lead to a more permanent diplomatic framework among Washington, Beijing and Moscow.\nA scholar of U.S.-China relations identified only as Mr. Xing told RFA Mandarin that the meeting could signal the emergence of a “new Yalta system,” referring to the 1945 conference at which Allied leaders discussed the postwar international order.\nMembers of the \"Art Lift\" collective carry the artwork showing U.S. President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping next to the 'Big Three' monument with the leaders at the 1945 Yalta conference - Joseph Stalin, Franklin D. Roosevelt and Winston Churchill, in Livadia park in Yalta, Crimea, Nov. 16, 2026.\n(Alexey Pavlishak/Reuters) Xing predicted the summit would remain largely symbolic, with China unlikely to support a formal consultation mechanism.\nThe U.S.-based Arms Control Association said ahead of the meeting that a single summit was unlikely to produce a major breakthrough, but the leaders could instruct negotiating teams to begin sustained discussions on nuclear arms limits and risk reduction.\nThe Kremlin said the parties were discussing a possible joint communiqué. If they cannot agree on a text, the three leaders will issue separate assessments of the talks.\nEdited by Taejun Kang and Eugene Whong.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/5Q5BW2K6QZBP3LKJDRNOUYTGR4.jpg?auth=c5944c1b4ddc5bde067b05d06e509c29a6c87e7e368d8fca5f9bad664769fe36&smart=true&width=1500",
-      "publishedAt": "2026-11-18T17:23:37.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/korea/2026/11/18/trump-xi-putin-scheduled-apec-meeting/"
-    },
-    {
-      "id": "aa2d72d998547d31",
-      "title": "Govt to fund sub-degree progs",
-      "excerpt": "The Education Bureau announced today that the Study Subsidy Scheme for Designated Professions/Sectors will subsidise 2,196 places in 35 sub-degree…",
-      "fullText": "The Education Bureau announced today that the Study Subsidy Scheme for Designated Professions/Sectors will subsidise 2,196 places in 35 sub-degree programmes at five post-secondary institutions for the 2027/28 academic year.\n\nThe programmes span seven disciplines facing strong manpower demand: architecture and engineering, computer science, creative industries, healthcare, sports and recreation, testing and certification, and tourism and hospitality.\n\nAnnual subsidies for the 2027/28 academic year will be $40,730 for laboratory-based programmes and $23,390 for non-laboratory-based programmes.\n\nThe subsidy applies to both new and continuing eligible students and covers the normal duration of the programmes.\n\nStudents in need may still apply for assistance from the Student Finance Office under the Working Family & Student Financial Assistance Agency to help cover the remaining tuition fees payable.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399/images/20261119160849761.jpg",
-      "publishedAt": "2026-11-18T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399.html"
     }
   ]
 }
