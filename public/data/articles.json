@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T19:43:45.749Z",
-  "checkedAt": "2026-12-03T23:30:27.655Z",
+  "generatedAt": "2026-12-03T23:45:24.417Z",
+  "checkedAt": "2026-12-03T23:45:24.417Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "dd00092efbf64eff",
+      "title": "Bitcoin slides after encryption alert, Nvidia dips",
+      "excerpt": "Bitcoin slumped more than 12 percent on Thursday after US security agencies urged upgrades to encryption systems, while Wall Street…",
+      "fullText": "Bitcoin slumped more than 12 percent on Thursday after US security agencies urged upgrades to encryption systems, while Wall Street stocks finished mixed after digesting a Senate grilling of Nvidia CEO Jensen Huang.\n\nBitcoin prices tumbled to just over US$52,000 – its lowest level since February 2024 – after a warning from the US National Security Agency (NSA) about threats posed by AI to widely used cryptographic systems.\n\nThe announcement however proved a boon for cybersecurity equities like Crowdstrike and Palo Alto Networks, which finished up 13.5 percent and 14 percent, respectively.\n\n\"Bitcoin is suffering another brutal sell-off as fears over the long-term security of its cryptography collide with an already fragile risk appetite,\" said analyst Axel Rudolph at trading and investing platform IG.\n\nThe caution seeped into Wall Street, where the main indices dropped at the start of trading before picking up momentum later in the day. The S&P 500 climbed 0.1 percent to end the session at 7,405.98 points. The Nasdaq gained 0.3 percent to 24,773.02 points, while the Dow Jones Industrial Average declined 0.2 percent to 51,156.87 points.\n\nBriefing.com analyst Patrick O'Hare called the session \"a surprisingly good show of resilience despite these worrisome headlines.\"\n\nOn the economic data front, weekly jobless claims fell to their lowest level in more than 57 years last week and a survey showed US services sector activity picked up in November.\n\nMarkets expect the Federal Reserve to raise interest rates by one-quarter of a point next week. O'Hare said whether the Fed's messaging about the likelihood of another rate hike in January could influence whether there is a year-end equity rally this year. (Agencies)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T23:39:17.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880272-20261204.htm"
+    },
     {
       "id": "e6752a4c13ab18c9",
       "title": "Holiday shopping data and how to delete it before year's end",
@@ -1545,17 +1556,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879502-20261127.htm"
-    },
-    {
-      "id": "6ef419d3a5be5710",
-      "title": "Manufacturing profits rise at faster pace in China",
-      "excerpt": "Profit growth at China's industrial firms accelerated in October, supported by improving conditions in parts of the manufacturing sector, although…",
-      "fullText": "Profit growth at China's industrial firms accelerated in October, supported by improving conditions in parts of the manufacturing sector, although broader economic momentum remained subdued.\n\nWith domestic demand yet to gain meaningful traction and continuing to weigh on corporate earnings, many firms have increasingly relied on overseas markets for growth, leaving them vulnerable to trade tensions and geopolitical risks.\n\nProfits at industrial firms rose 20.1 percent from a year earlier last month, versus a 14.4 percent gain in September, data from the National Bureau of Statistics showed on Friday.\n\nProfits were up 16 percent in the first 10 months, accelerating from a 15.5 percent increase in the January-September period,\n\nIndustrial earnings continued to show a sharp split, with profits in computer, telecommunications and other electronic equipment manufacturing doubling in the first 10 months, while furniture manufacturing posted a decline of 52.4 percent.\n\nThe uneven performance comes as Beijing has introduced a series of policy measures in recent months aimed at supporting economic activity, including steps to lower borrowing costs, increase liquidity in the financial system and channel financing to sectors such as technology, manufacturing and infrastructure.\n\nStill, analysts say the impact of the policy support has been mixed, with weak household demand and lingering strains in the property sector continuing to drag on the broader recovery.\n\nThe outlook for exports, a key source of support for manufacturers this year, has meanwhile become less certain.\n\nConcerns over potential tariff increases and other trade restrictions, particularly in the United States and the European Union, have raised questions about the sustainability of export-driven growth and the earnings prospects of firms dependent on overseas demand.\n\nIndustrial profit figures cover firms with annual revenue of at least 20 million yuan from main operations. (Reuters)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-27T04:15:42.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879466-20261127.htm"
     },
     {
       "id": "e3bededf5215c85e",
