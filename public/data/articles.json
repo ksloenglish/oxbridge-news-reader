@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T11:15:25.936Z",
-  "checkedAt": "2026-12-03T11:45:21.468Z",
+  "generatedAt": "2026-12-03T12:00:35.095Z",
+  "checkedAt": "2026-12-03T12:00:35.095Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -390,6 +390,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_175247_724.html"
+    },
+    {
+      "id": "8927845ed7bdaac4",
+      "title": "HK cybercrime efforts praised",
+      "excerpt": "The 94th INTERPOL General Assembly wrapped up in Hong Kong today, bringing global law enforcement leaders together to tackle cross-border…",
+      "fullText": "The 94th INTERPOL General Assembly wrapped up in Hong Kong today, bringing global law enforcement leaders together to tackle cross-border crime.\n\nSpeaking at a press conference, INTERPOL Cybercrime Director Neal Jetton highlighted the value of meeting delegates in person.\n\n“This has been a great opportunity. When you have all these countries together under one roof, it allows us to connect with them, talk about their challenges, and discuss how we can work better together and how INTERPOL can support them.”\n\nHe also praised the Hong Kong Police Force, citing its technical expertise in handling complex cybercrime.\n\n“They are very good at forensics and other types of analysis. I think you can be confident that the officers here are doing everything they can to combat cybercrime in Hong Kong, China.”",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_172231_390/images/20261203193906166.jpg",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_172231_390.html"
     },
     {
       "id": "d8131bebad8b034a",
@@ -1061,17 +1072,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/"
-    },
-    {
-      "id": "3259fde4698da21a",
-      "title": "Crime asset alert goes permanent",
-      "excerpt": "INTERPOL’s General Assembly has voted unanimously to make its Silver Notice pilot programme a permanent police alert, allowing members to…",
-      "fullText": "INTERPOL’s General Assembly has voted unanimously to make its Silver Notice pilot programme a permanent police alert, allowing members to track and identify criminal assets across borders.\n\nDelegates at the 94th General Assembly in Hong Kong voted to adopt the programme, hailing it as a milestone in the fight against transnational organised crime.\n\nFirst launched as a pilot in January last year, the Silver Notice, which helps members track down and recover illicit wealth hidden abroad, is the newest addition to INTERPOL’s suite of colour-coded Notices and Diffusions. It is also the first new colour-coded notice in over 20 years.\n\nINTERPOL Executive Director of Investigation Support Stephen Fry noted that, through Silver Notices and Diffusions, members can request information on assets linked to a person's criminal activities, such as fraud, corruption, drug trafficking, environmental crime and other serious offences.\n\nMeanwhile, INTERPOL Director of Task Force Coordination Nicholas Court said the notice is about helping members trace the assets of the wealthiest and worst criminals who have hidden them in other countries, jurisdictions, and continents.\n\nMore than 300 Silver Notices and Diffusions have been published over the nearly two-year pilot phase, covering assets valued at US$2.5 billion. Those requests generated roughly 4,000 responses from other members. So far, over US$55 million in assets has been traced or identified.\n\nBeyond the conference hall, General Assembly participants are also getting a firsthand look at the host city’s latest policing technologies—including patrol robot dogs and traffic-management humanoids.\n\nThe exhibition also traces the evolution of law enforcement, charting the shift from gear and uniforms to modern smart-policing and cyber-security tools.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_185824_580/images/20261201201157618.jpg",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_185824_580.html"
     },
     {
       "id": "547a3bd9f87cb37d",
