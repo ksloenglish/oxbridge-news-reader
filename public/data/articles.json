@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T05:15:34.955Z",
-  "checkedAt": "2026-12-03T05:30:30.798Z",
+  "generatedAt": "2026-12-03T05:39:37.798Z",
+  "checkedAt": "2026-12-03T05:39:37.798Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -269,6 +269,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/college-board-data-breach-puts-students-risk"
+    },
+    {
+      "id": "d8131bebad8b034a",
+      "title": "Constitution Day seminar to be held",
+      "excerpt": "The Hong Kong Special Administrative Region Government and the Liaison Office of the Central People's Government in the Hong Kong…",
+      "fullText": "The Hong Kong Special Administrative Region Government and the Liaison Office of the Central People's Government in the Hong Kong SAR will jointly hold a Constitution Day seminar tomorrow. The event aims to deepen public understanding of the constitutional foundations of both the nation and the Hong Kong SAR, alongside the practical significance of the Constitution in national development planning.\n\nDuring its fourth session, the 14th National People’s Congress enacted the Law of the People’s Republic of China on National Development Plans to legally safeguard the formulation and execution of these strategies. As this marks the opening year of the National 15th Five-Year Plan, the Hong Kong SAR has drafted its inaugural Five-Year Plan to align with national strategies and contribute to the country’s overall development.\n\nThemed “The Constitution & National Development Planning”, tomorrow’s seminar will feature a keynote speech and a panel discussion. Prof Zhai Guoqiang – Secretary of the Joint Party Committee of the Institute of Law and the Institute of International Law, Senior Research Fellow at the Institute of Law, Professor at the School of Law of the University of Chinese Academy of Social Sciences, and Vice-President of the Association of Constitutional Law of the China Law Society – will deliver the keynote address.\n\nChairman of the Management Committee of the Endeavour Education Centre and Legislative Council Member Andrew Fan will moderate the panel discussion. Panellists will examine the Constitution’s role in national development planning and explore how Hong Kong can leverage its unique advantages under “one country, two systems” to support national needs.\n\nThe seminar will take place at the Convention & Exhibition Centre from 3pm to 4.30pm tomorrow, with a simultaneous live broadcast on the Information Services Department website , TVB News Channel and Radio Television Hong Kong TV 31. A full recording will also be uploaded to the Constitutional & Mainland Affairs Bureau’s website .",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_110201_518/images/20261203121844691.jpg",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_110201_518.html"
     },
     {
       "id": "501930bd3f2a915c",
@@ -1039,17 +1050,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_212643_593.html"
-    },
-    {
-      "id": "c0861fff04893992",
-      "title": "Govt to sign new water supply pact",
-      "excerpt": "The Hong Kong and Guangdong governments will sign a new three-year agreement on the supply of Dongjiang water from 2027…",
-      "fullText": "The Hong Kong and Guangdong governments will sign a new three-year agreement on the supply of Dongjiang water from 2027 to 2029 before the current deal expires on December 31. The Development Bureau today submitted an information paper to the Legislative Council’s Panel on Development outlining the features of the new arrangement.\n\nContinuing to adopt the nine-year framework as agreed by the Hong Kong Special Administrative Region Government and the Guangdong Provincial Government in 2020 to guide water supply from 2021 to 2029, the new agreement retains the “package deal deductible sum” approach. This mechanism enables Hong Kong to import Dongjiang water based on the city’s actual need.\n\nIn years with higher local yield when the volume of Dongjiang water required falls below the guaranteed annual supply ceiling, the annual ceiling price will be reduced according to the actual amount of water supplied. This approach provides greater flexibility in managing reservoir storage, preventing water wastage while saving on resource and delivery energy costs.\n\nThe new agreement will also maintain the current supply benchmarks, keeping the guaranteed annual supply ceiling unchanged at 820 million cubic metres. Annual ceiling water prices will be adjusted under a pre-agreed mechanism that accounts for changes in Hong Kong and Guangdong price indices, fluctuations in the exchange rate between the renminbi and the Hong Kong dollar, and increases in operating costs over the past three years.\n\nFollowing negotiations, the annual ceiling water price will decrease by 1.27% annually over the three-year period, remaining broadly stable with moderate fluctuations from these factors. Meanwhile, the quality of the Dongjiang water supplied to Hong Kong will remain at Type II under the Environmental Quality Standards for Surface Water, which is the highest national standard for surface water suitable for human consumption.\n\nTo align with the First Five-Year Plan, which promotes settling more government expenditure in renminbi where suitable, both governments have agreed in principle to settle Dongjiang water payments in renminbi starting in 2028. However, water prices will continue to be calculated and specified in Hong Kong dollars and reflected in the Hong Kong SAR Government’s annual expenditure estimates.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_150019_568/images/20261201164404478.jpg",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261201/20261201_150019_568.html"
     },
     {
       "id": "fc34e85dc7fa8ff5",
