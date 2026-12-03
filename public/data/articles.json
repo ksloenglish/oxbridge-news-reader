@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T14:15:35.541Z",
-  "checkedAt": "2026-12-03T14:15:35.541Z",
+  "generatedAt": "2026-12-03T14:30:32.667Z",
+  "checkedAt": "2026-12-03T14:30:32.667Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "0f3089416a230b70",
+      "title": "Minibus driver warned over food delivery on shift",
+      "excerpt": "The Transport Department has told a minibus operator to ensure its drivers focus on driving after a viral video raised…",
+      "fullText": "The Transport Department has told a minibus operator to ensure its drivers focus on driving after a viral video raised concerns about a driver allegedly delivering food while carrying passengers.\n\nThe video circulating online showed a minibus driver being questioned by passengers who suspected he was making a food delivery during his shift, which he denied.\n\nThe driver was operating Kowloon green minibus route 44S, a circular route running between Hoi Lai Estate and Castle Peak Road.\n\nIn response, the Transport Department said it attaches great importance to the service performance and efficiency of minibuses.\n\nIt has asked the operator to urge its drivers to focus on driving, provide service according to the prescribed routes and frequencies, refrain from engaging in other activities while driving that could delay passengers’ journeys, and treat passengers politely.\n\nThe operator has since issued a warning to the driver involved, the department added.\n\nEdited by Azam Khan",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T14:11:52.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880237-20261203.htm"
+    },
     {
       "id": "07d619bffb0fcbec",
       "title": "Jury in Abby Choi trial to resume deliberations on Fri",
@@ -610,17 +621,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880040-20261202.htm"
-    },
-    {
-      "id": "3394daccce6f1a88",
-      "title": "Insurers scan systems after 'ferocious' cyberattacks",
-      "excerpt": "The databases of at least seven large insurance firms have been compromised in the latest wave of cyberattacks, the chief…",
-      "fullText": "The databases of at least seven large insurance firms have been compromised in the latest wave of cyberattacks, the chief executive of the Insurance Authority revealed on Wednesday.\n\nClement Cheung said the seven firms affected were relatively large in size and he has ordered an immediate industry-wide scan of all insurers to find out exactly who has been hit.\n\n\"In the last maybe three weeks or so, we have been under a lot of pressure, very ferocious attacks,\" he said at an industry event.\n\n\"It's probably not something which is entirely new, but it's done with greater speed and much better efficiency.\"\n\nCheung said the results of the scan are expected within a couple of days.\n\n\"It might not look good, but at least we know that we are going to start on a clean slate,\" he said.\n\nHe noted the sector has not been faring well compared with the rest of the financial services industry, partly because of its rapid digitisation.\n\nInsurers have invested heavily in distribution, customer service and intermediary empowerment, he said, but relatively less in back-office cybersecurity and cyber hygiene.\n\n\"We can't be slow anymore because somebody else is faster than us,\" he said.\n\nCheung described the current situation as a wake-up call for both the regulator and the industry, and said priorities going forward include improving the ability to contain and recover from incidents, operational resilience, and being able to react quickly to reassure customers.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T05:15:05.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880039-20261202.htm"
     },
     {
       "id": "f4d6465936ab2448",
