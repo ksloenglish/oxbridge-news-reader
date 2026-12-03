@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T03:15:30.903Z",
-  "checkedAt": "2026-12-03T03:15:30.903Z",
+  "generatedAt": "2026-12-03T03:30:29.192Z",
+  "checkedAt": "2026-12-03T03:30:29.192Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 16
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "da17fda4692b85fd",
+      "title": "English campuses find themselves in overseas money pit",
+      "excerpt": "England's higher education sector is facing a £1.4 billion drop in expected income because the number of overseas student recruitment…",
+      "fullText": "England's higher education sector is facing a £1.4 billion drop in expected income because the number of overseas student recruitment has fallen \"sharply below expectations\", an independent regulator warned on Thursday.\n\nThe Office for Students watchdog said in its latest report the sector was facing \"significant financial pressure\" after provisional data showed year-on-year international recruitment had fallen 15.3 percent for undergraduates and 18.9 percent for postgraduates.\n\nThe sector had previously predicted global recruitment would rise annually by 3.5 percent for undergraduates and 2.5 percent for postgraduates.\n\nMore broadly, overall immigration into the UK has plummeted to its lowest annual level in decades – excluding the Covid years – as successive governments have tightened the rules.\n\nThe decline in overseas arrivals could pose various challenges to the UK economy, with the office cautioning that higher education remains particularly vulnerable financially to international student recruitment \"volatility\".\n\nIt said interim financial returns for the sector suggested \"an overall reduction in income of £1.4 billion in 2026-27 since the last annual financial return\" owing to the unexpected recruitment falls.\n\n\"Many higher education providers are taking action in response, but continued overoptimistic forecasting has increased the scale and pace of the changes now required and needs to be urgently addressed,\" it said.\n\nThe regulator urged English universities to take a more \"conservative\" approach to financial planning, noting a tendency towards \"persistent optimism\".\n\nLibby Hackett, chief executive of the Russell Group of 24 leading British universities, called the findings \"deeply concerning\".\n\n\"Universities have been under sustained pressures for several years now, and although awareness has increased, little has changed in reality,\" she said.\n\n\"Russell Group universities are working hard to mitigate pressures and maintain world-leading standards of excellence, but the whole sector is feeling the impact of financial strain.\" (AFP)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T03:10:39.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880162-20261203.htm"
+    },
     {
       "id": "835bb0a0374057b7",
       "title": "HK and regional markets mixed amid rates concern",
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/11/18/china-trump-xi-putin-apec-shenzhen/"
-    },
-    {
-      "id": "f7dfde0be4405c74",
-      "title": "South China Sea code of conduct could depend on landlocked Laos: analysts",
-      "excerpt": "ASEAN meetings again ended without a code of conduct, and Vientiane might have influence in future negotiations.",
-      "fullText": "Landlocked Laos could play a huge role in future negotiations between ASEAN and China on a South China Sea code of conduct, potentially tipping the scales for Beijing, but close ties with its northern neighbor do not mean that Vientiane is acting as a proxy to block negotiations, analysts told Radio Free Asia.\nAs the leaders of the Association of Southeast Asian Nations, or ASEAN, concluded their summit in Manila this week, the bloc again failed to finalize the code of conduct, or COC – an agreement that would seek to prevent confrontations in the sea which is claimed in its entirety by China and in part by Vietnam, the Philippines, Brunei and Malaysia.\nThe COC has been in negotiations for decades, and hammering out the agreement during this week’s meeting was a priority for the bloc’s current chair, the Philippines, a country with an exclusive economic zone, or EEZ, that significantly overlaps the territory claimed by China within its nine-dash line. Philippines foreign minister Ma. Theresa Lazaro on Nov. 15 told reporters that about 80% of a draft of the code had been completed.\nBut the agreement will have to wait until at least next year, when the next ASEAN meeting will be held in Singapore.\nThe overlapping claims of China and the Philippines in the South China Sea.\n(AFP) Laos as an ASEAN member state wields significant influence despite not having any claims in the South China Sea, as the bloc operates on a consensus system. Vientiane’s deepening economic and military ties with China could make it sympathetic to Beijing’s foreign policy goals, Joseph Kristanto, a research analyst at Singapore’s S. Rajaratnam School of International Studies, told RFA.\n“For China, having a sympathetic voice within ASEAN could therefore be useful, particularly in shaping the language and provisions of the eventual agreement, rather than necessarily obstructing the negotiations outright,” he said.\nInfluence does not mean control\nKristanto said Laos could influence ASEAN’s collective position by objecting to clauses supported by claimant countries, but he cautioned against treating that capacity, or its growing relationship with China, as proof that it was exercising influence at Beijing’s direction.\n“While its growing economic and military ties with China could give Beijing considerable influence, I’d say that currently there is insufficient evidence to conclude that Vientiane is deliberately obstructing the COC negotiations on Beijing’s behalf,” he said.\nLaos also has interests that could limit its alignment with China, particularly its longstanding political and security relationship with Vietnam and its standing within ASEAN, Kristanto added.\nAlthough the bloc’s charter establishes consultation and consensus as its basic decision-making principle, it also allows the ASEAN summit to decide how a specific decision can be made when consensus fails. Additionally, disagreements over sensitive issues can complicate a common position.\nAn Oct. 12, 2025, photo distributed by the Philippine Coast Guard shows a China coast guard ship, right, deploying a water cannon at a Philippine Bureau of Fisheries vessel near Thitu Island in disputed waters of the South China Sea.\n(Philippine Coast Guard via AFP) Still, if in future negotiations China were to push for a less binding code and faced resistance, Laos could oppose ASEAN decisions or joint statements to help reshape the agreement, Enrico Cau, a Taipei-based independent security researcher, told RFA.\n“Much like Cambodia, Laos seems to be closely aligned to China,” said Cau.\nHe explained that Chinese investment and expanding security ties support a relationship that also serves the interests of Lao and Cambodian leaders: alignment with Beijing could help sustain their governments and support development without requiring democratic reforms.\nCau therefore saw little reason to expect either country to make a fundamental shift away from supporting China within ASEAN. His assessment pointed to potential influence over future decisions, rather than identifying a specific Lao intervention in the current negotiations.\nA different regional climate\nComparisons with Cambodia draw on the breakdown of an ASEAN foreign ministers’ meeting in Phnom Penh in 2012. The meeting ended without a joint communiqué for the first time in the bloc’s history after disagreements over South China Sea language. Manila accused Cambodia, then the chair, of opposing references to Beijing taking control of Scarborough Shoal, a maritime feature within the Philippines’ EEZ.\nCambodia at that time described it as a “bilateral dispute” rather than a multilateral issue involving the whole of ASEAN.\nPhnom Penh continued to veto drafts of the communiqué that included mentions of the shoal, Manila refused to sign off on versions that excluded it, and the meeting concluded in disagreement.\nThe following year, the Philippines took the issue to an international arbitral tribunal in The Hague, which issued a ruling in 2016 that invalidated Beijing’s claims based on the nine-dash line. China has rejected the ruling and continues to control the shoal.\nAlthough Cambodia blocked an ASEAN communiqué that would have criticized China in 2012, the bloc is less likely to criticize China these days, Chong Ja Ian, a political scientist at the National University of Singapore and non-resident scholar at Carnegie China, told RFA.\n“Laos could take a blocking role but the context is somewhat different,” he said. “There is less appetite across ASEAN for criticizing Beijing today.”\nPhilippine President Ferdinand Marcos Jr., center, and first lady Louise Araneta-Marcos, right, greet Laos Prime Minister Saleumxay Kommasith and his wife Alouny Kommasith upon arriving for the 49th ASEAN Summit, in Manila, Philippines, Sunday, Nov. 15, 2026\n(Ezra Acayan/Getty Images via AP) Unpredictability in the U.S. alongside China’s ability and willingness to exert pressure on ASEAN has made the bloc’s governments less willing to openly differ with Beijing, with the Philippines a notable exception, Chong said.\nWhile most of the ASEAN member states have publicly stated their commitments to a substantive code of conduct, Chong questioned whether this was in fact the case. Some might wish to appear cooperative while remaining lukewarm about an agreement whose obligations and enforcement were unclear, he said.\nThat uncertainty could complicate efforts to distinguish Chinese influence through Laos from wider disagreements within ASEAN itself, according to Chong.\nBoth Washington and Beijing have in the past made efforts to secure Lao support for their respective Southeast Asia policy goals. During Laos’s ASEAN chairmanship in 2016, then-U.S. Secretary of State John Kerry visited Vientiane and emphasized ASEAN unity and maritime rights. Months later, Chinese Foreign Minister Wang Yi publicly claimed support from Laos, Cambodia and Brunei for resolving maritime disputes through talks among directly concerned countries.\nASEAN Philippines: key takeaways\nFor future South China Sea negotiations, the analysts said that Laos’s role must also be judged against what an eventual code would achieve.\nChong said a largely declaratory agreement would likely have limited effects on China’s behavior at sea, meaning Laos’s actions might make less difference than the underlying weaknesses of the document. Cau argued that an initial agreement could still provide a foundation for improvements over time.\nKristanto said the central question was whether Laos could influence the substance of the eventual agreement, rather than simply delay its completion.\n“After all, concluding a COC and concluding an effective COC are two different things, particularly when contentious issues such as its legal status, geographical scope, and implementation remain unresolved.”\nEdited by Eugene Whong.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/UNGSIH7FNBEJPH5EG7HMWVSJKM.jpg?auth=f20bf59f0f4d6d4d7c86f549e9d05af0d58d8af85069c27b211b0219f5debd2a&smart=true&width=1500",
-      "publishedAt": "2026-11-18T03:34:47.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/southchinasea/2026/11/18/asean-south-china-sea-code-of-conduct/"
     }
   ]
 }
