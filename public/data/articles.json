@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T00:00:33.458Z",
-  "checkedAt": "2026-12-03T00:00:33.458Z",
+  "generatedAt": "2026-12-03T00:15:22.048Z",
+  "checkedAt": "2026-12-03T00:15:22.048Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 14
+      "articleCount": 13
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "c900b69c4db032cd",
+      "title": "DPRK's Kim Jong Un visits Tianjin: KCNA",
+      "excerpt": "The leader of the Democratic People's Republic of Korea, Kim Jong Un, visited Tianjin on Wednesday after arriving in his…",
+      "fullText": "The leader of the Democratic People's Republic of Korea, Kim Jong Un, visited Tianjin on Wednesday after arriving in his private train, Pyongyang's state media KCNA reported.\n\nKim was greeted at the railway station by Wang Huning, a member of the Standing Committee of the Political Bureau of the Communist Party of China, KCNA said.\n\nHe visited the Tianjin City Plan Exhibition, where he was briefed about the city's layout and long-term development projects, the report said.\n\nThe visit helped him understand China's success in urban development and infrastructure construction, KCNA quoted Kim as saying.\n\nThen he toured Tianjin Zhang's Nut Shop and the Tianjin Clay Figurine Zhang Shop in the city's Ancient Culture Street, KCNA said. That was followed by a reception that Wang hosted for Kim and then a night city tour on a cruise ship.\n\nBefore his visit to Tianjin, Kim met with President Xi Jinping on Wednesday at the Zhongnanhai compound in Beijing.\n\nAt the meeting, the leaders \"reached a unanimous common understanding on the new important tasks,\" KCNA said, without disclosing details. They \"expressed their firm will\" to implement the agreements and then exchanged farewells, the report said.\n\nKim departed Tianjin by private train on Wednesday to return to Pyongyang, South Korea's Yonhap news agency reported, citing sources.\n\nTianjin is seen as a model for regional development, with a high-speed railway system enabling commuters to reach Beijing in an hour.\n\nChina has invested heavily over the years to develop the port city into a manufacturing and high-tech hub, attracting major companies including Airbus and Toyota, which have large operations there.\n\nKim is pushing his so-called \"regional development 20 x 10 policy,\" which he unveiled in 2024 with the aim of developing 20 smaller North Korean cities over the next decade by opening modernised factories every year. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T23:55:45.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880138-20261203.htm"
+    },
     {
       "id": "1bdab15da02882fb",
       "title": "Yamal shines as Barcelona beat rivals Atletico",
@@ -799,17 +810,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879895-20261201.htm"
     },
     {
-      "id": "5900d105f45a743e",
-      "title": "Canada latest to detect unauthorised cyber intrusions",
-      "excerpt": "The Canadian government said it had detected unauthorised activity in its networks apparently involving artificial intelligence tools, warning that some…",
-      "fullText": "The Canadian government said it had detected unauthorised activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may temporarily go offline.\n\nThe Office of the Chief Information Officer on Monday said the activity was detected over the past several weeks.\n\nAny shutdowns would be precautionary while security patches are installed, it said.\n\nThe government did not identify the attackers or affected departments, or say whether information had been stolen.\n\n“Where the government determines that individuals’ or organisations’ information has been affected, the responsible department will notify them as quickly as possible,” the office said in a statement.\n\nBritish Prime Minister Andy Burnham also said on Monday that AI tools had enabled an attack that disrupted his government’s welfare and pensions department, forcing some services offline last week.\n\nHe warned that AI capabilities could outpace the ability to oversee and control them.\n\nThe disclosures follow an AI-assisted attack on the European Commission, highlighting a growing threat to public institutions as attackers use the technology to find and exploit security weaknesses faster.\n\nSimilar incidents have been detected by other organisations in Canada and around the world, the Canadian government said.\n\nThe Canadian Centre for Cyber Security said attackers are increasingly using automated and AI-enabled tools to connect and repeat multiple stages of an attack across many targets.\n\n“While many of the underlying techniques and vulnerabilities are well known, AI helps threat actors find and use them more quickly, giving organisations less time to respond,” the government said.\n\nCanada’s statement did not link the activity to the European or British attacks.\n\nThe European Commission said earlier this month that it had been dealing with an AI-assisted attack first detected on October 22.\n\nSeveral applications were temporarily shut down, although most had been restored by November 19.\n\nCert-EU, which oversees cybersecurity for EU institutions, has warned that publicly available AI tools could make automated attacks more frequent, faster and more likely to succeed. (AP)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T03:14:54.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879882-20261201.htm"
-    },
-    {
       "id": "959d786b795bf684",
       "title": "HK stocks weighed down by wait on rates, AI direction",
       "excerpt": "Asian stocks were mixed on Tuesday while rising US bond yields supported the greenback as a new month began with…",
@@ -1316,17 +1316,6 @@
       "link": "https://www.foxnews.com/tech/data-breach-beginning-what-criminals-may-do-next"
     },
     {
-      "id": "d58e23c09809d1a0",
-      "title": "Deals top 175 billion yuan at Shenzhen tech fair",
-      "excerpt": "The 28th China Hi-Tech Fair, one of the nation's largest technology exhibitions, concluded on Saturday in Shenzhen, with intended deals…",
-      "fullText": "The 28th China Hi-Tech Fair, one of the nation's largest technology exhibitions, concluded on Saturday in Shenzhen, with intended deals valued at more than 175 billion yuan.\n\nThe three-day fair brought together more than 5,000 exhibitors from over 120 countries and regions as well as some 480,000 attendees.\n\nMore than 100 new technologies and products made their debut at the fair, which also hosted over 200 forums, roadshows and industry summits.\n\nMore than 20 countries, including Russia, Brazil, Argentina, the Republic of Korea and Singapore, organised exhibitor delegations.\n\nGlobal industry leaders, including Nvidia, Foxconn, Samsung, Tesla, Microsoft and Siemens, attended the fair with specific procurement needs in areas such as semiconductor components, artificial intelligence solutions, new energy equipment and smart hardware. (Xinhua)\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-11-28T14:57:16.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879623-20261128.htm"
-    },
-    {
       "id": "a47ec4aadfa3e8df",
       "title": "Transportation secretary Sean Duffy flies $148K Jetson One at NASA",
       "excerpt": "Sean Duffy flew a $148,000 Jetson One solo over NASA's Kennedy Space Center. Two days later, five eVTOLs flew in…",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261117/20261117_163139_927.html"
+    },
+    {
+      "id": "82d83b459164b524",
+      "title": "Mainland uni applications to open",
+      "excerpt": "Candidates planning to enrol in the Scheme for Admission of Hong Kong Students to Mainland Higher Education Institutions can apply…",
+      "fullText": "Candidates planning to enrol in the Scheme for Admission of Hong Kong Students to Mainland Higher Education Institutions can apply online from December 1 to 31, the Education Bureau said today.\n\nThe number of Chinese Mainland institutions participating in the scheme will increase to 169 for the 2027/28 academic year. Located in 21 provinces or municipalities and two autonomous regions, they will accept applications from candidates taking the Hong Kong Diploma of Secondary Education (HKDSE) Examination in 2027.\n\nThe Education Bureau encourages Hong Kong students to study on the Chinese Mainland via the scheme, thereby seizing opportunities to learn about the country’s social, economic and cultural landscape, and to bolster their own development.\n\nThe bureau said it will continue discussions to enable more renowned Mainland institutions to participate in the scheme, with a view to providing students with multiple higher education pathways and opportunities to connect with the country’s development.\n\nStudents should review their submitted application details online before January 10, 2027, while those providing supplementary information should do so before January 23. Students who pass the application verification process should pay the enrolment fee by January 31.\n\nInstitutions will announce admission results in late July next year. They may also arrange for supplementary enrolment depending on the enrolment situation.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261116/20261116_131421_792/images/20261116145800291.jpg",
+      "publishedAt": "2026-11-15T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261116/20261116_131421_792.html"
     }
   ]
 }
