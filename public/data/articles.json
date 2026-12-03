@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T00:15:22.048Z",
-  "checkedAt": "2026-12-03T00:15:22.048Z",
+  "generatedAt": "2026-12-03T00:30:28.831Z",
+  "checkedAt": "2026-12-03T00:30:28.831Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 13
+      "articleCount": 14
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 8
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "fc3d339d8b5faf8a",
+      "title": "Appeals court allows execution of Fort Hood shooter",
+      "excerpt": "A federal appeals court allowed the US military on Wednesday to move forward with plans to execute Nidal Hasan, the…",
+      "fullText": "A federal appeals court allowed the US military on Wednesday to move forward with plans to execute Nidal Hasan, the former US Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, a reversal of a lower court decision from earlier in the week.\n\nThe legal team for Hasan, whose execution at Fort Hood has been scheduled for Thursday, will appeal the appeals court's decision to the US Supreme Court, said Anna Arceneaux, deputy director of the American Civil Liberties Union’s Capital Punishment Project. The ACLU has assisted Hasan in the appeal proceedings.\n\nIn a written order, a three-judge panel of the 10th US Circuit Court of Appeals said a federal judge \"committed legal error\" in a ruling that indefinitely paused Hasan's execution.\n\n\"Hasan has not made a strong showing that he is likely to succeed on the merits of his two intended claims,\" the appeals court said, adding that \"delaying his scheduled execution would frustrate the death penalty by undermining its retributive and deterrent functions.\"\n\nThe execution would be the first carried out by the US military after a court-martial conviction since 1961.\n\nUS Attorney General Todd Blanche said on X, \"Hasan’s arguments lack any merit, and he will now face his long overdue punishment.\"\n\nHasan, a former Army psychiatrist, used a laser-sighted handgun to kill 13 people in a medical facility at the sprawling Fort Hood base before he was shot by military police, ending his attack and leaving him paralysed from the chest down.\n\nHasan, born in the US to Palestinian parents, admitted at the outset of his military trial that he was the killer. The judge did not allow him to pursue his planned defence that the killings were justified because he was defending the Taliban in Afghanistan from the US military.\n\nHe was convicted of 13 counts of premeditated murder by a jury in a military court-martial in 2013.\n\nHasan, imprisoned at the Fort Leavenworth military base in Kansas, represented himself at his military trial, but is now being assisted by federal defenders and ACLU lawyers.\n\nUS President Donald Trump in October approved the execution of Hasan by a military firing squad at Fort Hood, calling him \"a very bad and evil man.\"\n\nUS Defence Secretary Pete Hegseth later promised to livestream Hasan's death, which would have been a first. Trump cancelled Hegseth's livestream plans after a widespread outcry.\n\nIn his petition, Hasan said he intended to argue that being barred from advancing his defence at his trial was a violation of his constitutional rights to due process, and that Trump and Hegseth violated military rules when approving the date and method of Hasan's execution, including the Pentagon chief's now-cancelled livestreaming plans.\n\nUS District Judge Anthony Mattivi had ruled on Monday after Hasan requested additional time to pursue a legal challenge to his execution. Mattivi said Hasan had shown a \"significant possibility of success\" in his claim against Trump and Hegseth and said he would be \"irreparably harmed\" without a chance to press the argument in court.\n\nThe three-judge 10th Circuit panel disagreed, saying \"President Trump and Secretary Hegseth’s extrinsic statements and Hasan’s depictions of both officials are insufficient to plausibly establish unconstitutional animus or unlawful command influence.\" (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T00:12:40.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880139-20261203.htm"
+    },
     {
       "id": "c900b69c4db032cd",
       "title": "DPRK's Kim Jong Un visits Tianjin: KCNA",
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261117/20261117_163139_927.html"
-    },
-    {
-      "id": "82d83b459164b524",
-      "title": "Mainland uni applications to open",
-      "excerpt": "Candidates planning to enrol in the Scheme for Admission of Hong Kong Students to Mainland Higher Education Institutions can apply…",
-      "fullText": "Candidates planning to enrol in the Scheme for Admission of Hong Kong Students to Mainland Higher Education Institutions can apply online from December 1 to 31, the Education Bureau said today.\n\nThe number of Chinese Mainland institutions participating in the scheme will increase to 169 for the 2027/28 academic year. Located in 21 provinces or municipalities and two autonomous regions, they will accept applications from candidates taking the Hong Kong Diploma of Secondary Education (HKDSE) Examination in 2027.\n\nThe Education Bureau encourages Hong Kong students to study on the Chinese Mainland via the scheme, thereby seizing opportunities to learn about the country’s social, economic and cultural landscape, and to bolster their own development.\n\nThe bureau said it will continue discussions to enable more renowned Mainland institutions to participate in the scheme, with a view to providing students with multiple higher education pathways and opportunities to connect with the country’s development.\n\nStudents should review their submitted application details online before January 10, 2027, while those providing supplementary information should do so before January 23. Students who pass the application verification process should pay the enrolment fee by January 31.\n\nInstitutions will announce admission results in late July next year. They may also arrange for supplementary enrolment depending on the enrolment situation.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261116/20261116_131421_792/images/20261116145800291.jpg",
-      "publishedAt": "2026-11-15T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261116/20261116_131421_792.html"
     }
   ]
 }
