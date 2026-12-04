@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T02:15:20.613Z",
-  "checkedAt": "2026-12-04T02:30:28.096Z",
+  "generatedAt": "2026-12-04T02:45:27.588Z",
+  "checkedAt": "2026-12-04T02:45:27.588Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -214,6 +214,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/holiday-shopping-data-delete-before-years-end"
+    },
+    {
+      "id": "c9a22f7570c1cf1e",
+      "title": "3 TKO buses reroute via Route 6",
+      "excerpt": "The Central Kowloon Bypass (Kowloon Bay Section) will open at 7:00 a.m. on December 6, officially completing the entire Route…",
+      "fullText": "The Central Kowloon Bypass (Kowloon Bay Section) will open at 7:00 a.m. on December 6, officially completing the entire Route 6 corridor.\n\nThree existing franchised bus routes are rerouting to the bypass for a faster ride between Tseung Kwan O, the airport, West Kowloon, and New Territories West.\n\nCitybus Route A28X, running from Tseung Kwan O to Hong Kong International Airport (Ground Transportation Centre), will switch to the new route with its 7:20 a.m. departure on opening day. By taking Route 6, passengers from LOHAS Park will skip Kowloon’s traffic bottlenecks, cutting the trip to the airport down to as little as 40 minutes. Route A28X will run four departures daily from Tseung Kwan O Station during the morning rush.\n\nOn December 7, two more routes will be rerouted.\n\nCitybus Route 795 links Tseung Kwan O Industrial Estate with Cheung Sha Wan (Hoi Tat). On weekday mornings, three trips will depart from the Industrial Estate. Passengers boarding at LOHAS Park will reach High Speed Rail West Kowloon Station and Jordan in just 15 minutes, and Yau Ma Tei and Mong Kok in about 20 minutes via Route 6. For the weekday evening rush, three trips will run from Cheung Sha Wan (Hoi Tat), also taking the full Route 6.\n\nAlso on December 7, KMB Route 290E – connecting Tseung Kwan O Industrial Estate and Tsuen Wan West – joins the new route, operating during both the morning and evening rush on weekdays. In the mornings, two trips will depart from Tseung Kwan O Industrial Estate and one from Tsuen Wan West. In the evenings, two trips will depart from each end.\n\nRoute 290E will use the full Route 6 to skip Kwun Tong and Wong Tai Sin altogether, cutting the trip from Tseung Kwan O Town Centre to Kwai Fong down to just 25 minutes – saving commuters around 10 minutes.\n\nAside from these peak-hour services, all other existing regular bus routes passing through Kwun Tong and Kowloon Bay will keep their current routes.\n\nThe Transport Department urges passengers to check bus operators' mobile apps and websites ahead of time to double-check new stop locations and timetables.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_120109_459/images/20261203143059566.jpeg",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_120109_459.html"
     },
     {
       "id": "5353d95900b4dd9c",
@@ -1193,17 +1204,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/"
-    },
-    {
-      "id": "547a3bd9f87cb37d",
-      "title": "Hospital network activity probed",
-      "excerpt": "The Health Bureau said today it has suspended Hong Kong Adventist Hospital – Stubbs Road from the eHealth system over…",
-      "fullText": "The Health Bureau said today it has suspended Hong Kong Adventist Hospital – Stubbs Road from the eHealth system over security risks after the Department of Health received a notification from the hospital indicating that unusual network activity had occurred on its external web portal.\n\nAccording to the hospital, an initial investigation found that an unauthorised programme attempted to bypass the portal’s access control mechanism, potentially risking unauthorised exposure of personal data.\n\nData that was potentially compromised includes patients’ names, sex, patient numbers, payment methods, Hong Kong identity card numbers, passport numbers and dates of birth, as well as ward and bed numbers, the names of attending doctors, and remarks.\n\nThe hospital said it is still investigating the incident, that it has notified relevant law enforcement and regulatory authorities, and will inform people affected.\n\nThe department urged the hospital to notify anyone affected as soon as possible, and to take appropriate measures to ensure that the incident does not affect the hospital’s operations and clinical services. It also requested that the hospital submit a detailed investigation report on the incident within four weeks.\n\nThe department said it will continue to investigate the incident. Based on its findings, it will assess whether the hospital has contravened the Private Healthcare Facilities Ordinance or the Code of Practice for Private Hospitals, and take corresponding regulatory actions as necessary.\n\nSeparately, the bureau noted that during the period of its suspension from eHealth, the hospital will be unable to access or provide the electronic health records of registered healthcare recipients through the platform.\n\nThe bureau’s Electronic Health Record Office (eHRO) was notified of the unusual network activity by the hospital. It requested that the hospital activate its contingency plan immediately and liaise with the bureau to ensure that patient care is properly delivered.\n\nTo minimise the impact of the incident on the continuity of patient care, the eHRO will expedite follow-up work and security risk assessments of the eHealth system after receiving the hospital’s report. The hospital’s eHealth connection will be resumed once it is confirmed that associated security risks are under control.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_102329_130/images/20261202113107887.jpg",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_102329_130.html"
     },
     {
       "id": "d1c129031a3a91ab",
