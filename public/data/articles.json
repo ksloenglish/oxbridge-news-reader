@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T04:30:24.922Z",
-  "checkedAt": "2026-12-04T04:30:24.922Z",
+  "generatedAt": "2026-12-04T04:45:24.407Z",
+  "checkedAt": "2026-12-04T04:45:24.407Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "be48b779e24234de",
+      "title": "Trio found guilty of murdering Abby Choi",
+      "excerpt": "All three defendants in the trial over the death of social media influencer Abby Choi were on Friday convicted of…",
+      "fullText": "All three defendants in the trial over the death of social media influencer Abby Choi were on Friday convicted of murder.\n\nThe eight-member jury found Choi's ex-husband Alex Kwong, his brother Anthony Kwong and father Kwong Kau guilty in their second day of deliberations.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T04:31:41.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880303-20261204.htm"
+    },
     {
       "id": "25a89c618daef931",
       "title": "Hang Seng Index slips amid wait on US jobs data",
@@ -764,17 +775,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880058-20261202.htm"
-    },
-    {
-      "id": "b12c0f47df7481d7",
-      "title": "Interpol fugitive hunt leads to 21 arrests",
-      "excerpt": "An Interpol official on Wednesday said a global operation targeting high-profile fugitives coordinated by the organisation in September had led…",
-      "fullText": "An Interpol official on Wednesday said a global operation targeting high-profile fugitives coordinated by the organisation in September had led to 21 arrests and the location of another 24 wanted persons.\n\nThe operation, INFRA PRIME, targeted individuals wanted internationally under Interpol Red Notices for serious offences, including murder, child sexual abuse, rape, kidnapping, organised crime, drug trafficking and large-scale financial fraud.\n\nSpeaking to reporters, director of missing and wanted persons at Interpol Branislava Stojchevski said the operation was the latest one under an INFRA model, which stands for International Fugitive Round-Up and Arrest.\n\nShe said more than 50 operations had been organised under the INFRA initiative, describing the operations as “very successful”.\n\nStojchevski went on to say that Interpol was bringing forward a resolution focused on a unified framework of fugitive apprehension during the General Assembly held in Hong Kong.\n\n“We are bringing together all global policing capabilities Interpol is offering to our member countries in order to support their efforts for the location and arrest of international fugitives,” she said.\n\n“Speaking about policing capabilities, we are talking about the channel of communication and our global police communication system I-24/7 – that is available to our national central bureaus in each of our 196 member countries, biometric capabilities intelligence, intelligence sharing and collection, financial intelligence as well.”\n\nShe said all available policing capabilities would be brought to fugitive investigators, adding that every piece of information is valuable and could bring police officers closer to the arrest of fugitives.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T07:29:11.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880055-20261202.htm"
     },
     {
       "id": "f4d6465936ab2448",
