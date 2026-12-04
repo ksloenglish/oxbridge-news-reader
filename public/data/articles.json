@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T23:00:31.716Z",
-  "checkedAt": "2026-12-04T23:00:31.716Z",
+  "generatedAt": "2026-12-04T23:15:29.333Z",
+  "checkedAt": "2026-12-04T23:15:29.333Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 16
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "2eaf194ae921cb10",
+      "title": "US markets end lower as AI concerns unsettle investors",
+      "excerpt": "Sharp drops for stocks tied to the artificial intelligence industry on Friday wiped out US markets' gains for the week…",
+      "fullText": "Sharp drops for stocks tied to the artificial intelligence industry on Friday wiped out US markets' gains for the week.\n\nA weak update on the US job market also cooled worries in the bond market about higher interest rates coming from the Federal Reserve while raising questions about the economy’s health.\n\nThe S&P 500 fell 108.91 points, or 1.5 percent, to end at 7,297.07. The Dow Jones Industrial Average dropped 396.08 points, or 0.8 percent, to 50,760.79, and the Nasdaq composite slid 586.24 points, or 2.4 percent, to 24,186.78.\n\nNvidia was the heaviest weight on the market, falling 7.8 percent. (AP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T23:09:25.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880383-20261205.htm"
+    },
+    {
+      "id": "5362156b3455eb20",
+      "title": "John Bolton sentenced to six months in jail",
+      "excerpt": "John Bolton, who served as Donald Trump's national security advisor before becoming an outspoken critic of the US president, was…",
+      "fullText": "John Bolton, who served as Donald Trump's national security advisor before becoming an outspoken critic of the US president, was sentenced to six months in prison on Friday for mishandling classified information.\n\nProsecutors had been seeking a five-year prison sentence for the 78-year-old Bolton while his defence lawyers had asked Judge Theodore Chuang to spare him jail time and give him probation.\n\n\"Mr Bolton, with your years of public service... you know that this conduct was not only unlawful but jeopardized the national security of the United States,\" CNN quoted the judge as saying at the sentencing hearing in Greenbelt, Maryland.\n\nIn imposing prison time, Chuang said there cannot be \"two sets of rules\" -- one for high-ranking government officials and one for everyone else.\n\nThe veteran diplomat was ordered to report to prison on February 8, 2027.\n\nBolton, one of several Trump foes to be hit with criminal charges since the Republican president returned to the White House, was indicted in October of last year on 18 counts of transmitting and retaining top secret national defence information.\n\nBolton pleaded guilty in June to a single count of unlawfully retaining classified information. As part of a plea agreement he agreed to pay a US$2.25 million fine and forfeit his federal pension.\n\nTrump welcomed Bolton's prison sentence in a post on Truth Social, calling his former aide a \"total sleazebag.\"\n\n\"He did not serve our Country well and, when you don't, this is what should happen!\" Trump said.\n\nBolton apologised for his actions in remarks to the court on Friday.\n\n\"After decades of service to my country and training on classification procedures, I erred seriously and mishandled classified information,\" he said. \"I would never intentionally hurt the country I love so dearly.\n\n\"I would never intentionally put our nation's security at risk.\"\n\nAmong those seeking leniency for Bolton was Trump's former vice president Mike Pence, who described him in a letter to the judge as a \"patriot who has lived a life dedicated to our country.\"\n\n\"It is my hope that his years of distinguished service to the United States in several positions of great responsibility and vital importance... will weigh heavily in favor of leniency,\" Pence wrote.\n\nBolton, who served as US ambassador to the United Nations under president George W Bush, was a national security hawk, particularly on Iran, and has received death threats from Iranians.\n\nTrump's top security advisor for about a year and a half during his first term, Bolton frequently appears on television news shows and in print to condemn the man he has called \"unfit to be president.\"\n\nTrump withdrew Bolton's security detail shortly after returning to office in January of last year.\n\nThe Trump Justice Department has sought to bring cases against other prominent Trump critics, including New York Attorney General Letitia James and former FBI director James Comey. (AFP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T22:59:21.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880382-20261205.htm"
+    },
     {
       "id": "c4ae693d18439a9c",
       "title": "Delivery robots are learning sidewalk manners",
@@ -162,7 +184,7 @@
     },
     {
       "id": "073461fe688fe6c2",
-      "title": "Cathay extends Dubai, Riyadh flight suspension to Mar",
+      "title": "Cathay extends Dubai, Riyadh flight suspension",
       "excerpt": "Cathay Pacific has extended its suspension of flights to and from Dubai and Riyadh until March 27, citing the latest…",
       "fullText": "Cathay Pacific has extended its suspension of flights to and from Dubai and Riyadh until March 27, citing the latest developments in the Middle East.\n\nThe move pushes back the previous end date of January 31.\n\nThe city's flagship carrier said affected passengers will be offered the choice to rebook, reroute or refund their tickets.\n\nPassengers have until May 31 to make a new booking, and they will have to travel by July 31.\n\nCathay said it would continue to closely monitor the evolving situation in the Middle East.\n\nEdited by Aaron Tam",
       "imageUrl": null,
@@ -173,7 +195,7 @@
     },
     {
       "id": "bb786d1db9ee1d79",
-      "title": "Metropolitan Uni confirms cyberattack affected 1,000s",
+      "title": "HKMU says cyberattack affected 670,000",
       "excerpt": "Hong Kong Metropolitan University (HKMU) on Friday confirmed a data breach after hackers broke into its IT systems, making it…",
       "fullText": "Hong Kong Metropolitan University (HKMU) on Friday confirmed a data breach after hackers broke into its IT systems, making it the latest institution in the city to be hit by a cyberattack.\n\nThe Office of the Privacy Commissioner for Personal Data (PCPD) said it received notification of the data leak on November 9.\n\nPreliminary information indicated that the incident involved a hacker intrusion, with unauthorised people illegally breaking into the university’s IT systems.\n\nThe watchdog said HKMU confirmed that more 670,000 people could potentially be impacted.\n\nThe compromised personal data may include student numbers, Chinese and English names, dates of birth, and Hong Kong identity card and passport numbers.\n\nAccording to the PCPD, the university has disabled the functions of the affected systems and isolated them.\n\nIt has also required affected users to reset their passwords, blocked suspicious IP addresses and engaged digital forensics experts to assist in the investigation.\n\nAs of Thursday, the PCPD received two enquiries and two complaints related to the incident.\n\nIn response to media enquiries, HKMU said it attached great importance to the incident, offered apologies to those potentially affected and had provided relevant security advice to them.\n\nEdited by Aaron Tam",
       "imageUrl": null,
@@ -1316,17 +1338,6 @@
       "link": "https://www.foxnews.com/tech/ai-spot-hidden-changes-way-you-walk"
     },
     {
-      "id": "d1a6a18784dd42ec",
-      "title": "Hang Seng Index climbs up with return of risk appetite",
-      "excerpt": "Asian stocks built on a tech-led global rebound on Monday as investors welcomed market-stabilisation measures and snapped up beaten-down chipmakers…",
-      "fullText": "Asian stocks built on a tech-led global rebound on Monday as investors welcomed market-stabilisation measures and snapped up beaten-down chipmakers.\n\nIn Hong Kong, the benchmark Hang Seng Index ended 207 points, or 0.92 percent, higher at 22,902 on turnover of HK$319.87 billion.\n\nThe tech index rose 33 points, or 0.9 percent, to 3,671 while the China enterprises index was 64 points, or 0.8 percent, higher at 7,708.\n\nOn the mainland, the Shanghai Composite Index ended 68 points, or 1.89 percent, up at 3,674 on turnover of 1.09 trillion yuan for a monthly gain of 2.1 percent.\n\nThe Shenzhen Component Index was 339 points, or 3.14 percent, higher at 11,153 on turnover of 1.23 trillion yuan, putting it almost three percent up for November, while the ChiNext Index surged 98 points, or 4.02 percent, to 2,542 on turnover of 648.82 billion yuan to be up 5.3 percent for the month.\n\nWhether the gains are sustainable remain to be tested, with Nvidia boss set to face a grilling by US lawmakers as well as a potential Federal Reserve interest rake hike this week.\n\n\"The AI trade is not yet in the clear, as the problems surrounding huge spending and when we'll see returns on that spending remain unresolved,\" said Forex.com's Fiona Cincotta.\n\nStill, traders in Asian markets were enjoying a much-needed advance at the start of the week.\n\nIn Tokyo, the Nikkei rose 1,359 points, or 2.32 percent, to 60,070 for a two-week high amid gains of six percent for chip-related stocks such as Advantest and Tokyo Electron, 12.38 percent for memory chipmaker Kioxia as well as double-digit rises or close to it for makers of fibre-optic cables, key materials for data centres, like Fujikura and Furukawa Electric.\n\nThe broader Topix climbed 63 points, or 1.66 percent, up to 3,878.\n\nIn Seoul, the Kospi rose 305 points, 6.21 percent, at 5,221 as investors cheered a government decision to increase its stock market stabilisation fund, sending shares of chipmaker Samsung Electronics up 7.04 percent while peer SK Hynix gained 11.44 percent. (Agencies)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T09:21:26.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879788-20261130.htm"
-    },
-    {
       "id": "9cdd0dc0bedb24d9",
       "title": "Officials praise Lai Ka-ying on Shenzhou-23 return",
       "excerpt": "Officials have extended their congratulations to SAR payload specialist Lai Ka-ying on the successful completion of the Shenzhou-23 mission. In…",
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
-    },
-    {
-      "id": "449e517eee492786",
-      "title": "Trump, Xi, Putin meeting was a spectacle that yielded little progress: analysts",
-      "excerpt": "Leaders discussed nuclear tensions, U.S.-China rivalry over AI and Taiwan’s status, but status quo remains.",
-      "fullText": "Updated on Nov. 20, 2026 at 12:48 a.m. ET\nThe leaders of the United States, China and Russia concluded their first-ever trilateral summit in Shenzhen on Thursday, but their meeting was more about “optics over substance,” experts told Radio Free Asia.\nU.S. President Donald Trump met Chinese President Xi Jinping and Russian President Vladimir Putin for more than an hour on the sidelines of the Asia-Pacific Economic Cooperation (APEC) forum, describing the gathering as a historic diplomatic occasion.\nNuclear arms control and regional conflicts were high on the agenda amid deepening geopolitical and technological competition among the world’s major powers.\n“As the world’s three largest nuclear powers by far, the United States, Russia and China are uniquely positioned to discuss how to reduce the number of nuclear weapons on Earth and also to lessen the risk that those weapons will ever be used,” Trump said in his opening remarks.\nAlthough the meeting may have been historic, the three leaders have national interests that do not quite align on the nuclear question, David Fedor, a Stephenson Policy Fellow at Stanford University’s Hoover Institution, told RFA.\n“Other than President Trump’s comments before the meetings about nuclear weapons, ... there was little signaling ahead of time that substantive decisions would be made,” said Fedor.\nXi called for the prohibition and destruction of nuclear weapons and the establishment of a world free of them, according to Chinese state broadcaster CCTV.\nThe summit marked the first leader-level talks on nuclear arms control since New START expired in February. Its lapse ended the last remaining bilateral nuclear treaty between Washington and Moscow, raising concerns about an unrestricted arms race.\nTrump Xi Putin trilateral in China\nTrump has called for a new agreement that would bring Beijing into nuclear arms control negotiations. China, however, has long maintained that Washington and Moscow should substantially reduce their stockpiles before asking it to accept limitations on its comparatively smaller arsenal.\nChina is estimated to possess more than 600 nuclear warheads, while the United States and Russia hold more than 5,000 each.\n“Once you have the nuclear weapons, it’s very hard not to have them,” Trump said. “So it’s not an easy thing to do, give them up.”\nXi also proposed regular high-level exchanges and the creation of a crisis communication mechanism among the three powers to help manage tensions.\nNo concrete agreement on nuclear arms control was immediately announced following the summit.\nThe White House released a statement that said the three leaders “reaffirmed that a nuclear war cannot be won and must never be fought.”\nRussian President Vladimir Putin attends a trilateral meeting with Chinese President Xi Jinping and U.S. President Donald Trump on the sidelines of the Asia-Pacific Economic Cooperation Leaders' Summit in Shenzhen, China, November 19, 2026.\n(Vyacheslav Prokofyev/Sputnik via Reuters) The statement also said that the three countries would hold dialogues on preventing the spread of nuclear weapons and minimizing nuclear risks.\nTaiwan’s security concerns\nAhead of Thursday’s trilateral meeting, Taiwan’s government downplayed expectations that the island would feature prominently in discussions among the three leaders.\n“From what we know, Taiwan is not the focus,” Mainland Affairs Council (MAC) spokesperson Liang Wen-chieh told a news briefing in Taipei.\nLiang said the discussions were more likely to prioritize securing a ceasefire in Ukraine and addressing Iran’s nuclear program.\n“Even if Taiwan is mentioned, it will be a relatively peripheral issue,” he said.\nLiang also expressed doubts about whether the three leaders could reach substantive agreements given their competing interests and the limited time available for negotiations.\n“The three parties want different things, and their priorities are also different,” he said.\nTaiwan nevertheless featured in a separate bilateral meeting between Trump and Xi earlier on Thursday, their third face-to-face meeting this year.\nXi told Trump that Washington should “stick to doing the right thing” on Taiwan to avoid major setbacks in relations between the two countries, China’s official Xinhua News Agency reported.\nAccording to Xinhua, Trump told Xi that the United States “does not support Taiwan independence.”\nThe White House had not released its own account of the bilateral meeting at the time of Xinhua’s report.\nThese statements, and others on Ukraine, seemed to be a repeat of previous statements, Ian Chong, an associate professor of political science at the National University of Singapore, told RFA.\n\" This whole series of meetings have been big on optics and small on deliverables,\" said Chong. “⁠⁠There were general declaratory statements but little visible substantive progress, at least on to the public. ... I suppose repeating the basic principles are better than nothing.\"\nPeople pass a sign for the Asia-Pacific Economic Cooperation summit in Shenzhen, China, Nov. 17, 2026.\n(Pedro Pardo/AFP) During the trilateral summit, Xi also called on major powers to respect each other’s sovereignty, territorial integrity and core interests, warning against crossing red lines on sensitive issues.\nTaiwan, which joined APEC in 1991 under the name Chinese Taipei, is represented at this year’s summit by Acer founder and honorary chairman Stan Shih, appointed by President Lai Ching-te to attend on his behalf.\nThe lack of substance in statements regarding Taiwan was likely an outcome Taipei was hoping for, William Yang, senior analyst for North East Asia at the Belgium-based International Crisis Group.\n“On Taiwan, an issue where there is very little basis for bilateral consensus, they basically treated it as a formality — something they had to mention briefly as part of the routine agenda, and then move on,” said Yang. “I think, overall, when the two sides’ readouts came out yesterday, the immediate reaction from the Taiwan government was probably one of relief.”\nNeither Xi’s nor Trump’s statement did much to change the status quo for Taiwan, he said.\n“Basically, Taiwan made it through another Trump-Xi meeting without any rhetoric being put forward that would cause major harm to Taiwan.”\nCompetition over artificial intelligence\nThe summit took place against a backdrop of mounting technological rivalry between Washington and Beijing, particularly over artificial intelligence (AI) and access to advanced semiconductors.\nTrump has held off on imposing tougher restrictions on China’s access to advanced chips used to develop AI models, indicating that additional measures could aggravate bilateral tensions.\nXi urged Washington and Moscow to work with Beijing to maintain stable global supply chains and called on the three powers to “abandon Cold War mentality, not pursue decoupling and breaking chains.”\nCompetition over emerging technologies has become a major point of friction between the world’s two largest economies, alongside disagreements over trade and access to strategically important raw materials.\nChina's President Xi Jinping, U.S. President Donald Trump and Russia's President Vladimir Putin arrive for a trilateral meeting at Kylin Villa on the sidelines of the Asia-Pacific Economic Cooperation summit in Shenzhen, China, Nov. 19, 2026.\n(Doug Mills/AFP) U.S. officials have accused Beijing of failing to fully implement commitments made during a Trump-Xi meeting last year, including pledges to purchase more American agricultural products and ease export restrictions on rare earth minerals used in electronics manufacturing.\nA trade truce reached last year following successive tariff increases is due to expire on Jan. 10, 2027, adding another source of uncertainty to bilateral relations.\nThe meeting between Xi and Trump did little to ease this uncertainty, Riley Walters, deputy director of the Japan Chair at the Washington-based Hudson Institute, told RFA.\n“It sounds like Trump and U.S. officials are still waiting on China to buy more soybeans and export more rocks, meaning maybe no progress is being made since their last meeting,” said Riley.\n“Instead, it sounds like Trump and Xi simply meeting and talking has become the baseline for this relationship, and so long as they continue meeting then it’s construction.”\nFedor said that Trump seems to feel a sense of responsibility in managing relationships with Xi and Putin.\nThat sentiment is what drives him to ”stage these very public interactions with leaders like Chairman Xi and President Putin,\" he said.\n“But I do not think those visits substantively change the underlying interests of the relevant parties, at least some of which are fundamentally contradictory.”\nEdited by Eugene Whong.\nUpdate adds comments from experts.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/7A23ANAD6RDIVJLJ2RS6FFMSMM.JPG?auth=de81abcfdeba961c3cc718fe7a87ac65bb1a23ce46ddbcb59fbf971fbf92192b&smart=true&width=1500",
-      "publishedAt": "2026-11-19T15:07:24.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/china/2026/11/19/trump-xi-putin-apec-summit/"
     }
   ]
 }
