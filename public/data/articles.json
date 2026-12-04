@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T08:15:19.860Z",
-  "checkedAt": "2026-12-04T08:15:19.860Z",
+  "generatedAt": "2026-12-04T08:30:28.993Z",
+  "checkedAt": "2026-12-04T08:30:28.993Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "rthk-world",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "72351cea132bc3b7",
+      "title": "Constitution powers national planning: CE",
+      "excerpt": "The Constitution offers the fundamental legal basis for national development planning, Chief Executive John Lee said at a symposium on…",
+      "fullText": "The Constitution offers the fundamental legal basis for national development planning, Chief Executive John Lee said at a symposium on Friday marking the Constitution Day.\n\nThe CE said the Constitution provides the legal foundation for the country to formulate, review and implement development plans.\n\nHe noted that the National Development Planning Law, passed in March, explicitly requires Hong Kong to align with national planning – providing a solid legal basis for the city's first five-year plan.\n\nLee said the plan is a \"phased deployment\" of the Constitution's fundamental task of national rejuvenation, combining what the country needs with what Hong Kong does best.\n\n\"On the journey towards the great rejuvenation of the Chinese nation, Hong Kong is a participant, a contributor – and above all, a beneficiary,\" he said.\n\n\"As one of the world's key windows for understanding our country, we must seize the important milestone of the SAR's 30th anniversary, enter a new stage of governance and prosperity, and take control of our narrative.\n\n\"We must tell the good story of Hong Kong, the story of 'one country, two systems' – its successful implementation and institutional strengths – and above all, the good story of our country.\"\n\nHe stressed the importance of education relating to the Constitution and the Basic Law for the next generation, so young people understand where the SAR's constitutional order comes from and find their role in national development.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T08:19:53.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880328-20261204.htm"
+    },
     {
       "id": "3cd3fd55a5065b6e",
       "title": "Sara Duterte takes stand in impeachment trial",
@@ -335,6 +346,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_111129_571.html"
+    },
+    {
+      "id": "eda13f9223186183",
+      "title": "HK launches school security quiz",
+      "excerpt": "The launch ceremony for the Territory-wide Inter-school National Security Knowledge Challenge for this academic year was held today. Jointly organised…",
+      "fullText": "The launch ceremony for the Territory-wide Inter-school National Security Knowledge Challenge for this academic year was held today.\n\nJointly organised by the Department of Justice, the Security Bureau, the Education Bureau and the Hong Kong Shine Tak Foundation, the competition aims to enhance students' understanding of the Constitution, the Basic Law, the Hong Kong National Security Law and the Safeguarding National Security Ordinance, as well as other relevant aspects of national security.\n\nIn a video speech, Chief Executive John Lee said that Hong Kong's First Five-Year Plan clearly sets out the need to strengthen national security education. He noted that the challenge is a flagship initiative for national security education in schools, helping students nurture patriotism and national security awareness from an early age while consolidating the efforts within the education sector to safeguard national security.\n\nHe encouraged the participants to grasp the national security knowledge they acquire in the competition, share it with their families and peers, become active advocates for national security, and strive to be active builders of \"one country, two systems\".\n\nOfficiating at the ceremony, Secretary for Justice Paul Lam said that the Constitution is the root and origin of the HKSAR and carries the vital function of safeguarding national security. As Hong Kong proactively aligns with the nation's 15th Five-Year Plan, the city must continuously improve its legal system and enforcement mechanisms for safeguarding national security, ensuring that a high standard of security underpins high-quality development.\n\nMr Lam expressed hope that participants would learn from one another and make progress together during the competition, and contribute to upholding national security and the rule of law.\n\nSecretary for Security Tang Ping-keung, also officiating at the ceremony, said that national security is rooted in people's hearts, and its most crucial line of defence lies in everyday life. Participants of previous competitions have demonstrated increasingly in-depth mastery of national security knowledge, alongside a growing understanding of the country and stronger national pride.\n\nHe added that the Security Bureau will continue to promote national security education in an all-encompassing manner through a multipronged approach.\n\nSecretary for Education Choi Yuk-lin noted that this year's challenge boasts a rich scope of content. It covers not only national security laws and the holistic approach to national security, but also includes the National 15th Five-Year Plan Outline and the white paper titled \"Hong Kong: Safeguarding China's National Security Under the Framework of One Country, Two Systems\".\n\nShe said the competition seeks to further deepen teachers' and students' understanding of national security and nurture their sense of national pride. She was pleased to see the education sector's active participation in the challenge, which shows that national security education has taken root on campus.\n\nThis year’s event attracted a record 145,000 participants from 675 primary and secondary schools. A total of 54 secondary and primary schools, as well as 12 teams of non-Chinese speaking secondary school students, have advanced to the finals scheduled for National Security Education Day on April 15 next year.\n\nHighlights of today’s launch ceremony and the challenge will be broadcast on Sundays at 10 pm, starting from December 6 until mid-April next year, on the \"Our Home Our Country\" programme on HOY Infotainment.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_143848_625/images/20261204155446096.jpg",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_143848_625.html"
     },
     {
       "id": "5353d95900b4dd9c",
@@ -832,17 +854,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880078-20261202.htm"
     },
     {
-      "id": "73fc2980535a54cd",
-      "title": "DAB urges closer collaboration to weed out blackspots",
-      "excerpt": "The DAB on Wednesday called for more joint collaboration between government departments to tackle what it called \"blackspots\" in Southern…",
-      "fullText": "The DAB on Wednesday called for more joint collaboration between government departments to tackle what it called \"blackspots\" in Southern District, after residents logged 109 complaints in three months.\n\nThe party launched the campaign in September — saying routine government patrols could not cover all corners of the district and some problems were left unattended.\n\nIt set up a hotline for residents to report issues, then checked each case and passed it on to the departments responsible.\n\nThese included the Food and Environmental Hygiene Department, the Highways Department, the Leisure and Cultural Services Department and the Housing Department.\n\nSpeaking to RTHK, district councillor Li Ka-ying, who chairs the DAB's Southern District branch, said the approach made it easier for residents to raise concerns with government departments.\n\n\"We are familiar with the government [departments] and we know what they want, and [what] evidence is useful,\" Li said.\n\nThe party said 43 of the complaints involved uneven road surfaces and 35 were about environmental hygiene.\n\nThe rest concerned weeds and debris, tree care, drains and blocked passageways.\n\nThe party said the various departments had responded positively, and fixed the problems in just a few days.\n\nThe party has put forward three proposals, including periodic meetings between various departments, more responsibility for owners of private land as well as and an electronic database to keep track of recurring problems.\n\nDAB vice-chairman Chan Hok-fung said the campaign could help the government improve how districts are run.\n\n\"This is the start of a new way of working together, which we hope can help the SAR government improve district governance,\" he said.\n\n\"We hope to gradually extend it to other districts… so together we can improve our community and give our residents a better place to live.\"\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T09:27:20.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880071-20261202.htm"
-    },
-    {
       "id": "b7ea0b68b33e3011",
       "title": "HK shares close 0.6pc lower",
       "excerpt": "The Hang Seng Index fell 0.6 percent to close at 22,663 on Wednesday while the Hang Seng China Enterprises Index…",
@@ -995,17 +1006,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_172220_867.html"
-    },
-    {
-      "id": "4649b187739a2deb",
-      "title": "Governance task force meets",
-      "excerpt": "Deputy Chief Secretary Cheuk Wing-hing chaired the 14th meeting of the Task Force on District Governance today to follow up…",
-      "fullText": "Deputy Chief Secretary Cheuk Wing-hing chaired the 14th meeting of the Task Force on District Governance today to follow up on initiatives assigned by the Steering Committee on District Governance.\n\nThe meeting coordinated various departments to formulate specific implementation measures for issues of local concern while continuously reviewing work progress and performance.\n\nMr Cheuk said that under the coordination and supervision of the steering committee and the task force, departmental policy measures have progressed well and been implemented in an orderly manner.\n\nHe noted that the two high-level committees will continue to proactively identify district issues of public concern at the central level and steer departments in formulating concrete response plans, striving to resolve livelihood matters through cross-departmental collaboration to further enhance citizens' well-being.\n\nThe steering committee, chaired by the Chief Secretary, has formulated strategies for 12 district issues. At the meeting, the task force followed up on the implementation progress and outcomes of these initiatives.\n\nIn terms of community support, as of the end of October 2026, over 14,000 students in 341 primary schools had participated in the School-based After School Care Service Scheme.\n\nAs of the end of September 2026, the District Services & Community Care Teams in all districts had visited or reached out to over 134,000 singleton and doubleton elderly households, as well as carers of elderly people and those with disabilities.\n\nMore than 4,800 households, involving over 5,400 elderly people or those with disabilities, were referred by the care teams for subsidies to install the Care-On-Call device.\n\nTo strengthen support for more elderly people, the Social Welfare Department lowered the age threshold for care teams' visits to high-risk, all-elderly households from 75 to 70 in mid-September 2026.\n\nThe Leisure & Cultural Services Department has installed elderly-friendly fitness equipment at more than 50 leisure venues across Hong Kong's 18 districts. As of September 2026, more than 250,000 elderly people had been served by the “Smart Silver” Digital Inclusion Programme, which was launched by the Digital Policy Office in December 2024.\n\nTo celebrate the 30th anniversary of the establishment of the Hong Kong Special Administrative Region, the Highways Department has selected seven public footbridges at prominent locations for beautification. Among them, work on the footbridge in the Central & Western District—spanning Connaught Road West and connecting Wilmer Street to Sun Yat Sen Memorial Park—was completed in October 2026.\n\nFurthermore, the Housing Department has been carrying out improvement works at several public housing estates and has so far completed external wall repainting at 10 estates.\nMr Cheuk thanked all departments for their dedicated efforts in advancing this work. He urged them to stay attuned at all times to public needs and changes in the districts, and to respond to public aspirations with concrete actions.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_170717_910/images/20261202184528916.jpg",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_170717_910.html"
     },
     {
       "id": "b35cd9e05ae375a5",
@@ -1347,17 +1347,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879735-20261130.htm"
-    },
-    {
-      "id": "116303e37bd8b0c2",
-      "title": "DPRK leader Kim Jong-un to visit China: state media",
-      "excerpt": "The leader of the Democratic People's Republic of Korea (DPRK) Kim Jong-un will travel to China on a state visit…",
-      "fullText": "The leader of the Democratic People's Republic of Korea (DPRK) Kim Jong-un will travel to China on a state visit at the invitation of President Xi Jinping.\n\nA spokesperson for the International Department of the Communist Party of China (CPC) Central Committee confirmed on Monday that the visit would go ahead, with DPRK state media also confirming the visit would proceed.\n\nThe actual date of the visit is to be confirmed.\n\nThe visit would mark Kim's second meeting with Xi this year, following his visit to Pyongyang in June, when they agreed to expand cooperation and strengthen strategic communication.\n\nKim also undertook a single-day visit to the border city of Dandong in October, crossing the recently opened New Yalu River Bridge and meeting Wang Huning, China's fourth-highest-ranking official. (Xinhua/Reuters)\n\nEdited by Altis Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T01:50:01.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879732-20261130.htm"
     },
     {
       "id": "117c327fc49debb3",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/11/19/north-korea-russia-tourism-sanctions/"
+    },
+    {
+      "id": "8b2a1417a884bc02",
+      "title": "Rohingya hope for justice as UN court prepares to rule on Myanmar genocide case",
+      "excerpt": "An activist who fled Myanmar’s 2017 military crackdown says a historic ruling must lead to real change for refugees",
+      "fullText": "A Rohingya activist who fled Myanmar as a teenager hopes a landmark ruling by the United Nations’ highest court on Thursday will bring long-awaited recognition of her community’s suffering, she told Radio Free Asia.\nThe International Court of Justice (ICJ) in The Hague is set to rule Nov. 19 on whether Myanmar violated the 1948 Genocide Convention during a military crackdown against the predominantly Muslim Rohingya minority in 2017, which forced more than 730,000 people to flee to neighboring Bangladesh.\nThough she hopes for a favorable ruling, Lucky Karim, a Rohingya who escaped the violence at the age of 14 and is now a human rights activist, warned that justice will mean little without action to protect refugees and allow them to return home.\n“For Rohingya to have a positive outcome, it will be a historic moment, a historic victory for us,” she told RFA, adding that such a ruling could also offer hope to other ethnic minority communities in Myanmar, where years of conflict and military repression have displaced millions of people.\nLucky Karim, in front row on the left, with classmates at a primary school in Hlaing Thi village, Maungdaw Township, Rakhine State.\n(Lucky Karim) Originally from Hlaing Thi village in Rakhine State’s Maungdaw township, Karim spent six years in a refugee camp in Bangladesh. In 2022, she founded Refugee Women for Peace and Justice, an organization advocating for the rights and education of Rohingya women.\nHer hopes reflect the significance of a case that has taken seven years to reach a judgment and could establish Myanmar’s legal responsibility for one of the worst episodes of mass displacement in recent decades.\nWhat happened to the Rohingya?\nThe Rohingya are a predominantly Muslim ethnic minority from Myanmar’s western Rakhine State who have faced decades of discrimination, restrictions on movement and denial of citizenship in the Buddhist-majority country.\nIn August 2017, Myanmar’s military launched what it described as clearance operations after Rohingya militants attacked security posts. Soldiers were accused of killing civilians, raping women and burning entire villages, driving hundreds of thousands of people across the border into Bangladesh.\nA United Nations fact-finding mission later concluded that there were reasonable grounds to infer genocidal intent behind the military campaign and called for senior military officials to be investigated and prosecuted.\nMyanmar has rejected accusations of genocide, maintaining that its operations were legitimate responses to attacks by the Arakan Rohingya Salvation Army, a Rohingya insurgent group.\nThe Gambia, a small West African nation, brought the case against Myanmar in November 2019 with the backing of the Organization of Islamic Cooperation.\nIt accused Myanmar of violating the Genocide Convention, an international treaty adopted after World War II that obliges countries to prevent and punish genocide.\nA view of the Great Hall of Justice, the courtroom of the International Court of Justice (ICJ), at the Peace Palace in The Hague, Netherlands, June 18, 2026. (Nicolas Economou/Reuters)\n(Reuters) The ICJ ordered Myanmar in January 2020 to take measures to prevent genocidal acts against the Rohingya and preserve evidence.\nMyanmar’s government filed objections to the case in January 2021, just days before the country’s military took control of the country in a coup.\nThe court rejected the objections in 2022, and held hearings on the allegations in January this year.\nDuring those hearings, The Gambia argued that the pattern of killings, sexual violence and destruction demonstrated an intent to destroy the Rohingya as a group. Myanmar’s military government disputed that interpretation, arguing that the evidence did not meet the legal threshold required to establish genocide.\nWhat could the ruling change?\nThursday’s judgment will determine whether Myanmar bears responsibility under international law for violations of the Genocide Convention.\nUnlike the International Criminal Court, which prosecutes individuals, the ICJ settles disputes between countries. Its ruling cannot directly send military commanders to prison or compel the immediate return of refugees.\nBut a finding against Myanmar would carry legal and diplomatic weight and could require the country to take further measures to address violations and provide reparations.\nFor Karim, the distinction between a legal victory and improvements in refugees’ lives is crucial.\n“The judgment from the International Court of Justice does not immediately change the ground reality. It doesn’t immediately repatriate refugees from refugee camps to Burma either,” she said, using Myanmar’s former name.\nThe challenges facing the Rohingya have only deepened since the 2017 crackdown.\nAfter the 2021 coup, the country was plunged into a wider civil war. Renewed fighting in Rakhine State between the military and the Arakan Army, an ethnic Rakhine armed group, has exposed Rohingya civilians to further violence and displacement.\nThe United Nations said in May that approximately 150,000 Rohingya had arrived in Bangladesh since early 2024, adding to the pressure on already overcrowded refugee settlements.\nAround 1.2 million Rohingya refugees were living in Bangladesh, according to the UN’s May estimate, most of them in and around Cox’s Bazar, home to one of the world’s largest refugee settlements.\nTheir return to Myanmar remains fraught with uncertainty, with concerns over safety, citizenship rights and protection from persecution still unresolved.\nLucky Karim is seen in front of the house where he lived in refugee camp number 8 in Cox's Bazar, Bangladesh, in March 2019.\n(Lucky Karim) “Until it is safe for everyone, it’s not safe for any one of us in Burma,” Karim said.\nShe urged governments and international organizations to ensure that any judgment leads to concrete measures to protect refugees and create conditions for their safe, voluntary and dignified return.\nThe ICJ’s judgments are legally binding, although the court has no independent enforcement force. If a country fails to comply, the other party may seek action through the UN Security Council.\nKarim said achieving lasting change would require sustained international commitment and the implementation of the court’s ruling, rather than simply recognizing the atrocities committed against the Rohingya.\n“So the judgment should not be a piece of paper,” she said. “It shouldn’t be another genocide declaration.”\nEdited by Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/KJVOA43FVFDFZH3MP4QZZ4BB5A.jpg?auth=feacb53c7bbf3b3dd98aac615ffad2886555b44964dc6f00c168d47863dd7ee6&smart=true&width=1500",
+      "publishedAt": "2026-11-18T18:39:27.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/myanmar/2026/11/18/icj-prepares-rule-myanmar-genocide-case/"
     }
   ]
 }
