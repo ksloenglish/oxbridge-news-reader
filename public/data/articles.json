@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T03:45:21.608Z",
-  "checkedAt": "2026-12-04T04:15:24.735Z",
+  "generatedAt": "2026-12-04T04:30:24.922Z",
+  "checkedAt": "2026-12-04T04:30:24.922Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -225,6 +225,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/holiday-shopping-data-delete-before-years-end"
+    },
+    {
+      "id": "aac3eaec287b1380",
+      "title": "Constitution Day ceremony held",
+      "excerpt": "The Security Bureau today led its disciplined services in a flag-raising ceremony marking Constitution Day, which is aimed at strengthening…",
+      "fullText": "The Security Bureau today led its disciplined services in a flag-raising ceremony marking Constitution Day, which is aimed at strengthening public understanding of the Constitution, the Basic Law, and Hong Kong’s constitutional foundation.\n\nSecretary for Justice Paul Lam officiated at the event, held at the Customs College.\n\nThe disciplined services ceremonial guard and flag party, comprising more than 100 members, performed a Chinese-style foot drill as they marched into the venue. The national anthem was played and sung during the flag-raising, which was accompanied by a fly-past by a Government Flying Service (GFS) helicopter. The Customs & Excise Band then performed a military tattoo.\n\nAddressing the ceremony, Mr Lam stated that the Constitution represents the fundamental law of the state and provides its overall guiding principles for governance. He added that the Constitution and the Basic Law are the constitutional basis of the Hong Kong Special Administrative Region, providing a solid safeguard for Hong Kong to maintain prosperity and stability.\n\nMr Lam remarked that Hong Kong published its First Five-Year Plan, which proactively aligns with the National 15th Five-Year Plan, this year. He said this is an important manifestation of Hong Kong exercising its high degree of autonomy and independently planning its own development under the constitutional framework of “one country, two systems”, as established by the Constitution and the Basic Law.\n\nHe expressed hope that the public will foster a strong awareness of the Constitution, consciously act in accordance with the constitutional order, and jointly uphold the dignity and authority of the Constitution.\n\nThe disciplined services participating in the flag-raising ceremony were the Customs & Excise Department, the Police Force, the Fire Services Department, the Immigration Department, the Correctional Services Department and the GFS.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_102529_616/images/20261204112937008.jpg",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_102529_616.html"
     },
     {
       "id": "c9a22f7570c1cf1e",
@@ -995,17 +1006,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_154057_019.html"
-    },
-    {
-      "id": "f49dd6b767a245d6",
-      "title": "Civil service rules to be amended",
-      "excerpt": "The Public Service (Administration) Order (Amendment) Order 2026 and the Public Service (Disciplinary) (Amendment) Regulation 2026 will be published in…",
-      "fullText": "The Public Service (Administration) Order (Amendment) Order 2026 and the Public Service (Disciplinary) (Amendment) Regulation 2026 will be published in the Government Gazette on Friday and take effect on the same day.\n\nThe Civil Service Bureau stated today that the amendments aim to enhance the civil service disciplinary mechanism and strengthen governance by streamlining proceedings and enhancing interdiction arrangements, thereby improving case-handling efficiency.\n\nIt outlined that the amendments will streamline disciplinary proceedings through various measures: eliminating repetitive hearing procedures; allowing hearings to proceed in the absence of subject officers who fail to show up or who walk out without reasonable grounds; empowering adjudicating officer or the adjudication committee to maintain order during hearings; and allowing the disciplinary authority to impose penalties on officers convicted of a criminal charge without necessarily waiting for all court documents.\n\nThe amendments to interdiction arrangements as follows: extending the scope of interdiction to cover officers facing compulsory retirement due to persistent substandard performance; expanding arrangements for withholding emoluments during interdiction; and expanding arrangements for the forfeiture of emoluments withheld during interdiction.\n\nThe bureau said the current-term Government has already implemented various enhancement measures to improve the efficiency and effectiveness of the civil service disciplinary mechanism. Earlier this year, the Government established a heads of department accountability system and a related administrative responsibility two-tier investigation mechanism, along with an enhanced civil service performance appraisal system.\n\nThe bureau stressed that the measures together support two objectives outlined in the city’s First Five-Year Plan: building a civil service management system that administers rewards and punishments; and strengthening the overall governance of the civil service.\n\nIn this year’s Policy Address, the Chief Executive said he proposed to strengthen the civil service system and enhance the efficacy of civil service governance, with a target of implementing amendments this year. The Public Service Commission, the Legislative Council Panel on Public Service, and staff representatives expressed general support for the amendments.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_113553_561/images/20261202131452444.jpg",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_113553_561.html"
     },
     {
       "id": "1a51dc3447c669d2",
