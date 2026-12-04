@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T08:45:30.793Z",
-  "checkedAt": "2026-12-04T09:15:19.840Z",
+  "generatedAt": "2026-12-04T09:30:32.973Z",
+  "checkedAt": "2026-12-04T09:30:32.973Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "5e8e35b742dfef81",
+      "title": "13 FEHD staff arrested, suspended over leave 'fraud'",
+      "excerpt": "The head of the Food and Environmental Hygiene Department (FEHD) said on Friday that 13 officers have been arrested by…",
+      "fullText": "The head of the Food and Environmental Hygiene Department (FEHD) said on Friday that 13 officers have been arrested by the police on suspicion of conspiracy to defraud.\n\nFEHD director Albert Yuen also said they have been suspended over allegations that they obtained leave under false pretences and shirked their duties.\n\nThe incident came to light after a local television programme reported that staff from the department had booked hours of temporary leave to attend a labour union meeting, but allegedly used the time instead to dine out, buy groceries or watch movies.\n\nYuen said a preliminary investigation found that the officers – ranging in rank from assistant to principal hawker control officer – had applied for temporary absence from duty seven times between August and November this year, purportedly to carry out their tasks as office-bearers of two labour unions.\n\nHe said the officers were suspected of obtaining departmental approval under false pretences and being absent from duty without authorisation, using time approved for union activities to handle personal matters.\n\nThe department has begun formal disciplinary proceedings against the 13 officers.\n\nYuen added that they have been suspended with immediate effect.\n\n\"Under the newly revised Public Service (Administration) Order and Public Service (Disciplinary) Regulation effective on Friday, we have decided to withhold half of the salaries of these 13 officers during their suspension,\" he said.\n\n\"This is the most severe arrangement possible under the current circumstances.\n\n\"I have said before that this incident is not only a disciplinary issue; it also concerns the conduct and integrity of civil servants.\n\n\"Any act of deliberate deception, abuse of the system, or betrayal of the trust of the department and the public is absolutely unacceptable.\"\n\nYuen said the department would conduct an in-depth investigation into the incident and that he would push for deeper reform.\n\n\"We will continue to follow up on the disciplinary side, while liaising with the police to ensure no undue impact on the criminal investigation,\" he said. \"We will make sure the disciplinary investigation will not be unduly delayed.\"\n\nHe called the case an isolated one and said he did not want a few bad apples to affect the department’s reputation, saying that would be unfair to the majority of colleagues who are dedicated to their duties.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T09:16:26.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880335-20261204.htm"
+    },
     {
       "id": "72351cea132bc3b7",
       "title": "Constitution powers national planning: CE",
@@ -302,6 +313,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/holiday-shopping-data-delete-before-years-end"
+    },
+    {
+      "id": "30c8b5f46b59761c",
+      "title": "Healthcare price clarity boosted",
+      "excerpt": "The Private Healthcare Facilities (Price Transparency) Regulation, which will enhance the price transparency of private healthcare services in Hong Kong…",
+      "fullText": "The Private Healthcare Facilities (Price Transparency) Regulation, which will enhance the price transparency of private healthcare services in Hong Kong, was published in the Government Gazette today.\n\nThe regulation outlines requirements for all licensed private healthcare facilities – namely private hospitals, day procedure centres and clinics – to make price information available to the public. It also requires all licensed private hospitals to provide patients with budget estimates for specified treatments or procedures they intend to undertake, including those listed under the Voluntary Health Insurance Scheme (VHIS).\n\nThe requirement on price information is intended to establish a flexible framework that accommodates the varied pricing arrangements currently in use in the private healthcare market. This will enable facilities to provide price information for public reference while preserving flexibility and without restricting them from offering items and services under different charging arrangements.\n\nThe requirement on budget estimates aims to provide patients with an estimate of fees and charges ahead of undertaking specified treatments or procedures. As healthcare services and chargeable amounts vary depending on clinical conditions and patients’ treatment needs, estimates can be tailored for patients on a case-by-case basis, complementing the requirement to provide price information. This allows patients to obtain an early understanding of major fee components and potential financial commitments before receiving services, helping them to make better-informed decisions.\n\nThe regulation will be tabled at the Legislative Council on December 9 for negative vetting. It will take effect in phases starting in the second half of next year: provisions relating to licensed private hospitals will come into operation on August 31, while those relating to licensed day procedure centres will become effective on November 30, 2027. The commencement date for provisions relating to licensed clinics will be appointed separately via notice published in the Government Gazette.\n\nIn addition, the Government will draw up codes of practice requiring all licensed private hospitals to regularly publish billing statistics for specified treatments or procedures. These will have to be displayed on the Department of Health’s thematic website for public access. The codes of practice will also require all licensed private healthcare facilities to issue bills to patients or their representatives after providing chargeable items or services, helping them understand the actual charges.\n\nThe Health Bureau stressed that in formulating and refining these regulatory measures and implementation arrangements, it drew on experience gained from the Pilot Programme for Enhancing Price Transparency for Private Hospitals and the VHIS. It also conducted in-depth consultations with stakeholders, including the healthcare sector, the insurance industry, patient organisations, academic institutions and Legislative Council members.\n\nThroughout the process, the Government kept in mind the unique nature of healthcare services, as well as its aims to safeguard the quality and safety of such services, ensure that patients’ have undisrupted access to appropriate healthcare services, benefit as many patients as possible, minimise the administrative burden on healthcare facilities, and complement the VHIS.\n\nSecretary for Health Prof Lo Chung-mau said price transparency is crucial to ensuring the sustainable development of private healthcare services, as clear and predictable price information helps to equip patients with the knowledge necessary for making healthcare decisions and boosts public confidence in private healthcare services.\n\nHe added; “The Government will maintain communication with stakeholders, including the healthcare and insurance sectors, with a view to optimising the collection, consolidation and presentation of private healthcare billing data, and promoting the standardisation of the scope of healthcare services and chargeable items.”",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_131224_452/images/20261204165438381.jpg",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_131224_452.html"
     },
     {
       "id": "aac3eaec287b1380",
@@ -832,17 +854,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880100-20261202.htm"
     },
     {
-      "id": "f08e5c72d621787f",
-      "title": "Shooting star lights up night sky",
-      "excerpt": "A shooting star that lit up Hong Kong's night sky in the early hours of Wednesday was a very bright…",
-      "fullText": "A shooting star that lit up Hong Kong's night sky in the early hours of Wednesday was a very bright meteor known as a fireball – according to an astronomy enthusiast.\n\nDashcam video from a taxi heading towards the airport captured a bright white light with a long white tail, which briefly burst into bluish-green light before fading away.\n\nHuey Pang from Astrolink, a local group of astronomy enthusiasts, said it's rare to observe a fireball near the airport's heavy light pollution.\n\n\"So theoretically, every night you can see meteors. Usually on average, it's about six meteors every hour,\" Pang told RTHK.\n\n\"But when we talk about fireball, the chance is much much much smaller. So it may be once every week, or even a month. Again it's a random event, so it's hard to say. But I have to say, it's quite rare.\"\n\nHe said the colour of the fireball reflects its composition, which may contain different kinds of metal or substances.\n\nPang also suggested that the meteor might either be a sporadic fireball – which means it's a completely random event – or is associated with the annual Northern Taurid meteor shower.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T10:38:16.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880087-20261202.htm"
-    },
-    {
       "id": "929ff7c6a8a034f9",
       "title": "Xi, Kim 'hold fruitful talks, reach new consensus'",
       "excerpt": "President Xi Jinping said he held fruitful talks with Kim Jong Un during the Democratic People's Republic of Korea (DPRK)…",
@@ -995,17 +1006,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_151958_486.html"
-    },
-    {
-      "id": "1070be9a65fee245",
-      "title": "INTERPOL hunt nets 21 fugitives",
-      "excerpt": "INTERPOL announced today that a worldwide operation named INFRA PRIME targeting internationally wanted fugitives has led to 21 arrests and…",
-      "fullText": "INTERPOL announced today that a worldwide operation named INFRA PRIME targeting internationally wanted fugitives has led to 21 arrests and the location of another 24 suspects.\n\nThe operation focused on fugitives sought under Red Notices for serious offences, including murder, child sexual abuse, rape, kidnapping, organised crime, drug trafficking and large-scale financial fraud.\n\nMore than 70 fugitive investigators from 57 countries gathered at INTERPOL’s headquarters in Lyon, France, in September to co-ordinate efforts against high-priority targets under the INFRA model – which stands for International Fugitive Round-Up & Arrest. It is a longstanding global initiative that helps INTERPOL members locate and arrest internationally wanted fugitives.\n\nAt a media briefing held in Hong Kong this afternoon, INTERPOL’s Director of Missing & Wanted Persons Branislava Stojchevski said more than 50 operations have been carried out under the initiative, a track record she described as a major success. She added that INTERPOL is now advancing a new resolution focused on a unified global framework for catching fugitives.\n\n“We are bringing together all the global policing capabilities INTERPOL is offering to our member countries in order to support their efforts in the location and arrest of international fugitives.\n\n“Speaking about policing capabilities, we are talking about the channel of communication and our global police communications system, I-24/7, that is available to our national central bureaus in each of our 196 member countries, biometric capabilities, intelligence sharing and collection, and financial intelligence as well,” she added.\n\nMs Stojchevski noted that every piece of information counts and her team is focused on putting INTERPOL’s full policing capabilities directly into the hands of officers on the ground.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_172220_867/images/20261202195608193.jpg",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_172220_867.html"
     },
     {
       "id": "b35cd9e05ae375a5",
