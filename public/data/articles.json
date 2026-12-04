@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T02:45:27.588Z",
-  "checkedAt": "2026-12-04T02:45:27.588Z",
+  "generatedAt": "2026-12-04T03:00:40.366Z",
+  "checkedAt": "2026-12-04T03:00:40.366Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "25a89c618daef931",
+      "title": "Hang Seng Index slips amid wait on US jobs data",
+      "excerpt": "Asian shares were set for a second week of gains as an AI rout calmed, ahead of US jobs data…",
+      "fullText": "Asian shares were set for a second week of gains as an AI rout calmed, ahead of US jobs data later in the day where a strong result will likely fuel wagers for more aggressive interest rate hikes while lifting the US dollar and pressuring bonds.\n\nIn Hong Kong, the benchmark Hang Seng Index opened down 75 points, or 0.34 percent, at 22,461.\n\nThe tech index slipped four points, or 0.13 percent, to 3,513 while the China enterprises index fell 23 points, or 0.32 percent, to 7,508.\n\nOn the mainland, the Shanghai Composite Index rose 21 points, or 0.59 percent, to open at 3,685.\n\nThe Shenzhen Component Index was 55 points, or 0.5 percent, higher at 11,090 while the ChiNext Index was 19 points, or 0.79 percent, up at 2,483.\n\nIn Tokyo, the benchmark Nikkei opened up 52 points, or 0.09 percent, at 61,662, broke through the 62,000 level and was 411 points higher at one stage before lunch.\n\nIn Seoul, the Kospi opened 88 points, or 1.59 percent, higher at 5,606 and wandered up to be 133 points up at one stage before noon.\n\nOvernight in US stocks, Nvidia dipped 0.8 percent as US lawmakers excoriated its chief executive Jensen Huang over his affair with a Chinese businesswoman. Its rival AMD jumped 7 percent.\n\nThere was \"momentous\" dip-buying in stocks on Thursday after initial concern about big tech flagging AI risk to cybersecurity but that became old news by the end of the day, said senior economist Jose Torres at Interactive Brokers.\n\n\"Participants realised that the renewed anxiety regarding AI was likely overdone and that growth prospects remained alive and well,\" said Torres.\n\nIn Asia, Nasdaq futures were steady and S&P 500 futures slipped 0.1 percent.\n\nA run of strong data underscored US economic strength. Weekly jobless claims fell to the lowest since 1969, and a private survey showed service-sector activity picked up strongly in November, with new orders jumping to a near five-year high.\n\nNonfarm payrolls figures are due later in the global day. The median market estimate is an increase of 90,000 jobs in November, with an unemployment rate steady at 4.1 percent.\n\n\"If anything, the risks are probably skewed towards a lower [unemployment] number than a high number,\" said Ray Attrill, head of FX strategy at National Australia Bank.\n\n\"If we see signs of wages growth picking up from here, I think that could be a cause of at least mild consternation when the Fed comes to meet next week about whether the labour market is potentially adding to rather than subtracting from underlying inflation pressures.\"\n\nFutures imply a quarter-point interest hike is essentially locked in at the US Federal Reserve's policy meeting on December 8-9, with a 10 percent chance of a 50-basis-point move. The market has priced in 90 bps of tightening.\n\nIn currency markets, the US dollar edged up 0.1 percent against major peers to 105.11, the highest since March 2025. For the week, it is up 1.1 percent.\n\nBonds took a kicking as Fed rate-hike expectations built. The two-year US Treasury yield rose two basis points on Friday to 4.8832 percent, adding to a weekly increase of 18 bps.\n\nThe benchmark 10-year Treasury yield also added two bps to 5.0987 percent, and was up nearly 17 bps for the week. (Agencies)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T02:48:52.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880290-20261204.htm"
+    },
     {
       "id": "6efcfb2290bdd83e",
       "title": "HK marks Constitution Day with flag-raising ceremony",
@@ -1534,17 +1545,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/11/28/taiwan-elections-hongkongers-vote/"
-    },
-    {
-      "id": "8f12f45b338b3f0a",
-      "title": "Wall Street ends shortened trading day on a high note",
-      "excerpt": "US stock markets ended higher on Friday, closing out a shortened trading week marked by both a surge in stock…",
-      "fullText": "US stock markets ended higher on Friday, closing out a shortened trading week marked by both a surge in stock indexes and heavy selling of technology shares.\n\nThe Dow Jones Industrial Average rose 1.2 percent to 50,775, the Nasdaq Composite rose 2.3 percent to 24,129, and the S&P 500 rose 1.6 percent to 7,297.\n\nAfter shutting for Thanksgiving on Thursday, US markets closed early on Friday.\n\nAs Black Friday shopping got underway, online retail giant Amazon gained 4 percent.\n\nThe biggest gains came from stocks directly linked to artificial intelligence, including chipmakers Micron and AMD. Memory specialist SanDisk surged nearly 16 percent.\n\nOnly tech giant Nvidia posted more modest gains, edging up just 0.80 percent. (AFP)\n\nEdited by Robert Kemp",
-      "imageUrl": null,
-      "publishedAt": "2026-11-28T00:21:18.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879566-20261128.htm"
     },
     {
       "id": "c45759baab4ba08b",
