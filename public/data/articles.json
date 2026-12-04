@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T08:00:37.832Z",
-  "checkedAt": "2026-12-04T08:00:37.832Z",
+  "generatedAt": "2026-12-04T08:15:19.860Z",
+  "checkedAt": "2026-12-04T08:15:19.860Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "3cd3fd55a5065b6e",
+      "title": "Sara Duterte takes stand in impeachment trial",
+      "excerpt": "Philippine Vice President Sara Duterte took the stand in her impeachment trial on Friday, calling the process \"politicised\" and promising…",
+      "fullText": "Philippine Vice President Sara Duterte took the stand in her impeachment trial on Friday, calling the process \"politicised\" and promising to refute allegations that she accumulated unexplained wealth while in office.\n\nThe popular Duterte, the frontrunner in opinion polls to become the Philippines' next president in 2028, has dismissed the trial as political harassment. If convicted, she could be barred for life from holding political office.\n\nWearing a navy blue blouse, Duterte said she had repeatedly promised to answer the charges in the proper forum, even though she disagreed with the trial, and there were many questions \"that only I can answer\".\n\n\"This is the proper forum, even if I have many objections on the continuation of this trial,\" she said.\n\nDuterte said many people had been hurt, insulted and suffered stress because of the politicisation of the impeachment trial, which had left many lawmakers confused.\n\n\"They have lost their sense of direction in their work as lawmakers because their work has been politicised,\" she said.\n\nHer appearance came just days after her father, former president Rodrigo Duterte, started his trial at the International Criminal Court in The Hague, accused of crimes against humanity over thousands of killings in his bloody \"war on drugs\".\n\nBoth Dutertes have denied wrongdoing.\n\nSecurity was tight outside the Senate building, where hundreds of police kept watch as pro- and anti-Duterte groups held separate demonstrations.\n\nThe trials in Manila and The Hague mark an extraordinary reversal of fortunes for the powerful Duterte family, which dominated Philippine politics for much of the past decade, with Sara Duterte widely expected to follow her father in becoming president.\n\nHer last appearance at the Senate was in July, but she did not attend the proceedings, telling reporters that she would be \"bloodied but unbowed\" by the trial.\n\nA verdict could come before Congress adjourns for the year on December 18. The impeachment court has not set a date for a decision, saying only that it could come before the year-end.\n\nProsecutors rested their case in October after withdrawing three of the four impeachment charges against Duterte in a bid to expedite the trial by focusing on her wealth, business interests, and asset declarations.\n\nHer defence team said on Friday that Duterte would prove her declaration of assets was completed honestly and truthfully, and that no disproportionate wealth had been accumulated.\n\nA conviction would remove Duterte as vice president and take her out of the running to succeed her former ally and now bitter rival, President Ferdinand Marcos Jr, who is limited to a single six-year term.\n\nDespite the accusations against her, the 48-year-old, who said she would not step down as vice president, remains widely popular and her acquittal could strengthen her bid for the presidency.\n\nShe said last week she was prepared to accept the court's decision but warned that a guilty verdict would have \"a lot of consequences\", including for people whose jobs are tied to her term in office and the more than 32 million Filipinos who voted for her to be vice president in 2022. (Reuters)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T07:52:45.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880314-20261204.htm"
+    },
     {
       "id": "ca975c075b848a87",
       "title": "Myanmar’s war reaches the dinner table as onion prices surge sixfold",
@@ -896,17 +907,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880004-20261202.htm"
-    },
-    {
-      "id": "d3f70ed17cbff9f2",
-      "title": "Canadian government data stolen in cyberattack",
-      "excerpt": "Canada’s defence minister said on Tuesday that data was stolen in a cyberattack on government networks, as Prime Minister Mark…",
-      "fullText": "Canada’s defence minister said on Tuesday that data was stolen in a cyberattack on government networks, as Prime Minister Mark Carney warned that advances in artificial intelligence posed a growing threat to national security and called for international cooperation.\n\nForeign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach of the foreign ministry’s online export permit system. She said the ministry had notified all of the roughly 4,600 people and organisations it had identified as affected by the breach.\n\nDefense Minister David McGuinty said several websites had been temporarily shut down, including a military recruitment site. He did not say whether recruitment data had been stolen. Authorities have not identified the attackers.\n\nThe Canadian government said on Monday evening that it had detected unauthorised activity in its networks over the past several weeks. Anand said the activity appeared to involve attackers using AI-enabled tools.\n\nThe foreign ministry discovered the export permit system breach on November 25, Anand said. The system was temporarily shut down and restored on Saturday.\n\n“This type of a threat to our national security, to our security, is only going to increase because of the developments in AI,” Carney said.\n\nMcGuinty cited similar incidents in Europe and the United States. He said the Communications Security Establishment, Canada’s electronic intelligence and cybersecurity agency, was working with domestic and international partners to investigate and apply security patches.\n\nOfficials warned Monday that some public websites and services could temporarily go offline while the patches were installed.\n\n“The vulnerabilities worldwide to cyberattacks necessitate a series of patches and fixes. Countries, Canada very much at the forefront, are doing those patches and fixes,\" Carney said. “While that happens, it often leads to some denial of service or suspension of service as those are being put in place because the speed in which you have to act is much faster than it was in the past.”\n\nAnand said she would discuss a joint response to cyber and hybrid threats with other Nato foreign ministers on Wednesday.\n\nCarney backed Britain’s plans to prioritise AI safeguards during its Group of 20 presidency next year.\n\n“This is something that Canada has been pushing,” Carney said. “I’m very pleased to see that, and we look forward to working with them.”\n\nBritish Prime Minister Andy Burnham said on Monday that AI tools had enabled an attack that disrupted his government’s welfare and pensions department, forcing some services offline last week. He warned that AI capabilities could outpace the ability to oversee and control them.\n\nThe Canadian Centre for Cyber Security said automated and AI-enabled tools increasingly allow attackers to connect and repeat stages of an attack across many targets.\n\nThe European Commission said last month that it had been dealing with an AI-assisted attack first detected October 22. Several applications were temporarily shut down, although most had been restored by November 19. (AP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T00:17:44.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879990-20261202.htm"
     },
     {
       "id": "1738f3afb3d95440",
