@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T12:45:21.228Z",
-  "checkedAt": "2026-12-04T12:45:21.228Z",
+  "generatedAt": "2026-12-04T13:00:37.366Z",
+  "checkedAt": "2026-12-04T13:00:37.366Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "bb786d1db9ee1d79",
+      "title": "Metropolitan Uni confirms cyberattack affected 1,000s",
+      "excerpt": "Hong Kong Metropolitan University (HKMU) on Friday confirmed a data breach after hackers broke into its IT systems, making it…",
+      "fullText": "Hong Kong Metropolitan University (HKMU) on Friday confirmed a data breach after hackers broke into its IT systems, making it the latest institution in the city to be hit by a cyberattack.\n\nThe Office of the Privacy Commissioner for Personal Data (PCPD) said it received notification of the data leak on November 9.\n\nPreliminary information indicated that the incident involved a hacker intrusion, with unauthorised people illegally breaking into the university’s IT systems.\n\nThe watchdog said HKMU confirmed that more 670,000 people could potentially be impacted.\n\nThe compromised personal data may include student numbers, Chinese and English names, dates of birth, and Hong Kong identity card and passport numbers.\n\nAccording to the PCPD, the university has disabled the functions of the affected systems and isolated them.\n\nIt has also required affected users to reset their passwords, blocked suspicious IP addresses and engaged digital forensics experts to assist in the investigation.\n\nAs of Thursday, the PCPD received two enquiries and two complaints related to the incident.\n\nIn response to media enquiries, HKMU said it attached great importance to the incident, offered apologies to those potentially affected and had provided relevant security advice to them.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T12:44:35.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880357-20261204.htm"
+    },
     {
       "id": "9d1f93ed1de63711",
       "title": "Evening News on TV32 - Dec 4",
@@ -381,6 +392,17 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_131224_452.html"
     },
     {
+      "id": "a6f352893bff6575",
+      "title": "Govt fortifies eHealth cyber defence",
+      "excerpt": "The Health Bureau today launched five cybersecurity support measures to strengthen the defences of eHealth and its connected public and…",
+      "fullText": "The Health Bureau today launched five cybersecurity support measures to strengthen the defences of eHealth and its connected public and private healthcare IT systems.\n\nIn response to the recent series of data security incidents in Hong Kong, the measures aim to proactively address growing digital risks, protect patient care and safeguard medical records.\n\nThe first measure is to enhance the risk prevention mechanism of eHealth and public healthcare IT systems. The Bureau noted that none of the earlier cybersecurity incidents related to healthcare institutions involved eHealth, whose operations have remained normal throughout with no system intrusion or leakage of personal data.\n\nThe Bureau stated that it will take necessary precautionary measures immediately if any abnormal or suspicious activity is detected, including suspending at-risk system connections in accordance with established mechanisms.\n\nFollowing advice from the Digital Policy Office, the Bureau is also conducting a comprehensive review of its existing risk prevention framework. This includes working with third-party specialists to strengthen technical defences, monitoring, vulnerability management and response capabilities to continuously detect potential threats and safeguard the security and integrity of eHealth and other critical public healthcare infrastructure.\n\nSecondly, the Health Bureau and the Innovation, Technology and Industry Bureau are exploring a collaboration with the Hong Kong Computer Emergency Response Team Coordination Centre to provide one-off AI security scanning for high-risk eHealth-registered healthcare providers (HCPs).\n\nThe scanning will cover critical internet-facing systems that process personal data, allowing vulnerabilities to be identified early. The programme will primarily invite eHealth-registered HCPs whose services have a greater impact on patient care.\n\nThese include private hospitals, non-profit partner organisations operating District Health Centres and Chinese Medicine Clinics cum Training and Research Centres, as well as certain small and medium-sized healthcare institutions that participate in specified government subsidised healthcare schemes and have a wider service scope and larger patient base.\n\nThirdly, a dedicated hotline will be set up to provide eHealth-registered HCPs with basic assistance on system security and data privacy protection, ensuring they receive prompt help when they have cybersecurity enquiries.\n\nFourthly, the Bureau will require clinical management system vendors with eHealth connectivity, as well as other service providers supporting government healthcare subsidy schemes, to review their protection and risk prevention mechanisms. At the same time, it will step up checks and audits of relevant vendors to ensure they comply with eHealth's technical and information security requirements.\n\nLastly, the Government will continue to arrange regular drills and briefing sessions and issue protective guidelines, which will cover potential cybersecurity risks and the safeguards that can be adopted, to help eHealth-registered HCPs keep abreast of the latest threat trends and raise their awareness of online safety and data protection.\n\nThe Bureau stressed that it attaches great importance to the cybersecurity of eHealth and its connected public and private healthcare IT systems, as well as to the protection of patients' personal data. It urged healthcare institutions to actively take part in and comply with the above measures, proactively review their system risks and plug vulnerabilities early to jointly fortify the defences of Hong Kong's healthcare information systems.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_183336_536/images/20261204194217364.jpg",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_183336_536.html"
+    },
+    {
       "id": "aac3eaec287b1380",
       "title": "Constitution Day ceremony held",
       "excerpt": "The Security Bureau today led its disciplined services in a flag-raising ceremony marking Constitution Day, which is aimed at strengthening…",
@@ -632,17 +654,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880173-20261203.htm"
-    },
-    {
-      "id": "60b8b9f272abceda",
-      "title": "HK to attract promising sectors with incentives: CE",
-      "excerpt": "Chief Executive John Lee on Thursday said Hong Kong would offer preferential policy packages to attract high potential industries with…",
-      "fullText": "Chief Executive John Lee on Thursday said Hong Kong would offer preferential policy packages to attract high potential industries with financial incentives.\n\nSpeaking at an international business summit hosted by the Hong Kong General Chamber of Commerce, Lee said the government is focused on attracting businesses and investments.\n\n\"That includes expediting the development of the Northern Metropolis, providing some 900 hectares of spade-ready sites over the next five years,\" he said.\n\n\"It will take on the mission of becoming home to university towns and I&T and industry development, becoming the ideal space for living, working, and also travelling.\"\n\nLee said the government was putting together preferential policy packages that offer financial incentives to draw industries with high potential to the SAR, particularly the Northern Metropolis.\n\nHe added that the number of enterprises in Hong Kong with mainland or overseas parent companies rose to more than 11,000 last year, breaking previous records.\n\nLee expressed confidence that the city's status as an investment destination and hub for business expansion would continue to grow.\n\nLee also said the task force on supporting mainland enterprises in going global had helped more than 360 companies set up or expand their business in Hong Kong and was preparing them for further expansion to global markets.\n\n\"In today's supercharged and geopolitically fraught global economy, Hong Kong's role as a two-way gateway connecting the Chinese mainland and the world has never been more vital,\" he noted.\n\nLee stressed that regional cooperation is the city's policy priority, and the SAR is expanding the circle of business partners.\n\nThe government was also encouraging local businesses to embrace the digital economy and was promoting the adoption of artificial intelligence across sectors, he added.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T03:21:00.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880164-20261203.htm"
     },
     {
       "id": "da17fda4692b85fd",
@@ -1017,17 +1028,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/police-drone-network-beat-deputies-911-calls"
-    },
-    {
-      "id": "08bd14ecadb7df17",
-      "title": "Food hygiene body tightens leave",
-      "excerpt": "Director of Food & Environmental Hygiene Albert Yuen said in an open letter that misconduct will not be tolerated and…",
-      "fullText": "Director of Food & Environmental Hygiene Albert Yuen said in an open letter that misconduct will not be tolerated and that the department will deepen reforms in discipline, integrity, and internal management.\n\nMr Yuen was responding to a case in which several Food & Environmental Hygiene Department (FEHD) hawker control officers were suspected of fraudulently obtaining approval for private matters under the pretext of union activities.\n\nHe said any act involving deliberate deception, abuse of the system, and betrayal of departmental and public trust seriously contravenes the standard of conduct expected of civil servants and is completely unacceptable.\n\nHe sternly condemned the egregious behaviour of the personnel involved, making clear that the FEHD will thoroughly investigate the matter and show zero tolerance for any substantiated misconduct.\n\nIn the open letter issued to all staff today, the director reiterated stringent requirements on discipline and integrity. He urged personnel at all levels to faithfully discharge their management and supervisory duties, while encouraging colleagues to take ownership, proactively confront problems, and jointly uphold the department's reputation.\n\nHe noted that management will strictly enforce discipline and resolutely pursue accountability. In view of suspected fraud by the officers involved in the incident, the FEHD has referred the case to the Police for investigation, while its own disciplinary probe has also commenced concurrently.\n\nFor substantiated misconduct, strict action will be taken. Apart from holding the offenders accountable, the department will also review the relevant management and supervisory responsibilities to ensure that the accountability mechanism is implemented at all levels.\n\nThe FEHD will also deepen institutional reforms and strengthen prevention and monitoring. In response to this incident, it has immediately rolled out short-term measures, including requiring colleagues granted temporary absence from duty to attend the approved staff union events in accordance with authorised arrangements. If these gatherings finish early, officers must return to their posts as soon as possible. They are also required to declare the actual duration of their participation upon conclusion of the events for future verification.\n\nFurthermore, Mr Yuen instructed managerial staff at all levels to seriously follow up on any cases of suspected misconduct or irregularities received through existing internal reporting and feedback channels.\n\nHe added that the department is advancing efforts to promote a culture of integrity and management enhancements. Relevant initiatives include establishing a more systematic internal control mechanism, strengthening the supervisory capabilities of managers at all levels, improving information flow and follow-up arrangements across different organisational tiers, and enhancing the FEHD's capability to proactively identify operational risks and intervene in a timely manner.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_151958_486/images/20261202222652584.jpg",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_151958_486.html"
     },
     {
       "id": "b35cd9e05ae375a5",
