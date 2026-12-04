@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T05:15:20.859Z",
-  "checkedAt": "2026-12-04T05:15:20.859Z",
+  "generatedAt": "2026-12-04T05:30:25.683Z",
+  "checkedAt": "2026-12-04T05:30:25.683Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -269,6 +269,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_230841_317.html"
+    },
+    {
+      "id": "dfc4116abc523545",
+      "title": "Election Committee register released",
+      "excerpt": "The Registration & Electoral Office today released the interim register of members of the Election Committee. The register contains the…",
+      "fullText": "The Registration & Electoral Office today released the interim register of members of the Election Committee.\n\nThe register contains the names of the members-elect for the committee's next term.\n\nA notice regarding inspection of the interim register was published in the Government Gazette. Under the law, a copy of the interim register can only be shown in accordance with statutory requirements and made available for inspection by specified persons.\n\nThe 2026 EC Subsector Ordinary Elections were conducted on November 22. In accordance with the law, the final register of Election Committee members will be published on February 1, 2027.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_111129_571/images/20261204125919506.jpg",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_111129_571.html"
     },
     {
       "id": "5353d95900b4dd9c",
@@ -984,17 +995,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_170717_910.html"
-    },
-    {
-      "id": "793f373cda865ea8",
-      "title": "Govt to publish transit systems bill",
-      "excerpt": "The Government will publish the Land-based Mass Transit Systems Bill in the Gazette on Friday and introduce it to the…",
-      "fullText": "The Government will publish the Land-based Mass Transit Systems Bill in the Gazette on Friday and introduce it to the Legislative Council for first reading next Wednesday. The bill aims to establish a universal regulatory regime for operating land-based mass transit systems under franchise.\n\nThe Transport & Logistics Bureau noted that the Government is introducing new land-based mass transit systems to drive economic growth, improve livelihoods and align with national strategies. These include Smart & Green Mass Transit Systems in Kai Tak, East Kowloon and the Hung Shui Kiu/Ha Tsuen New Development Area, alongside railway projects such as the Hong Kong-Shenzhen Western Rail.\n\nIndependent from the existing railway network, these projects will select operators through open tender to boost service quality via competition. Current public transport regulations are specific to modes or operators and do not cover these new systems.\n\nThe bill introduces a technology-neutral, universal and standardised regulatory framework for eligible transport systems, providing a clear legal basis for future open tenders. It proposes a four-tiered framework covering primary legislation, subsidiary legislation, basic franchise terms and franchise agreements.\n\nThe legislation rests on three pillars: establishing the legal basis for operating franchised land-based mass transit systems; regulating franchisees, public transport services and system safety; and providing for related matters.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_155441_317/images/20261202180140221.jpg",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_155441_317.html"
     },
     {
       "id": "b35cd9e05ae375a5",
