@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T10:45:21.099Z",
-  "checkedAt": "2026-12-04T12:30:28.077Z",
+  "generatedAt": "2026-12-04T12:45:21.228Z",
+  "checkedAt": "2026-12-04T12:45:21.228Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "9d1f93ed1de63711",
+      "title": "Evening News on TV32 - Dec 4",
+      "excerpt": "Top stories for Friday, Dec 4, 2026 - Three people are jailed for life for murdering and dismembering socialite Abby…",
+      "fullText": "Top stories for Friday, Dec 4, 2026\n\n- Three people are jailed for life for murdering and dismembering socialite Abby Choi.\n\n- More than a dozen hawker control officers are suspended and arrested for allegedly skiving off work.\n\n- Hong Kong marks Constitution Day.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T12:39:01.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880350-20261204.htm"
+    },
     {
       "id": "ab1199646de3b820",
       "title": "Five killed in fire at Russia's nuclear research hub",
@@ -654,17 +665,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880157-20261203.htm"
-    },
-    {
-      "id": "7f707387bea1f38f",
-      "title": "FEHD head vows action to root out leave abuse",
-      "excerpt": "The director of Food and Environmental Hygiene, Albert Yuen, on Thursday vowed to get to the bottom of allegations that…",
-      "fullText": "The director of Food and Environmental Hygiene, Albert Yuen, on Thursday vowed to get to the bottom of allegations that some hawker control officers had shirked their duties and skived off work.\n\nYuen said the case was serious because it involved not one or two people, but more than 10, and because similar situations had occurred more than once.\n\nThe department approved the officers' absence so they could handle union business, not so they could take time off, he said.\n\nPreliminary information suggested some officers had not attended meetings as arranged but had gone about their own private affairs, neither returning to their posts nor reporting truthfully to the department – conduct that went beyond dereliction of duty and might involve deliberately deceiving the department, he said.\n\nYuen said the officers all come from hawker management grade, with the most senior individual being a principal hawker control officer. The degree of involvement and participation may differ from person to person, and each case will be followed up individually, he added.\n\n\"I will definitely get to the bottom of it, and will not tolerate any substantiated misconduct,\" Yuen told an RTHK programme.\n\nYuen said the department had not received any internal report or tip-off beforehand. It learnt of the matter in mid-November, after an officer was approached by the media and reported it to the department, and further information came to light through media enquiries.\n\nHe considered that the matter might involve criminal elements, and therefore decided to refer it directly to the police.\n\nThe director said his reaction to the reports was one of deep disappointment.\n\n\"One of the things that pains me most about this incident is that it may affect other colleagues who have always taken their jobs seriously.\n\n\"Over the past few months, I've met many frontline colleagues – whether in street cleaning, pest control or other public services, and I've seen firsthand the difficulties they face every day.\n\n\"So, I really don't want the public to get a negative impression of the whole department just because of a few individuals suspected of wrongdoing,\" he said.\n\nHe said the department is conducting its own disciplinary investigation alongside the police probe, and that administrative measures against those involved were being assessed.\n\nIn an open letter to all staff issued on Wednesday, Yuen reiterated the strict requirements on discipline and integrity, urged personnel at all levels to faithfully discharge their management and supervisory duties, and encouraged colleagues to report suspected misconduct or irregularities through existing internal channels.\n\nHe said the department would review relevant management and supervisory responsibilities as well as the conduct of those involved, so that accountability is applied at every level.\n\nThe department has also rolled out immediate short-term measures for staff granted temporary absence to attend approved union activities.\n\nIf such activities finish early, staff must return to their posts as soon as possible rather than use up the approved hours, and they must declare the actual time spent on union business afterwards for future verification.\n\nYuen said the department would further review application, vetting and post-event verification arrangements, with the aim of detecting anomalies earlier and preventing abuse of the system, while stressing that the government respects the normal operation of staff unions and is not seeking to restrict their legitimate activities.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T02:58:40.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880163-20261203.htm"
     },
     {
       "id": "767e68460cd905f0",
