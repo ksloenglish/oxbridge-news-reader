@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T00:30:41.942Z",
-  "checkedAt": "2026-12-04T01:00:56.631Z",
+  "generatedAt": "2026-12-04T01:15:18.656Z",
+  "checkedAt": "2026-12-04T01:15:18.656Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "c8573b124c43588d",
+      "title": "Absconders working to destabilise HK, govt warns",
+      "excerpt": "The Security Bureau warned on Thursday that some people and organisations who had absconded overseas have been seeking to destabilise…",
+      "fullText": "The Security Bureau warned on Thursday that some people and organisations who had absconded overseas have been seeking to destabilise Hong Kong.\n\nA spokesman said some have been reaching out to local networks through foreign media or online, exploiting social issues and disasters to incite the public.\n\nThe spokesman urged the community to stay on guard against anyone engaging in acts that endanger national security under the guise of freedom of the press or freedom of speech.\n\nIn a statement, he said tactics of soft resistance \"remain commonplace to this day, smearing the Central Authorities and the HKSAR Government by taking things out of context or even distorting the facts, exploiting individual social issues, disasters and other topics to incite sentiment and create division, and attempting to destabilise Hong Kong through disasters and undermine social stability and security.\"\n\nThe SAR Government will continue to resolutely uphold the constitutional order and safeguard national security in all respects, the spokesman said.\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T00:44:48.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880278-20261204.htm"
+    },
     {
       "id": "5c8819f581fa1712",
       "title": "US unemployment claims tumble to lowest since 1969",
@@ -731,17 +742,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880053-20261202.htm"
-    },
-    {
-      "id": "a48b366c78cb8c02",
-      "title": "Data-leak clinics given four weeks to submit report",
-      "excerpt": "The government has ordered three private healthcare institutions involved in recent patient data leaks to submit reports to the Department…",
-      "fullText": "The government has ordered three private healthcare institutions involved in recent patient data leaks to submit reports to the Department of Health within four weeks.\n\nSecretary for Health Lo Chung-mau said authorities were very concerned about the data leakage incidents involving Gleneagles Hospital, Quality HealthCare Medical Services and Adventist Hospital on Stubbs Road.\n\nSpeaking to reporters on Wednesday after a Legislative Council Ante Chamber exchange session, he said the Department of Health immediately sent staff to the institutions to investigate.\n\n\"Their leakage mainly involved some services provided outside the institution on websites, and did not involve medical records inside the institution. Therefore, most of the leaked data was not related to medical records,\" he said.\n\n\"Of course, although this involves other services provided on the internet, especially through mobile applications, for risk management we immediately suspended their connection to our eHealth system.\"\n\nLo said Department of Health staff also inspected the three institutions on site to identify vulnerabilities, and the institutions are required to report their findings to the department.\n\nHe said the government had already put forward 18 items for reviewing cybersecurity issues.\n\nOn medical records and information, the health chief said existing legislation and codes of practice — such as the Electronic Health Record Sharing System Ordinance and the Private Healthcare Facilities Ordinance — are in place, and the department would investigate whether the three institutions violated these codes.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T05:31:52.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880040-20261202.htm"
     },
     {
       "id": "f4d6465936ab2448",
