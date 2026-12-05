@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T11:09:35.662Z",
-  "checkedAt": "2026-12-05T13:00:32.858Z",
+  "generatedAt": "2026-12-05T13:15:19.086Z",
+  "checkedAt": "2026-12-05T13:15:19.086Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "814143e565ebc668",
+      "title": "Evening News on TV32 - Dec 5",
+      "excerpt": "Top stories for Saturday, Dec 5, 2026 - A fire inside a Fujian tunnel kills 26 people. - An accounting…",
+      "fullText": "Top stories for Saturday, Dec 5, 2026\n\n- A fire inside a Fujian tunnel kills 26 people.\n\n- An accounting institute says the data of around 110-thousand members is compromised in a security breach.\n\n- Several people are killed in a militant attack in southwest Pakistan.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T12:45:17.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880437-20261205.htm"
+    },
     {
       "id": "50ac1cb95a1f89e7",
       "title": "Senior Citizen Card era to end as JoyYou comes of age",
@@ -786,17 +797,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880238-20261203.htm"
-    },
-    {
-      "id": "e472af91000c70f3",
-      "title": "Interpol adopts measures to tackle evolving threats",
-      "excerpt": "The Interpol General Assembly concluded on Thursday as delegates adopted a series of resolutions to strengthen cooperation in combating security…",
-      "fullText": "The Interpol General Assembly concluded on Thursday as delegates adopted a series of resolutions to strengthen cooperation in combating security challenges.\n\nThe four-day meeting brought together police chiefs, ministers and senior officials from some 160 countries.\n\nIn his closing speech on Thursday, Interpol president Lucas Philippe framed the end of the event not as a conclusion, but as a new starting point that generates collective energy.\n\n\"The increasingly interactive formats — resolutely operational and designed to let the policing spirit express itself freely — are further proof,\" he said.\n\n\"It is also this same spirit that makes possible the co-construction of our tools.\"\n\nHe noted that during the four-day event, the assembly voted unanimously to make the Silver Notice a permanent police alert, allowing member countries to track and identify criminal assets across borders.\n\nPhilippe said the policing profession is undergoing a full transformation as criminal threats constantly change, but stressed that the common objective remains guaranteeing citizens public tranquility and a sense of security in their daily lives.\n\nAlso at the closing ceremony, State Councillor and Minister of Public Security Wang Xiaohong said that during the conference, all parties focused on Interpol's five-year strategic framework.\n\nHe added that in-depth exchanges were held on innovating the supply of security products, building collective cooperation resilience, enhancing crime-fighting effectiveness and responding to new types of criminal threats, and that these discussions reached a positive consensus.\n\nWang stressed that China's stance on true multilateralism and upholding international fairness and justice will not change.\n\n\"China is willing to work with Interpol and all member states, standing together through difficulties and taking pragmatic and steadfast action, upholding cooperation as the path, innovation as the driving force, the rule of law as the safeguard, and mutual benefit as the direction, earnestly implementing the many consensuses reached at this general assembly, turning consensus into action,\" he said.\n\nEdited by Raymond Yeung",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T13:20:56.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880224-20261203.htm"
     },
     {
       "id": "ced1da5e9e723ace",
