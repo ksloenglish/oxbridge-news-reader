@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T09:45:19.140Z",
-  "checkedAt": "2026-12-05T10:30:24.774Z",
+  "generatedAt": "2026-12-05T10:45:20.198Z",
+  "checkedAt": "2026-12-05T10:45:20.198Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "6a774699726a371d",
+      "title": "Tianwen-2 collects sample from Earth-circling asteroid",
+      "excerpt": "China's Tianwen-2 probe carried out its first sampling operation on asteroid 2016HO3 on Saturday, according to the China National Space…",
+      "fullText": "China's Tianwen-2 probe carried out its first sampling operation on asteroid 2016HO3 on Saturday, according to the China National Space Administration.\n\nThe probe, at an altitude of 30 metres above the asteroid, used autonomous navigation and control to match the asteroid's rotational velocity and attitude, aligning itself with the sampling site.\n\nIt then descended vertically and made high-precision contact with the sampling area at 11.59am.\n\nEmploying a sampling device with brushes and high-velocity gas, the probe collected samples before lifting off again, the agency said.\n\nVideo data from the probe's sampling-process monitoring camera confirmed the samples were successfully acquired, it said.\n\nChina launched its first asteroid sample-return mission, Tianwen-2, on May 29, 2026, aiming to achieve multiple goals over a decade-long expedition: collecting samples from the near-Earth asteroid 2016HO3 and exploring the main-belt comet 311P, which is more distant than Mars.\n\nAfter rendezvousing with the asteroid in July this year, the Tianwen-2 probe conducted scientific exploration at various altitudes above the asteroid, acquiring high-resolution images, spectral data and thermal radiation data.\n\nBy analysing and studying the acquired data, the mission team determined the asteroid's orbit, rotational characteristics, shape and size, morphological features and surface properties.\n\nKnown as a quasi-satellite of Earth, asteroid 2016HO3 orbits the sun and appears to circle around Earth as well, remaining a constant companion to our planet.\n\nDubbed as \"cosmic fossils,\" asteroids preserve critical information about the solar system's infancy, scientists say.\n\nThe study of 2016HO3 is akin to opening a window to the early history of the solar system, offering significant scientific value for unraveling the material composition, formation processes and evolutionary trajectory of the solar system in its primordial phase.\n\nAs the first spacecraft in history to approach asteroid 2016HO3 for close-up investigation, Tianwen-2 has overcome the limitations of previous ground-based and space telescope observations in terms of accuracy, deepening humanity's scientific understanding of near-Earth asteroids.\n\nThe asteroid has complex rotational characteristics and is the smallest celestial body ever sampled internationally, making the operation extremely difficult and risky.\n\nBefore embarking on its return journey to Earth in April, 2027, the Tianwen-2 mission will continue to perform sampling operations and scientific exploration, provided that the spacecraft's safety can be ensured, the agency said.\n\nAfter completing the sampling, the spacecraft will fly back to the vicinity of Earth. A return capsule will separate from the main probe and is expected to deliver the samples to Earth by the end of 2027.\n\nThe main probe will then continue its voyage to rendezvous with the more distant target, the main-belt comet 311P, to carry out subsequent exploration tasks. (Xinhua)\n\nEdited by Azam Khan",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T10:23:11.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880429-20261205.htm"
+    },
     {
       "id": "62d19e8082b8ef87",
       "title": "110,000 put on alert after hacking of accounting body",
@@ -1435,17 +1446,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879744-20261130.htm"
-    },
-    {
-      "id": "8491ac6a901a6e3b",
-      "title": "Manufacturing activity edges up in China",
-      "excerpt": "The purchasing managers' index for China's manufacturing sector came in at 49.4 in November, data from the National Bureau of…",
-      "fullText": "The purchasing managers' index for China's manufacturing sector came in at 49.4 in November, data from the National Bureau of Statistics showed on Monday, as elevated production costs weighed on plants.\n\nThat was a touch above the 49.3 in October and in line with the forecast from a survey.\n\nSub-indexes for new orders overall and for new export orders both fell for the second straight month.\n\n\"The PMI data changed little from October and suggests momentum for China's economy remains sluggish heading into the final stretch of the year,\" said Lynn Song, chief economist for Greater China at ING.\n\n\"With the 2026 growth target of 4.5-5 percent looking likely to be met, all eyes now turn to 2027, where we expect a slight softening of the growth target to 'around 4.5 percent' to allow more flexibility in the year ahead.\"\n\nPolicy direction for next year will likely become clearer after the country's top leaders convene the annual Central Economic Work Conference, usually held in mid-December.\n\nThe economy got off to a weak start in the fourth quarter as robust external demand for electronics and cars struggled to offset sluggish consumption at home, with the divide between high-tech sectors and traditional industries showing little sign of narrowing.\n\n\"Turning this trend around is an uphill battle,\" said Zhang Liqun, an analyst with the China Federation of Logistics & Purchasing, adding that fiscal policy needs to be more proactive.\n\nThe non-manufacturing PMI, which covers services and construction, was unchanged from October at 49.7.\n\nThe composite PMI rose to 50 from 49.7.\n\nStrong exports and robust growth in advanced manufacturing have put China's economy on track to meet the government's 4.5 percent to five percent growth target, after GDP rebounded in the third quarter from a more than three-year low in the previous quarter.\n\nHowever, the economy remains vulnerable to escalating trade frictions due to its reliance on external demand.\n\nThe European Union last week imposed temporary limits on imports of hybrid vehicles from China and other countries, while the US proposed new tariffs on goods from 14 trading partners including China.\n\nThe reading is compiled based on purchasing managers' reports about whether conditions improved, worsened or were unchanged in areas such as new orders, output and employment compared with the previous month.\n\nA reading above 50 signals expansion, while one below 50 indicates contraction. (Xinhua/Reuters)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T04:10:38.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879743-20261130.htm"
     },
     {
       "id": "117c327fc49debb3",
