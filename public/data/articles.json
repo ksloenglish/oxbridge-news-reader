@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T15:30:28.067Z",
-  "checkedAt": "2026-12-05T16:00:31.593Z",
+  "generatedAt": "2026-12-05T16:15:21.464Z",
+  "checkedAt": "2026-12-05T16:15:21.464Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -346,6 +346,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/medical-device-giant-exposes-sensitive-personal-data"
+    },
+    {
+      "id": "39dc8e850768e8cd",
+      "title": "WSD reports info security incident",
+      "excerpt": "The Water Supplies Department (WSD) today announced that an information security incident involving unauthorised access to an e-Application System was…",
+      "fullText": "The Water Supplies Department (WSD) today announced that an information security incident involving unauthorised access to an e-Application System was detected on the evening of December 3. All affected users are corporate or organisational accounts, with no individual users involved.\n\nUpon discovering the breach, the department immediately suspended the network system and disconnected the external connections of the relevant servers. The case was reported to Police, while the Office of the Privacy Commissioner for Personal Data (PCPD) and the Digital Policy Office (DPO) were also notified.\n\nFive e-applications affected by the incident have now been suspended, covering Water Efficiency Labelling, Drinking Devices Labelling (Drinking Water Dispensers & Filters), General Acceptance of Pipes & Fittings, Quality Water Supply for Buildings (Fresh Water & Flushing Water) and applications for conducting activities in waterworks areas or buildings.\n\nPreliminary findings indicate that hackers compromised the system’s email account, potentially sending verification codes to affected users. The department has confirmed that two users received these messages and has advised them to disregard them.\n\nUsers who receive emails from the system should ignore them and avoid opening any hyperlinks. Anyone with doubts about suspicious messages may contact the WSD for enquiries.\n\nThe e-Application System holds details for about 1,400 users, including company names, contact persons’ names, telephone numbers, correspondence addresses, fax numbers and email addresses, though no identity document information is stored.\n\nThe WSD said it is still investigating whether any personal data was leaked and the full extent of the impact. It is arranging to notify affected users, offer assistance and apologise for the incident, adding that concerned customers may call its customer services hotline at 2824 5000 or email their enquiries.\n\nExpressing deep concern over the breach, the department has instructed its contractor to conduct a thorough investigation and submit a report. It will also carry out a comprehensive review to strengthen system monitoring and protective measures against future incidents, consulting the PCPD and the DPO throughout the process.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_210015_523/images/20261205225338130.jpg",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_210015_523.html"
     },
     {
       "id": "9efef62f1514ac28",
@@ -1006,17 +1017,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_160457_533.html"
-    },
-    {
-      "id": "c9a6729a022fd7d9",
-      "title": "QHMS access to eHealth restored",
-      "excerpt": "The Health Bureau today announced that the system connection between Quality HealthCare Medical Services (QHMS) and eHealth has resumed. Following…",
-      "fullText": "The Health Bureau today announced that the system connection between Quality HealthCare Medical Services (QHMS) and eHealth has resumed.\n\nFollowing a recent incident of unauthorised access to certain personal data held in one of QHMS's databases, the Electronic Health Record Office (eHRO) reviewed the investigation report submitted by QHMS and completed an independent security risk assessment of the eHealth system.\n\nAfter confirming that the security risks associated with QHMS's connection to eHealth are under control, and taking into account the practical need for eHealth to support patient continuity of care, the eHRO decided to restore QHMS's access effective today.\n\nUpon receiving notification of the incident from QHMS on November 30, the eHRO immediately suspended the provider's system connection with eHealth to safeguard the system’s security and integrity. QHMS submitted a detailed investigation report to the eHRO yesterday, which included security assessments of the incident and its internal systems conducted by independent cybersecurity experts.\n\nThe assessment report submitted by QHMS, prepared by independent cybersecurity experts, confirmed that the incident involved a database containing only the basic personal data of certain patients. It verified that QHMS's systems connected to eHealth were not affected, and that the incident did not result in the leak of any QHMS medical records or eHealth data.\n\nIn addition, the eHRO conducted an independent review – including a verification of QHMS's system connection with eHealth and eHealth's data access and upload logs – which detected no abnormal activity originating from QHMS's systems. It was also confirmed that QHMS has implemented additional real-time monitoring and multi-layered system security measures.\n\nSatisfied that the security risks are under control, the eHRO has allowed QHMS to resume accessing and providing patients’ electronic health records through eHealth in accordance with existing mechanisms. This includes retrospectively uploading records generated during the suspension period to ensure the completeness of citizens' health records. Meanwhile, the eHRO will continue to closely monitor QHMS's system connection and activities to safeguard the security of the eHealth system.\n\nThe Bureau stressed that the eHRO carefully balanced the security and integrity of the eHealth system against the impact on patient continuity of care. It noted that this assessment and decision pertain solely to QHMS's connection to eHealth. They do not affect any legal or other liabilities that QHMS may incur as a result of the incident, nor do they affect investigations into the incident by other law enforcement or regulatory authorities.\n\nThe eHRO will monitor the eHealth system continuously. If any abnormal or suspicious activity is detected, immediate precautionary measures will be taken where necessary, including suspending healthcare providers' system connections.\n\nIn view of the series of recent personal data breach incidents in Hong Kong arising from cyberattacks and other causes, the Bureau will disseminate relevant information security guidelines to registered healthcare providers on eHealth. These guidelines will cover potential cybersecurity risks and recommended system security protection measures, while reminding providers to stay vigilant.\n\nThe Bureau also plans to provide registered healthcare providers on eHealth with tailored cybersecurity support measures in accordance with their risk levels. This will strengthen the protection of eHealth and the security of medical data, with the aim of building a safer and more reliable healthcare information environment.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_190650_594/images/20261203223510295.jpg",
-      "publishedAt": "2026-12-02T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_190650_594.html"
     },
     {
       "id": "d2b8c5915ac8f931",
