@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T02:15:23.067Z",
-  "checkedAt": "2026-12-05T03:00:36.452Z",
+  "generatedAt": "2026-12-05T03:15:23.710Z",
+  "checkedAt": "2026-12-05T03:15:23.710Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "ea48e590077b9845",
+      "title": "Twenty-six killed in Fujian expressway tunnel fire",
+      "excerpt": "A blaze in a tunnel on an expressway in Fujian killed at least 26 people who were trapped after a…",
+      "fullText": "A blaze in a tunnel on an expressway in Fujian killed at least 26 people who were trapped after a truck caught fire, mainland media reported on Saturday.\n\nAround 11.50 pm on Friday, \"a heavy duty semi-trailer truck caught fire, trapping vehicles and people\" in the Jikeng tunnel on the Shenyang-Haikou expressway in Fujian province, broadcaster CCTV reported.\n\nIt said that 26 people were found trapped on site, with 22 showing \"no signs of life\".\n\nFour people were taken to hospital for treatment, CCTV reported citing \"relevant departments\". Xinhua news agency later said the death toll in the tunnel incident had risen to 26. (AFP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T03:01:58.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880402-20261205.htm"
+    },
     {
       "id": "cff656561a63d035",
       "title": "Hong Kong to consolidate trade ties with Asean",
@@ -1413,17 +1424,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879743-20261130.htm"
-    },
-    {
-      "id": "b67196af0f0946d3",
-      "title": "'HK participation in manned space mission a milestone'",
-      "excerpt": "A physics expert has described Hong Kong’s first astronaut Lai Ka-ying’s participation in the country's manned space programme as a…",
-      "fullText": "A physics expert has described Hong Kong’s first astronaut Lai Ka-ying’s participation in the country's manned space programme as a landmark achievement for the city.\n\nHis remarks came as Lai returned to Earth on Monday morning on the Shenzhou-23 spacecraft.\n\nJason Pun, principal lecturer at the University of Hong Kong’s department of physics, told RTHK that it was a special achievement.\n\n\"It is obvious that manned space programme represents a mission with a high level of science and technology in the country’s space missions,\" he said.\n\n\"The participation of a payload specialist from Hong Kong is a landmark achievement, as it demonstrates that Hong Kong is able to nurture talent with technical expertise and scientific research capabilities required for this project.\"\n\nPun said the experiments conducted by Lai in space could contribute to the development of basic science, as they could produce findings in a microgravity environment that could not be achieved on Earth.\n\nHe added that these experiments could facilitate the development of new materials and space farming.\n\nAlthough these skills may not have an immediate impact on people's daily lives, they are crucial for long-term space exploration.\n\nPun also said it would take some time for astronauts to adapt to the environment back on Earth from the microgravity of space.\n\nBut that time required had become shorter with technological advancements, he said.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T03:28:46.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879740-20261130.htm"
     },
     {
       "id": "117c327fc49debb3",
