@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T23:15:29.333Z",
-  "checkedAt": "2026-12-05T02:00:30.573Z",
+  "generatedAt": "2026-12-05T02:15:23.067Z",
+  "checkedAt": "2026-12-05T02:15:23.067Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "cff656561a63d035",
+      "title": "Hong Kong to consolidate trade ties with Asean",
+      "excerpt": "Commissioner for Belt and Road Nicholas Ho said on Saturday that Hong Kong will continue to consolidate its trade partnership…",
+      "fullText": "Commissioner for Belt and Road Nicholas Ho said on Saturday that Hong Kong will continue to consolidate its trade partnership with Asean.\n\nSpeaking on RTHK, he said the SAR is a top-three foreign investment source for many Asean countries, ranking second in Thailand and Indonesia, and among the top three in Vietnam.\n\n\"So we can see that in certain specific markets, whether it's our Hong Kong investors or international capital setting up in Hong Kong, they are also focusing closely on Asean markets, especially fast-growing ones. That is why a few years ago, for the current-term government to make a presence in Asean, we selected four key markets: Thailand, Indonesia, Vietnam, and Malaysia,” he said.\n\nAsean, he added, remains Hong Kong's second-largest trading partner, noting that trade with Vietnam in 2026 rose nearly 50 percent year on year, while trade with Thailand grew 40 percent.\n\nHe highlighted that many Asean countries look to Hong Kong’s strengths in green finance and professional services to finance new energy and green projects and meet international standards.\n\nTurning to Central Asia, Ho noted that following Chief Executive John Lee’s visit to Kazakhstan and Uzbekistan in May - where he led a delegation of over 70 local business and mainland enterprise representatives - a new wave of offshore renminbi bond issuance had followed in Hong Kong.\n\nHe noted that renminbi bonds issued by Central Asian entities in Hong Kong have reached more than 10 billion yuan this year, compared with about 3 billion yuan for the whole of last year.\n\nOther Belt and Road countries, he said, also favour issuing offshore renminbi bonds in Hong Kong, tapping its free capital flows and renminbi clearing infrastructure.\n\nThe commissioner stressed that demand for these arrangements from Belt and Road countries in the Middle East, Southeast Asia and Africa is expected to continue growing.\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T01:54:26.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880394-20261205.htm"
+    },
     {
       "id": "2eaf194ae921cb10",
       "title": "US markets end lower as AI concerns unsettle investors",
@@ -720,17 +731,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880207-20261203.htm"
-    },
-    {
-      "id": "342cd090cf05649a",
-      "title": "AI lowers entry barrier for cybercrime: Interpol",
-      "excerpt": "An Interpol official on Thursday cautioned against rapid technological advancements, saying artificial intelligence had made it easier to commit cybercrime…",
-      "fullText": "An Interpol official on Thursday cautioned against rapid technological advancements, saying artificial intelligence had made it easier to commit cybercrime.\n\nNeal Jetton, director of cybercrime at Interpol, described AI as a force multiplier for criminals to increase the scale, efficiency and scope of their activities, lowering the barrier to entry into cybercrime.\n\nHe stressed that collaborating with private partners to leverage expertise and tools that law enforcement may not possess is crucial.\n\nOn collaboration with the Hong Kong police force, Jetton said the SAR had been playing a vital role in its cybercrime expert group, known as CyberEX.\n\n\"In there, we have roughly 200 law enforcement officers from about 100 countries and we also have private partners. With that group, we want to bring them exposure to companies and tools that they may not have,\" he said.\n\n\"And about CyberEX and why it's connected to the Hong Kong police force: the chair is actually from the Hong Kong police force; their leadership comes from the very top there.\"\n\nInterpol, he said, also leveraged the Hong Kong police force's expertise and knowledge in combating AI-related crimes during its year-long cybercrime operation \"Rapid Strike\", which took down or blocked over 50,000 phishing links worldwide.\n\nHe added that Interpol welcomed more Hong Kong police officers to be seconded to the organisation to further strengthen cooperation.\n\nMaría Carmen Muñoz González, director of counter-terrorism at Interpol, meanwhile, said AI, if used properly, could also be a major asset for law enforcement officers.\n\nShe said that in an operation involving 11 countries, the use of AI helped officers process more than 100,000 images, leading to the identification of 126 suspected terrorists.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T09:27:57.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880205-20261203.htm"
     },
     {
       "id": "1b574bffe30ac4f9",
