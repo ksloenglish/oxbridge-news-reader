@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T14:30:25.307Z",
-  "checkedAt": "2026-12-05T14:30:25.307Z",
+  "generatedAt": "2026-12-05T14:45:26.492Z",
+  "checkedAt": "2026-12-05T14:45:26.492Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -50,7 +50,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "news-gov-hk-top",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 5
+      "articleCount": 6
     },
     {
       "id": "rfa-english",
@@ -101,8 +101,8 @@
       "fullText": "French superstar Léon Marchand and US sensation Kate Douglass both set world records at the short-course world swimming championships in Beijing on Saturday.\n\nFour-time Olympic champion Marchand destroyed the men's 400m medley world record by more than two seconds to win in a stunning 3min 52.23sec to clinch gold.\n\nThe 24-year-old comfortably held off Russia's Ilia Borodin, who finished 4.38sec behind for second, and Italy's Alberto Razzetti in third.\n\nMarchand's dazzling victory, his third of the week, ended Ryan Lochte's longstanding championship record of 3min 55.5sec set in Dubai in 2010.\n\nIn the women's 400m medley, Australia's Jenna Forrester held off a challenge by China's 14-year-old star Yu Zidi to win in 4min 22.36sec.\n\nThe 23-year-old pulled ahead in the backstroke to finish 00.29 seconds faster than Yu, who set an Asian record and beat third-placed Agostina Hein of Argentina by just one-hundredth of a second.\n\nDouglass, 25, smashed the women's 50m freestyle world record - twice.\n\nShe delivered a blistering 22.65sec in the semi-finals, shaving 0.04 seconds from her time in the qualifying heats hours earlier, which had been an all-time best.\n\nThe Olympic champion later powered the United States to gold in the mixed 4x100m medley relay, anchoring the team to a 3min 24.88sec finish and a world record, lowering the mark by more than five seconds.\n\nHer team-mate Gretchen Walsh crushed the 100m butterfly with a dominant 53.20sec, edging the next best by more than a second.\n\nThe whole podium had reason to celebrate. Second-placed Roos Vanotterdijk of Belgium claimed a European record with 54.46sec and China's Zhang Yufei notched an Asian record of 54.72sec in third.\n\nFrance's Maxime Grousset won the men's 100m fly in 47.80sec, with Hungary's Hubert Kos 0.03sec behind to take silver and Switzerland's Noe Ponti grabbing bronze.\n\nAustralia's Samuel Short won gold in the men's 800m freestyle with a championship record 7min 23.18sec, edging out Ireland's Daniel Wiffen in second and Germany's Sven Schwarz in third. (AFP)\n\nEdited by Azam Khan",
       "imageUrl": null,
       "publishedAt": "2026-12-05T14:12:46.000Z",
-      "source": "RTHK English — Sport",
-      "sourceFeed": "rthk-sport",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880446-20261205.htm"
     },
     {
@@ -1448,17 +1448,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879747-20261130.htm"
     },
     {
-      "id": "a988fca949c2e5b4",
-      "title": "CE opens Interpol meet with call to tackle tech threat",
-      "excerpt": "Chief Executive John Lee on Monday called for enhanced cooperation between jurisdictions to tackle rising security threats driven by technological…",
-      "fullText": "Chief Executive John Lee on Monday called for enhanced cooperation between jurisdictions to tackle rising security threats driven by technological advancements.\n\nHe made the remarks at the opening ceremony of the Interpol general assembly, which is being held in Hong Kong for the first time.\n\nThe ceremony at the Convention and Exhibition Centre kicked off with Lee entering the venue alongside State Councillor Wang Xiaohong, Interpol President Lucas Philippe and Secretary-General Valdecy Urquiza.\n\nThe national anthem was played, followed by that of Interpol.\n\nAttendees then observed a minute of silence in memory of police officers who have lost their lives in the line of duty.\n\nIn delivering his opening remarks, Lee noted that the Hong Kong police force had pioneered an artificial intelligence analysis tool that helped take down and block more than 50,000 phishing links worldwide in an Interpol operation involving nearly 50 jurisdictions.\n\nThe force, he added, also spearheaded the creation of an international anti-scam platform, intercepting millions in criminal proceeds, and established the Hong Kong International Academy of Policing to provide hands-on training in emerging enforcement technologies.\n\nLee stressed that cross-jurisdictional cooperation must become the norm, saying no single jurisdiction can manage complex, cross-border security threats driven by rapidly advancing technology on its own.\n\n“Over the coming days of the general assembly, let's remember that our greatest strength is cooperation and collaboration built on trust,” he said.\n\n“Let's make the assembly a defining moment for Interpol and the world, a moment when jurisdictional divides are bridged through shared purpose, and when our common commitment to the rule of law secures a safer world for generations to come.”\n\nThe four-day police conference brings together more than 700 delegates from about 160 member countries.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T04:27:16.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879744-20261130.htm"
-    },
-    {
       "id": "117c327fc49debb3",
       "title": "France edge South Africa to win Nations Championship",
       "excerpt": "Theo Attissogbe scored a last-gasp try as France withstood a remarkable second-half rally from South Africa to win the inaugural…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/"
+    },
+    {
+      "id": "6069a539d29a69b7",
+      "title": "P1 school results drop next Mon",
+      "excerpt": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today. Of the 32,104…",
+      "fullText": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today.\n\nOf the 32,104 children who applied for discretionary places at government and aided primary schools, 18,148 will be offered a place.\n\nAmong them, 8,270 have siblings studying or parents working at the schools they have applied to. The remaining 9,878 have been selected according to the Points System.\n\nParents who have already activated their Primary One Admission e-Platform (ePOA) account can check the results via the e-platform from 10am on Monday.\n\nThey can also bring a copy of the paper application form and check the results at the school they applied to between 9am and 5pm.\n\nParents whose children have been offered a discretionary place should register them next Wednesday or Thursday.\n\nFor parents whose children have failed to secure a discretionary place or who have opted for Central Allocation only, the bureau will inform them in writing in mid-January 2027 to select schools for Central Allocation via ePOA from January 18 to 24, or at a designated Central Allocation Centre on January 23 or 24.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264/images/20261120130847993.jpg",
+      "publishedAt": "2026-11-19T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
     }
   ]
 }
