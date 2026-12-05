@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T10:45:20.198Z",
-  "checkedAt": "2026-12-05T11:00:44.061Z",
+  "generatedAt": "2026-12-05T11:09:35.662Z",
+  "checkedAt": "2026-12-05T11:09:35.662Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "50ac1cb95a1f89e7",
+      "title": "Senior Citizen Card era to end as JoyYou comes of age",
+      "excerpt": "Hong Kong's Senior Citizen Card is to be retired in February 2027 after more than three decades, with the JoyYou…",
+      "fullText": "Hong Kong's Senior Citizen Card is to be retired in February 2027 after more than three decades, with the JoyYou Card set to take over as proof of one's entitlements to senior concessions under a \"one card for all\" push.\n\nThe Social Welfare Department said the last day for applications by residents aged 65 or above for the Senior Citizen Card will be January 31.\n\nFirst introduced in 1994 to give residents aged 65 and above proof of age for discounts, the card is being phased out as the JoyYou Card – a personalised Octopus card used for the HK$2 public transport fare concession scheme and held by 2.72 million people aged 60 and over – gains wider merchant participation.\n\nExisting Senior Citizen Card holders can keep their cards though anyone wanting a JoyYou Card – including for schemes or offers tied to the card – still needs to apply for one separately.\n\nThe department said the Senior Citizen Card \"no longer serves a practical purpose,\" adding that its functions can be merged with those of the JoyYou Card so older residents can enjoy concessions simply by presenting their JoyYou Card.\n\nEdited by Azam Khan",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T10:59:40.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880432-20261205.htm"
+    },
     {
       "id": "6a774699726a371d",
       "title": "Tianwen-2 collects sample from Earth-circling asteroid",
@@ -786,17 +797,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880224-20261203.htm"
-    },
-    {
-      "id": "57206a41a3cd0e9f",
-      "title": "Hong Kong police eye stronger Africa ties",
-      "excerpt": "Police Commissioner Joe Chow said the Hong Kong police force is seeking to strengthen collaboration with its African counterparts following…",
-      "fullText": "Police Commissioner Joe Chow said the Hong Kong police force is seeking to strengthen collaboration with its African counterparts following a series of bilateral meetings at the Interpol General Assembly.\n\nSpeaking to reporters at the end of the four-day event on Thursday, Chow said the force held 38 bilateral meetings with countries worldwide.\n\nHe noted that Hong Kong's engagement with African countries had previously been limited by geographical distance, but stressed the importance of deepening cooperation now that transnational crime is borderless.\n\n\"We touched on how either our partners or the Hong Kong police tackle cybercrimes and financial crimes, money laundering, [these kinds] of transnational crimes and also how to combat the criminal networks,\" he said.\n\n\"At the same time, we also touch on the capacity building and professional training because we see the importance of sharing our experience, expertise or knowledge amongst each other.\"\n\nChow said a number of participants agreed to maintain exchange, and possibly sign memoranda of understanding in the future.\n\nOn the signing of a training agreement for the Hong Kong International Academy of Policing to join the Interpol Global Academy Network, Chow said he hopes to invite member countries to the academy for training.\n\nHe said the academy will host more than 20 training programmes and several leadership forums.\n\nThe police chief believes the training agreement will allow police leaders from around the world to come to the SAR to share and learn from one another.\n\nEdited by Raymond Yeung",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T12:44:56.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880212-20261203.htm"
     },
     {
       "id": "ced1da5e9e723ace",
