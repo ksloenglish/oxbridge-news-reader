@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T04:00:29.435Z",
-  "checkedAt": "2026-12-05T04:15:24.465Z",
+  "generatedAt": "2026-12-05T04:30:35.600Z",
+  "checkedAt": "2026-12-05T04:30:35.600Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "2a3fbac65421ec15",
+      "title": "US pilot rescued after F-16 jet crashes in Hormuz",
+      "excerpt": "An F-16 fighter jet crashed in the Middle East, but the pilot is “fine” and in “great shape,” US President…",
+      "fullText": "An F-16 fighter jet crashed in the Middle East, but the pilot is “fine” and in “great shape,” US President Donald Trump said.\n\nHe added on Friday that it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine months.\n\nA US official said a Saronic Corsair drone boat helped rescue the pilot after the jet went down over the Strait of Hormuz, a crucial waterway for energy shipments that has been disrupted by the conflict. The pilot is receiving medical care, the official said.\n\n“We don’t know exactly yet,” Trump said at the Ronald Reagan Presidential Library in Simi Valley, California, where he gave a speech. “It could have been hit or it could have been some kind of a problem with the plane itself. But maybe it was hit – you shoot enough, every once in a while you hit something. But he’s in good shape. Great shape, actually.”\n\nThe crash reinforces the high stakes of the US military presence in the Middle East since Trump launched the war against Iran in late February, even as the president has repeatedly claimed that military operations have ended or are “effectively over”.\n\nIt also raises new questions about how the US will respond if it blames Iran for downing the fighter jet, including whether it will renew fighting at a time when American voters have rebuked the conflict at the polls and the region fears a return to all-out war.\n\nJust this week, the Trump administration reportedly discouraged Israel from launching an attack on the Islamic Republic after Israeli Prime Minister Benjamin Netanyahu sought permission from the United States. But Trump also kept his options open.\n\n“We can go in very quickly, very soon. We can wait a little while. We can finish them off whenever we want,\" he said on Friday in California about what could come next with Iran. \"But we’re waiting for them. We’re trying to be nice. Being nice usually doesn’t work, I will tell you that up-front, but we’re trying to be nice.”\n\nAny escalation in hostilities would likely trigger significant Iranian retaliation on neighbouring Persian Gulf countries, which have ramped up diplomatic efforts to prevent a resumption of a war that has destabilised the region and sent energy prices soaring .\n\nThe rescue of the F-16 pilot is at least the second time a Saronic Corsair drone boat has helped to retrieve service members whose aircraft crashed near the Strait of Hormuz during the war.\n\nIn the first known operation of its kind by the US military, a drone boat picked up two aviators in June after their Army helicopter went down during a patrol off the coast of Oman, US Central Command said then. (AP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T04:11:23.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880404-20261205.htm"
+    },
     {
       "id": "2d0d9b919b4a36a7",
       "title": "Top court clears way for execution of Fort Hood killer",
@@ -874,17 +885,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880118-20261203.htm"
-    },
-    {
-      "id": "5da362dac89b857e",
-      "title": "Rain floods 20,000 tents for displaced Gazans: Hamas",
-      "excerpt": "Heavy rains flooded 20,000 tents housing displaced Gazans, Hamas said on Wednesday, while video footage showed Palestinians attempting to protect…",
-      "fullText": "Heavy rains flooded 20,000 tents housing displaced Gazans, Hamas said on Wednesday, while video footage showed Palestinians attempting to protect their makeshift shelters from water.\n\nResidents of Gaza are facing their fourth season of heavy rain since the start of the war that ravaged the Palestinian territory, most of them still living in displacement, in tents or makeshift shelters.\n\nAfter heavy downpours began in the Gaza Strip on Tuesday evening, Palestinian Islamist movement Hamas, which rules the territory, reported \"the flooding of more than 20,000 tents this morning, accompanied by the suffering of families, children and the elderly.\"\n\nFootage filmed in a refugee camp in Gaza City showed families standing in water up to their calves, digging trenches to protect their shelters, just metres from torrents of water gushing out of sewers.\n\nOne man tried to plug holes in his tent, while a woman was wringing out a mattress and a pillow.\n\n\"People are suffering, the children are soaked, the food supplies we were saving are spoiled now, and the clothes and mattresses are all drenched,\" said Mohammed Jneid, a displaced Palestinian in the camp.\n\nHamas accuses Israel, which controls border crossings to the territory, of obstructing \"the entry of necessary relief supplies and the immediate steps to shelter the displaced.\"\n\nA military official from Cogat, the Israeli body responsible for civilian affairs in the Palestinian territories, on Sunday acknowledged that \"tents are not the best for winter.\"\n\nHe nonetheless blamed Hamas's refusal to disarm for obstacles to reconstruction, citing the risk that materials could be used for military purposes.\n\nHe also said that more than 103,000 tents and 9,400 truckloads of winter supplies had entered the territory in recent months.\n\nAccording to the United Nations, around 1.4 million displaced Palestinians, out of a population of 2.1 million, are living in tents or makeshift shelters offering only minimal protection.\n\nDuring severe weather in early November, a nine-month-old baby died of hypothermia in a tent in Khan Younis, in southern Gaza, and five Palestinians, including three children, were killed in torrential rains. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T23:01:13.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880121-20261203.htm"
     },
     {
       "id": "0e4054e1ea2ca81f",
