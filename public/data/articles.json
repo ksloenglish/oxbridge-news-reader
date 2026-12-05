@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T14:45:26.492Z",
-  "checkedAt": "2026-12-05T14:45:26.492Z",
+  "generatedAt": "2026-12-05T15:00:33.003Z",
+  "checkedAt": "2026-12-05T15:00:33.003Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -335,6 +335,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_135413_025.html"
+    },
+    {
+      "id": "c6d7375f097992af",
+      "title": "‘Study in HK’ drive eyes top talent",
+      "excerpt": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to…",
+      "fullText": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to develop the city into an international education hub.\n\n“Apart from advancing the development of the Northern Metropolis University Town to create fresh space for international academic and research collaboration, we are adopting a multipronged approach in building the city as a magnet for international talent of high calibre by stepping up both the scale and reach of our ‘Study in Hong Kong’ initiatives,” Ms Choi said at the event.\n\nHeld ahead of the Yidan Prize Awards Ceremony on the same day, the reception preceded an event that has celebrated leading contributors to educational research and development since its inception. Ms Choi said hosting the ceremony in Hong Kong caps a year of major international education gatherings that have drawn global attention and strengthened the city’s voice in international education dialogue.\n\nShe highlighted that under the Chief Executive’s 2026 Policy Address, the annual quota for the Belt & Road Scholarship will increase to 200 places to attract more outstanding talent to Hong Kong. Ms Choi said expanding the quota will open the city’s doors to even more top students, ensuring they can thrive in an open, diverse and supportive environment.\n\nShe added that the Government is tapping into the scholarship’s growing global alumni network so graduates returning home can serve as lifelong ambassadors, encouraging peers to study or conduct research in Hong Kong.\n\nThe reception also featured a panel discussion in which Belt & Road Scholarship Student Ambassadors shared their experiences of studying in the city.\n\nSince its launch in the 2016-17 academic year, the scholarship has supported more than 980 students from 58 Belt & Road countries and regions up to the 2026-27 academic year. All awardees receive full tuition coverage for full-time, publicly funded university studies in Hong Kong.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119/images/20261205220955013.jpeg",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
     },
     {
       "id": "6db3314d4c9f224f",
@@ -973,17 +984,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_160457_533.html"
-    },
-    {
-      "id": "8927845ed7bdaac4",
-      "title": "HK cybercrime efforts praised",
-      "excerpt": "The 94th INTERPOL General Assembly wrapped up in Hong Kong today, bringing global law enforcement leaders together to tackle cross-border…",
-      "fullText": "The 94th INTERPOL General Assembly wrapped up in Hong Kong today, bringing global law enforcement leaders together to tackle cross-border crime.\n\nSpeaking at a press conference, INTERPOL Cybercrime Director Neal Jetton highlighted the value of meeting delegates in person.\n\n“This has been a great opportunity. When you have all these countries together under one roof, it allows us to connect with them, talk about their challenges, and discuss how we can work better together and how INTERPOL can support them.”\n\nHe also praised the Hong Kong Police Force, citing its technical expertise in handling complex cybercrime.\n\n“They are very good at forensics and other types of analysis. I think you can be confident that the officers here are doing everything they can to combat cybercrime in Hong Kong, China.”",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_172231_390/images/20261203193906166.jpg",
-      "publishedAt": "2026-12-02T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_172231_390.html"
     },
     {
       "id": "c9a6729a022fd7d9",
