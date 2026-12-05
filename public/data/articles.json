@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T09:15:24.385Z",
-  "checkedAt": "2026-12-05T09:30:33.310Z",
+  "generatedAt": "2026-12-05T09:45:19.140Z",
+  "checkedAt": "2026-12-05T09:45:19.140Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "62d19e8082b8ef87",
+      "title": "110,000 put on alert after hacking of accounting body",
+      "excerpt": "The Hong Kong Institute of Certified Public Accountants has reported a data breach, with the personal information of around 110,000…",
+      "fullText": "The Hong Kong Institute of Certified Public Accountants has reported a data breach, with the personal information of around 110,000 current, former and student members exposed.\n\nIn a statement, the accounting body said it detected the cybersecurity incident on Friday involving unauthorised access to personal data.\n\nThe compromised information includes names, identity document numbers, correspondence addresses, phone numbers and email addresses.\n\nThe institute said it has reported the incident to the Office of the Privacy Commissioner for Personal Data, the Accounting and Financial Reporting Council and the police.\n\nThe full scope of the impact is subject to further investigation, the institute said, adding that affected individuals will be notified.\n\nThe accounting body added that it has taken urgent remedial measures, including strengthening its firewall and network monitoring protection, resetting relevant system and account passwords, and launching a comprehensive investigation and system security assessment.\n\nMembers are urged to be on the alert for suspicious phone calls, emails, text messages or links.\n\nThe Accounting and Financial Reporting Council said it has ordered the institute to submit a report within four weeks, adding that it will closely monitor remediation efforts to ensure legal and regulatory standards are maintained and the interests of the profession and the public are protected.\n\nEdited by Azam Khan",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T09:26:22.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880421-20261205.htm"
+    },
     {
       "id": "3e0c18d86a0632e9",
       "title": "Multiple killed in Pakistan mine hostage standoff",
@@ -775,17 +786,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880212-20261203.htm"
-    },
-    {
-      "id": "208ec2e7a6b19e47",
-      "title": "Evening News on TV32 - Dec 3",
-      "excerpt": "Top stories for Thursday, Dec 3, 2026 - Police make seven arrests over a $12 million watch robbery. - The…",
-      "fullText": "Top stories for Thursday, Dec 3, 2026\n\n- Police make seven arrests over a $12 million watch robbery.\n\n- The Interpol general assembly comes to a close in Wan Chai.\n\n- The government vows to root out any abuse of staff leave following a scandal involving hawker control officers.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T12:33:03.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880229-20261203.htm"
     },
     {
       "id": "ced1da5e9e723ace",
