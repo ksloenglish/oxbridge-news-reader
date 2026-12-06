@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T12:45:18.882Z",
-  "checkedAt": "2026-12-06T13:30:34.123Z",
+  "generatedAt": "2026-12-06T13:45:18.926Z",
+  "checkedAt": "2026-12-06T13:45:18.926Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "rthk-world",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 16
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 5
+      "articleCount": 6
     },
     {
       "id": "rfa-english",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 17
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "c64a8e9b548b6c14",
+      "title": "HK rejects US joint statement on human rights",
+      "excerpt": "The SAR government on Sunday strongly condemned a statement made by the United States and a few other countries that…",
+      "fullText": "The SAR government on Sunday strongly condemned a statement made by the United States and a few other countries that smeared the territory's efforts in safeguarding national security and protecting human rights.\n\nIt said that it \"strongly condemns and must resolutely refute the untrue and biased slanders and smears\" against such efforts made in the so-called Joint Statement on the Human Rights Situation in China, which mentioned the national security offences of former media tycoon Jimmy Lai.\n\n\"The HKSAR government must stress again that the court decided the case strictly in accordance with the evidence and all applicable laws and handed down severe sentences for Lai and the other defendants in accordance with the law,\" it said.\n\n\"The government noticed foreign forces led by the US and the West keep smearing the HKSAR's law enforcement actions and judicial proceedings in Lai's case...These despicable schemes will inevitably collapse of their own accord following the impartial judgments delivered by the courts of HKSAR.\n\n\"It is however such a disgrace for the US, with some other countries, when being faced with these ironclad facts, to continue to distort the truth and maliciously attack.\"\n\nThe joint statement also mentioned former activist Joshua Wong.\n\n\"In the face of overwhelming facts and evidence, it was impossible for Wong to deny his wrongdoing,\" it said.\n\n\"In fact, apart from the present case, Wong repeatedly broke the law, including taking part in unlawful assemblies and contempt of court, demonstrating his utter disregard for the law. The punishment that he has received in accordance with the law across all these criminal cases is fully justified, and he has only himself to blame.\n\nThe government statement added that \"the HKSAR steadfastly safeguards national sovereignty, security and development interests, and fully and faithfully lives up to this top priority of the one country, two systems principle\".\n\n\"At the same time, it will firmly adhere to the principle of the rule of law and safeguard the rights and freedoms enjoyed by Hong Kong people in accordance with the law, ensuring the steadfast and successful implementation of one country, two systems.\n\n\"The HKSAR Government once again strongly urges the US and the other countries to discern facts from fallacies, respect the international law and basic norms governing international relations, and immediately stop interfering with Hong Kong matters, which are purely China's internal affairs,\" it added.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T13:26:39.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880508-20261206.htm"
+    },
     {
       "id": "a4ffbadc6d674c5d",
       "title": "Evening News on TV32 - Dec 6",
@@ -656,17 +667,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880357-20261204.htm"
     },
     {
-      "id": "9d1f93ed1de63711",
-      "title": "Evening News on TV32 - Dec 4",
-      "excerpt": "Top stories for Friday, Dec 4, 2026 - Three people are jailed for life for murdering and dismembering socialite Abby…",
-      "fullText": "Top stories for Friday, Dec 4, 2026\n\n- Three people are jailed for life for murdering and dismembering socialite Abby Choi.\n\n- More than a dozen hawker control officers are suspended and arrested for allegedly skiving off work.\n\n- Hong Kong marks Constitution Day.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T12:39:01.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880350-20261204.htm"
-    },
-    {
       "id": "ab1199646de3b820",
       "title": "Five killed in fire at Russia's nuclear research hub",
       "excerpt": "An emergency that triggered a fire at Russia's main nuclear research centre in Sarov left five people dead, the country's…",
@@ -984,17 +984,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880207-20261203.htm"
-    },
-    {
-      "id": "1b574bffe30ac4f9",
-      "title": "Ukraine hits back at Russia after deadly Kyiv attack",
-      "excerpt": "Kyiv launched hundreds of drones towards Russia overnight, a day after Moscow's strikes across Ukraine killed at least two dozen…",
-      "fullText": "Kyiv launched hundreds of drones towards Russia overnight, a day after Moscow's strikes across Ukraine killed at least two dozen people.\n\nBoth Ukraine and Russia have stepped up air attacks in recent months as the conflict between the two nations grinds through its fifth year.\n\nRussia shot down 918 Ukrainian drones overnight into Thursday across more than 20 of its regions and annexed Crimea, the defence ministry said in a statement.\n\nMoscow's mayor Sergei Sobyanin said 66 drones were destroyed near the capital.\n\nIn the Rostov region bordering Ukraine more than 70 drones were shot down and suburban train services were disrupted, according to the regional governor, Yuri Slyusar.\n\nOn Wednesday Russia carried out daytime strikes in Ukraine that killed at least 24 people, including 10 in Kyiv and six in Kharkiv, and damaged the German embassy, as well as a more than century-old theatre in Kyiv.\n\nGermany's Foreign Minister Johann Wadephul confirmed the damage to the German embassy in Kyiv, accusing Russia's President Vladimir Putin of \"duplicity\".\n\nMoscow has intensified its aerial bombardment of Ukraine as winter sets in, launching repeated strikes on the country's energy network and critical road infrastructure.\n\nUS-led efforts to broker a peace deal remain deadlocked, nearly five years after fighting began in February 2022.\n\nUkraine's National Opera suspended operations on Wednesday after the Russian strikes on the capital damaged the troupe's theatre and killed a member of the orchestra.\n\nThe more than 150-year-old establishment has largely continued performing throughout the war.\n\nThe company's artistic director Anatoly Solovyanenko said Oleksandr Yosypovych Melnyk, 80, who had played the double bass in the orchestra since 1980, was killed and several others injured in the attack.\n\nInterior Minister Ivan Vyhivskyi said \"Russia hit busy streets and intersections, as well as pedestrian areas located near parks and hypermarkets\".\n\nSeveral diplomatic properties have suffered light damage in Russian strikes, including the residence of the British ambassador this week.\n\nUS Secretary of State Marco Rubio warned that there was a growing risk the conflict would spread, highlighting how missiles and drones had already landed in Poland and other countries.\n\n\"When you add to that irregular activity, such as sabotage or potential assassinations or things of that nature, this is very, very dangerous,\" Rubio said. (AFP)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T06:50:51.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880186-20261203.htm"
     },
     {
       "id": "4116d934c8834277",
@@ -1514,17 +1503,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879753-20261130.htm"
     },
     {
-      "id": "12f263eee2a4cb71",
-      "title": "'HK ideal place to foster cross-border policing'",
-      "excerpt": "Hong Kong is well placed to foster cross-jurisdictional cooperation, Interpol Secretary-General Valdecy Urquiza has said, stressing that policing must evolve…",
-      "fullText": "Hong Kong is well placed to foster cross-jurisdictional cooperation, Interpol Secretary-General Valdecy Urquiza has said, stressing that policing must evolve to tackle emerging crime threats.\n\nSpeaking at the opening ceremony of the Interpol general assembly in Hong Kong, he pointed out that China has been a strategic partner of the organisation, noting that this marks the third time the country has hosted the annual police gathering.\n\nThis, he said, reflects China's long-standing commitment to international law enforcement cooperation.\n\nHowever, Urquiza stressed, the global threat landscape had changed profoundly since the assembly was last held in Beijing in 2017, making adaptation to tackle emerging challenges crucial.\n\n\"Crime has become more digital, more interconnected, more transnational and law enforcement cooperation has had to evolve with it,\" he said.\n\nWith Hong Kong hosting the event for the first time, he urged delegates to use the city as a platform to work together and strengthen partnerships.\n\n\"Hong Kong offers an ideal setting to bring our global network together and reinforce our commitment to practical operational law enforcement cooperation, and that's exactly what we will do starting today, discussing new capabilities, such as our new task force model, our new framework for investigative support,\" Urquiza said.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T04:37:36.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879747-20261130.htm"
-    },
-    {
       "id": "117c327fc49debb3",
       "title": "France edge South Africa to win Nations Championship",
       "excerpt": "Theo Attissogbe scored a last-gasp try as France withstood a remarkable second-half rally from South Africa to win the inaugural…",
@@ -1743,6 +1721,28 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/pacific/2026/11/20/taiwan-representative-office-png-closure/"
+    },
+    {
+      "id": "81d6f0a45ed22d79",
+      "title": "World Court finds Myanmar responsible for Rohingya genocide in landmark ruling",
+      "excerpt": "Experts say the judgment marks a historic victory for the Rohingya but enforcement remains a challenge.",
+      "fullText": "Updated on Nov. 19, 2026 at 11:21 a.m. ET\nThe International Court of Justice (ICJ) ruled on Thursday that Myanmar committed genocide against the Rohingya, in a landmark judgment that could increase diplomatic pressure on its military-led government.\nIn a 9-6 decision, the United Nations’ top court found that Myanmar had violated the 1948 Genocide Convention during a military crackdown that drove more than 730,000 Rohingya to neighboring Bangladesh in 2017.\nIt was the first time the court had found a state responsible for committing genocide.\nThe judgment comes as Myanmar’s President Min Aung Hlaing, who commanded the military during the crackdown, seeks to restore his country’s international standing.\n“This is a historic ruling. For the first time, the world court has found a state responsible for committing genocide – and the man who commanded those operations is now Myanmar’s president,” Richard Horsey, senior adviser for Asia at the Belgium-based International Crisis Group, said in a statement.\n“The Rohingya have waited nine years to hear a court say this. It will not change their lives quickly, but it puts what was done to them on the legal record, and no amount of denial in Naypyidaw can remove it.”\nUN top court rules Myanmar committed genocide against Rohingya\nICJ President Yuji Iwasawa said evidence showed that Myanmar’s security forces had killed some 10,000 Rohingya during the crackdown.\n“The Court finds that Myanmar’s security forces killed thousands of Rohingya ⁠civilians, perpetrated widespread acts ⁠of sexual violence as well as acts of ⁠extreme violence against children and ⁠attacked fleeing Rohingya ⁠as they sought to flee in large numbers to ‌Bangladesh,” Iwasawa said.\nThe court concluded that the only reasonable inference from the evidence was that Myanmar’s security forces intended to destroy a substantial part of the Rohingya population.\nIt also found that Myanmar had failed to fulfill its obligation to prevent genocide.\nThe case was brought in 2019 by The Gambia, which accused Myanmar of violating the Genocide Convention and sought to hold the Southeast Asian nation accountable for atrocities against the predominantly Muslim ethnic minority.\nMyanmar has maintained that its military operations were in response to attacks on police posts by the Arakan Rohingya Salvation Army, a Rohingya armed group.\nDiplomatic pressure\nWhile the judgment establishes Myanmar’s legal responsibility for genocide, questions remain over its practical consequences and whether other governments will reconsider their engagement with Naypyitaw.\n“Governments rolling out the red carpet for Min Aung Hlaing will now be doing so for the head of a state found responsible for genocide. Most will carry on regardless, but it will be harder to present this as business as usual,” Horsey said.\n“The court has no means of enforcing this ruling. What matters now is whether the governments engaging Naypyitaw are prepared to attach any cost to ignoring it.”\nMyanmar's Union Minister for the Ministry of the President's Office Ko Ko Hlaing attends a hearing on the day the International Court of Justice delivers its judgment in the case brought by Gambia accusing Myanmar of genocide against the Rohingya Muslim minority, in The Hague, Netherlands, Nov. 19, 2026.\n(Piroschka Van De Wouw/Reuters) Horsey added that the ruling was likely to make Myanmar’s government more defensive in its dealings with the United Nations as it sought to regain its seat at the world body.\nHuman rights advocates called on governments to use the judgment to press Myanmar to end abuses against the Rohingya.\n“The International Court of Justice’s landmark ruling is long-awaited recognition of the suffering the Rohingya have endured from Myanmar’s military. The ruling also provides a significant precedent for victims of genocide, and other grave crimes, across the world in their own quest for justice,” Maria Elena Vignoli, senior international justice counsel at New York-based Human Rights Watch, said in a statement.\nIn response to the ruling, the United Kingdom will order the expulsion of the Myanmar defense attaché and call on the U.N. Security Council to address it, the UK’s foreign secretary, Ed Miliband, said in a statement.\n“The Rohingya have endured years of appalling violence, displacement and persecution.” Miliband said. “Myanmar must comply fully with the judgement. The international community must now play its part in supporting implementation, accountability, and justice for the Rohingya.”\nUncertain future for refugees\nThe ruling comes amid a humanitarian crisis compounded by renewed fighting in Myanmar’s western Rakhine state, where the military has lost control of large areas to the Arakan Army, an ethnic Rakhine armed group.\n“Most of the land the Rohingya fled is now held by the Arakan Army, an ethnic Rakhine armed group fighting Naypyitaw. For Rohingya still in Myanmar’s Rakhine State, how the Arakan Army treats them will matter more than anything Naypyitaw says,” Horsey said.\nA Rohingya refugee gives a thumbs up while another person holds a placard following the announcement of the International Court of Justice verdict, at a refugee camp in Cox's Bazar, Bangladesh, Nov. 19, 2026.\n(Mohammad Ponir Hossain/REUTERS) Nearly 1.2 million Rohingya remain in refugee camps in Bangladesh, where international aid funding cuts have led to reductions in food rations.\n“Hopefully this ruling will be a reminder of their plight to donors, who need to step up,” Horsey said.\nVignoli urged the international community to ensure that the ruling translated into tangible improvements for the persecuted minority.\n“Myanmar should swiftly comply with the court’s judgment and end its oppression of the Rohingya. Concerned governments should strongly support the Rohingya and promote justice for atrocities, press Myanmar’s junta to comply with the judgment, and ensure the safe and voluntary return of Rohingya refugees to Myanmar.”\nEdited by Eugene Whong.\nUpdate adds Miliband’s statement.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/CAYER72FVFGK3MKU5OEVOAP4IY.jpg?auth=81d8c0b7e0b5381ce8674a9803d8d2dfcd4e27ffae9395cb06afeed7b5f14320&smart=true&width=1500",
+      "publishedAt": "2026-11-19T16:10:43.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/"
+    },
+    {
+      "id": "6069a539d29a69b7",
+      "title": "P1 school results drop next Mon",
+      "excerpt": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today. Of the 32,104…",
+      "fullText": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today.\n\nOf the 32,104 children who applied for discretionary places at government and aided primary schools, 18,148 will be offered a place.\n\nAmong them, 8,270 have siblings studying or parents working at the schools they have applied to. The remaining 9,878 have been selected according to the Points System.\n\nParents who have already activated their Primary One Admission e-Platform (ePOA) account can check the results via the e-platform from 10am on Monday.\n\nThey can also bring a copy of the paper application form and check the results at the school they applied to between 9am and 5pm.\n\nParents whose children have been offered a discretionary place should register them next Wednesday or Thursday.\n\nFor parents whose children have failed to secure a discretionary place or who have opted for Central Allocation only, the bureau will inform them in writing in mid-January 2027 to select schools for Central Allocation via ePOA from January 18 to 24, or at a designated Central Allocation Centre on January 23 or 24.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264/images/20261120130847993.jpg",
+      "publishedAt": "2026-11-19T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
     }
   ]
 }
