@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T01:00:29.143Z",
-  "checkedAt": "2026-12-06T01:00:29.143Z",
+  "generatedAt": "2026-12-06T01:09:55.318Z",
+  "checkedAt": "2026-12-06T01:09:55.318Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "ae2d52bdf6d0b013",
+      "title": "Central Kowloon bypass opens to traffic",
+      "excerpt": "The final section of the Central Kowloon bypass opened to traffic at 7 o'clock this morning. The Kowloon Bay section…",
+      "fullText": "The final section of the Central Kowloon bypass opened to traffic at 7 o'clock this morning.\n\nThe Kowloon Bay section completes the bypass and Route 6, which connects Yau Ma Tei with Tseung Kwan O.\n\nIt also links up the West Kowloon High-Speed ​​Rail Station, Kai Tak, and Kowloon East.\n\nThe toll is a flat HK$8 for all vehicles.\n\nFrom Sunday, three franchised bus routes will operate along Route 6.\n\nThe government has said at least 20 bus services will use at least part of the route by the end of the year.\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T00:57:20.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880461-20261206.htm"
+    },
     {
       "id": "b72560d076356310",
       "title": "US Army executes Fort Hood shooter Nidal Hasan",
@@ -896,17 +907,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880237-20261203.htm"
-    },
-    {
-      "id": "07d619bffb0fcbec",
-      "title": "Jury in Abby Choi trial to resume deliberations on Fri",
-      "excerpt": "An eight-member jury presiding over the murder trial of celebrity Abby Choi retired on Thursday night without reaching a verdict…",
-      "fullText": "An eight-member jury presiding over the murder trial of celebrity Abby Choi retired on Thursday night without reaching a verdict, after nearly nine hours of deliberations.\n\nDeputy High Court Judge Brian Keith instructed the jurors, comprising seven men and one woman, to stay overnight at the court, and resume deliberations in their best condition on Friday.\n\nThe panel was reminded not to discuss the case until then.\n\nChoi's mother and husband were among those present at the court on Thursday.\n\nGiving guidance to the jurors on Thursday morning, Keith said he hoped they would reach a unanimous verdict as far as practicable.\n\nOtherwise, a 7-1 or 6-2 majority would be required for a valid verdict.\n\nThe jury retired to deliberate behind closed doors shortly after 10am.\n\nAll three defendants – Choi's ex-husband Alex Kwong Kong-chi, former brother-in-law Anthony Kwong and former father-in-law Kwong Kau – had denied murdering Choi on February 21, 2023 at Lung Mei Village in Tai Po.\n\nBut they admitted preventing the lawful burial of her body.\n\nThe prosecution had told the court earlier that Choi's murder was carefully planned, with the three defendants each playing a role in the case.\n\nEdited by Raymond Yeung",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T14:06:05.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880238-20261203.htm"
     },
     {
       "id": "ced1da5e9e723ace",
