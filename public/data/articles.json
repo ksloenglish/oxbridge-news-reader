@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T09:15:22.093Z",
-  "checkedAt": "2026-12-06T09:30:27.155Z",
+  "generatedAt": "2026-12-06T09:45:19.722Z",
+  "checkedAt": "2026-12-06T09:45:19.722Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "afaa321cb33c9ca5",
+      "title": "Manulife data breach may hit 75,000 individuals",
+      "excerpt": "Manulife is among the latest victims in a recent wave of cyberattacks, as it reported a data breach that might…",
+      "fullText": "Manulife is among the latest victims in a recent wave of cyberattacks, as it reported a data breach that might involve personal data of more than 75,000 customers and agents.\n\nIn a notice posted on its website, Manulife said it identified unauthorised access to a non-customer facing application containing information on some clients and agents on Thursday.\n\nBut no passwords were compromised, it said.\n\n\"The non-customer facing application is not part of Manulife’s core technology infrastructure,\" it said.\n\n\"Our core services have not been affected and continue to operate as usual.\"\n\nThe company said it had taken immediate action to contain the unauthorised access.\n\nIt had reported the incident to relevant authorities and would notify affected individuals.\n\nThe Office of the Privacy Commissioner for Personal Data said it had been informed of the data breach, adding the application involved was mostly used by doctors to submit forms and medical data.\n\nThe incident might have affected the personal information of more than 68,000 clients and over 6,500 agents, and the company was checking the types of data impacted, it said.\n\nThe office said Manulife had blocked external access to the application and suspended its use to lower the risk of further unauthorised access.\n\nThe city's privacy watchdog said it had launched a compliance check regarding the incident.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T09:30:36.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880494-20261206.htm"
+    },
+    {
+      "id": "9fae85c5850838da",
+      "title": "Search for long-missing flight MH370 resumes",
+      "excerpt": "The search for missing Malaysia Airlines flight MH370 resumed on Sunday, families of the victims said, bringing new hope that…",
+      "fullText": "The search for missing Malaysia Airlines flight MH370 resumed on Sunday, families of the victims said, bringing new hope that the aviation mystery will be solved after more than a decade.\n\nThe Boeing 777 carrying 239 people vanished from radar screens on March 8, 2014, en route from Kuala Lumpur to Beijing, with few traces ever found.\n\nTwo-thirds of the passengers were Chinese, and the rest included Malaysians, Indonesians and Australians, as well as Indian, American, Dutch and French nationals.\n\n\"We wish to notify you that Ocean Infinity's search operations for MH370 is scheduled to resume on December 6 2026,\" a post on a Facebook group for the victims said.\n\n\"We remain hopeful that this renewed search effort will bring us closer to the answers we have all been waiting for.\"\n\nNeither Ocean Infinity – the marine exploration firm conducting the search under a \"no-find, no-fee\" deal – nor the Malaysian government responded when approached for comment.\n\nThe post said relatives will be notified \"as soon as possible\" of any significant findings or developments.\n\nThe search for MH370 is the largest in aviation history.\n\nThe previous attempt took place in two stages, beginning in March 2025, but Ocean Infinity returned empty-handed.\n\nMalaysian Transport Minister Anthony Loke said in June that the contract with Ocean Infinity had been extended until June 30, 2027, under the same terms and conditions.\n\nThis includes a \"no find, no fee\" principle, meaning Ocean Infinity will only be paid US$70 million if the wreckage is located.\n\nLoke said at the time that the extension aimed to allow the company to complete the remaining search area of around 7,500 square kilometres.\n\nIn March, on the 12th anniversary of the disappearance, families of the plane's Chinese passengers published an open letter criticising a lack of information during the last search.\n\nOcean Infinity conducted previous unsuccessful searches in 2018, as did Australia for three years until January 2017. (AFP)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T09:26:05.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880493-20261206.htm"
+    },
     {
       "id": "77a4597ee9d2b952",
       "title": "New Yorkers march to honour slain Chinese chef",
@@ -656,17 +678,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880344-20261204.htm"
     },
     {
-      "id": "52e4db9fa5165b14",
-      "title": "Beverage makers to carry the can in recycling push",
-      "excerpt": "The government is proposing a producer responsibility scheme for beverage containers that would require suppliers to meet recovery targets and…",
-      "fullText": "The government is proposing a producer responsibility scheme for beverage containers that would require suppliers to meet recovery targets and offer consumers rebates for returning plastic bottles and drink cartons.\n\nIn a paper submitted to the Legislative Council environmental affairs panel for consultation next Wednesday, the Environment and Ecology Bureau and the Environmental Protection Department said the scheme would cover beverages sold in plastic containers and cartons with capacities of between 100 millilitres and two litres, with pouch-type drinks and beverages made on site in catering premises such as bubble tea excluded.\n\nUnder the proposal, beverage suppliers would have to register with the department and report every six months on distribution numbers.\n\nThey would also have to collect used containers from the market – either by doing it themselves or by hiring a registered scheme operator – to meet legal recycling targets.\n\nThe public would receive a rebate of at least HK$0.10 for each registered container returned at designated points, mainly reverse vending machines.\n\nThe government aims to set up about 1,000 designated return points in the initial stage, covering large retail stores, government venues, public housing estates and private buildings.\n\nIt is proposing four phases of statutory recovery targets: plastic bottles would rise from 30 to 75 percent, and cartons from 10 to 50 percent.\n\nEach phase would last up to three years, and missing the target would trigger a recycling payment.\n\nThe scheme will be rolled out in stages, with the first phase covering plastic beverage containers only.\n\nBeverage cartons will be added later when recycling capacity and public participation have become more mature.\n\nThe government aims to submit subsidiary legislation to Legco in early 2028.\n\nIf it passes, a preparatory period would begin that year, followed by an adaptation period in 2029 and full implementation in 2031.\n\nAuthorities said a public consultation received more than 4,600 submissions, with over 95 percent supporting the scheme.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T09:36:23.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880325-20261204.htm"
-    },
-    {
       "id": "b44437d78cf06243",
       "title": "HK, regional markets retreat as OpenAI fuels AI fears",
       "excerpt": "Mainland and Hong Kong stock benchmarks each fell more than 1 percent on Friday to log a weekly loss as…",
@@ -984,17 +995,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880186-20261203.htm"
-    },
-    {
-      "id": "9029b008189051ea",
-      "title": "Tech giants push for urgent advanced encryption takeup",
-      "excerpt": "A coalition of US tech companies has issued an extraordinary late-night call for organisations to \"accelerate the migration\" to advanced…",
-      "fullText": "A coalition of US tech companies has issued an extraordinary late-night call for organisations to \"accelerate the migration\" to advanced encryption \"as soon as possible,\" with one executive saying online: \"Do not ignore this. Do not underestimate it.\"\n\nIn messages posted online, OpenAI, Anthropic, and Cloudflare said they were among a group of big tech firms that were \"urging organisations\" to adopt post-quantum cryptography – a standard meant to resist potential efforts to decode data by advanced quantum computers – \"and to accelerate the migration as soon as possible.\"\n\nOther signatories include Microsoft, Alphabet's Google, Oracle and Apple, according to the statements. Microsoft confirmed that it was among the signatories.\n\nGoogle, Oracle and Apple did not immediately return messages.\n\nThe unusual joint statement follows a statement from the National Security Agency saying that unspecified discoveries by leading AI companies pose \"a significant threat to ⁠cryptographic systems protecting sensitive information\".\n\nOn X, Cloudflare chief executive Matthew Prince said, \"Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\" (Reuters)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T06:45:48.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880179-20261203.htm"
     },
     {
       "id": "4116d934c8834277",
