@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T23:30:24.113Z",
-  "checkedAt": "2026-12-06T23:30:24.113Z",
+  "generatedAt": "2026-12-06T23:45:18.823Z",
+  "checkedAt": "2026-12-06T23:45:18.823Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 18
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 6
+      "articleCount": 5
     },
     {
       "id": "rfa-english",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 16
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "b1005834a45ee599",
+      "title": "Pakistan accuses India of orchestrating mine attack",
+      "excerpt": "Pakistan accused India’s spy agency on Sunday of orchestrating an attack on the Reko Diq copper and gold project in…",
+      "fullText": "Pakistan accused India’s spy agency on Sunday of orchestrating an attack on the Reko Diq copper and gold project in southwestern Pakistan, where militants killed eight hostages, including an Australian and two South Africans.\n\nInterior Minister Mohsin Naqvi said he had no doubt India’s intelligence agency, known as RAW, was behind the attack and that Pakistan had evidence to support the accusation.\n\nIndia’s Ministry of External Affairs dismissed Pakistan’s allegations as “baseless” and urged Islamabad to address its own problems and stop blaming others.\n\nNaqvi spoke during a televised news conference in Islamabad hours after Canadian mining company Barrick said it was suspending all operations at the site. The company gave no timeline for resuming work.\n\nSeparatist groups have largely targeted smaller mines and transportation routes in Balochistan, with few attacks on major projects such as Reko Diq. Some analysts said the attack marked a significant escalation in the insurgency and could jeopardise efforts to attract foreign investment.\n\nNaqvi said the attack began on Saturday when a vehicle packed with explosives blew up near the mining camp in Chagai district and militants drove into the compound in a second vehicle. Pakistani officials said the gunmen took about two dozen people hostage and recorded propaganda videos before killing eight of the captives.\n\nThe Balochistan Liberation Front, one of several separatist groups in the province, has claimed responsibility.\n\nNaqvi alleged that a representative of India’s intelligence agency met in Afghanistan’s Kandahar Province in August with Pakistani militant commander Hafiz Gul Bahadur and Baloch Liberation Army commander Bashir Zeb.\n\nNaqvi said Zeb sought help because his group was struggling to recruit fighters and that the Pakistani Taliban were told at the meeting to assist the separatists. He said intercepted communications indicated that the attackers were in touch during the assault with a handler he identified as an Indian intelligence operative.\n\nPakistan’s Foreign Ministry said late on Saturday that security forces killed all seven attackers during a rescue operation. A Pakistani soldier was also killed. Naqvi said security forces rescued 1,693 people, including foreign nationals.\n\nThe Pakistani government said a swift response prevented the gunmen from taking more hostages and that army commandos secured the camp and evacuated employees.\n\nIn a statement late Saturday, Barrick said four of its employees and four contractors were killed and their families had been notified.\n\n“We condemn this horrific attack and are devastated by the loss of our colleagues,” said Mark Hill, Barrick’s chief executive officer. “No words can express the heartbreak of the families who have lost those they love, and we are doing everything we can to support them.”\n\nSouth Africa’s Foreign Ministry confirmed that two South Africans were killed. Ministry spokesperson Nelson Kgwete condemned the “cold-blooded and heinous act of terror in the strongest possible terms.”\n\nAustralia initially said two of its citizens had been kidnapped and later confirmed that one was killed. Foreign Minister Penny Wong said “a number of other Australians affected by the attack” were safe, citing Pakistani officials. Officials in Canberra put the number of hostages at 30 but did not say where that figure came from. (AP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T23:37:45.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880536-20261207.htm"
+    },
+    {
+      "id": "4c8e9ee6aee3450b",
+      "title": "'F16 brought down by another US aircraft'",
+      "excerpt": "A preliminary assessment indicates that \"incorrect targeting\" by another American aircraft brought down a US Air Force F-16 jet near…",
+      "fullText": "A preliminary assessment indicates that \"incorrect targeting\" by another American aircraft brought down a US Air Force F-16 jet near the Strait of Hormuz on Friday, the US military said on Sunday.\n\nThe statement posted to social media by US Central Command represented the first public explanation of the downing offered by the American military.\n\n\"Centcom's preliminary assessment indicates that a US Air Force F-16 pilot conducted an emergency ejection on December 4 due to incorrect targeting by another US aircraft,\" Central Command stated.\n\n\"The incident occurred in a highly dynamic operating environment and followed multiple IRGC-initiated aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz,\" it added, referring to Iran's Islamic Revolutionary Guard Corps.\n\nA full investigation into the circumstances of the incident is ongoing, it said.\n\nThe F-16 pilot was rescued and was \"in good condition,\" the US military said on Friday. US President Donald Trump told reporters on Saturday that the rescued pilot was \"in great shape.\"\n\nIran gave conflicting accounts on Saturday, with its armed forces saying the American jet had been mistakenly shot down by another US F-16 while the semi-official Mehr news agency said the aircraft was downed by the Iranian army's 15 Khordad air defense system.\n\nA US F-15E jet was shot down ⁠over Iran in April, and one of the crewmen was rescued within hours, while US special forces recovered another days later. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T23:28:54.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880535-20261207.htm"
+    },
+    {
+      "id": "5f677eb19c2e2e2a",
+      "title": "Riyadh skyscraper struck by drone in Houthi attack",
+      "excerpt": "A drone struck a landmark skyscraper in a busy commercial district of Riyadh on Sunday evening, causing limited damage and…",
+      "fullText": "A drone struck a landmark skyscraper in a busy commercial district of Riyadh on Sunday evening, causing limited damage and no injuries, according to Saudi civil defense, in the fifth Houthi strike on an office tower in the Saudi capital since November.\n\nYemen's Houthis claimed responsibility on the Iran-backed group's Telegram channel, a day after they threatened to strike the more than 250-metre tower in response to a Saudi-led coalition attack on an oil installation in the Yemeni capital Sanaa.\n\nSaudi authorities said they had intercepted several Houthi drones launched at Riyadh on Sunday but added a projectile had hit a tower.\n\nA Reuters reporter saw a drone flying low over Riyadh on Sunday before exploding against the east-facing facade of the Faisaliah Tower, a monumental structure bearing a large glass orb that contains a restaurant and observation area.\n\nFaisaliah is Riyadh's oldest skyscraper and hosts a mixed-use complex, including an office block and a luxury shopping mall, as well as residences.\n\nFighting resumed between the Houthis and the Saudi-backed, internationally recognised Yemeni government over the summer after a years-long truce, and the Iran-aligned group has made sweeping gains on the ground, while also firing at Saudi cities.\n\nAttacks have caused damage to five Riyadh office towers in less than a month, with the Houthis declaring Saudi airspace and business hubs military areas, while Saudi authorities affirm their efforts to defend their infrastructure.\n\nA strike damaged a little-known office building just a few blocks from the Faisaliah Tower a few days ago, while the headquarters of the Saudi sovereign wealth fund was struck twice and state oil giant Aramco's offices once in November. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T23:27:47.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880534-20261207.htm"
+    },
     {
       "id": "9c013819b9c747cb",
       "title": "Israel's Eisenkot announces new government",
@@ -874,17 +907,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880277-20261204.htm"
-    },
-    {
-      "id": "74c229ba772c399e",
-      "title": "Record El Nino fuels extremes as global heat rises",
-      "excerpt": "Deserts turned green. Forests turned to ash. Livestock dying in the dust. Across the globe, an unprecedented El Nino event…",
-      "fullText": "Deserts turned green. Forests turned to ash. Livestock dying in the dust. Across the globe, an unprecedented El Nino event is reshaping weather patterns – and its peak is yet to come.\n\nEl Nino is a naturally recurring climate phenomenon but this latest episode is the strongest since modern records began in 1950, the UN's World Meteorological Organization (WMO) said on Thursday.\n\nThis cyclical warming of the tropical Pacific Ocean can alter atmospheric circulation and shift rainfall patterns, cloud and winds thousands of miles away.\n\nEl Nino does not account for every disaster but these events can tip the balance, bringing terrible drought to one region and devastating floods in another.\n\nAnd it is unfolding against an increasingly dangerous backdrop.\n\nThe planet is far hotter than it was long ago when Peruvian fishermen first named the unusual arrival of warm waters off their shores around Christmas \"El Nino de Navidad\" – or the Christmas child.\n\nThe event is not forecast to peak until December or January but its effects are already being felt, from downpours across Chile's bone-dry deserts to crop failures in central America and forest fires in Indonesia.\n\nIn May, scientists were already seeing signs of something extraordinary brewing in the Pacific and warning of a potentially unprecedented event.\n\nSea surface temperatures climbed sharply above normal, and satellite images showed a vast tongue of red and orange spreading across the blue expanse of the Pacific ocean.\n\nIn another hallmark, trade winds that normally blow east to west along the equator, gradually weakened, allowing warm surface waters to spread eastward, reinforcing El Nino conditions.\n\nBy early June, the WMO had declared El Nino underway.\n\nBut ocean temperatures – one measure of the phenomenon's strength – climbed higher as forecasts increasingly pointed to a record-breaking event by year's end.\n\nMonthly sea surface temperatures in a key zone of the Pacific smashed all-time records in September and October, according to the EU's Copernicus Climate Change Service.\n\nBy early December, the El Nino episode had \"broken away from the rest of the pack\" to become the strongest since modern datasets began, said WMO chief Celeste Saulo.\n\n\"There is nothing higher in WMO classifications than 'very strong' but it is quite clear that we are running out of superlatives for this event,\" Saulo said.\n\nScientists caution that every El Nino is different and while stronger events increase the likelihood of severe impacts, they do not guarantee them.\n\nYet major episodes often follow familiar patterns, from drought across parts of the Amazon, Indonesia and Australia to weaker monsoons in India and shifts in rainfall in the tropics.\n\nChile's Atacama – one of Earth's driest places – experienced a rare \"flowering desert\" phenomenon after heavy rain linked to El Nino, Nasa said.\n\nAcross the Central American Dry Corridor, which includes parts of Honduras, Guatemala, El Salvador, Nicaragua and Costa Rica, animals have dropped dead and crops withered from the worst drought in living memory.\n\n\"Sometimes I break down in tears. Sometimes you eat, sometimes you don't,\" said Lidia Ochoa, 76, a resident of San Lorenzo, southern Honduras.\n\nFrom Panama to Bolivia to Peru, governments have declared states of emergency.\n\nThe World Food Programme, meanwhile, warned that 49 million more people could go hungry by the end of 2027 as El Nino-driven floods, droughts and crop losses threaten food security.\n\nEl Nino has hit maize production in central America, cocoa in Ivory Coast, sugar and rice in Southeast Asia and fishing catch in Peru.\n\nIn Indonesia, forest fires have burned nearly 2.9 million hectares – an area 18 times the size of London – so far in 2026, satellite imagery monitor Nusantara Atlas said in November.\n\nThe World Weather Attribution scientific network said that climate change and El Nino were contributing factors in the blazes, which have blanketed the wider region in thick smoke for months.\n\n\"It reaches inside the house too. There's no place to breathe freely,\" said 30-year-old Dea Otavia in Palangkaraya, a city in Indonesian Borneo which has suffered from wildfire smoke.\n\nEven El Nino's peak is unlikely to bring quick relief.\n\nThe phenomenon usually delivers a temporary boost to global temperatures, with the effects felt months after the Pacific reaches its warmest point.\n\nIn November, Copernicus said El Nino was \"adding further heat to a climate already warmed by human activities.\"\n\nGlobal temperatures exceeded pre-industrial levels by more than 2C in November for the first time on record, according to data from Copernicus.\n\nEl Nino is expected to help drive temperatures higher still, with scientists saying that 2027 could become the hottest year on record. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T00:06:09.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880254-20261204.htm"
     },
     {
       "id": "dd00092efbf64eff",
@@ -1721,28 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/pacific/2026/11/20/taiwan-representative-office-png-closure/"
-    },
-    {
-      "id": "81d6f0a45ed22d79",
-      "title": "World Court finds Myanmar responsible for Rohingya genocide in landmark ruling",
-      "excerpt": "Experts say the judgment marks a historic victory for the Rohingya but enforcement remains a challenge.",
-      "fullText": "Updated on Nov. 19, 2026 at 11:21 a.m. ET\nThe International Court of Justice (ICJ) ruled on Thursday that Myanmar committed genocide against the Rohingya, in a landmark judgment that could increase diplomatic pressure on its military-led government.\nIn a 9-6 decision, the United Nations’ top court found that Myanmar had violated the 1948 Genocide Convention during a military crackdown that drove more than 730,000 Rohingya to neighboring Bangladesh in 2017.\nIt was the first time the court had found a state responsible for committing genocide.\nThe judgment comes as Myanmar’s President Min Aung Hlaing, who commanded the military during the crackdown, seeks to restore his country’s international standing.\n“This is a historic ruling. For the first time, the world court has found a state responsible for committing genocide – and the man who commanded those operations is now Myanmar’s president,” Richard Horsey, senior adviser for Asia at the Belgium-based International Crisis Group, said in a statement.\n“The Rohingya have waited nine years to hear a court say this. It will not change their lives quickly, but it puts what was done to them on the legal record, and no amount of denial in Naypyidaw can remove it.”\nUN top court rules Myanmar committed genocide against Rohingya\nICJ President Yuji Iwasawa said evidence showed that Myanmar’s security forces had killed some 10,000 Rohingya during the crackdown.\n“The Court finds that Myanmar’s security forces killed thousands of Rohingya ⁠civilians, perpetrated widespread acts ⁠of sexual violence as well as acts of ⁠extreme violence against children and ⁠attacked fleeing Rohingya ⁠as they sought to flee in large numbers to ‌Bangladesh,” Iwasawa said.\nThe court concluded that the only reasonable inference from the evidence was that Myanmar’s security forces intended to destroy a substantial part of the Rohingya population.\nIt also found that Myanmar had failed to fulfill its obligation to prevent genocide.\nThe case was brought in 2019 by The Gambia, which accused Myanmar of violating the Genocide Convention and sought to hold the Southeast Asian nation accountable for atrocities against the predominantly Muslim ethnic minority.\nMyanmar has maintained that its military operations were in response to attacks on police posts by the Arakan Rohingya Salvation Army, a Rohingya armed group.\nDiplomatic pressure\nWhile the judgment establishes Myanmar’s legal responsibility for genocide, questions remain over its practical consequences and whether other governments will reconsider their engagement with Naypyitaw.\n“Governments rolling out the red carpet for Min Aung Hlaing will now be doing so for the head of a state found responsible for genocide. Most will carry on regardless, but it will be harder to present this as business as usual,” Horsey said.\n“The court has no means of enforcing this ruling. What matters now is whether the governments engaging Naypyitaw are prepared to attach any cost to ignoring it.”\nMyanmar's Union Minister for the Ministry of the President's Office Ko Ko Hlaing attends a hearing on the day the International Court of Justice delivers its judgment in the case brought by Gambia accusing Myanmar of genocide against the Rohingya Muslim minority, in The Hague, Netherlands, Nov. 19, 2026.\n(Piroschka Van De Wouw/Reuters) Horsey added that the ruling was likely to make Myanmar’s government more defensive in its dealings with the United Nations as it sought to regain its seat at the world body.\nHuman rights advocates called on governments to use the judgment to press Myanmar to end abuses against the Rohingya.\n“The International Court of Justice’s landmark ruling is long-awaited recognition of the suffering the Rohingya have endured from Myanmar’s military. The ruling also provides a significant precedent for victims of genocide, and other grave crimes, across the world in their own quest for justice,” Maria Elena Vignoli, senior international justice counsel at New York-based Human Rights Watch, said in a statement.\nIn response to the ruling, the United Kingdom will order the expulsion of the Myanmar defense attaché and call on the U.N. Security Council to address it, the UK’s foreign secretary, Ed Miliband, said in a statement.\n“The Rohingya have endured years of appalling violence, displacement and persecution.” Miliband said. “Myanmar must comply fully with the judgement. The international community must now play its part in supporting implementation, accountability, and justice for the Rohingya.”\nUncertain future for refugees\nThe ruling comes amid a humanitarian crisis compounded by renewed fighting in Myanmar’s western Rakhine state, where the military has lost control of large areas to the Arakan Army, an ethnic Rakhine armed group.\n“Most of the land the Rohingya fled is now held by the Arakan Army, an ethnic Rakhine armed group fighting Naypyitaw. For Rohingya still in Myanmar’s Rakhine State, how the Arakan Army treats them will matter more than anything Naypyitaw says,” Horsey said.\nA Rohingya refugee gives a thumbs up while another person holds a placard following the announcement of the International Court of Justice verdict, at a refugee camp in Cox's Bazar, Bangladesh, Nov. 19, 2026.\n(Mohammad Ponir Hossain/REUTERS) Nearly 1.2 million Rohingya remain in refugee camps in Bangladesh, where international aid funding cuts have led to reductions in food rations.\n“Hopefully this ruling will be a reminder of their plight to donors, who need to step up,” Horsey said.\nVignoli urged the international community to ensure that the ruling translated into tangible improvements for the persecuted minority.\n“Myanmar should swiftly comply with the court’s judgment and end its oppression of the Rohingya. Concerned governments should strongly support the Rohingya and promote justice for atrocities, press Myanmar’s junta to comply with the judgment, and ensure the safe and voluntary return of Rohingya refugees to Myanmar.”\nEdited by Eugene Whong.\nUpdate adds Miliband’s statement.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/CAYER72FVFGK3MKU5OEVOAP4IY.jpg?auth=81d8c0b7e0b5381ce8674a9803d8d2dfcd4e27ffae9395cb06afeed7b5f14320&smart=true&width=1500",
-      "publishedAt": "2026-11-19T16:10:43.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/"
-    },
-    {
-      "id": "6069a539d29a69b7",
-      "title": "P1 school results drop next Mon",
-      "excerpt": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today. Of the 32,104…",
-      "fullText": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today.\n\nOf the 32,104 children who applied for discretionary places at government and aided primary schools, 18,148 will be offered a place.\n\nAmong them, 8,270 have siblings studying or parents working at the schools they have applied to. The remaining 9,878 have been selected according to the Points System.\n\nParents who have already activated their Primary One Admission e-Platform (ePOA) account can check the results via the e-platform from 10am on Monday.\n\nThey can also bring a copy of the paper application form and check the results at the school they applied to between 9am and 5pm.\n\nParents whose children have been offered a discretionary place should register them next Wednesday or Thursday.\n\nFor parents whose children have failed to secure a discretionary place or who have opted for Central Allocation only, the bureau will inform them in writing in mid-January 2027 to select schools for Central Allocation via ePOA from January 18 to 24, or at a designated Central Allocation Centre on January 23 or 24.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264/images/20261120130847993.jpg",
-      "publishedAt": "2026-11-19T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
     }
   ]
 }
