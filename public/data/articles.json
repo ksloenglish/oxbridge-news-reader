@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T08:30:23.288Z",
-  "checkedAt": "2026-12-06T08:30:23.288Z",
+  "generatedAt": "2026-12-06T08:45:20.298Z",
+  "checkedAt": "2026-12-06T08:45:20.298Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "rthk-world",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 6
+      "articleCount": 5
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "994663dd2be2d72b",
+      "title": "Minister orders close watch on Route 6 rush hour",
+      "excerpt": "Transport minister Mable Chan has instructed authorities to pay close attention to traffic conditions on Route 6 during peak hours…",
+      "fullText": "Transport minister Mable Chan has instructed authorities to pay close attention to traffic conditions on Route 6 during peak hours on Monday – the first working day after its full commissioning.\n\nThe route connecting Yau Ma Tei with Tseung Kwan O was completed at 7am on Sunday with the opening of the final section of the Central Kowloon Bypass.\n\nIn a social media post, the Transport and Logistics Bureau said Chan was briefed on the final preparations for the full opening of Route 6 and learnt that the route was operating smoothly.\n\nChan said the full commissioning of Route 6 was the result of many years of effort, and thanked staff and frontline workers.\n\nShe also asked relevant departments to monitor traffic on Monday to ensure people can get to their destinations smoothly.\n\nThe Transport Department, meanwhile, said overall traffic and toll collection operations have been smooth since the full opening of the bypass.\n\nThe department said its Emergency Transport Coordination Centre monitored real-time traffic conditions, including traffic on road sections connecting existing road networks, such as Yau Ma Tei Interchange and Lam Tin Interchange.\n\nIt added that traffic on major trunk roads, such as Kwun Tong Bypass and Kwun Tong Road, had been mostly normal.\n\nThe Commissioner for Transport Winnie Tse said Route 6 aims to achieve effective traffic diversion.\n\nShe said the Kowloon Bay Section of the bypass was expected to relieve about 10 percent of the Kwun Tong Bypass traffic, benefitting more road users.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T08:18:29.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880483-20261206.htm"
+    },
     {
       "id": "612034e3692c6275",
       "title": "FEHD tightens approval system for union activities",
@@ -651,8 +662,8 @@
       "fullText": "The Constitution offers the fundamental legal basis for national development planning, Chief Executive John Lee said at a symposium on Friday marking Constitution Day.\n\nThe CE said the Constitution provides the legal foundation for the country to formulate, review and implement development plans.\n\nHe noted that the National Development Planning Law, passed in March, explicitly requires Hong Kong to align with national planning – providing a solid legal basis for the city's first five-year plan.\n\nLee said the plan is a \"phased deployment\" of the Constitution's fundamental task of national rejuvenation, combining what the country needs with what Hong Kong does best.\n\n\"On the journey towards the great rejuvenation of the Chinese nation, Hong Kong is a participant, a contributor – and above all, a beneficiary,\" he said.\n\n\"As one of the world's key windows for understanding our country, we must seize the important milestone of the SAR's 30th anniversary, enter a new stage of governance and prosperity, and take control of our narrative.\n\n\"We must tell the good story of Hong Kong, the story of 'one country, two systems' – its successful implementation and institutional strengths – and above all, the good story of our country.\"\n\nHe stressed the importance of education relating to the Constitution and the Basic Law for the next generation, so young people understand where the SAR's constitutional order comes from and find their role in national development.\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-04T08:19:53.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880328-20261204.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/"
-    },
-    {
-      "id": "6069a539d29a69b7",
-      "title": "P1 school results drop next Mon",
-      "excerpt": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today. Of the 32,104…",
-      "fullText": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today.\n\nOf the 32,104 children who applied for discretionary places at government and aided primary schools, 18,148 will be offered a place.\n\nAmong them, 8,270 have siblings studying or parents working at the schools they have applied to. The remaining 9,878 have been selected according to the Points System.\n\nParents who have already activated their Primary One Admission e-Platform (ePOA) account can check the results via the e-platform from 10am on Monday.\n\nThey can also bring a copy of the paper application form and check the results at the school they applied to between 9am and 5pm.\n\nParents whose children have been offered a discretionary place should register them next Wednesday or Thursday.\n\nFor parents whose children have failed to secure a discretionary place or who have opted for Central Allocation only, the bureau will inform them in writing in mid-January 2027 to select schools for Central Allocation via ePOA from January 18 to 24, or at a designated Central Allocation Centre on January 23 or 24.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264/images/20261120130847993.jpg",
-      "publishedAt": "2026-11-19T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
     }
   ]
 }
