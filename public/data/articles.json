@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T16:15:20.740Z",
-  "checkedAt": "2026-12-06T16:15:20.740Z",
+  "generatedAt": "2026-12-06T16:30:31.819Z",
+  "checkedAt": "2026-12-06T16:30:31.819Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -324,6 +324,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/never-ignore-7-hidden-warning-signs-identity-theft"
+    },
+    {
+      "id": "1a855e93b68f003b",
+      "title": "Hospital data breach probed",
+      "excerpt": "The Department of Health announced today that it is following up on an internet security incident reported by Hong Kong…",
+      "fullText": "The Department of Health announced today that it is following up on an internet security incident reported by Hong Kong Baptist Hospital on December 4 involving unauthorised access to personal data on the hospital’s website.\n\nExpressing deep concern over the breach, the department immediately launched an investigation. According to information from Baptist Hospital, its internal review revealed that personal data – including names, sex, dates of birth, telephone numbers, correspondence addresses and email addresses – was accessed without authorisation last month, and the hospital has notified relevant law enforcement agencies, regulatory authorities and affected individuals.\n\nThe department has urged Baptist Hospital to take appropriate measures to ensure the incident does not disrupt its operations and clinical services. It has also directed the hospital to submit a detailed investigation report within four weeks.\n\nThe department said its investigation is ongoing. Depending on its findings, it will assess whether Baptist Hospital has contravened the Private Healthcare Facilities Ordinance or the Code of Practice for Private Hospitals, and take appropriate regulatory action if necessary.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261206/20261206_221105_193/images/20261206222434307.jpg",
+      "publishedAt": "2026-12-05T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261206/20261206_221105_193.html"
     },
     {
       "id": "48e73c1b1c3a9858",
@@ -940,17 +951,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_171022_373.html"
-    },
-    {
-      "id": "d8d6a4e2b3a2c0d2",
-      "title": "SB: Govt keeping social order stable",
-      "excerpt": "The Security Bureau stated today that over the past year, the Hong Kong Special Administrative Region Government’s measures have kept…",
-      "fullText": "The Security Bureau stated today that over the past year, the Hong Kong Special Administrative Region Government’s measures have kept social order stable and facilitated the sound development of the city’s economy and business environment.\n\nThe bureau stressed that risks endangering national security have not been completely eliminated, and society must stay vigilant at all times.\n\nIt reiterated that safeguarding national security is a constitutional duty of the Hong Kong SAR and a shared obligation of all Chinese people, including Hong Kong compatriots, adding that everyone must abide by the law. It said law enforcement agencies have consistently acted in accordance with the law to ensure that national security and the public interests of society are protected.\n\nThe bureau highlighted that the Police Force’s National Security Department has taken various enforcement actions, including arresting a number of people suspected of having committed offences endangering national security. Meanwhile, the Judiciary has exercised its independent judicial power in trying cases involving national security.\n\nIn the past year, the bureau added, various anti-China and destabilising elements have been convicted of offences endangering national security. It said this shows that even though the overall situation in Hong Kong society has returned to stability, external forces and local elements endangering national security can still spread misleading information, inciting hatred or confrontation, and that risks endangering national security remain.\n\nThe bureau said society must not forget the “colour revolution” and “black-clad violence” of 2019 in Hong Kong, even though the wounds have healed, and must in particular guard against anyone engaging in acts and activities that endanger national security under the guise of freedom of the press, freedom of information, or freedom of speech.\n\nIt added that in the case of Lai Chee-ying case, by controlling Apple Daily he incited sentiment and misled the public under the cloak of journalistic work. Although he and a number of other anti-China and destabilising elements are now behind bars, tactics of “soft resistance” remain commonplace to this day, with various elements acting to smear the central authorities and the Hong Kong SAR Government by taking things out of context, distorting the facts, exploiting social issues, disasters and other topics to create division, and attempting to undermine social stability and security.\n\nThe bureau said the Government had recently taken note of individuals and organisations who have absconded overseas reaching out to local networks through foreign media or other means, echoing one another and exploiting social issues to incite sentiment and attempt to destabilise Hong Kong.\n\nIt stressed that all sectors of the community must stay vigilant at all times to bring order out of chaos in their respective capacities, and to steadfastly safeguard national security.\n\nThe bureau said that reviewing the Hong Kong SAR’s work on safeguarding national security on the eve of Constitution Day carries special significance. The Hong Kong SAR Government will continue to promote the spirit of the Constitution, resolutely uphold the constitutional order of the Hong Kong SAR established by the Constitution and the Basic Law, and safeguard national security in all respects.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_230841_317/images/20261203232414592.jpg",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_230841_317.html"
     },
     {
       "id": "dfc4116abc523545",
