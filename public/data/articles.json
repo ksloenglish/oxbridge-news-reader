@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T10:00:33.940Z",
-  "checkedAt": "2026-12-06T12:30:26.923Z",
+  "generatedAt": "2026-12-06T12:45:18.882Z",
+  "checkedAt": "2026-12-06T12:45:18.882Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a4ffbadc6d674c5d",
+      "title": "Evening News on TV32 - Dec 6",
+      "excerpt": "Top stories for Sunday, Dec 6, 2026 - The final section of the Central Kowloon Bypass opens to traffic amid…",
+      "fullText": "Top stories for Sunday, Dec 6, 2026\n\n- The final section of the Central Kowloon Bypass opens to traffic amid much fanfare.\n\n- Insurance firm Manulife reports a data breach potentially involving 75,000 clients and agents.\n\n- Severe flooding hits Peru and Ecuador.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T12:26:04.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880505-20261206.htm"
+    },
     {
       "id": "afaa321cb33c9ca5",
       "title": "Manulife data breach may hit 75,000 individuals",
@@ -665,17 +676,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880340-20261204.htm"
-    },
-    {
-      "id": "8c8db422b65e20c6",
-      "title": "'More help for middle-income families over childbirth'",
-      "excerpt": "The government has been urged to offer more support to middle-income families amid efforts to boost the city's birth rate…",
-      "fullText": "The government has been urged to offer more support to middle-income families amid efforts to boost the city's birth rate.\n\nThe call by the Hong Kong Future Economy Institute came after its study showed that they benefit the least from the government's pro-birth incentives.\n\nIt said low-income households benefit from the Working Family Allowance and means-tested aid and wealthier families gain the most from child tax allowances, whereas middle-income families earn too much to qualify for the allowance but too little to make full use of the tax breaks.\n\n\"We've seen middle-income families not benefiting as much compared to other income groups on tax allowances and also means-tested payments, and hence, perhaps a more direct form of support like cash payments will be able to fill the gap for these specific groups of families,\" said Dawn Chan, the institute's honorary fellow.\n\n\"What that means is, on top of, for example, our baby bonus initiative, that same system, we could perhaps extend that and provide additional cash incentives for their children, and extend, for example, the age at which children are eligible for those.\"\n\nMichael Wong, the institute's founding director, said there was evidence that cash-based support has a bigger effect for the second and third child in terms of boosting fertility.\n\nThe group called on the government to introduce a non-means-tested child allowance as well as more childcare places with longer hours, among other measures.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T10:09:57.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880344-20261204.htm"
     },
     {
       "id": "b44437d78cf06243",
