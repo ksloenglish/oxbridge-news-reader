@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T04:15:18.548Z",
-  "checkedAt": "2026-12-06T04:30:26.209Z",
+  "generatedAt": "2026-12-06T04:45:19.737Z",
+  "checkedAt": "2026-12-06T04:45:19.737Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "d26aa5e37d6b69d8",
+      "title": "Hundreds of SMEs sign up for free AI security scans",
+      "excerpt": "Nearly 300 small and medium-sized enterprises have signed up for free, one-off artificial intelligence security scans due to begin Monday…",
+      "fullText": "Nearly 300 small and medium-sized enterprises have signed up for free, one-off artificial intelligence security scans due to begin Monday, authorities said, amid a recent wave of cyberattacks in Hong Kong.\n\nThe Digital Policy Office and the Hong Kong Computer Emergency Response Team Coordination Centre are offering the service to help SMEs and non-governmental organisations identify vulnerabilities in high-risk systems early.\n\nSpeaking on a Commercial Radio programme on Sunday, Daniel Cheung, Acting Commissioner for Digital Policy, said applications opened on December 1 and, as of Saturday noon, his office had received nearly 300 applications for the one-off service.\n\n\"In this one-time scan, beyond the scanning itself, we need enterprises to commit to patching the vulnerabilities. After patching, we will help them rescan to confirm whether the vulnerabilities have been fixed. We hope this will help SMEs, especially as they face this wave of AI-enabled attacks,\" he said.\n\n\"They may be at a loss and may not know who can help them immediately. They are somewhat different from large enterprises. Large enterprises may be aware of the risk and arrange for companies to help them. SMEs facing this new type of attack may indeed feel anxious.\"\n\nCheung added that the Digital Policy Office had already spearheaded AI security scans for high-risk, internet-facing government systems, with no major issues detected so far.\n\nHong Kong has seen numerous cyberattacks, from hospitals and universities to insurance companies, with the most recent reported case being an attack on the Water Supplies Department’s electronic application system.\n\nSpeaking on the same programme, Privacy Commissioner Ada Chung said her office had investigated as quickly as possible and identified some common points.\n\n\"In some of the large organisations, their own systems were actually fine and were not attacked; the problem lay with the third-party service provider,\" she said.\n\n\"We have also seen cases involving smaller organisations whose systems had not been updated in time — for example, their firewalls were already outdated, leaving vulnerabilities that hackers exploited to launch attacks.”\n\nChung urged organisations to review their systems and carry out any patching work.\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T04:11:35.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880471-20261206.htm"
+    },
     {
       "id": "5ce214deea7cae9c",
       "title": "Fed expected to raise rates this week",
@@ -687,17 +698,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880291-20261204.htm"
-    },
-    {
-      "id": "c8573b124c43588d",
-      "title": "Absconders working to destabilise HK, govt warns",
-      "excerpt": "The Security Bureau warned on Thursday that some people and organisations who had absconded overseas have been seeking to destabilise…",
-      "fullText": "The Security Bureau warned on Thursday that some people and organisations who had absconded overseas have been seeking to destabilise Hong Kong.\n\nA spokesman said some have been reaching out to local networks through foreign media or online, exploiting social issues and disasters to incite the public.\n\nThe spokesman urged the community to stay on guard against anyone engaging in acts that endanger national security under the guise of freedom of the press or freedom of speech.\n\nIn a statement, he said tactics of soft resistance \"remain commonplace to this day, smearing the Central Authorities and the HKSAR Government by taking things out of context or even distorting the facts, exploiting individual social issues, disasters and other topics to incite sentiment and create division, and attempting to destabilise Hong Kong through disasters and undermine social stability and security.\"\n\nThe SAR Government will continue to resolutely uphold the constitutional order and safeguard national security in all respects, the spokesman said.\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T00:44:48.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880278-20261204.htm"
     },
     {
       "id": "5c8819f581fa1712",
