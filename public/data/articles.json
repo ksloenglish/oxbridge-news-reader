@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T18:15:20.473Z",
-  "checkedAt": "2026-12-06T23:16:40.998Z",
+  "generatedAt": "2026-12-06T23:30:24.113Z",
+  "checkedAt": "2026-12-06T23:30:24.113Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "9c013819b9c747cb",
+      "title": "Israel's Eisenkot announces new government",
+      "excerpt": "Gadi Eisenkot, the ex-military chief seeking to oust Israeli Prime Minister Benjamin Netanyahu, informed Israel's president on Sunday that he…",
+      "fullText": "Gadi Eisenkot, the ex-military chief seeking to oust Israeli Prime Minister Benjamin Netanyahu, informed Israel's president on Sunday that he has formed a government, with a confidence vote on the new government expected within days.\n\nThe confidence vote by the parliament, or Knesset, must be held within a week and will determine whether Eisenkot and his coalition of centrist, right and left-wing parties will unseat Netanyahu and his far-right partners.\n\nThat could set the stage for a turn in Israeli policy toward the Palestinians and in the region.\n\nEisenkot has pledged to crack down on surging settler violence in the occupied West Bank and vowed to cooperate with US President Donald Trump's postwar Gaza plan. He has also stated that he does not see an imminent need to restart US-Israeli attacks on Iran, for which Netanyahu has lobbied.\n\nEisenkot was tapped to form a government after Israel's inconclusive October 27 election, in which neither he and his allies, nor Netanyahu and his partners, won a majority in the 120-seat Knesset.\n\nHowever, Eisenkot is betting he can form a minority government with just the 47 seats secured by his centre-right Yashar party and its allies.\n\n\"We have no choice but to form a new government first – an emergency government – and then continue negotiations to broaden it from a position of stability and strength,\" Eisenkot said.\n\n\"We will make every effort to broaden the government, both before it is sworn in and afterward.\"\n\nEisenkot said on Friday that he will seek another election if he fails to broaden his ruling coalition after taking office.\n\nA minority government would be inherently fragile, but it would allow Eisenkot to take ⁠office and end Netanyahu's premiership.\n\nTo do that, his new government would need to win a simple majority in a parliament confidence vote – meaning more votes in favour than against.\n\nWhile the prime minister's Likud party is still the largest in parliament, Netanyahu faces a Knesset majority intent on unseating him after one of the country's most tumultuous eras.\n\nAn Eisenkot-led minority government is widely expected to be backed by most of the 19 members of Israel's Arab-led parties, giving him enough votes.\n\nAfter Eisenkot's announcement, both Arab parties offered congratulations. Likud said that Eisenkot has opted to form a government backed by Israel's enemies.\n\nTo shore up further support, Eisenkot has been negotiating a coalition deal with ultra-Orthodox United Torah Judaism (UTJ). Eisenkot's Yashar is also set to match Likud's 27 seats by absorbing a smaller allied faction. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T23:15:13.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880532-20261207.htm"
+    },
     {
       "id": "1a6d1e6fd18c7c0e",
       "title": "$650 3D-printed robotic hand could change robotics",
@@ -874,17 +885,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880254-20261204.htm"
-    },
-    {
-      "id": "9b240cd429d5f4d3",
-      "title": "Nvidia chief acknowledges chips being smuggled abroad",
-      "excerpt": "Nvidia boss Jensen Huang faced a bruising Senate grilling on Thursday, admitting that the company's powerful chips were being smuggled…",
-      "fullText": "Nvidia boss Jensen Huang faced a bruising Senate grilling on Thursday, admitting that the company's powerful chips were being smuggled abroad.\n\nThe admission came before the Senate Banking Committee, in Huang's first public testimony since the sex and security scandal – which has also ensnared the White House – erupted last month.\n\n\"Regretfully, I do believe that computers are being smuggled with our chips in it,\" Huang told the lawmakers, two days after he was questioned behind closed doors for nearly 12 hours by members of the US House of Representatives.\n\nHe blamed a \"very complicated\" supply chain, saying Nvidia sells chips to computer makers who assemble them with other companies' components before selling the machines to data centres or cloud providers.\n\nHuang had resigned following revelations of an affair with Alice Huang, a former executive of Singaporean cloud firm Megaspeed, whom US officials have accused of having links to Chinese intelligence, an allegation Beijing denies. He was later reinstated as CEO at US President Donald Trump’s insistence.\n\nMegaspeed, which bought billions of dollars' worth of Nvidia chips, is under investigation by US and Singaporean authorities for potentially smuggling some of those chips into China. Megaspeed has said that it conducted \"lawful business.\"\n\nPublicly acknowledging his affair with Alice Huang for the first time, the Nvidia CEO told lawmakers that he had sex with her but did not believe he had provided sensitive information to her and that he did not believe her to be a Chinese spy, echoing statements he made to House lawmakers in a closed-door session on Tuesday.\n\nHe said only after the relationship ended did she seek a job with Nvidia.\n\n\"She asked my team to host a meeting where she could talk about the type of things she's interested in,\" he said. \"She thought that Nvidia's position in China really needed to be enhanced... She had some good ideas.\"\n\nHe also reiterated his belief that Nvidia itself \"has not sold restricted chips to any customer it believed was diverting or would divert chips to China.\"\n\nBut lawmakers are probing whether the leak of highly restricted chips constitutes a serious threat to US national security – and whether Huang has been telling the truth.\n\n\"You can be part of the clean-up crew or the cover-up crew,\" the committee's chairman, Republican Senator Tim Scott, told Huang in his opening statement.\n\n\"We are going to find out who knew what and when. We are going to find out if national security was jeopardised wittingly or unwittingly,\" Scott said.\n\nHe warned Huang to \"think carefully\" before answering.\n\nIn his own opening statement, Huang said he \"did not see clearly enough, until recently, Nvidia's place in geopolitics.\"\n\n\"America must win the global AI competition. This is imperative for our national security and our economic prosperity,\" he said.\n\nDemocratic Senator Ruben Gallego accused Huang of putting profits before his country.\n\n\"I think you sold out your country,\" Gallego said. \"You sold us out just to keep that stock market high.\"\n\nDemocratic Senator Elizabeth Warren described the situation at the hearing as a \"huge national security scandal and a huge corruption scandal.\"\n\nTrump holds millions of US dollars of Nvidia stock through his investment accounts, according to his financial disclosures.\n\nThe White House says Trump's investments are managed independently by outside financial institutions and denies any conflict of interest.\n\nBut Huang confirmed to senators that Nvidia donated US$25 million for Trump's controversial ballroom project, which has drawn suspicions of corruption.\n\nThe donation came a couple of months before the administration allowed sales of Nvidia's H200 chips to China.\n\nHuang resigned on November 12 only to be reinstated 11 days later by the board under pressure from Trump, as AI-linked shares plummeted on Wall Street. (Agencies)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T23:57:43.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880258-20261204.htm"
     },
     {
       "id": "dd00092efbf64eff",
