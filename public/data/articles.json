@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T03:45:23.004Z",
-  "checkedAt": "2026-12-07T03:45:23.004Z",
+  "generatedAt": "2026-12-07T04:00:42.841Z",
+  "checkedAt": "2026-12-07T04:00:42.841Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a10241bf8c15f0c3",
+      "title": "New bypass section 'diverts Kowloon East traffic'",
+      "excerpt": "Transport minister Mable Chan said the Kowloon Bay section of the Central Kowloon Bypass has recorded more than 20,000 vehicle…",
+      "fullText": "Transport minister Mable Chan said the Kowloon Bay section of the Central Kowloon Bypass has recorded more than 20,000 vehicle trips since it opened to traffic on Sunday.\n\nThe opening of the section completed the bypass and Route 6 that connects Yau Ma Tei with Tseung Kwan O.\n\nSpeaking to reporters on Monday after inspecting traffic conditions on the first working day for the new section, Chan said traffic conditions on Route 6 have been smooth.\n\nThe newly opened Kowloon Bay section has achieved traffic diversion, she said.\n\n\"We have noticed that the section helped divert traffic in Kowloon East, with a particularly immediate effect in the traffic volume on Kwun Tong Bypass which had reduced by 15 percent than before,\" Chan said.\n\nShe said there were no longer long queues at Kwun Tong Bypass or Tseung Kwan O Tunnel during peak hours on Monday.\n\nThe secretary for transport and logistics went on to say that the Transport Department had deployed 150 staff to monitor traffic conditions and make quick response in case of any emergencies.\n\nChan said 80 temporary road signs had been installed along Route 6.\n\nAs drivers are demanding clearer instructions, the authorities would add signage or make adjustments, she said.\n\nAs for bus services, Chan said three franchised routes are now operating along Route 6, connecting Tseung Kwan O with Cheung Sha Wan, Tsuen Wan and the airport, and that 20 routes will use at least part of the route by the end of the year.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T03:42:41.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880566-20261207.htm"
+    },
     {
       "id": "024bae64ab010041",
       "title": "'Signage on new route needs improvement'",
@@ -830,17 +841,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880365-20261204.htm"
-    },
-    {
-      "id": "073461fe688fe6c2",
-      "title": "Cathay extends Dubai, Riyadh flight suspension",
-      "excerpt": "Cathay Pacific has extended its suspension of flights to and from Dubai and Riyadh until March 27, citing the latest…",
-      "fullText": "Cathay Pacific has extended its suspension of flights to and from Dubai and Riyadh until March 27, citing the latest developments in the Middle East.\n\nThe move pushes back the previous end date of January 31.\n\nThe city's flagship carrier said affected passengers will be offered the choice to rebook, reroute or refund their tickets.\n\nPassengers have until May 31 to make a new booking, and they will have to travel by July 31.\n\nCathay said it would continue to closely monitor the evolving situation in the Middle East.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T13:50:38.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880362-20261204.htm"
     },
     {
       "id": "ab1199646de3b820",
