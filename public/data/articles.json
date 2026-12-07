@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T03:15:18.732Z",
-  "checkedAt": "2026-12-07T03:15:18.732Z",
+  "generatedAt": "2026-12-07T03:30:33.734Z",
+  "checkedAt": "2026-12-07T03:30:33.734Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "024bae64ab010041",
+      "title": "'Signage on new route needs improvement'",
+      "excerpt": "Signage along the westbound section of the newly opened Central Kowloon Bypass from Tseung Kwan O needs improvement as the…",
+      "fullText": "Signage along the westbound section of the newly opened Central Kowloon Bypass from Tseung Kwan O needs improvement as the directions are not clear enough and may cause confusion, according to DAB lawmaker Chan Han-pan.\n\nChan, who chairs the Legco transport panel, said he had tried the new road and found the traffic flow generally smooth on Monday, and that he believed it would help divert traffic away from the Kwun Tong Bypass and Lung Cheung Road.\n\nHe also said he would raise the signage issue with the Transport Department.\n\n\"Overall, if it's eastbound, there's nothing much special, because it's just one route to Tseung Kwan O. On the other hand, coming out of Tseung Kwan O, if you're not particularly familiar with the roads, I reckon there's still room for improvement there,\" he said during an RTHK programme.\n\n\"For instance, some spots point towards Yau Ma Tei, others towards the Western Harbour Crossing and some towards the Eastern Harbour Crossing. So between the Eastern and Western crossings, or, those destination names, it might get a bit confusing for people.\" he said.\n\nThe Central Kowloon Bypass (Kowloon Bay section) opened on Sunday, completing the 12.5-kilometre Route 6 linking Yau Ma Tei and Tseung Kwan O.\n\nChan noted that three franchised bus routes currently run along the full length of Route 6, and bus companies could make use of data from the first few days – including the overall time saved – to make adjustments and to have more routes serve the new road.\n\nBased on the latest figures on Monday morning, journeys from Tsuen Wan West to Tseung Kwan O save about 15 minutes, KMB's operations director Kelvin Yeung said, while the first bus out of Tseung Kwan O reached the Tsuen Wan West terminus in about 70 minutes, down from more than 90 to 100 minutes previously – about 25 minutes faster.\n\nYeung said KMB will look at passenger numbers before reviewing whether to add trips or extend service hours.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T03:17:27.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880559-20261207.htm"
+    },
     {
       "id": "862f1866f0c5ab9f",
       "title": "HK rises as rate hikes loom, US starts 23-hour trading",
@@ -830,17 +841,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880362-20261204.htm"
-    },
-    {
-      "id": "bb786d1db9ee1d79",
-      "title": "HKMU says cyberattack affected 670,000",
-      "excerpt": "Hong Kong Metropolitan University (HKMU) on Friday confirmed a data breach after hackers broke into its IT systems, making it…",
-      "fullText": "Hong Kong Metropolitan University (HKMU) on Friday confirmed a data breach after hackers broke into its IT systems, making it the latest institution in the city to be hit by a cyberattack.\n\nThe Office of the Privacy Commissioner for Personal Data (PCPD) said it received notification of the data leak on November 9.\n\nPreliminary information indicated that the incident involved a hacker intrusion, with unauthorised people illegally breaking into the university’s IT systems.\n\nThe watchdog said HKMU confirmed that more 670,000 people could potentially be impacted.\n\nThe compromised personal data may include student numbers, Chinese and English names, dates of birth, and Hong Kong identity card and passport numbers.\n\nAccording to the PCPD, the university has disabled the functions of the affected systems and isolated them.\n\nIt has also required affected users to reset their passwords, blocked suspicious IP addresses and engaged digital forensics experts to assist in the investigation.\n\nAs of Thursday, the PCPD received two enquiries and two complaints related to the incident.\n\nIn response to media enquiries, HKMU said it attached great importance to the incident, offered apologies to those potentially affected and had provided relevant security advice to them.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T12:44:35.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880357-20261204.htm"
     },
     {
       "id": "ab1199646de3b820",
