@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T14:15:21.371Z",
-  "checkedAt": "2026-12-07T14:30:34.247Z",
+  "generatedAt": "2026-12-07T14:45:23.472Z",
+  "checkedAt": "2026-12-07T14:45:23.472Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -500,6 +500,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261207/20261207_103936_343.html"
+    },
+    {
+      "id": "f2cfc974fd346eb1",
+      "title": "HK, Belarus sign legal deal",
+      "excerpt": "Acting Secretary for Security Michael Cheuk and Deputy Minister of Justice of the Republic of Belarus Stepuro Irina today signed…",
+      "fullText": "Acting Secretary for Security Michael Cheuk and Deputy Minister of Justice of the Republic of Belarus Stepuro Irina today signed a bilateral agreement on mutual legal assistance (MLA) in criminal matters on behalf of the Hong Kong Special Administrative Region and Belarus.\n\nThe agreement contains the essential features and safeguards of international agreements of this type. Assistance covered includes identifying and locating persons, serving documents, taking evidence, executing requests for search and seizure, providing information, confiscating proceeds of crime, and more.\n\nUnder the Basic Law, the Hong Kong SAR Government – with the authorisation of the Central People's Government – can make appropriate arrangements with foreign states for reciprocal juridical assistance.\n\nSpeaking at the signing ceremony, Mr Cheuk said: “Hong Kong has been sparing no effort in deepening our bilateral co-operation, complementing existing international mechanisms and enhancing our collective capacity to bring offenders to justice.\n\n“The signing of the agreement on MLA today represents an important step forward in legal co-operation between Hong Kong and Belarus.”",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261207/20261207_203939_565/images/20261207221833857.jpg",
+      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261207/20261207_203939_565.html"
     },
     {
       "id": "ae3a00ddc83ff3e0",
@@ -1127,17 +1138,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/holiday-shopping-data-delete-before-years-end"
-    },
-    {
-      "id": "bf26307a5d506c1b",
-      "title": "13 hawker staff held over fraud",
-      "excerpt": "Director of Food & Environmental Hygiene Albert Yuen today announced the immediate interdiction of 13 hawker control officers, with half…",
-      "fullText": "Director of Food & Environmental Hygiene Albert Yuen today announced the immediate interdiction of 13 hawker control officers, with half of their emoluments withheld, following their arrests on suspicion of conspiracy to defraud.\n\nThe 13 officers range in rank from Principal Hawker Control Officer to Assistant Hawker Control Officer.\n\nSpeaking to the media this afternoon, Mr Yuen said the Food & Environmental Hygiene Department (FEHD)’s preliminary investigation indicated that on seven occasions between August and November, these officers applied to the department in the name of two staff unions, in their capacity as office-bearers, to participate in union matters.\n\nThey are suspected of fraudulently obtaining departmental approval for release from duty under false pretences, as well as being absent from duty without authorisation by using the approved time allocated for union activities to attend to private matters.\n\nThe FEHD previously reported the case to Police and has been actively co-operating with them in the investigation.\n\nMr Yuen noted that, following a comprehensive analysis of the information currently available, the department considers that there is sufficient evidence indicating that these officers were involved in misconduct and breaches of regulations. Consequently, the FEHD has interdicted all of them from duty effective today and commenced formal disciplinary proceedings.\n\nAccording to the amended Public Service (Administration) Order and the Public Service (Disciplinary) Regulation taking effect today, half of their emoluments will be withheld during the interdiction period pending investigation. Mr Yuen said this is the strictest arrangement applicable under such circumstances.\n\nHe added that any act of deliberate deception, abuse of the system, and breach of the trust placed in the officers by the department and the public seriously contravenes the standards of integrity and conduct expected of civil servants. The FEHD will follow up rigorously and will not tolerate any substantiated misconduct.\n\nIn addition to actively co-operating with Police, the FEHD will continue its in-depth investigation into the incident and promptly follow up on the disciplinary proceedings. It will also review management and supervisory responsibilities and continue to deepen management reforms across all fronts to enhance the department’s overall management and service standards.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_160607_098/images/20261204172843778.jpg",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_160607_098.html"
     },
     {
       "id": "eda13f9223186183",
