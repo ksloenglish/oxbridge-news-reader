@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T13:15:24.069Z",
-  "checkedAt": "2026-12-07T13:15:24.069Z",
+  "generatedAt": "2026-12-07T13:30:28.783Z",
+  "checkedAt": "2026-12-07T13:30:28.783Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "054e0df6fdabb3fc",
+      "title": "Incoming HKBU head to put community trust first",
+      "excerpt": "Hong Kong Baptist University (HKBU)’s incoming president Francis Chan said his first priority will be to build trust among staff…",
+      "fullText": "Hong Kong Baptist University (HKBU)’s incoming president Francis Chan said his first priority will be to build trust among staff, students and alumni so the institution can agree on a shared direction for its future.\n\nChan was named the new head of the university in Kowloon Tong on Monday following a global search for its next chief.\n\nThe former dean of the Chinese University of Hong Kong (CUHK)’s Faculty of Medicine will succeed current president Alexander Wai, whose term ends on July 31.\n\nIn an interview with RTHK on Monday, Chan said he would adopt a humble attitude and work with all stakeholders.\n\n\"I have a great deal to learn from them. Taking on this important responsibility should not depend on my direction alone,\" he said.\n\n\"I need to understand their views and build consensus so that we can move forward together.”\n\nChan said his recent campus visits with stakeholders had been brief, but he found them \"very friendly\" and \"down-to-earth\".\n\nHe said he felt everyone was \"of one mind\" in wanting HKBU to build on its 70 years of achievements and make a greater contribution in teaching, research and other areas.\n\nAsked why he had sought the HKBU post despite his long association with CUHK and no prior ties to HKBU, Chan said he saw similarities between HKBU and CUHK’s Faculty of Medicine.\n\n\"When both were first established, they were not widely known. You could even say their circumstances were very humble, and they grew from there,\" he said.\n\n\"At this stage, I saw that everyone had faced many difficulties, but step by step they moved forward and grew.\"\n\nHe added that his grassroots background had not held him back or limited his development, and that HKBU’s whole-person education closely matched his own philosophy.\n\nChan, who is a world-renowned clinician-scientist, believes he can bring fresh perspectives and thinking to HKBU and help its research and other achievements flourish.\n\nHe said he felt both apprehensive and grateful about his new responsibilities, and thanked the presidential search committee and the university council for their trust.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T13:17:26.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880640-20261207.htm"
+    },
     {
       "id": "067ef12c4de2769c",
       "title": "SpaceX, Tesla 'terminate discussions' on merger",
@@ -599,17 +610,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880472-20261206.htm"
-    },
-    {
-      "id": "d26aa5e37d6b69d8",
-      "title": "Hundreds of SMEs sign up for free AI security scans",
-      "excerpt": "Nearly 300 small and medium-sized enterprises have signed up for free, one-off artificial intelligence security scans due to begin on…",
-      "fullText": "Nearly 300 small and medium-sized enterprises have signed up for free, one-off artificial intelligence security scans due to begin on Monday, authorities said, amid a recent wave of cyberattacks in Hong Kong.\n\nThe Digital Policy Office and the Hong Kong Computer Emergency Response Team Coordination Centre are offering the service to help SMEs and non-governmental organisations identify vulnerabilities in high-risk systems early.\n\nSpeaking on a Commercial Radio programme on Sunday, Daniel Cheung, Acting Commissioner for Digital Policy, said applications opened on December 1 and, as of Saturday noon, his office had received nearly 300 applications for the one-off service.\n\n\"In this one-time scan, beyond the scanning itself, we need enterprises to commit to patching the vulnerabilities. After patching, we will help them rescan to confirm whether the vulnerabilities have been fixed. We hope this will help SMEs, especially as they face this wave of AI-enabled attacks,\" he said.\n\n\"They may be at a loss and may not know who can help them immediately. They are somewhat different from large enterprises. Large enterprises may be aware of the risk and arrange for companies to help them. SMEs facing this new type of attack may indeed feel anxious.\"\n\nCheung added that the Digital Policy Office had already spearheaded AI security scans for high-risk, internet-facing government systems, with no major issues detected so far.\n\nHong Kong has seen numerous cyberattacks, from hospitals and universities to insurance companies, with the most recent reported case being an attack on the Water Supplies Department’s electronic application system.\n\nSpeaking on the same programme, Privacy Commissioner Ada Chung said her office had investigated as quickly as possible and identified some common points.\n\n\"In some of the large organisations, their own systems were actually fine and were not attacked; the problem lay with the third-party service provider,\" she said.\n\n\"We have also seen cases involving smaller organisations whose systems had not been updated in time — for example, their firewalls were already outdated, leaving vulnerabilities that hackers exploited to launch attacks.”\n\nChung urged organisations to review their systems and carry out any patching work.\n\nEdited by Robert Kemp",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T04:11:35.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880471-20261206.htm"
     },
     {
       "id": "5ce214deea7cae9c",
