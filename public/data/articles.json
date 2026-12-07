@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T07:45:19.090Z",
-  "checkedAt": "2026-12-07T08:00:30.987Z",
+  "generatedAt": "2026-12-07T08:15:26.102Z",
+  "checkedAt": "2026-12-07T08:15:26.102Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -95,6 +95,17 @@
   ],
   "articles": [
     {
+      "id": "994522418a5f5617",
+      "title": "Think tank calls for solar power boost in NM",
+      "excerpt": "The Our Hong Kong Foundation on Monday urged the government to push forward the development of solar power plants in…",
+      "fullText": "The Our Hong Kong Foundation on Monday urged the government to push forward the development of solar power plants in the Northern Metropolis in a bid to boost renewable energy generated in the SAR.\n\nThe think tank said local renewable energy currently only accounts for less than one percent of the city's fuel mix for electricity generation – far lower than the government’s target of 7.5 - 10 percent by 2035.\n\n\"Developing local renewable energy actually is an indispensable strategy because it would help Hong Kong to strengthen our energy security,\" said Pascal Siu, the head of green and sustainability at the foundation.\n\n\"The other point is to diversify electricity transmission risk.\n\n\"At the same time, I think local [renewable energy] can also help hedge against fuel price volatility and also help meet an increasing need from data centres or corporates to have more like green energy and to fulfil their ESG goals.\"\n\nThe think tank said the Northern Metropolis brings opportunities to the development of large-scale solar power plants.\n\nAround 500 hectares of land across the Northern Metropolis have the potential for developing solar farms, where more than 400 million kilowatt-hours of electricity could be generated per year, it said.\n\nThe foundation called on the government to offer preferential policies to encourage land owners or private developers to build solar farms.\n\nAuthorities are also urged to set up a cross-departmental task force on solar power development, streamlining approval procedures and providing technical guidelines.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T08:01:51.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880599-20261207.htm"
+    },
+    {
       "id": "af365f823f3411b2",
       "title": "China raises alert as snowfall, storms to hit north",
       "excerpt": "The National Meteorological Center issued a blue alert for snowstorms on Monday, forecasting heavy snowfalls across multiple regions of the…",
@@ -109,7 +120,7 @@
       "id": "9a6a4052c8d7cc38",
       "title": "Over 30 injured as KMB buses collide in San Po Kong",
       "excerpt": "Two KMB buses collided in San Po Kong shortly after noon on Monday, police said, leaving more than 30 people…",
-      "fullText": "Two KMB buses collided in San Po Kong shortly after noon on Monday, police said, leaving more than 30 people injured.\n\nThe crash involving buses Nos. 84M and 11C occurred near Rhythm Garden, a housing estate on Choi Hung Road.\n\nAt least 33 people were initially reported to have been hurt, with ambulance crews treating them at the scene.\n\nThe route 84M bus connects Chevalier Garden in Ma On Shan with Lok Fu, while route 11C operates between Sau Mau Ping and Chuk Yuen Estate.\n\nOnline photos showed that the windscreen of the 11C bus was dented and cracked.\n\nEdited by Edmond Fong",
+      "fullText": "Two KMB buses collided in San Po Kong shortly after noon on Monday, police said, leaving more than 30 people injured.\n\nThe crash involving buses No. 84M and 11C occurred near Rhythm Garden, a housing estate on Choi Hung Road.\n\nAt least 33 people were initially reported to have been hurt, with ambulance crews treating them at the scene.\n\nThe route 84M bus connects Chevalier Garden in Ma On Shan with Lok Fu, while route 11C operates between Sau Mau Ping and Chuk Yuen Estate.\n\nOnline photos showed that the windscreen of the 11C bus was dented and cracked.\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-07T07:27:15.000Z",
       "source": "RTHK English — Local",
@@ -676,17 +687,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880429-20261205.htm"
-    },
-    {
-      "id": "62d19e8082b8ef87",
-      "title": "110,000 put on alert after hacking of accounting body",
-      "excerpt": "The Hong Kong Institute of Certified Public Accountants has reported a data breach, with the personal information of around 110,000…",
-      "fullText": "The Hong Kong Institute of Certified Public Accountants has reported a data breach, with the personal information of around 110,000 current, former and student members exposed.\n\nIn a statement, the accounting body said it detected the cybersecurity incident on Friday involving unauthorised access to personal data.\n\nThe compromised information includes names, identity document numbers, correspondence addresses, phone numbers and email addresses.\n\nThe institute said it has reported the incident to the Office of the Privacy Commissioner for Personal Data, the Accounting and Financial Reporting Council and the police.\n\nThe full scope of the impact is subject to further investigation, the institute said, adding that affected individuals will be notified.\n\nThe accounting body added that it has taken urgent remedial measures, including strengthening its firewall and network monitoring protection, resetting relevant system and account passwords, and launching a comprehensive investigation and system security assessment.\n\nMembers are urged to be on the alert for suspicious phone calls, emails, text messages or links.\n\nThe Accounting and Financial Reporting Council said it has ordered the institute to submit a report within four weeks, adding that it will closely monitor remediation efforts to ensure legal and regulatory standards are maintained and the interests of the profession and the public are protected.\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T09:26:22.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880421-20261205.htm"
     },
     {
       "id": "3e0c18d86a0632e9",
