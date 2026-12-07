@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T05:30:26.338Z",
-  "checkedAt": "2026-12-07T05:30:26.338Z",
+  "generatedAt": "2026-12-07T05:45:23.434Z",
+  "checkedAt": "2026-12-07T05:45:23.434Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 5
+      "articleCount": 4
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "5e524616919a35e0",
+      "title": "Evaluation of drugs 'to go first tier with new centre'",
+      "excerpt": "Chief Executive John Lee said the new Centre for Medical Products Regulation marks an important step towards establishing Hong Kong…",
+      "fullText": "Chief Executive John Lee said the new Centre for Medical Products Regulation marks an important step towards establishing Hong Kong as an international hub for health and medical innovation.\n\nOfficiating at an inauguration conference for the centre on Monday, he said its mission is to protect public health and help bring safe, effective and high-quality medical products to patients sooner.\n\n\"Drawing on Hong Kong's strengths and international connections, we will foster regulatory collaboration and support medical innovation,\" Lee said.\n\nHe said the nation's 15th Five-Year Plan calls for accelerating the building of a healthy nation as part of its \"Healthy China\" action plan and explicitly supports Hong Kong's development as an international innovation and technology centre.\n\nThe SAR's first five-year plan, published in September, ties in with the national strategy, Lee stressed.\n\nA key part of that plan, he said, is the establishment of the centre, to build and reform a system of self-assessment and regulation for drugs and medical devices and to develop Hong Kong into an internationally recognised regulatory authority.\n\nLee said the reform will provide a clearer development path for medical innovation and build public confidence in new products and therapies with the goal of protecting public health and bringing safe, effective and quality innovative products to patients earlier.\n\nThe centre, he pointed out, will drive \"first-tier approval\", namely self-assessment of new drug registrations.\n\nIn the past, Hong Kong's drug approval system was only a \"second-tier\" one, requiring new drug applications to present registration certificates from two or more specified reference regulatory authorities, which limited the city's initiative in medical innovation, Lee said.\n\nThe current-term government has already upgraded the system to the \"1+\" mechanism, under which a new drug can be registered in Hong Kong with just one reference authority's approval, he said, provided it meets requirements on local clinical data and is endorsed by local experts – but this still fell short of full self-assessment.\n\nThanking the Health Bureau and the Department of Health for their efforts, Lee said that in three years Hong Kong had moved from \"second-tier approval\" to \"1+\" and on to launching \"first-tier approval\", a pace more than twice as fast as many other places, greatly expanding patients' drug choices while shortening the time for clinical application of innovative drugs.\n\nHe said Hong Kong will build a world-class, modern regulatory environment that, while ensuring the safety, quality and efficacy of medical products, speeds up the clinical application of innovative drugs and devices and supports the biomedical technology industry, helping innovative products go global and attract investment.\n\nHong Kong, Lee stressed, looks forward to deepening collaboration with mainland authorities responsible for drug and device safety regulation, promoting the translation of research outcomes and jointly advancing the national biomedical and medical device industry, contributing to the building of a Healthy China.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T05:29:18.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880577-20261207.htm"
+    },
     {
       "id": "9298a71ede476b5e",
       "title": "'US to oversee cryptography work by leading AI labs'",
@@ -416,8 +427,8 @@
     {
       "id": "d26aa5e37d6b69d8",
       "title": "Hundreds of SMEs sign up for free AI security scans",
-      "excerpt": "Nearly 300 small and medium-sized enterprises have signed up for free, one-off artificial intelligence security scans due to begin Monday…",
-      "fullText": "Nearly 300 small and medium-sized enterprises have signed up for free, one-off artificial intelligence security scans due to begin Monday, authorities said, amid a recent wave of cyberattacks in Hong Kong.\n\nThe Digital Policy Office and the Hong Kong Computer Emergency Response Team Coordination Centre are offering the service to help SMEs and non-governmental organisations identify vulnerabilities in high-risk systems early.\n\nSpeaking on a Commercial Radio programme on Sunday, Daniel Cheung, Acting Commissioner for Digital Policy, said applications opened on December 1 and, as of Saturday noon, his office had received nearly 300 applications for the one-off service.\n\n\"In this one-time scan, beyond the scanning itself, we need enterprises to commit to patching the vulnerabilities. After patching, we will help them rescan to confirm whether the vulnerabilities have been fixed. We hope this will help SMEs, especially as they face this wave of AI-enabled attacks,\" he said.\n\n\"They may be at a loss and may not know who can help them immediately. They are somewhat different from large enterprises. Large enterprises may be aware of the risk and arrange for companies to help them. SMEs facing this new type of attack may indeed feel anxious.\"\n\nCheung added that the Digital Policy Office had already spearheaded AI security scans for high-risk, internet-facing government systems, with no major issues detected so far.\n\nHong Kong has seen numerous cyberattacks, from hospitals and universities to insurance companies, with the most recent reported case being an attack on the Water Supplies Department’s electronic application system.\n\nSpeaking on the same programme, Privacy Commissioner Ada Chung said her office had investigated as quickly as possible and identified some common points.\n\n\"In some of the large organisations, their own systems were actually fine and were not attacked; the problem lay with the third-party service provider,\" she said.\n\n\"We have also seen cases involving smaller organisations whose systems had not been updated in time — for example, their firewalls were already outdated, leaving vulnerabilities that hackers exploited to launch attacks.”\n\nChung urged organisations to review their systems and carry out any patching work.\n\nEdited by Robert Kemp",
+      "excerpt": "Nearly 300 small and medium-sized enterprises have signed up for free, one-off artificial intelligence security scans due to begin on…",
+      "fullText": "Nearly 300 small and medium-sized enterprises have signed up for free, one-off artificial intelligence security scans due to begin on Monday, authorities said, amid a recent wave of cyberattacks in Hong Kong.\n\nThe Digital Policy Office and the Hong Kong Computer Emergency Response Team Coordination Centre are offering the service to help SMEs and non-governmental organisations identify vulnerabilities in high-risk systems early.\n\nSpeaking on a Commercial Radio programme on Sunday, Daniel Cheung, Acting Commissioner for Digital Policy, said applications opened on December 1 and, as of Saturday noon, his office had received nearly 300 applications for the one-off service.\n\n\"In this one-time scan, beyond the scanning itself, we need enterprises to commit to patching the vulnerabilities. After patching, we will help them rescan to confirm whether the vulnerabilities have been fixed. We hope this will help SMEs, especially as they face this wave of AI-enabled attacks,\" he said.\n\n\"They may be at a loss and may not know who can help them immediately. They are somewhat different from large enterprises. Large enterprises may be aware of the risk and arrange for companies to help them. SMEs facing this new type of attack may indeed feel anxious.\"\n\nCheung added that the Digital Policy Office had already spearheaded AI security scans for high-risk, internet-facing government systems, with no major issues detected so far.\n\nHong Kong has seen numerous cyberattacks, from hospitals and universities to insurance companies, with the most recent reported case being an attack on the Water Supplies Department’s electronic application system.\n\nSpeaking on the same programme, Privacy Commissioner Ada Chung said her office had investigated as quickly as possible and identified some common points.\n\n\"In some of the large organisations, their own systems were actually fine and were not attacked; the problem lay with the third-party service provider,\" she said.\n\n\"We have also seen cases involving smaller organisations whose systems had not been updated in time — for example, their firewalls were already outdated, leaving vulnerabilities that hackers exploited to launch attacks.”\n\nChung urged organisations to review their systems and carry out any patching work.\n\nEdited by Robert Kemp",
       "imageUrl": null,
       "publishedAt": "2026-12-06T04:11:35.000Z",
       "source": "RTHK English — Local",
@@ -684,8 +695,8 @@
       "fullText": "Hong Kong's pilot scheme for resolving sports disputes is gaining traction in its first year, having already settled four cases with over a dozen more currently being processed.\n\nSpeaking on a Commercial Radio programme, Deputy Secretary for Justice Horace Cheung said the strong early uptake shows athletes and sports bodies were actively turning to the scheme as a faster, lower-cost alternative to court battles.\n\nConfidentiality is a crucial component of the scheme, he noted, giving parties the confidence to come forward and address their disputes.\n\n\"For athletes and coaches, given their relationships with sports associations – and the fact that these associations are often very sensitive about such matters – the prospect of a dispute being aired publicly in open court is the worst-case scenario,\" Cheung said.\n\n\"It could cause significant damage to their reputations. Therefore, the principle of confidentiality is very important.\"\n\nLaunched late last year, the Pilot Scheme on Sports Dispute Resolution – which makes up of 53 mediators and 43 arbitrators from 23 jurisdictions – serves as the city's first dedicated mechanism for sports-related conflicts, operating on a \"mediation first, arbitration next\" model.\n\nApplications and evidence are submitted through an online platform, which Cheung said is especially convenient for athletes training or competing overseas.\n\nHe added that the initiative is central to Hong Kong's broader push to establish itself as an international hub for sports law.\n\n\"Our objective is to establish Hong Kong as an international hub for legal dispute resolution, and the resolution of sports-related disputes is a key part of this vision,\" Cheung said.\n\n\"Over the next few years, we aim to actively build an ecosystem for sports dispute resolution here in Hong Kong – ensuring that when it comes to resolving sports disputes, especially within Asia, Hong Kong is the go-to destination.\"\n\nIn a further boost for that goal, the Asian Sports Lawyers Association, led by the Olympic Council of Asia, will sign an agreement on Tuesday to establish its headquarters and secretariat in the city.\n\nEdited by Azam Khan",
       "imageUrl": null,
       "publishedAt": "2026-12-05T07:26:19.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880417-20261205.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/pacific/2026/11/23/png-bougainville-independence-vote/"
-    },
-    {
-      "id": "f67b63b802bd4b77",
-      "title": "CE meets WorldSkills HK team",
-      "excerpt": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception…",
-      "fullText": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception co-organised by the Government and the Vocational Training Council (VTC). He congratulated all contestants on their dedication and tireless efforts in preparing for and competing in the event.\n\nHeld in Shanghai from September 22 to 27, the 48th WorldSkills Competition saw the Hong Kong, China delegation send 41 competitors across 37 trades – setting new records for both team size and trade participation.\n\nThe delegation secured 15 awards in total, comprising a silver medal in Rail Vehicle Technology and 14 medallions for excellence across other trades.\n\nIn his remarks, Mr Lee noted that the event is hailed as the “Skills Olympics”, where Hong Kong’s representatives faced fierce competition from more than 1,400 contestants representing nearly 70 countries and regions.\n\nHe applauded the team for their superb craftsmanship and fighting spirit in achieving Hong Kong’s best-ever results, showcasing the outstanding talent of the city’s younger generation to the world and telling Hong Kong’s story through their actions.\n\nThe Chief Executive also pointed out that Hong Kong’s First Five-Year Plan explicitly calls for promoting the high-quality development of vocational and professional education and training, calling it a vital pillar of the local education system.\n\nHe added that the Government is implementing the strategy of “fostering industry-institution collaboration and diversified development” to offer young people of varying aspirations and abilities flexible, high-quality pathways for learning and career advancement.\n\nThe Government will continue working closely with the VTC and all sectors of society to expand career opportunities for young people, enabling them to apply their skills and realise their potential, Mr Lee said.\n\nDuring the reception, the award-winning competitors shared their competition experiences and insights.\n\nAmong them was Tang Kwong-tai, who won silver in Rail Vehicle Technology and was named Team Hong Kong’s top scorer. He said he felt deeply proud to stand on the podium and bring honour to Hong Kong, adding that the training and competition had been immensely beneficial to his railway engineering career.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452/images/20261123182327812.jpg",
-      "publishedAt": "2026-11-22T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452.html"
     }
   ]
 }
