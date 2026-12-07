@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T10:00:32.152Z",
-  "checkedAt": "2026-12-07T10:00:32.152Z",
+  "generatedAt": "2026-12-07T10:15:21.153Z",
+  "checkedAt": "2026-12-07T10:15:21.153Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "f06c6ee5a2ea73a4",
+      "title": "Politburo meeting highlights technological revolution",
+      "excerpt": "China has promised to lead a new round of technological revolution and industrial transformation, according to a Politburo meeting on…",
+      "fullText": "China has promised to lead a new round of technological revolution and industrial transformation, according to a Politburo meeting on Monday.\n\nThe meeting was chaired by President Xi Jinping – also general secretary of the Communist Party of China Central Committee – to analyse and study the economic work of 2027 and make arrangements to improve Party conduct and combat corruption.\n\nThe Politburo also stressed the need to give priority to the strategies of expanding domestic demand and putting employment first, and implement proactive and impactful macro policies, according to Xinhua News Agency.\n\nIt said Beijing will pursue a more \"proactive and effective\" fiscal policy, along with an appropriately accommodative monetary policy.\n\nIn a symposium held on Friday, Xi said the world's second-largest economy \"has posted generally stable performance, made progress while ensuring stability, and advanced toward innovation-driven, high-quality development\", and that \"the major targets for economic and social development will be successfully accomplished\". (Reporting by Xinhua)\n\nEdited by Altis Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T09:58:26.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880611-20261207.htm"
+    },
     {
       "id": "6f67bd98528fc406",
       "title": "HK stocks rise as policy support lifts property sector",
@@ -1622,17 +1633,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879782-20261130.htm"
-    },
-    {
-      "id": "88ec779fa6943a38",
-      "title": "China-Pakistan friendship 'broader than outer space'",
-      "excerpt": "Pakistan's first person in orbit and the first foreigner to board China's space station was effusive in his praise of…",
-      "fullText": "Pakistan's first person in orbit and the first foreigner to board China's space station was effusive in his praise of his five-day mission, celebrated as a milestone for both countries.\n\n\"Words can't capture the magnitude of this magnificent experience,\" Zeeshan Ali, the 40-year-old pilot who worked as a payload specialist, said after the Shenzhou-23 spacecraft touched down just before dawn at the Dongfeng Landing Site in northern China.\n\nHe thanked the Chinese and Pakistani governments for making the mission possible, adding that the friendship between the two nations was now \"broader than the outer space\".\n\nHis trip aboard the Shenzhou-24 spacecraft to the Tiangong space station, where he helped conduct four experiments, has been a landmark moment for his country's science ambitions, hailed by Pakistan's Prime Minister Shehbaz Sharif and commanding headlines at home.\n\nIt has also been one of Beijing's most high-profile efforts in space diplomacy thus far.\n\nChina is promoting Tiangong as a hub for international cooperation while the Nasa-led International Space Station faces possible retirement by 2030.\n\nSpace cooperation between China and Pakistan dates back to the early 1990s.\n\nChina has launched Pakistani satellites and a Pakistani-built rover is also set to fly on a Chinese lunar mission around 2028.\n\nAli returned to Earth with two Shenzhou-23 crew members Zhang Zhiyuan: commander of the return mission, and Lai Ka-ying, the first astronaut from Hong Kong and the country's fourth female space traveller. (Reuters)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T07:23:33.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879765-20261130.htm"
     },
     {
       "id": "117c327fc49debb3",
