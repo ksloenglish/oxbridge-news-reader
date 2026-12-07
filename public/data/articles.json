@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T09:00:40.937Z",
-  "checkedAt": "2026-12-07T09:15:22.409Z",
+  "generatedAt": "2026-12-07T09:30:32.105Z",
+  "checkedAt": "2026-12-07T09:30:32.105Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "402890f6609cda79",
+      "title": "Ex-CUHK dean set to take over Baptist University reins",
+      "excerpt": "A former dean of medicine has been recommended as the sole candidate to lead Hong Kong Baptist University from next…",
+      "fullText": "A former dean of medicine has been recommended as the sole candidate to lead Hong Kong Baptist University from next year.\n\nFrancis Chan, former dean of the Chinese University of Hong Kong’s faculty of medicine, emerged as the final candidate after the Kowloon Tong institution conducted a global search for its next head.\n\nHe's set to succeed current president Alexander Wai, who became the university’s sixth president and vice-chancellor in February 2021 and would be finishing his term on July 31.\n\nOn Monday morning, Chan met with various stakeholders, including alumni and council members, at the Kowloon Tong campus.\n\nAfter the meeting, Chow Sak-ying, a member of the Hong Kong Baptist University Foundation, described Chan as humble and said his medical background could support the institution’s future development.\n\nShe quoted Chan as saying he \"is not the smartest or most capable person\" but hopes to bring together the smartest and most capable talents around him, and that the work requires teamwork and cannot be handled by one person alone.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T09:11:10.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880602-20261207.htm"
+    },
     {
       "id": "994522418a5f5617",
       "title": "Think tank calls for solar power boost in NM",
@@ -687,17 +698,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880437-20261205.htm"
-    },
-    {
-      "id": "50ac1cb95a1f89e7",
-      "title": "Senior Citizen Card era to end as JoyYou comes of age",
-      "excerpt": "Hong Kong's Senior Citizen Card is to be retired in February 2027 after more than three decades, with the JoyYou…",
-      "fullText": "Hong Kong's Senior Citizen Card is to be retired in February 2027 after more than three decades, with the JoyYou Card set to take over as proof of one's entitlements to senior concessions under a \"one card for all\" push.\n\nThe Social Welfare Department said the last day for applications by residents aged 65 or above for the Senior Citizen Card will be January 31.\n\nFirst introduced in 1994 to give residents aged 65 and above proof of age for discounts, the card is being phased out as the JoyYou Card – a personalised Octopus card used for the HK$2 public transport fare concession scheme and held by 2.72 million people aged 60 and over – gains wider merchant participation.\n\nExisting Senior Citizen Card holders can keep their cards though anyone wanting a JoyYou Card – including for schemes or offers tied to the card – still needs to apply for one separately.\n\nThe department said the Senior Citizen Card \"no longer serves a practical purpose,\" adding that its functions can be merged with those of the JoyYou Card so older residents can enjoy concessions simply by presenting their JoyYou Card.\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T10:59:40.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880432-20261205.htm"
     },
     {
       "id": "6a774699726a371d",
