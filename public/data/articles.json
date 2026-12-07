@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T13:00:52.231Z",
-  "checkedAt": "2026-12-07T13:00:52.231Z",
+  "generatedAt": "2026-12-07T13:15:24.069Z",
+  "checkedAt": "2026-12-07T13:15:24.069Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 14
+      "articleCount": 15
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "067ef12c4de2769c",
+      "title": "SpaceX, Tesla 'terminate discussions' on merger",
+      "excerpt": "SpaceX and Tesla were unable to reach an agreement on a merger and have terminated talks, a US filing said…",
+      "fullText": "SpaceX and Tesla were unable to reach an agreement on a merger and have terminated talks, a US filing said on Monday, calling off what could have been one of the largest corporate tie-ups ever.\n\nTech billionaire Elon Musk said in October that special committees had been formed in his two biggest companies to study a merger.\n\nBut those committees \"have been unable to reach agreement on the terms, including among other things, with respect to valuation,\" according to a US Securities and Exchange Commission filing by Tesla.\n\n\"Accordingly, the companies have terminated discussions regarding a potential business combination,\" the EV maker said, adding that it has dissolved the special committee and terminated the engagement of advisors.\n\nMusk is chief executive of both companies, and also serves as chairman and chief technology officer of SpaceX.\n\nHe earlier said the two companies could gain from working together on AI software, chip design, robotics and space-based computing.\n\nMusk founded SpaceX in 2002 to cut the cost of reaching space and one day bring humans to Mars, and a year later established Tesla, which became one of the world's best-known electric carmakers. (AFP)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T12:57:33.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880638-20261207.htm"
+    },
     {
       "id": "0db36754805fc34e",
       "title": "Evening News on TV32 - Dec 7",
@@ -997,17 +1008,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880328-20261204.htm"
     },
     {
-      "id": "3cd3fd55a5065b6e",
-      "title": "Sara Duterte takes stand in impeachment trial",
-      "excerpt": "Philippine Vice President Sara Duterte took the stand in her impeachment trial on Friday, calling the process \"politicised\" and promising…",
-      "fullText": "Philippine Vice President Sara Duterte took the stand in her impeachment trial on Friday, calling the process \"politicised\" and promising to refute allegations that she accumulated unexplained wealth while in office.\n\nThe popular Duterte, the frontrunner in opinion polls to become the Philippines' next president in 2028, has dismissed the trial as political harassment. If convicted, she could be barred for life from holding political office.\n\nWearing a navy blue blouse, Duterte said she had repeatedly promised to answer the charges in the proper forum, even though she disagreed with the trial, and there were many questions \"that only I can answer\".\n\n\"This is the proper forum, even if I have many objections on the continuation of this trial,\" she said.\n\nDuterte said many people had been hurt, insulted and suffered stress because of the politicisation of the impeachment trial, which had left many lawmakers confused.\n\n\"They have lost their sense of direction in their work as lawmakers because their work has been politicised,\" she said.\n\nHer appearance came just days after her father, former president Rodrigo Duterte, started his trial at the International Criminal Court in The Hague, accused of crimes against humanity over thousands of killings in his bloody \"war on drugs\".\n\nBoth Dutertes have denied wrongdoing.\n\nSecurity was tight outside the Senate building, where hundreds of police kept watch as pro- and anti-Duterte groups held separate demonstrations.\n\nThe trials in Manila and The Hague mark an extraordinary reversal of fortunes for the powerful Duterte family, which dominated Philippine politics for much of the past decade, with Sara Duterte widely expected to follow her father in becoming president.\n\nHer last appearance at the Senate was in July, but she did not attend the proceedings, telling reporters that she would be \"bloodied but unbowed\" by the trial.\n\nA verdict could come before Congress adjourns for the year on December 18. The impeachment court has not set a date for a decision, saying only that it could come before the year-end.\n\nProsecutors rested their case in October after withdrawing three of the four impeachment charges against Duterte in a bid to expedite the trial by focusing on her wealth, business interests, and asset declarations.\n\nHer defence team said on Friday that Duterte would prove her declaration of assets was completed honestly and truthfully, and that no disproportionate wealth had been accumulated.\n\nA conviction would remove Duterte as vice president and take her out of the running to succeed her former ally and now bitter rival, President Ferdinand Marcos Jr, who is limited to a single six-year term.\n\nDespite the accusations against her, the 48-year-old, who said she would not step down as vice president, remains widely popular and her acquittal could strengthen her bid for the presidency.\n\nShe said last week she was prepared to accept the court's decision but warned that a guilty verdict would have \"a lot of consequences\", including for people whose jobs are tied to her term in office and the more than 32 million Filipinos who voted for her to be vice president in 2022. (Reuters)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T07:52:45.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880314-20261204.htm"
-    },
-    {
       "id": "ca975c075b848a87",
       "title": "Myanmar’s war reaches the dinner table as onion prices surge sixfold",
       "excerpt": "Onions are integral to every Burmese meal, and increased costs add stress to household food budgets.",
@@ -1481,17 +1481,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879919-20261201.htm"
     },
     {
-      "id": "e812f64a6c507a08",
-      "title": "Retail sales edge up for 18th consecutive month",
-      "excerpt": "Hong Kong's retail sales rose slightly by 0.3 percent year on year to HK$35.3 billion in October, marking the 18th…",
-      "fullText": "Hong Kong's retail sales rose slightly by 0.3 percent year on year to HK$35.3 billion in October, marking the 18th straight month of expansion, according to provisional government data released on Tuesday.\n\nFor the first 10 months of the year, retail sales were estimated to have risen by 7.4 percent from a year ago.\n\nOnline retail sales fell by 22.5 percent year on year to HK$4 billion in October, accounting for 11.3 percent of the month's total value.\n\nBy category, sales of jewellery, watches and clocks as well as valuable gifts increased by 8.9 percent to reach HK$5.3 billion.\n\nThere was also an 11.5 percent rise in sales of medicines and cosmetics, a 9.1 percent jump at optical shops and a 5.2 percent increase for books, newspapers, stationery and gifts.\n\nCommenting on the figures, a government spokesman said the slower pace of growth reflected the dissipation of a seasonal boost from the earlier arrival of the Mid-Autumn Festival in September, as well as a more spread-out launch pattern of some new popular smartphone models compared with last year.\n\nLooking ahead, he said, sustained economic expansion and rising labour earnings should help support consumption sentiment and spending.\n\n\"A series of upcoming mega-events and festive celebrations in various districts, as well as the sustained growth in inbound tourism, will provide further support to retail businesses,\" the spokesman added.\n\n\"Nevertheless, the volatile asset market of late may affect local consumption sentiment somewhat. The government will continue to monitor closely.\"\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T09:18:17.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879925-20261201.htm"
-    },
-    {
       "id": "8886ab6d25d83ee0",
       "title": "Beijing levies robot export curbs on security grounds",
       "excerpt": "China said it would impose export controls on certain types of legged robots and related items to safeguard national security…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/11/24/north-korea-naval-buildup-threat/"
+    },
+    {
+      "id": "b8fbaa9ee59e3bc7",
+      "title": "Bougainville independence from PNG could change geopolitical landscape: experts",
+      "excerpt": "Papua New Guinea faces a crucial vote in parliament that would create another sovereign state in the Pacific.",
+      "fullText": "Updated on Nov. 25, 2026 at 10:30 a.m. ET\nPORT MORESBY, Papua New Guinea – As Papua New Guinea’s Parliament prepares to deliberate on granting independence to the autonomous region of Bougainville, experts told Radio Free Asia that the decision could alter the geopolitical landscape, where China and Western powers compete for diplomatic influence.\nBougainville gained autonomous status in 2005, giving it its own constitution, elected president and parliament, as well as broad powers over local governance, natural resources and public services.\nIn a landmark referendum held in 2019, voters in the autonomous region overwhelmingly backed independence from Papua New Guinea, or PNG. The vote was part of a peace agreement that ended a decade-long separatist conflict, but its outcome was nonbinding and requires a final decision by PNG’s Parliament.\nPNG’s Parliament is expected to resume deliberations during its November budget session on whether to ratify the referendum result, a decision that could pave the way for Bougainville to become one of the world’s newest sovereign states, but Wally Hiambhon, a journalist-turned-media consultant in PNG, told RFA that the emergence of more small Pacific states could create new vulnerabilities amid growing competition between major powers.\nA map showing the location of Bougainville within Papua New Guinea.\n(RFA) “A fragmented Pacific with too many small states presents the potential for instability and conflict in an environment where there exists super-power rivalry and influence,” said Hiambhon. “We should tread with caution and responsibility on this one.”\nPort Moresby’s recent warming relationship with Beijing is concerning, James Tanis, a former Bougainville president who participated in the peace negotiations, told RFA.\nHe took particular issue with the shutdown of Taiwan’s representative office in Port Moresby in November, and said that under its current status, Bougainville has no control over its own foreign relations.\n“Only independence will help Bougainville to choose its own international friends,” he said.\nAn independent Bougainville would be able to pursue its own diplomatic relationships, although international recognition and admission to the United Nations would present additional challenges.\nThe people have spoken\nFor Margaret Edoni, a self-employed mother in PNG, the question of whether Bougainville should become an independent country has a straightforward answer: the people have already made their choice.\n“Yes, I think PNG should give independence to Bougainville,” she told RFA. “In the 2019 referendum, 97.7% of Bougainvilleans voted for independence. And as a democratic state, PNG must respect the Bougainville people’s choice.”\nOthers in PNG have also voiced support for independence, arguing that the overwhelming vote leaves the national government with little justification for rejecting it. Some have criticized Port Moresby’s handling of the process, accusing it of poor planning and indecisiveness.\nBougainville Referendum Commission staff count votes prior to the referendum announcement in Bougainville on Dec. 11, 2019. Voters backing Bougainville's independence from Papua New Guinea have won a landslide referendum victory, according to results released on Dec. 11.\n(Llane Munau/AFP) The current debate began in October after the government formally presented the referendum result and two supporting documents to Parliament in August. Prime Minister James Marape said lawmakers would return to the matter in November before a vote.\nUnder a parliamentary procedure adopted in June, ratification requires an absolute three-quarters majority, or 89 votes in the 118-member Parliament.\nA troubled history\nBougainville, an island region east of mainland PNG and geographically close to the Solomon Islands, has a long history of separatist aspirations.\nThe dispute intensified in the late 1980s over the Panguna copper and gold mine, once among the world’s largest, as grievances over environmental destruction and the distribution of mining revenues fueled an armed rebellion.\nThe conflict between separatists and PNG security forces, compounded by internal fighting, killed thousands of people and devastated infrastructure before a peace process brought the fighting to an end.\nThe 2001 Bougainville Peace Agreement provided for regional autonomy, weapons disposal and an eventual referendum on independence.\nA voter from Selau is seen at Buka market, Bougainville, Papua New Guinea, Nov. 30, 2019.\n(Bougainville Referendum Commission/Jeremy Miller/Handout via Reuters) Nearly 25 years later, the region is approaching a decisive stage in implementing that agreement.\nBougainville President Ishmael Toroama said on Nov. 13 that his government had fulfilled its obligations under the peace process and expected PNG to demonstrate the same commitment.\nBougainville’s leadership has proposed a transition to self-government by September 2027, followed by full independence in 2030.\nBoth sides have agreed that the start date of self-government would be Sept. 1, 2027 if the parliament approves, but that approval remains uncertain.\nMarape has emphasized that Parliament must consider both Bougainville’s aspirations and the implications for PNG’s national unity. His government has proposed a negotiated transition of up to 15 years if lawmakers endorse independence, potentially subject to economic and security conditions.\nWhat if Parliament says no?\nTanis warned that rejecting independence could jeopardize decades of efforts to establish lasting peace.\n“It is better to simply endorse and complete the process rather than not endorse and throw the process into the unknown,” he told RFA.\nTanis argued that the responsibility for securing the necessary parliamentary majority rested with Marape’s ruling Pangu Party and its coalition partners.\nHe also questioned what would follow a rejection, saying the agreements governing the peace process did not establish a clear pathway for implementing a negative vote.\nBougainville's President Ishmael Toroama speaks during the Papua New Guinea Investment Week conference in Sydney on Dec. 11, 2024.\n(David Gray/AFP) Under the parliamentary procedure, a failed ratification vote would leave Bougainville’s existing autonomy arrangements in place, although the two governments could continue consultations.\nMarape has suggested that a negative vote need not permanently settle the issue, leaving open the possibility of further negotiations.\nBut for supporters of independence, another delay could deepen frustration after years of waiting.\nMary Soondrawu, chairperson of PNG Trust Inc., an educational and advocacy organization, said the national government should respect the referendum outcome.\n“The people have spoken and let their voice be heard,” she told RFA.\nCan Bougainville survive alone?\nEven if Parliament endorses independence, the region faces substantial economic challenges.\nBougainville relies heavily on financial transfers from PNG’s national government, raising questions about its ability to fund public services and maintain essential infrastructure as a sovereign country.\nAccording to the Autonomous Bougainville Government, Bougainville’s internal annual revenue is 46.74 million kina (US$10.2 million), or just 5.5% of its budget for 2026 .\nDelegations led by Chinese President Xi Jinping and Papua New Guinea’s Prime Minister James Marape attend a bilateral meeting on the sidelines of the Asia-Pacific Economic Cooperation (APEC) Economic Leaders' Meeting in Shenzhen, Guangdong province, China Nov. 17, 2026.\n(Maxim Shemetov/Reuters) Marape has proposed that Bougainville demonstrate sufficient internal revenue to support at least 70% of its budget as part of a negotiated transition.\nMining could provide a potential source of revenue, although the legacy of Panguna remains contentious.\nOn Nov. 16, global mining group Rio Tinto announced a commitment of US$250 million over several years to a fund addressing environmental and human rights impacts associated with the former mine.\nPNG Trust Inc.’s Soondrawu said independence should allow Bougainville to pursue accountability for environmental damage and make its own economic decisions.\nHiambhon warned that the economic realities of independence could prove more difficult than its supporters anticipate.\n“My view is that whilst the majority of Bougainvilleans want independence, the reality of self-rule might be tougher than they reckon, particularly economic wellbeing,” he told RFA.\nEdited by Taejun Kang and Eugene Whong.\nUpdate adds that the start date of self-government would be Sept. 1, 2027 if parliament approves.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/M6VACPIOZZHT5IYOZA3CWD32TU.jpg?auth=7a983b4553aa87cf8d31846329301d4c24c12d42364980328ac0607ac22bfc0b&smart=true&width=1500",
+      "publishedAt": "2026-11-23T20:00:08.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/pacific/2026/11/23/png-bougainville-independence-vote/"
     }
   ]
 }
