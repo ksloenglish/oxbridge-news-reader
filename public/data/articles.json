@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T05:30:39.527Z",
-  "checkedAt": "2026-12-08T05:30:39.527Z",
+  "generatedAt": "2026-12-08T05:45:20.216Z",
+  "checkedAt": "2026-12-08T05:45:20.216Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 16
     },
     {
       "id": "rthk-finance",
@@ -50,7 +50,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "news-gov-hk-top",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 20
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "5f5f77f1e9b0b7bb",
+      "title": "Hong Kong hosts Olympic assembly for first time",
+      "excerpt": "Hong Kong is hosting the 28th Association of National Olympic Committees (ANOC) General Assembly for the first time, bringing leaders…",
+      "fullText": "Hong Kong is hosting the 28th Association of National Olympic Committees (ANOC) General Assembly for the first time, bringing leaders from more than 200 national Olympic committees to the city.\n\nThe four-day gathering gives global sports leaders a platform to discuss the future of the Olympic movement.\n\nSpeaking at the opening ceremony on Tuesday, Chief Secretary Eric Chan described hosting the assembly as a historic moment for Hong Kong, saying sport has a unique power to bring people together.\n\nHe said Hong Kong has long shared the core Olympic values of excellence, friendship and respect and remains committed to promoting sports locally.\n\n\"Over the past decades, Hong Kong has steadily transformed its sporting culture,\" he said.\n\n\"We are dedicating our efforts and resources on five key policy objectives: promoting sports in the community, supporting elite sports development, enhancing sports professionalism, promoting Hong Kong as a centre for major international sports events, and developing sports as an industry.\"\n\nChan added that Hong Kong has proven its ability to host major international sporting events, citing last year’s co-hosting of the National Games as well as flagship events such as the World Fencing Championships and the Rugby Sevens.\n\nOver the coming days, interactive discussions and panel sessions will address issues facing the global Olympic community, including athlete welfare and career transitions, good governance, youth engagement and the road to Los Angeles 2028.\n\nANOC President Robin Mitchell said the event is extremely important for advancing the Olympic movement.\n\n\"We welcome your views, ideas and perspectives, and our diversity is our greatest strength. By engaging in constructive discussions, we can ensure we emerge even stronger,\" he said.\n\nDuring the assembly, an election will be held to choose his successor.\n\nThe two candidates for the 2026-2030 presidency are Mustapha Berraf of Algeria and Alejandro Blanco of Spain.\n\nFor his part, Timothy Fok, president of the Sports Federation and Olympic Committee of Hong Kong, China, said the gathering of Olympic leaders under one roof is a powerful reminder of unity and friendship.\n\nHe said the event is not only a proud milestone but also shows the SAR's commitment to advancing international sport.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T05:21:22.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880712-20261208.htm"
+    },
     {
       "id": "6873f84b6f31fdbe",
       "title": "IOMed hailed for rapid progress in first year",
@@ -755,17 +766,6 @@
       "link": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack"
     },
     {
-      "id": "a24764020c63606d",
-      "title": "US Senate Democratic leader Schumer to retire in '28",
-      "excerpt": "US Senate Democratic leader Chuck Schumer will not seek reelection in 2028, he told the New York Times in an…",
-      "fullText": "US Senate Democratic leader Chuck Schumer will not seek reelection in 2028, he told the New York Times in an interview published on Sunday.\n\n“It’s time to pass the torch,” Schumer said.\n\nSchumer has faced questions about whether he could win another term in New York, with some Democrats demanding a change at the top.\n\nStill, despite a push from some progressives to oust him from leadership, the US Senate Democrats chose him on Tuesday to be their majority leader beginning in January, as he fought off a challenge from the more progressive Democratic Senator Chris Van Hollen of Maryland.\n\n“I wanted to do it on my own terms,” he said in the interview. “I wanted to show that my colleagues supported me, period – and they did, overwhelmingly.”\n\nSchumer, a 76-year-old New York Democrat, oversaw midterm election wins that delivered Democrats a 56-44 seat majority in the Senate, but also raised party calls for a leadership change.\n\nWhile supporters pointed to Schumer's fundraising prowess, legislative experience and winning election strategy, backers of Van Hollen said they expected him to be more aggressive on legislation and to push progressive policies on healthcare costs and wages.\n\nAfter the US Senate Democrats' midterm election win, progressives responded to Schumer with a collective \"thank you, next,\" arguing that he should now make way for a successor.\n\nCritics said Schumer's decades in Washington, his age, and his close ties to the party establishment make him ill-suited to lead a Senate Democratic caucus increasingly shaped by younger, anti-establishment lawmakers.\n\n\"We write first to thank you,\" leaders of the Working Families Party, which backs like-minded Democratic candidates in elections, said in a November 13 letter to Schumer that called for a generational leadership change.\n\nIn his interview with the New York Times, Schumer pointed to two numbers, the 38 votes he received to return as majority leader and the 56-seat majority Senate Democrats will hold next year, as providing an opportune moment to step aside from a position of strength.\n\nSchumer said he intended to use his remaining months to push his party’s economic initiatives.\n\n“America really needs lots of change,” he said. “And when I push it, I don’t want anyone to think I’m doing it for my reelection, whether as leader here or in New York.”\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T14:17:12.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880512-20261206.htm"
-    },
-    {
       "id": "c64a8e9b548b6c14",
       "title": "HK rejects US joint statement on human rights",
       "excerpt": "The SAR government on Sunday strongly condemned a statement made by the United States and a few other countries that…",
@@ -797,17 +797,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880494-20261206.htm"
-    },
-    {
-      "id": "2f7bc25f8b48f04f",
-      "title": "Hiker dies after collapsing on Wilson Trail",
-      "excerpt": "A man in his 60s died after collapsing during a hike in Hong Kong Island on Sunday morning. According to…",
-      "fullText": "A man in his 60s died after collapsing during a hike in Hong Kong Island on Sunday morning.\n\nAccording to police, the man was traversing Section 1 of the Wilson Trail with two companions at around 11am when he suddenly felt fatigued.\n\nHe stopped to rest, but then vomited and collapsed.\n\nHe was airlifted by the Government Flying Service to Pamela Youde Nethersole Eastern Hospital, where he was pronounced dead shortly after 1pm.\n\nAccording to the Tourism Board’s website, Section 1 of the Wilson Trail is a 4.8-kilometre route running from Stanley Gap Road to Wong Nai Chung Reservoir.\n\nIt is rated as very difficult and has an average hiking time of about three hours.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T08:41:06.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880486-20261206.htm"
     },
     {
       "id": "5ce214deea7cae9c",
@@ -1536,17 +1525,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879895-20261201.htm"
     },
     {
-      "id": "96dc31b3378c1516",
-      "title": "Ronaldo's son joins training at father's club Al-Nassr",
-      "excerpt": "Cristiano Ronaldo Junior, the son of the veteran Portuguese star, trained with his father's Saudi team Al-Nassr on Monday, according…",
-      "fullText": "Cristiano Ronaldo Junior, the son of the veteran Portuguese star, trained with his father's Saudi team Al-Nassr on Monday, according to photos published on the club's website.\n\nIt marks the first time that Ronaldo Jr, 16, has trained with Al-Nassr's first team, which is captained by his father Ronaldo, 41, the five-time Ballon D'Or winner who joined the club in January 2023.\n\nThe club's Australian coach Ange Postecoglou called up Ronaldo Jr from the junior ranks to training alongside the seniors on Monday.\n\nFor now, his involvement is limited to training only, and he will not be playing official matches as he is not registered on the first team roster, according to local reports.\n\nOn Monday, as his son trained on the pitch, Ronaldo was working out in the gym.\n\nRonaldo Jr began his journey in Al-Nassr's youth team after his father moved to the Saudi club and continued to progress through the age groups until he became part of the under-17 team.\n\nHe also represents Portugal at the same age level, having been called up in early November to play in the European Championship qualifiers.\n\nRonaldo Jr has made no secret of his desire to play an official match alongside his father, a dream he previously spoke about in a podcast featuring the Portuguese star.\n\nAsked if he hoped to play with his father on the same team, the younger Ronaldo's answer was brief but clear: \"God willing... God willing.\"\n\nIf he did, he would emulate NBA superstar LeBron James who played with his son Bronny James at the Los Angeles Lakers for the first time in 2024.\n\nAl-Nassr are currently third in the Saudi league with 31 points, level with second-placed Al-Qadsiah and two points behind leaders Al-Hilal.\n\nRonaldo Sr announced his retirement from international football in early November, having scored a record 146 goals in 234 matches.\n\nHis retirement brings to an end a 23-year career in Portugal's national team that saw him set a series of individual records and clinch the Euro 2016 title. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T00:08:40.000Z",
-      "source": "RTHK English — Sport",
-      "sourceFeed": "rthk-sport",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879834-20261201.htm"
-    },
-    {
       "id": "74654a8e536428f7",
       "title": "EXPLAINED: Why has a North Korean children’s camp sparked a row with Switzerland?",
       "excerpt": "The seaside retreat is accused of helping Russia indoctrinate children from occupied Ukrainian territories.",
@@ -1743,6 +1721,28 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/11/19/trump-xi-putin-apec-summit/"
+    },
+    {
+      "id": "205fc07ddd4fc252",
+      "title": "Could caviar served on gourmet food tour of North Korea violate UN sanctions?",
+      "excerpt": "Russian tour company offers a tour of high-end Pyongyang restaurants inaccessible to average North Koreans.",
+      "fullText": "Read a version of this story in Korean .\nCaviar, wine, and foie gras served to Russian tourists in high-end Pyongyang restaurants is not necessarily evidence that exporters are violating sanctions that prohibit luxury items shipments to North Korea, but in the spirit of the sanctions these should be considered luxury items, a former member of the U.N. sanctions committee told Radio Free Asia.\nRussian travel agency Vostok Intur is offering a gourmet tour that includes meals at many of the places frequented by North Korean elites: the twin-tower Koryo Hotel; the iconic Okryu-gwan restaurant, ground zero for Pyongyang’s high-class food culture; and a cruise ship sailing down the Taedong River which runs through the city.\nThe Russian Union of Travel Industry reported Monday that the travel company had completed its first gourmet tour with each participant paying roughly US$2,000 for the experience. The tour package includes an itinerary visiting restaurants inaccessible on standard tours, Inna Mukhina, the director of the travel agency, said in the report. The tour route and the restaurants are approved by North Korean tourism authorities, and it includes a stop at a restaurant called Rungra, where caviar and foie gras is served.\nA table setting at a high-end Pyongyang restaurant, released by Vostok Intour, a travel agency based in Vladivostok, Russia.\n(Vostok Intur) But whether this is a violation of sanctions depends on the interpretation of U.N. resolution 1718 – adopted by the U.N. Security Council in 2006 as a means to prevent the flow of cash and resources into North Korea’s nuclear missile programs. The resolution lists 14 luxury items that are banned for sale to North Korea, but caviar and foie gras are not among them.\nThe sanctions document should be viewed broadly rather than narrowly, Shuji Sue, a former member of the U.N. Panel of Experts on North Korea sanctions, told RFA Tuesday.\n“Because the luxury goods are not specifically exemplified, this has always been a subject of debate when the panel of experts drafts reports,” he said. “I reiterate that I view caviar as a luxury item and consider it to be a luxury product prohibited by the Security Council.”\nThe European Union designates caviar and its substitutes as prohibited luxury goods, and the U.K., Japan, and Singapore also ban the export of caviar to North Korea. Wine is also subject to the luxury goods export ban by the E.U., the U.S., and the U.K.\nVostok Intur plans to regularize gourmet tourism starting in 2027, once a month with a maximum of 10 people per trip. According to the itinerary released on the agency’s website, tourists will visit the Koryo Hotel restaurant, the Hwasong Kumgang restaurant at the top of the Pyongyang Clock Tower, the Taedong River floating restaurant, and Okryu-gwan.\nThe price of next year’s group tour package announced by the travel agency is approximately US$1,100, which includes a basic cost of 45,000 rubles (about US$550) plus US$550 for local accommodation expenses. Meal costs are calculated separately.\nEven if the sanctions resolution is interpreted broadly, the caviar would not be a violation if it were produced domestically. RFA asked Vostok Intur about the source of the ingredients, but they did not respond.\nDomestic production?\nThough the source of the caviar has not been confirmed, North Korea has been farming sturgeon since the reign of Kim Jong Il, the father and predecessor of current leader Kim Jong Un. The state-run Korean Central News Agency reported in 2013 that the younger Kim visited a fish farm in South Hwanghae province, and said that his father’s last order before he died in 2011 was to raise as many sturgeon as possible so they could be prepared and served at Okryu-gwan.\nThis undated picture released by North Korea's official Korean Central News Agency on Feb. 21, 2017 shows North Korean leader Kim Jong-Un visiting the Samchon catfish farm in South Hwanghae Province, North Korea.\n(KCNA via AFP) RFA was not able to confirm whether North Korea produces caviar domestically, but if it does, it can only be in small quantities, Lee Hyunseung, a former member of the North Korean elite whose family fled North Korea in 2014 and who now resides in the United States, told RFA.\n“We cannot confirm the exact production volume, but as long as fish farms exist, domestic production is possible,” said Lee, who works as a senior researcher at the Maryland-based Global Peace Foundation. “However, mass production is not feasible. Clearly, if the number of tourists increases and tourism programs are operated more frequently, imports would be necessary to guarantee the required quantity.”\nChina is the world’s largest producer and exporter of sturgeon caviar but Beijing’s official export statistics show no record of the delicacy being sent to North Korea between 2018 and 2025. Russia, meanwhile, has not disclosed bilateral trade statistics since 2022, meaning that potentially Chinese caviar could enter North Korea via Russia.\nInequality exposed\nThe gourmet food tours are a stark contrast to the lifestyles of the typical resident of North Korea, a country that struggles with chronic food shortages, where a month’s salary cannot even buy a bag of rice.\nLee said that restaurants such as the Koryo Hotel or the Taedong River cruise ship can cost up to hundreds of dollars for a single meal, making them inaccessible to most people living in North Korea.\nRFA reported last month that an average factory worker earns 20,000 North Korean won, about 30 US cents at the market exchange rate.\nAccording to Vostok Intur’s itineraries, the tourists’ lunches and dinners are ordered and paid for separately, with an average cost of US$20 per meal. This amount is equivalent to approximately five and a half times the average worker’s annual salary.\nA group of Russian tourists arrive at the Pyongyang International Airport in Pyongyang, North Korea, Friday, Feb. 9, 2024.\n(Cha Song Ho/AP) “ Russians travel to North Korea like this, pay US$2,000, and enjoy a luxurious trip for three nights and four days,” said Lee. “I wonder how many people in North Korea can actually afford to pay US$2,000 and enjoy that kind of luxury. Even the wealthy elites in the country simply cannot spend like that.”\nAccording to South Korea’s Ministry of Unification, the cash-strapped North Korean government regards tourism as a key means of earning badly needed foreign currency.\n“These tourism profits will also eventually be handed over to Kim Jong Un through the General Administration of National Tourism,” said Lee.\nEdited by Yi Yongin in Korean and Eugene Whong in English.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/MHUIRCGD5VEVLERASHT3F7MTLA.jpg?auth=4a9c7fa7675fa1921df0dcf1395828c0939c8f2026c8b1869c6aacc7cb8a5c2e&smart=true&width=1500",
+      "publishedAt": "2026-11-19T04:54:46.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/korea/2026/11/19/north-korea-russia-tourism-sanctions/"
+    },
+    {
+      "id": "8b2a1417a884bc02",
+      "title": "Rohingya hope for justice as UN court prepares to rule on Myanmar genocide case",
+      "excerpt": "An activist who fled Myanmar’s 2017 military crackdown says a historic ruling must lead to real change for refugees",
+      "fullText": "A Rohingya activist who fled Myanmar as a teenager hopes a landmark ruling by the United Nations’ highest court on Thursday will bring long-awaited recognition of her community’s suffering, she told Radio Free Asia.\nThe International Court of Justice (ICJ) in The Hague is set to rule Nov. 19 on whether Myanmar violated the 1948 Genocide Convention during a military crackdown against the predominantly Muslim Rohingya minority in 2017, which forced more than 730,000 people to flee to neighboring Bangladesh.\nThough she hopes for a favorable ruling, Lucky Karim, a Rohingya who escaped the violence at the age of 14 and is now a human rights activist, warned that justice will mean little without action to protect refugees and allow them to return home.\n“For Rohingya to have a positive outcome, it will be a historic moment, a historic victory for us,” she told RFA, adding that such a ruling could also offer hope to other ethnic minority communities in Myanmar, where years of conflict and military repression have displaced millions of people.\nLucky Karim, in front row on the left, with classmates at a primary school in Hlaing Thi village, Maungdaw Township, Rakhine State.\n(Lucky Karim) Originally from Hlaing Thi village in Rakhine State’s Maungdaw township, Karim spent six years in a refugee camp in Bangladesh. In 2022, she founded Refugee Women for Peace and Justice, an organization advocating for the rights and education of Rohingya women.\nHer hopes reflect the significance of a case that has taken seven years to reach a judgment and could establish Myanmar’s legal responsibility for one of the worst episodes of mass displacement in recent decades.\nWhat happened to the Rohingya?\nThe Rohingya are a predominantly Muslim ethnic minority from Myanmar’s western Rakhine State who have faced decades of discrimination, restrictions on movement and denial of citizenship in the Buddhist-majority country.\nIn August 2017, Myanmar’s military launched what it described as clearance operations after Rohingya militants attacked security posts. Soldiers were accused of killing civilians, raping women and burning entire villages, driving hundreds of thousands of people across the border into Bangladesh.\nA United Nations fact-finding mission later concluded that there were reasonable grounds to infer genocidal intent behind the military campaign and called for senior military officials to be investigated and prosecuted.\nMyanmar has rejected accusations of genocide, maintaining that its operations were legitimate responses to attacks by the Arakan Rohingya Salvation Army, a Rohingya insurgent group.\nThe Gambia, a small West African nation, brought the case against Myanmar in November 2019 with the backing of the Organization of Islamic Cooperation.\nIt accused Myanmar of violating the Genocide Convention, an international treaty adopted after World War II that obliges countries to prevent and punish genocide.\nA view of the Great Hall of Justice, the courtroom of the International Court of Justice (ICJ), at the Peace Palace in The Hague, Netherlands, June 18, 2026. (Nicolas Economou/Reuters)\n(Reuters) The ICJ ordered Myanmar in January 2020 to take measures to prevent genocidal acts against the Rohingya and preserve evidence.\nMyanmar’s government filed objections to the case in January 2021, just days before the country’s military took control of the country in a coup.\nThe court rejected the objections in 2022, and held hearings on the allegations in January this year.\nDuring those hearings, The Gambia argued that the pattern of killings, sexual violence and destruction demonstrated an intent to destroy the Rohingya as a group. Myanmar’s military government disputed that interpretation, arguing that the evidence did not meet the legal threshold required to establish genocide.\nWhat could the ruling change?\nThursday’s judgment will determine whether Myanmar bears responsibility under international law for violations of the Genocide Convention.\nUnlike the International Criminal Court, which prosecutes individuals, the ICJ settles disputes between countries. Its ruling cannot directly send military commanders to prison or compel the immediate return of refugees.\nBut a finding against Myanmar would carry legal and diplomatic weight and could require the country to take further measures to address violations and provide reparations.\nFor Karim, the distinction between a legal victory and improvements in refugees’ lives is crucial.\n“The judgment from the International Court of Justice does not immediately change the ground reality. It doesn’t immediately repatriate refugees from refugee camps to Burma either,” she said, using Myanmar’s former name.\nThe challenges facing the Rohingya have only deepened since the 2017 crackdown.\nAfter the 2021 coup, the country was plunged into a wider civil war. Renewed fighting in Rakhine State between the military and the Arakan Army, an ethnic Rakhine armed group, has exposed Rohingya civilians to further violence and displacement.\nThe United Nations said in May that approximately 150,000 Rohingya had arrived in Bangladesh since early 2024, adding to the pressure on already overcrowded refugee settlements.\nAround 1.2 million Rohingya refugees were living in Bangladesh, according to the UN’s May estimate, most of them in and around Cox’s Bazar, home to one of the world’s largest refugee settlements.\nTheir return to Myanmar remains fraught with uncertainty, with concerns over safety, citizenship rights and protection from persecution still unresolved.\nLucky Karim is seen in front of the house where he lived in refugee camp number 8 in Cox's Bazar, Bangladesh, in March 2019.\n(Lucky Karim) “Until it is safe for everyone, it’s not safe for any one of us in Burma,” Karim said.\nShe urged governments and international organizations to ensure that any judgment leads to concrete measures to protect refugees and create conditions for their safe, voluntary and dignified return.\nThe ICJ’s judgments are legally binding, although the court has no independent enforcement force. If a country fails to comply, the other party may seek action through the UN Security Council.\nKarim said achieving lasting change would require sustained international commitment and the implementation of the court’s ruling, rather than simply recognizing the atrocities committed against the Rohingya.\n“So the judgment should not be a piece of paper,” she said. “It shouldn’t be another genocide declaration.”\nEdited by Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/KJVOA43FVFDFZH3MP4QZZ4BB5A.jpg?auth=feacb53c7bbf3b3dd98aac615ffad2886555b44964dc6f00c168d47863dd7ee6&smart=true&width=1500",
+      "publishedAt": "2026-11-18T18:39:27.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/myanmar/2026/11/18/icj-prepares-rule-myanmar-genocide-case/"
     }
   ]
 }
