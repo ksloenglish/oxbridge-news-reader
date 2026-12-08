@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T11:00:38.048Z",
-  "checkedAt": "2026-12-08T11:20:11.813Z",
+  "generatedAt": "2026-12-08T11:30:27.518Z",
+  "checkedAt": "2026-12-08T11:30:27.518Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -379,6 +379,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/major-financial-data-breach-hits-3-3m-people"
+    },
+    {
+      "id": "364c4f46a048423b",
+      "title": "HK signs pacts with Belarus, Morocco",
+      "excerpt": "The Hong Kong Special Administrative Region Government’s Department of Justice today signed memoranda of co-operation (MoCs) with the Ministries of…",
+      "fullText": "The Hong Kong Special Administrative Region Government’s Department of Justice today signed memoranda of co-operation (MoCs) with the Ministries of Justice of the Republic of Belarus and the Kingdom of Morocco today, strengthen Hong Kong's co-operation with the two jurisdictions on issues relating to dispute avoidance and resolution.\n\nSecretary for Justice Paul Lam signed the MoCs with Belarus’ Deputy Minister of Justice Irina Stepuro and Morocco’s Minister of Justice Abdellatif Ouahbi.\n\nThe MoCs provide frameworks for Hong Kong to strengthen communication, collaboration and co-operation with Belarus and Morocco on issues relating to dispute avoidance and resolution, and to facilitate the development of related services in the relevant jurisdictions.\n\nThe two MoCs are the first to be signed by the department with jurisdictions in Europe and in Africa. They bring the total number of such MoCs signed between the department and other jurisdictions to 11.\n\nThe department said that the signing of the MoC will deepen Hong Kong's status as a centre for international legal and dispute resolution services, contribute to building the city's legal capacity, and foster exchanges in regions along the Belt & Road.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_164448_129/images/20261208182935810.jpg",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_164448_129.html"
     },
     {
       "id": "6e99003dfe176d53",
@@ -907,17 +918,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261206/20261206_221105_193.html"
-    },
-    {
-      "id": "48e73c1b1c3a9858",
-      "title": "Traffic smooth as bypass fully opens",
-      "excerpt": "The Transport Department announced that following the full commissioning of the Central Kowloon Bypass (CKB) at 7am today, overall traffic…",
-      "fullText": "The Transport Department announced that following the full commissioning of the Central Kowloon Bypass (CKB) at 7am today, overall traffic and HKeToll collection have run smoothly, making journeys between Tseung Kwan O and Yau Ma Tei more convenient.\n\nCommissioner for Transport Winnie Tse and Acting Director of Civil Engineering & Development Harry Ma visited the CKB (Kowloon Bay Section) (KB Section) and the Tseung Kwan O-Lam Tin Tunnel (TKO-LTT) Administration Building. They were briefed at the control centre on the tunnel operator’s final-stage preparations.\n\nMiss Tse noted that during the temporary overnight closure of the CKB (Yau Ma Tei Section) (YMT Section), updated traffic signs and road markings were installed to guide motorists onto suitable routes. Meanwhile, the department’s Emergency Transport Co-ordination Centre (ETCC) has activated Joint Steering Mode, the highest tier, to closely monitor real-time traffic conditions on connecting roads including the Yau Ma Tei and Lam Tin interchanges.\n\nTraffic in both directions of the CKB has been generally smooth so far, while conditions on major trunk roads, such as Kwun Tong Bypass and Kwun Tong Road, remain mostly normal. The ETCC will continue monitoring traffic tomorrow on the first working day, when three franchised bus routes begin operating along the entire Route 6.\n\nMiss Tse said Route 6 is designed to ease congestion through effective traffic diversion, noting that the TKO-LTT has already shifted about 25% of weekday peak-hour traffic away from the Tseung Kwan O Tunnel. Additionally, the YMT Section has diverted about 15% of weekday peak traffic between East and West Kowloon, easing congestion on major roads, such as Lung Cheung Road and Gascoigne Road.\n\nLinking these two stretches, the KB Section is expected to relieve around 10% of traffic on the Kwun Tong Bypass, benefitting more road users, Miss Tse added.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261206/20261206_104729_030/images/20261206152108379.jpeg",
-      "publishedAt": "2026-12-05T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261206/20261206_104729_030.html"
     },
     {
       "id": "bf8c2b216bf67045",
