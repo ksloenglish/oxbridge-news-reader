@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T14:15:24.940Z",
-  "checkedAt": "2026-12-08T14:30:28.953Z",
+  "generatedAt": "2026-12-08T14:45:21.925Z",
+  "checkedAt": "2026-12-08T14:45:21.925Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "4d81683a413b0038",
+      "title": "Elderly services group data breach hits 41,000",
+      "excerpt": "The Senior Citizen Home Safety Association said on Tuesday that a cyber attack on its emergency alarm system has exposed…",
+      "fullText": "The Senior Citizen Home Safety Association said on Tuesday that a cyber attack on its emergency alarm system has exposed the personal data of about 40,000 account holders and users.\n\nThe elderly services group said it discovered unauthorised third-party access to staff accounts on its \"EasyHome\" system on Monday.\n\nPreliminary investigations indicate that the compromised information included names, genders, addresses, emails and phone numbers, though identification numbers were not exposed, the group said.\n\nIt added that the personal data of around 1,000 contract workers could also be affected.\n\nThe association said it took immediate response measures, including restricting access to EasyHome, closely monitoring the system's access status, and conducting a comprehensive security assessment.\n\nThe association has reported the incident to the Office of the Privacy Commissioner for Personal Data and the police, and will also notify affected individuals.\n\nEasyHome users are urged to stay alert to suspicious calls, emails, text messages or links, and not to disclose any personal information to third parties.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T14:20:58.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880789-20261208.htm"
+    },
     {
       "id": "76adb63e4e106708",
       "title": "Ocasio-Cortez announces run for US Senate",
@@ -621,17 +632,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880584-20261207.htm"
-    },
-    {
-      "id": "9a6a4052c8d7cc38",
-      "title": "Over 30 injured as KMB buses collide in San Po Kong",
-      "excerpt": "Two KMB buses collided in San Po Kong shortly after noon on Monday, police said, leaving more than 30 people…",
-      "fullText": "Two KMB buses collided in San Po Kong shortly after noon on Monday, police said, leaving more than 30 people injured.\n\nThe crash involving buses No. 84M and 11C occurred near Rhythm Garden, a housing estate on Choi Hung Road.\n\nAt least 33 people were initially reported to have been hurt, with ambulance crews treating them at the scene.\n\nThe route 84M bus connects Chevalier Garden in Ma On Shan with Lok Fu, while route 11C operates between Sau Mau Ping and Chuk Yuen Estate.\n\nOnline photos showed that the windscreen of the 11C bus was dented and cracked.\n\nKMB said both drivers have been suspended with immediate effect and that it will cooperate with the police investigation into the cause of the accident.\n\nThe bus company also said staff were dispatched to provide assistance to the affected passengers.\n_____________________________\nLast updated: 2026-12-07 HKT 18:29\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T07:27:15.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880589-20261207.htm"
     },
     {
       "id": "8d238717bc763dbd",
