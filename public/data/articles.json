@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T03:45:19.180Z",
-  "checkedAt": "2026-12-08T04:15:23.242Z",
+  "generatedAt": "2026-12-08T04:30:24.026Z",
+  "checkedAt": "2026-12-08T04:30:24.026Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "rthk-finance",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 17
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "cdee39fa1d0fc1cc",
+      "title": "Growing IOMed membership 'shows interest in mediation'",
+      "excerpt": "The membership of the International Organization for Mediation (IOMed) has grown to 51 signatory and acceding states as well as…",
+      "fullText": "The membership of the International Organization for Mediation (IOMed) has grown to 51 signatory and acceding states as well as 21 contracting states, its secretary-general Teresa Cheng said on Tuesday .\n\nShe made the remarks at the inaugural IOMed Forum, which gathered more than 750 participants including representatives of the organisation's member states, government officials, business leaders, mediators, legal professionals and scholars from around the world.\n\n\"This growth in the international family from 37 signatory states and with eight contracting states on the day of our inauguration in October 2025 illustrates the interest in the work of the IOMed, the reliance and trust on mediation, and of course instils confidence in our work,\" Cheng said.\n\nCases that have been referred to IOMed for resolution or been resolved, she added, have reached double-digit numbers so far.\n\nThese included a maritime charter dispute between parties from China and Singapore and a construction dispute involving a major infrastructure project in Malaysia.\n\nBoth cases were concluded after a one-day mediation session, Cheng said.\n\nShe said that the organisation, which aims to enhance the development of a global mediation ecosystem, also focused on raising awareness of mediation and offering training this year.\n\nSix training activities were conducted for state-to-state and international investment mediation at its headquarters in Wan Chai.\n\nCheng added that the body had carried out extensive outreach over the past year to build connections and partnerships with governments, international organisations, businesses, academics and practitioners, to promoting cooperation and strengthening its international presence.\n\nShe said key efforts in the promotion of mediation in 2027 would include regional visits, the completion of an initial curriculum for formalised and systematic training by IOMed, as well as the establishment of an online platform for mediation.\n\nShe also vowed to reinforce the organisation’s internal governance, improve its digitalisation capabilities and strengthen its human resources.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T04:14:19.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880707-20261208.htm"
+    },
+    {
+      "id": "2b2832a815878886",
+      "title": "China Nov exports up 30.2pc, imports surge 41.8pc",
+      "excerpt": "China's trade surplus swelled to a record US$1.16 trillion in the first 11 months of the year, supporting economic growth…",
+      "fullText": "China's trade surplus swelled to a record US$1.16 trillion in the first 11 months of the year, supporting economic growth.\n\nExports rose 30.2 percent in November from a year earlier, customs data showed on Tuesday, roughly in line with a poll forecast for a 30.5 percent increase, though slowing from October's 35.2 percent surge.\n\nImports rose 41.8 percent on year, surpassing the forecast for 40 percent growth and a 41.6 percent expansion the previous month.\n\nStrong exports, fuelled by the global AI boom, have helped boost the world's second-largest economy.\n\nFor the first 11 months of the year, total imports and exports grew 20.8 percent year on year to 49.8 trillion yuan, accelerating from 20 percent in the first 10 months, according to the General Administration of Customs.\n\nImports surged 24.6 percent whereas exports rose 18.1 percent during the January-November period.\n\nChina's full-year trade surplus for 2026 is on track to surpass last year's record of US$1.19 trillion.\n\nThe gap was US$117.54 billion in November, widening from US$105.28 billion the previous month.\n\nSupported by strong exports, China's economy is on track to meet the government's 4.5 to 5 percent growth target this year, despite weak consumption and a property downturn.\n\nAnalysts expect exports to remain resilient in the near term, but say this year's pace of growth is unlikely to be sustained over the longer run.\n\nThey cited challenges such as AI-linked industries outperforming more traditional sectors grappling with weak demand and squeezed profits, as well as friction with trading partners and uncertainty over the AI investment cycle posing risks to export growth.\n\nA US-China trade truce that has kept tariffs within agreed limits and maintained flows of Chinese critical minerals is due to expire on January 10. Its extension is expected to feature in talks between President Xi Jinping and US President Donald Trump at an anticipated summit in Miami this month.\n\nInvestors are also watching China's annual Central Economic Work Conference, typically held in December, for clues on policy priorities and growth support measures for 2027. (Reuters/Xinhua)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T04:04:50.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880704-20261208.htm"
+    },
     {
       "id": "dcad0602cc60394e",
       "title": "Lee says design, innovation key to pension schemes",
@@ -777,17 +799,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880493-20261206.htm"
     },
     {
-      "id": "77a4597ee9d2b952",
-      "title": "New Yorkers march to honour slain Chinese chef",
-      "excerpt": "New York politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang…",
-      "fullText": "New York politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jiecai, a restaurant chef who died after being severely beaten in a subway train on his way home from work.\n\n“His life was not cheap. Our lives are not cheap,” Council Member Susan Zhuang, who organised the rally and march, said in a statement. She said the city failed him and called for a hate crime investigation, “full accountability” for everyone involved, more police patrols and better language services for immigrant families.\n\n“The community is scared, angry and fed up,” added the council member, a Democrat who represents part of Brooklyn.\n\nCarrying US flags and signs, the crowd gathered in Brooklyn before proceeding across the storied span, news media video showed. Some of Liang's relatives attended.\n\nLiang, 42, was on a train in Brooklyn around 11:20pm on November 25 when he was approached and attacked by three people, police said. After suffering severe head trauma, he died on Friday.\n\nThree young people – ages 12 to 17 – were arrested on charges including assault and, for some, attempted murder. After Liang's death, Brooklyn District Attorney Eric Gonzalez said he planned to seek a murder charge against the 17-year-old once medical examiners complete their report.\n\nThe suspects' names have not been released.\n\nLiang came to the US in 2022, his cousin Jiming Wu told reporters on Tuesday. A good cook, he got a job at a Cantonese restaurant in Brooklyn and worked 11-hour days, coming home so weary he would soak his feet in salted warm water, Wu said.\n\n“Behind every dish he served was a man working tirelessly to provide for the people he loved,” particularly his 75-year-old mother and 11-year-old son in China, Wu said in a GoFundMe online fundraising appeal.\n\n“How can a law-abiding, hardworking man pay his fare, take the train home and tragically lose his life – while the system offers little accountability?” added the cousin. (AP)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T08:57:33.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880491-20261206.htm"
-    },
-    {
       "id": "2f7bc25f8b48f04f",
       "title": "Hiker dies after collapsing on Wilson Trail",
       "excerpt": "A man in his 60s died after collapsing during a hike in Hong Kong Island on Sunday morning. According to…",
@@ -808,17 +819,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880483-20261206.htm"
-    },
-    {
-      "id": "612034e3692c6275",
-      "title": "FEHD tightens approval system for union activities",
-      "excerpt": "The head of the Food and Environmental Hygiene Department (FEHD) on Sunday said the department had tightened approval requirements for…",
-      "fullText": "The head of the Food and Environmental Hygiene Department (FEHD) on Sunday said the department had tightened approval requirements for employees attending labour union activities during working hours.\n\nThirteen officers from the department had been arrested on suspicion of conspiracy to defraud, after they allegedly used approved time for union activities to handle private matters.\n\nSpeaking on a Commercial Radio programme, FEHD director Albert Yuen said the department has strengthened its approval procedures.\n\n\"First, during the approval process, in addition to identifying the nature of the event and its venue, we also need to know why it must take place during working hours and whether a lengthy time is truly required,\" he said.\n\n\"We will strengthen our scrutiny in this regard in the future.\n\n\"Also, for colleagues granted approval to participate in union-related activities, we now require them to formally report the actual time spent and make sure they are responsible for the information they have submitted.\"\n\nYuen said the department might also step up verification efforts when necessary.\n\nHe added that the government has always supported labour union operations and would not intervene in their activities.\n\nIt would be inappropriate for the authorities to conduct frequent on-site inspections of union meetings as they might involve discussions on staff welfare and other sensitive topics, he said.\n\nYuen stressed that the department only aims to plug a loophole to prevent abuse, and this isolated incident would not affect employees from taking part in normal union activities.\n\nHe went on to say that the 13 officers were still under departmental management following their suspension, and they would be required to report to the department for upcoming disciplinary proceedings.\n\nYuen added that the department would continue to maintain close communication with police, and would push forward disciplinary proceedings without affecting the force's investigation.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T07:10:44.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880477-20261206.htm"
     },
     {
       "id": "5ce214deea7cae9c",
@@ -1459,17 +1459,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879964-20261202.htm"
     },
     {
-      "id": "3913deb5b67164bf",
-      "title": "Nvidia shares surge as AI stocks continue recovery",
-      "excerpt": "The three main US stock indexes closed higher on Tuesday, as Nvidia and other AI-linked shares extended their recovery following…",
-      "fullText": "The three main US stock indexes closed higher on Tuesday, as Nvidia and other AI-linked shares extended their recovery following a recent sell-off and began December on a firm footing.\n\nShares of chip heavyweight Nvidia rose 2.8 percent, trimming the loss from their October record-high close to about 34 percent.\n\nThe S&P 500 notched its third straight day of gains, reflecting growing confidence in AI stocks after a steep drop in November related to circular financing, a leadership crisis at Nvidia and strong gains by Democrats in the US midterm elections.\n\n\"It's an elevator down and an elevator back up again,\" said Thomas Martin, senior portfolio manager at Globalt Investments in Atlanta. \"People want to own these things and the fundamental news is still good.\"\n\nSpeaking ahead of congressional hearings, Nvidia CEO Jensen Huang said he did not believe he gave \"sensitive or confidential information\" to a woman with whom he had a romantic relationship, or believe that she was a Chinese spy.\n\nSeparately, CFO Colette Kress said at a conference that Nvidia's growth plans remain intact despite new US export controls and the recent leadership upheaval.\n\nThe S&P 500 climbed 0.8 percent to end the session at 7,404.20 points.\n\nThe Nasdaq gained 1.3 percent to 24,800.05 points, while the Dow Jones Industrial Average rose 0.2 percent to 50,935.33 points.\n\nOther megacap and growth stocks were mixed on Tuesday. Amazon rose 1.5 percent after the company said it seeks to raise US$13 billion through a private placement of convertible senior notes.\n\nAmazon also rolled out a new AI model and a chip designed to speed up AI workloads.\n\nShares of Anthropic rose over 4 percent to US$110.76, up for a fourth straight session after briefly falling below their US$83 IPO price last week.\n\nBloom Energy jumped 18 percent after a report said SpaceX plans to deploy the company's fuel-cell technology at its Texas AI data centre.\n\nInvestors are keenly awaiting Friday's November payrolls data. Traders have almost fully priced in a rate hike at the US Federal Reserve's meeting next week.\n\nA survey on Tuesday showed US manufacturing activity hovered near four-year highs in November, underpinned by strong order growth.\n\nA separate reading also showed that US job openings unexpectedly increased in October. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T22:56:50.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879977-20261202.htm"
-    },
-    {
       "id": "1557b4c3e0a573b1",
       "title": "Myanmar military’s arson campaign continues despite transition to civilian government",
       "excerpt": "More than 17,000 homes have been burned this year as the military seeks to consolidate its grip on power.",
@@ -1545,17 +1534,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879911-20261201.htm"
-    },
-    {
-      "id": "c93450402ad238a4",
-      "title": "Kim Jong-un arrives in Beijing on first state visit",
-      "excerpt": "Kim Jong-un, general secretary of the Workers' Party of Korea and President of State Affairs of the Democratic People's Republic…",
-      "fullText": "Kim Jong-un, general secretary of the Workers' Party of Korea and President of State Affairs of the Democratic People's Republic of Korea (DPRK), arrived in Beijing on Tuesday.\n\nHe is on a state visit to China at the invitation of President Xi Jinping.\n\nKim arrived in his signature green armoured train, which offers a safer and more comfortable space for a large entourage, security guards, food and amenities, and room to discuss agendas ahead of meetings, experts say.\n\nThe official Korean Central News Agency reported that he left Pyongyang on Monday evening with top officials, including senior Workers' Party official Jo Yong-won and DPRK Foreign Minister Choe Son-hui.\n\nSince becoming the DPRK leader in late 2011, Kim has used a train to visit China, Vietnam and Russia.\n\nThe Ministry of Foreign Affairs in Beijing said on Monday that Xi and Kim would exchange views on bilateral ties and unspecified issues of mutual concern.\n\nJohn Delury, a professor of international politics at the Hopkins-Nanjing Centre in China, said relations between China and the DPRK “have been on the up” over the past couple of years, pointing to their leaders’ annual meetings as one indication.\n\n“Beijing does not like to be flying blind when it comes to Pyongyang, so there is value in keeping the channel open at the highest level, to get a read on Kim’s intentions,” he said.\n\nThis is Kim's seventh visit to China since taking office in late 2011.\n\nState media on the mainland has described Kim's arrival as “a state visit”, making it his first trip to be categorised as the highest form of diplomatic visit and suggesting Beijing would provide a pomp-filled lavish welcome for the DPRK leader.\n\nKim last visited China in late October this year, making a one-day trip to the border town of Dandong via a newly opened bridge.\n\nIn Dandong, Kim paid his respects at a memorial marking China’s support of the DPRK during the 1950-53 Korean War and said the DPRK would carry forward “the invincible” friendship between the two nations. (Agencies)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T07:04:05.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879903-20261201.htm"
     },
     {
       "id": "2903e76b2f67296e",
@@ -1743,6 +1721,28 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452.html"
+    },
+    {
+      "id": "3813c2a58f8bdfff",
+      "title": "PNG has the legal right to close down Taiwan’s office, but at what cost?",
+      "excerpt": "After Taiwan pulls out of Port Moresby, analysts weigh the pros and cons of closer ties with China.",
+      "fullText": "PORT MORESBY, Papua New Guinea – The decision by Papua New Guinea to order Taiwan’s representative office in Port Moresby to close is well within the country’s legal rights, but the legal and geopolitical considerations for such a decision are distinct, a commercial lawyer based in the South Pacific country told Radio Free Asia.\nIn July , PNG’s Foreign Affairs Minister Justin Tkatchenko announced in an official statement the immediate cessation of operations and the formal closure of the physical presence of the Chinese Taipei Economic Office, citing Port Moresby’s recognition of Beijing.\nThe office served as Taiwan’s de facto diplomatic mission in PNG, facilitating trade and other exchanges despite the absence of formal diplomatic relations between the two sides.\nTaiwan on Nov. 6 confirmed the office would shut down, its personnel would withdraw, and all technical missions, scholarship and training programs would cease. Taipei also announced that it would stop spot purchases of PNG’s liquefied natural gas, or LNG, Port Moresby’s largest export commodity. Prior to the closure, Taiwan had purchased about a third of PNG’s LNG exports.\nWhy Papua New Guinea sent Taiwan packing. (RFA Video)\nThe decision to force Taiwan to close its representative office is less a legal matter than a policy decision, Margareth Parua, a Port Moresby-based commercial lawyer, told RFA.\n“On the information presently available, there is no clearly identified international legal obligation requiring PNG to close an unofficial Taiwanese trade office merely because it recognises the People’s Republic of China,” she said. “Given the longstanding economic and commercial relationship between PNG and Taiwan, it would be regrettable if the decision resulted in the unnecessary loss of trade, investment and other opportunities for our people.”\nWeighing options\nOne year after PNG gained its independence from Australia in 1975, it recognized Beijing diplomatically, adopting its own version of a “One-China Policy” which closely aligns with Beijing’s “One-China Principle” that there is only one China, Taiwan is a part of China, and that the government in Beijing is the sole legal government of China. This differs from the One China Policy of the United States in that Washington’s policy merely acknowledges Beijing’s stance on Taiwan without agreeing or disagreeing with it.\nNeither Port Moresby’s One-China Policy precluded unofficial relations with Taiwan, but Beijing has recently leveraged its economic might to pressure Pacific island countries in an effort to further isolate Taiwan, Jonah Bock, assistant director for research at the Alliance Futures Initiative, a Washington-based think tank, told RFA shortly after Tkatchenko’s announcement in July.\n“China will continue to aggressively pursue any action that reduces Taiwan’s international space – its ethos of national rejuvenation relies on unification. It is not an option for China to stop the contest,” said Bock in July. “The move is to curry favor with the PRC and the goal is vast sums of Chinese money.”\nChina's President Xi Jinping (R) shakes hands with Papua New Guinea's Prime Minister James Marape before leaders take a group photo during the Asia-Pacific Economic Cooperation (APEC) Summit in Shenzhen, in China's southern Guangdong Province, on Nov. 19, 2026.\n(Greg Baker/Pool via Reuters) Parua said that PNG should carefully consider whether forcing Taipei to close its representative office was necessary to maintain its One-China Policy, and whether the benefits of doing so outweigh the costs to national interest.\nThe biggest risk might have been the loss of LNG sales to Taiwan, but closer ties with China can make up for that, Joseph Ealedona, a Papua New Guinean senior journalist and former media executive, told RFA.\n“While we lost the gas sales, discussions are taking place for China to purchase more gas to cover for this,” he said. “It’s a positive decision given our deep relations with China and the many benefits we can take from China. China is a massive economy and we must maintain our relations with them.”\nMeanwhile, PNG’s former Prime Minister Peter O’Neill commented in Port Moresby-based weekly English daily The National that the country had lost a major buyer in Taiwan, and criticized current Prime Minister James Marape saying he traded Taiwan for China and 191 million kina (US$42.2 million).\nTaipei disappointed, Washington concerned, but Beijing jubilant\nTaiwan’s Ministry of Foreign Affairs expressed regret in its official statement on Nov. 6 announcing the closure of the representative office. The statement detailed how Taiwan had given Papua New Guinea economic, agricultural, developmental and medical support over the years.\n“Regrettably, the foundation of mutual trust, established through long-term bilateral collaboration, has been seriously undermined by the recent actions of the government of Papua New Guinea,” the statement said. “The situation also reflects China’s continued use of political pressure and economic influence to interfere in the diplomatic decisions of other nations and suppress Taiwan’s international participation.”\nThe statement also said that the change would have a “substantial impact” on PNG’s natural gas exports.\nA man walks in front of flags of Honduras, Taiwan, and other countries, displayed at the Ministry of Foreign Affairs building, in Taipei, Taiwan on March 23, 2023.\n(Annabelle Chih/Reuters) A U.S. State Department spokesperson told RFA on Nov. 9 that Washington was “deeply concerned” that PNG had ordered Taipei’s office in Port Moresby closed.\n“Taiwan is a reliable, likeminded, and democratic partner, and its relationships around the world provide significant benefits to the citizens of those countries, including Papua New Guinea,” the spokesperson said. “This is yet another example of Beijing’s intimidation campaign against Taiwan and its supporters around the world, which undermines the sovereign decisions of countries choosing to partner with Taiwan and threatens international peace and prosperity.”\nThe Chinese Embassy in Port Moresby on Nov. 10 said in a statement that the PNG government made the right decision, and criticized Taiwan’s statement as being full of “lies and empty threats.”\n“We highly appreciate and applaud the PNG Government’s firm adherence to one-China principle and the concrete measures to implement this principle, which will further consolidate the political foundation for China-PNG bilateral relations and cooperation in various fields,” the statement said. “If the Taiwan side reduces its LNG imports from PNG, the loss will on its side instead of PNG side.”\nBeijing also said spot purchases of PNG’s LNG would find new buyers, including China.\n“As to Taiwan’s ‘assistance’ to PNG, it is almost nothing compared to the aid and assistance from China’s mainland.”\nAdditional reporting by Eugene Whong in Washington. Edited by Taejun Kang and Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/UVMGQQPHXZE3RFZ4IQVBVGKODE.JPG?auth=0d15fdd1c41af6fea715f97de2ef22ad1d50f19a83f4c101f47f002515a8f3a4&smart=true&width=1500",
+      "publishedAt": "2026-11-20T07:20:44.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/pacific/2026/11/20/taiwan-representative-office-png-closure/"
+    },
+    {
+      "id": "81d6f0a45ed22d79",
+      "title": "World Court finds Myanmar responsible for Rohingya genocide in landmark ruling",
+      "excerpt": "Experts say the judgment marks a historic victory for the Rohingya but enforcement remains a challenge.",
+      "fullText": "Updated on Nov. 19, 2026 at 11:21 a.m. ET\nThe International Court of Justice (ICJ) ruled on Thursday that Myanmar committed genocide against the Rohingya, in a landmark judgment that could increase diplomatic pressure on its military-led government.\nIn a 9-6 decision, the United Nations’ top court found that Myanmar had violated the 1948 Genocide Convention during a military crackdown that drove more than 730,000 Rohingya to neighboring Bangladesh in 2017.\nIt was the first time the court had found a state responsible for committing genocide.\nThe judgment comes as Myanmar’s President Min Aung Hlaing, who commanded the military during the crackdown, seeks to restore his country’s international standing.\n“This is a historic ruling. For the first time, the world court has found a state responsible for committing genocide – and the man who commanded those operations is now Myanmar’s president,” Richard Horsey, senior adviser for Asia at the Belgium-based International Crisis Group, said in a statement.\n“The Rohingya have waited nine years to hear a court say this. It will not change their lives quickly, but it puts what was done to them on the legal record, and no amount of denial in Naypyidaw can remove it.”\nUN top court rules Myanmar committed genocide against Rohingya\nICJ President Yuji Iwasawa said evidence showed that Myanmar’s security forces had killed some 10,000 Rohingya during the crackdown.\n“The Court finds that Myanmar’s security forces killed thousands of Rohingya ⁠civilians, perpetrated widespread acts ⁠of sexual violence as well as acts of ⁠extreme violence against children and ⁠attacked fleeing Rohingya ⁠as they sought to flee in large numbers to ‌Bangladesh,” Iwasawa said.\nThe court concluded that the only reasonable inference from the evidence was that Myanmar’s security forces intended to destroy a substantial part of the Rohingya population.\nIt also found that Myanmar had failed to fulfill its obligation to prevent genocide.\nThe case was brought in 2019 by The Gambia, which accused Myanmar of violating the Genocide Convention and sought to hold the Southeast Asian nation accountable for atrocities against the predominantly Muslim ethnic minority.\nMyanmar has maintained that its military operations were in response to attacks on police posts by the Arakan Rohingya Salvation Army, a Rohingya armed group.\nDiplomatic pressure\nWhile the judgment establishes Myanmar’s legal responsibility for genocide, questions remain over its practical consequences and whether other governments will reconsider their engagement with Naypyitaw.\n“Governments rolling out the red carpet for Min Aung Hlaing will now be doing so for the head of a state found responsible for genocide. Most will carry on regardless, but it will be harder to present this as business as usual,” Horsey said.\n“The court has no means of enforcing this ruling. What matters now is whether the governments engaging Naypyitaw are prepared to attach any cost to ignoring it.”\nMyanmar's Union Minister for the Ministry of the President's Office Ko Ko Hlaing attends a hearing on the day the International Court of Justice delivers its judgment in the case brought by Gambia accusing Myanmar of genocide against the Rohingya Muslim minority, in The Hague, Netherlands, Nov. 19, 2026.\n(Piroschka Van De Wouw/Reuters) Horsey added that the ruling was likely to make Myanmar’s government more defensive in its dealings with the United Nations as it sought to regain its seat at the world body.\nHuman rights advocates called on governments to use the judgment to press Myanmar to end abuses against the Rohingya.\n“The International Court of Justice’s landmark ruling is long-awaited recognition of the suffering the Rohingya have endured from Myanmar’s military. The ruling also provides a significant precedent for victims of genocide, and other grave crimes, across the world in their own quest for justice,” Maria Elena Vignoli, senior international justice counsel at New York-based Human Rights Watch, said in a statement.\nIn response to the ruling, the United Kingdom will order the expulsion of the Myanmar defense attaché and call on the U.N. Security Council to address it, the UK’s foreign secretary, Ed Miliband, said in a statement.\n“The Rohingya have endured years of appalling violence, displacement and persecution.” Miliband said. “Myanmar must comply fully with the judgement. The international community must now play its part in supporting implementation, accountability, and justice for the Rohingya.”\nUncertain future for refugees\nThe ruling comes amid a humanitarian crisis compounded by renewed fighting in Myanmar’s western Rakhine state, where the military has lost control of large areas to the Arakan Army, an ethnic Rakhine armed group.\n“Most of the land the Rohingya fled is now held by the Arakan Army, an ethnic Rakhine armed group fighting Naypyitaw. For Rohingya still in Myanmar’s Rakhine State, how the Arakan Army treats them will matter more than anything Naypyitaw says,” Horsey said.\nA Rohingya refugee gives a thumbs up while another person holds a placard following the announcement of the International Court of Justice verdict, at a refugee camp in Cox's Bazar, Bangladesh, Nov. 19, 2026.\n(Mohammad Ponir Hossain/REUTERS) Nearly 1.2 million Rohingya remain in refugee camps in Bangladesh, where international aid funding cuts have led to reductions in food rations.\n“Hopefully this ruling will be a reminder of their plight to donors, who need to step up,” Horsey said.\nVignoli urged the international community to ensure that the ruling translated into tangible improvements for the persecuted minority.\n“Myanmar should swiftly comply with the court’s judgment and end its oppression of the Rohingya. Concerned governments should strongly support the Rohingya and promote justice for atrocities, press Myanmar’s junta to comply with the judgment, and ensure the safe and voluntary return of Rohingya refugees to Myanmar.”\nEdited by Eugene Whong.\nUpdate adds Miliband’s statement.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/CAYER72FVFGK3MKU5OEVOAP4IY.jpg?auth=81d8c0b7e0b5381ce8674a9803d8d2dfcd4e27ffae9395cb06afeed7b5f14320&smart=true&width=1500",
+      "publishedAt": "2026-11-19T16:10:43.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/"
     }
   ]
 }
