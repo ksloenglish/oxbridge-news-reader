@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T13:45:19.005Z",
-  "checkedAt": "2026-12-08T14:00:40.761Z",
+  "generatedAt": "2026-12-08T14:15:24.940Z",
+  "checkedAt": "2026-12-08T14:15:24.940Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "76adb63e4e106708",
+      "title": "Ocasio-Cortez announces run for US Senate",
+      "excerpt": "Star US Democratic congresswoman Alexandria Ocasio-Cortez announced on Tuesday that she will run for New York's open Senate seat in…",
+      "fullText": "Star US Democratic congresswoman Alexandria Ocasio-Cortez announced on Tuesday that she will run for New York's open Senate seat in 2028, all but ending speculation that she would seek the presidency.\n\nThe announcement in a video message laid out the 37-year-old's determination to \"take on the oligarchy\" and fight for the middle class.\n\n\"Today, I am declaring my intention to run for the United States Senate in 2028. I do not make this decision lightly, and I want every New Yorker from the Bronx to Buffalo and beyond to know that I do not take a single measure of support for granted,\" she said in a video posted on X.\n\nShe added that she would formally launch a campaign in the new year.\n\nOcasio-Cortez, popularly known as \"AOC\", became the youngest woman ever elected to the House of Representatives in 2018 and is immensely popular on the left of the Democratic Party.\n\nSpeculation had been swirling for months over whether she would run for president in 2028 or challenge Democratic Senator Chuck Schumer, but he announced on Sunday that he would not seek reelection. (AFP/Reuters)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T13:54:38.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880788-20261208.htm"
+    },
     {
       "id": "33726d9c0bde7053",
       "title": "Asian Sports Lawyers Association to be based in HK",
@@ -742,17 +753,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880535-20261207.htm"
-    },
-    {
-      "id": "5f677eb19c2e2e2a",
-      "title": "Riyadh skyscraper struck by drone in Houthi attack",
-      "excerpt": "A drone struck a landmark skyscraper in a busy commercial district of Riyadh on Sunday evening, causing limited damage and…",
-      "fullText": "A drone struck a landmark skyscraper in a busy commercial district of Riyadh on Sunday evening, causing limited damage and no injuries, according to Saudi civil defense, in the fifth Houthi strike on an office tower in the Saudi capital since November.\n\nYemen's Houthis claimed responsibility on the Iran-backed group's Telegram channel, a day after they threatened to strike the more than 250-metre tower in response to a Saudi-led coalition attack on an oil installation in the Yemeni capital Sanaa.\n\nSaudi authorities said they had intercepted several Houthi drones launched at Riyadh on Sunday but added a projectile had hit a tower.\n\nA Reuters reporter saw a drone flying low over Riyadh on Sunday before exploding against the east-facing facade of the Faisaliah Tower, a monumental structure bearing a large glass orb that contains a restaurant and observation area.\n\nFaisaliah is Riyadh's oldest skyscraper and hosts a mixed-use complex, including an office block and a luxury shopping mall, as well as residences.\n\nFighting resumed between the Houthis and the Saudi-backed, internationally recognised Yemeni government over the summer after a years-long truce, and the Iran-aligned group has made sweeping gains on the ground, while also firing at Saudi cities.\n\nAttacks have caused damage to five Riyadh office towers in less than a month, with the Houthis declaring Saudi airspace and business hubs military areas, while Saudi authorities affirm their efforts to defend their infrastructure.\n\nA strike damaged a little-known office building just a few blocks from the Faisaliah Tower a few days ago, while the headquarters of the Saudi sovereign wealth fund was struck twice and state oil giant Aramco's offices once in November. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T23:27:47.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880534-20261207.htm"
     },
     {
       "id": "1a6d1e6fd18c7c0e",
