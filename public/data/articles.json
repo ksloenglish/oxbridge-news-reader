@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T09:15:25.996Z",
-  "checkedAt": "2026-12-08T09:30:27.194Z",
+  "generatedAt": "2026-12-08T09:45:21.284Z",
+  "checkedAt": "2026-12-08T09:45:21.284Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a6cfd8da495ca25c",
+      "title": "HK wants to be 'global capital of mediation': CE",
+      "excerpt": "Chief Executive John Lee said on Tuesday Hong Kong is naturally positioned to work with the International Organization for Mediation…",
+      "fullText": "Chief Executive John Lee said on Tuesday Hong Kong is naturally positioned to work with the International Organization for Mediation (IOMed) in developing its reach.\n\nDelivering closing remarks for the IOMed Forum held in the city, he said it has been an honour for the SAR to serve as the organisation’s headquarters.\n\n\"We are the world's only bilingual common law jurisdiction where both the Chinese and English languages are used in legal proceedings,\" Lee said.\n\n\"In keeping with the national 15th Five-Year Plan and Hong Kong's first five-year plan, we will continue to support the IOMed with a view to establishing our city as the global capital of mediation.\"\n\nLee said this year's Policy Address stated that the government would include the IOMed as a dispute resolution option in government contracts involving international commercial matters, as well as international agreements to which Hong Kong is a party.\n\nHong Kong, he noted, has become home to a growing community of international legal organisations.\n\nThe city is equipped with a deep pool of legal professionals who possess extensive experience in international legal services, especially in commercial disputes, he added.\n\n\"Their services, both as mediators and as trainers in capacity building programmes, will certainly support the development of the peaceful resolution of disputes of the IOMed,\" Lee said.\n\nA global mediation community is taking shape, he added, which will inspire the IOMed in its mission of building a more just and equitable global governance system.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T09:37:59.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880757-20261208.htm"
+    },
     {
       "id": "fe4216501e0eee92",
       "title": "HK stocks climb after Politburo pledge, trade rise",
@@ -348,6 +359,17 @@
       "link": "https://www.foxnews.com/tech/major-financial-data-breach-hits-3-3m-people"
     },
     {
+      "id": "6e99003dfe176d53",
+      "title": "2 bus franchises extended",
+      "excerpt": "The Chief Executive in Council today granted new 10-year franchises to New Lantao Bus Company (1973) (NLB) and Kowloon Motor…",
+      "fullText": "The Chief Executive in Council today granted new 10-year franchises to New Lantao Bus Company (1973) (NLB) and Kowloon Motor Bus Company (1933) (KMB).\n\nThe new franchise for NLB will commence upon expiry of its current franchise on March 1, 2027, and run until March 1, 2037. KMB's will commence upon expiry of its current franchise, on July 1, 2027, and run until July 1, 2037.\n\nThe Government stated that both operators have provided efficient services to passengers under their current franchises. It said they have also committed to investing in enhancements to their services and to safety under the new franchises, adding that granting the new franchises will help to ensure stable and quality services for the public.\n\nNew initiatives the operators have committed to include transitioning to a new energy bus fleet; facilitating travel for the elderly, visually impaired and wheelchair users through enhanced mobile applications and other new technologies; providing bus shelters equipped with new facilities; adopting new technologies to strengthen bus safety; and enhancing fare concessions and monthly passes.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_150507_150/images/20261208165501386.jpg",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_150507_150.html"
+    },
+    {
       "id": "789cb6d0abbe4bab",
       "title": "HK hosts global medical device meet",
       "excerpt": "Secretary for Health Prof Lo Chung-mau today officiated at the opening ceremony of the 30th Annual Meeting & Technical Committee…",
@@ -579,17 +601,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880566-20261207.htm"
     },
     {
-      "id": "024bae64ab010041",
-      "title": "'Signage on new route needs improvement'",
-      "excerpt": "Signage along the westbound section of the newly opened Central Kowloon Bypass from Tseung Kwan O needs improvement as the…",
-      "fullText": "Signage along the westbound section of the newly opened Central Kowloon Bypass from Tseung Kwan O needs improvement as the directions are not clear enough and may cause confusion, according to DAB lawmaker Chan Han-pan.\n\nChan, who chairs the Legco transport panel, said he had tried the new road and found the traffic flow generally smooth on Monday, and that he believed it would help divert traffic away from the Kwun Tong Bypass and Lung Cheung Road.\n\nHe also said he would raise the signage issue with the Transport Department.\n\n\"Overall, if it's eastbound, there's nothing much special, because it's just one route to Tseung Kwan O. On the other hand, coming out of Tseung Kwan O, if you're not particularly familiar with the roads, I reckon there's still room for improvement there,\" he said during an RTHK programme.\n\n\"For instance, some spots point towards Yau Ma Tei, others towards the Western Harbour Crossing and some towards the Eastern Harbour Crossing. So between the Eastern and Western crossings, or, those destination names, it might get a bit confusing for people.\" he said.\n\nThe Central Kowloon Bypass (Kowloon Bay section) opened on Sunday, completing the 12.5-kilometre Route 6 linking Yau Ma Tei and Tseung Kwan O.\n\nChan noted that three franchised bus routes currently run along the full length of Route 6, and bus companies could make use of data from the first few days – including the overall time saved – to make adjustments and to have more routes serve the new road.\n\nBased on the latest figures on Monday morning, journeys from Tsuen Wan West to Tseung Kwan O save about 15 minutes, KMB's operations director Kelvin Yeung said, while the first bus out of Tseung Kwan O reached the Tsuen Wan West terminus in about 70 minutes, down from more than 90 to 100 minutes previously – about 25 minutes faster.\n\nYeung said KMB will look at passenger numbers before reviewing whether to add trips or extend service hours.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T03:17:27.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880559-20261207.htm"
-    },
-    {
       "id": "862f1866f0c5ab9f",
       "title": "HK rises as rate hikes loom, US starts 23-hour trading",
       "excerpt": "Asian share markets edged lower on Monday as investors kept a wary eye on Nvidia and its essential role in…",
@@ -698,17 +709,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880534-20261207.htm"
-    },
-    {
-      "id": "9c013819b9c747cb",
-      "title": "Israel's Eisenkot announces new government",
-      "excerpt": "Gadi Eisenkot, the ex-military chief seeking to oust Israeli Prime Minister Benjamin Netanyahu, informed Israel's president on Sunday that he…",
-      "fullText": "Gadi Eisenkot, the ex-military chief seeking to oust Israeli Prime Minister Benjamin Netanyahu, informed Israel's president on Sunday that he has formed a government, with a confidence vote on the new government expected within days.\n\nThe confidence vote by the parliament, or Knesset, must be held within a week and will determine whether Eisenkot and his coalition of centrist, right and left-wing parties will unseat Netanyahu and his far-right partners.\n\nThat could set the stage for a turn in Israeli policy toward the Palestinians and in the region.\n\nEisenkot has pledged to crack down on surging settler violence in the occupied West Bank and vowed to cooperate with US President Donald Trump's postwar Gaza plan. He has also stated that he does not see an imminent need to restart US-Israeli attacks on Iran, for which Netanyahu has lobbied.\n\nEisenkot was tapped to form a government after Israel's inconclusive October 27 election, in which neither he and his allies, nor Netanyahu and his partners, won a majority in the 120-seat Knesset.\n\nHowever, Eisenkot is betting he can form a minority government with just the 47 seats secured by his centre-right Yashar party and its allies.\n\n\"We have no choice but to form a new government first – an emergency government – and then continue negotiations to broaden it from a position of stability and strength,\" Eisenkot said.\n\n\"We will make every effort to broaden the government, both before it is sworn in and afterward.\"\n\nEisenkot said on Friday that he will seek another election if he fails to broaden his ruling coalition after taking office.\n\nA minority government would be inherently fragile, but it would allow Eisenkot to take ⁠office and end Netanyahu's premiership.\n\nTo do that, his new government would need to win a simple majority in a parliament confidence vote – meaning more votes in favour than against.\n\nWhile the prime minister's Likud party is still the largest in parliament, Netanyahu faces a Knesset majority intent on unseating him after one of the country's most tumultuous eras.\n\nAn Eisenkot-led minority government is widely expected to be backed by most of the 19 members of Israel's Arab-led parties, giving him enough votes.\n\nAfter Eisenkot's announcement, both Arab parties offered congratulations. Likud said that Eisenkot has opted to form a government backed by Israel's enemies.\n\nTo shore up further support, Eisenkot has been negotiating a coalition deal with ultra-Orthodox United Torah Judaism (UTJ). Eisenkot's Yashar is also set to match Likud's 27 seats by absorbing a smaller allied faction. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T23:15:13.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880532-20261207.htm"
     },
     {
       "id": "1a6d1e6fd18c7c0e",
@@ -1050,17 +1050,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/medical-device-giant-exposes-sensitive-personal-data"
-    },
-    {
-      "id": "39dc8e850768e8cd",
-      "title": "WSD reports info security incident",
-      "excerpt": "The Water Supplies Department (WSD) today announced that an information security incident involving unauthorised access to an e-Application System was…",
-      "fullText": "The Water Supplies Department (WSD) today announced that an information security incident involving unauthorised access to an e-Application System was detected on the evening of December 3. All affected users are corporate or organisational accounts, with no individual users involved.\n\nUpon discovering the breach, the department immediately suspended the network system and disconnected the external connections of the relevant servers. The case was reported to Police, while the Office of the Privacy Commissioner for Personal Data (PCPD) and the Digital Policy Office (DPO) were also notified.\n\nFive e-applications affected by the incident have now been suspended, covering Water Efficiency Labelling, Drinking Devices Labelling (Drinking Water Dispensers & Filters), General Acceptance of Pipes & Fittings, Quality Water Supply for Buildings (Fresh Water & Flushing Water) and applications for conducting activities in waterworks areas or buildings.\n\nPreliminary findings indicate that hackers compromised the system’s email account, potentially sending verification codes to affected users. The department has confirmed that two users received these messages and has advised them to disregard them.\n\nUsers who receive emails from the system should ignore them and avoid opening any hyperlinks. Anyone with doubts about suspicious messages may contact the WSD for enquiries.\n\nThe e-Application System holds details for about 1,400 users, including company names, contact persons’ names, telephone numbers, correspondence addresses, fax numbers and email addresses, though no identity document information is stored.\n\nThe WSD said it is still investigating whether any personal data was leaked and the full extent of the impact. It is arranging to notify affected users, offer assistance and apologise for the incident, adding that concerned customers may call its customer services hotline at 2824 5000 or email their enquiries.\n\nExpressing deep concern over the breach, the department has instructed its contractor to conduct a thorough investigation and submit a report. It will also carry out a comprehensive review to strengthen system monitoring and protective measures against future incidents, consulting the PCPD and the DPO throughout the process.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_210015_523/images/20261205225338130.jpg",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_210015_523.html"
     },
     {
       "id": "c6d7375f097992af",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/11/19/trump-xi-putin-apec-summit/"
+    },
+    {
+      "id": "205fc07ddd4fc252",
+      "title": "Could caviar served on gourmet food tour of North Korea violate UN sanctions?",
+      "excerpt": "Russian tour company offers a tour of high-end Pyongyang restaurants inaccessible to average North Koreans.",
+      "fullText": "Read a version of this story in Korean .\nCaviar, wine, and foie gras served to Russian tourists in high-end Pyongyang restaurants is not necessarily evidence that exporters are violating sanctions that prohibit luxury items shipments to North Korea, but in the spirit of the sanctions these should be considered luxury items, a former member of the U.N. sanctions committee told Radio Free Asia.\nRussian travel agency Vostok Intur is offering a gourmet tour that includes meals at many of the places frequented by North Korean elites: the twin-tower Koryo Hotel; the iconic Okryu-gwan restaurant, ground zero for Pyongyang’s high-class food culture; and a cruise ship sailing down the Taedong River which runs through the city.\nThe Russian Union of Travel Industry reported Monday that the travel company had completed its first gourmet tour with each participant paying roughly US$2,000 for the experience. The tour package includes an itinerary visiting restaurants inaccessible on standard tours, Inna Mukhina, the director of the travel agency, said in the report. The tour route and the restaurants are approved by North Korean tourism authorities, and it includes a stop at a restaurant called Rungra, where caviar and foie gras is served.\nA table setting at a high-end Pyongyang restaurant, released by Vostok Intour, a travel agency based in Vladivostok, Russia.\n(Vostok Intur) But whether this is a violation of sanctions depends on the interpretation of U.N. resolution 1718 – adopted by the U.N. Security Council in 2006 as a means to prevent the flow of cash and resources into North Korea’s nuclear missile programs. The resolution lists 14 luxury items that are banned for sale to North Korea, but caviar and foie gras are not among them.\nThe sanctions document should be viewed broadly rather than narrowly, Shuji Sue, a former member of the U.N. Panel of Experts on North Korea sanctions, told RFA Tuesday.\n“Because the luxury goods are not specifically exemplified, this has always been a subject of debate when the panel of experts drafts reports,” he said. “I reiterate that I view caviar as a luxury item and consider it to be a luxury product prohibited by the Security Council.”\nThe European Union designates caviar and its substitutes as prohibited luxury goods, and the U.K., Japan, and Singapore also ban the export of caviar to North Korea. Wine is also subject to the luxury goods export ban by the E.U., the U.S., and the U.K.\nVostok Intur plans to regularize gourmet tourism starting in 2027, once a month with a maximum of 10 people per trip. According to the itinerary released on the agency’s website, tourists will visit the Koryo Hotel restaurant, the Hwasong Kumgang restaurant at the top of the Pyongyang Clock Tower, the Taedong River floating restaurant, and Okryu-gwan.\nThe price of next year’s group tour package announced by the travel agency is approximately US$1,100, which includes a basic cost of 45,000 rubles (about US$550) plus US$550 for local accommodation expenses. Meal costs are calculated separately.\nEven if the sanctions resolution is interpreted broadly, the caviar would not be a violation if it were produced domestically. RFA asked Vostok Intur about the source of the ingredients, but they did not respond.\nDomestic production?\nThough the source of the caviar has not been confirmed, North Korea has been farming sturgeon since the reign of Kim Jong Il, the father and predecessor of current leader Kim Jong Un. The state-run Korean Central News Agency reported in 2013 that the younger Kim visited a fish farm in South Hwanghae province, and said that his father’s last order before he died in 2011 was to raise as many sturgeon as possible so they could be prepared and served at Okryu-gwan.\nThis undated picture released by North Korea's official Korean Central News Agency on Feb. 21, 2017 shows North Korean leader Kim Jong-Un visiting the Samchon catfish farm in South Hwanghae Province, North Korea.\n(KCNA via AFP) RFA was not able to confirm whether North Korea produces caviar domestically, but if it does, it can only be in small quantities, Lee Hyunseung, a former member of the North Korean elite whose family fled North Korea in 2014 and who now resides in the United States, told RFA.\n“We cannot confirm the exact production volume, but as long as fish farms exist, domestic production is possible,” said Lee, who works as a senior researcher at the Maryland-based Global Peace Foundation. “However, mass production is not feasible. Clearly, if the number of tourists increases and tourism programs are operated more frequently, imports would be necessary to guarantee the required quantity.”\nChina is the world’s largest producer and exporter of sturgeon caviar but Beijing’s official export statistics show no record of the delicacy being sent to North Korea between 2018 and 2025. Russia, meanwhile, has not disclosed bilateral trade statistics since 2022, meaning that potentially Chinese caviar could enter North Korea via Russia.\nInequality exposed\nThe gourmet food tours are a stark contrast to the lifestyles of the typical resident of North Korea, a country that struggles with chronic food shortages, where a month’s salary cannot even buy a bag of rice.\nLee said that restaurants such as the Koryo Hotel or the Taedong River cruise ship can cost up to hundreds of dollars for a single meal, making them inaccessible to most people living in North Korea.\nRFA reported last month that an average factory worker earns 20,000 North Korean won, about 30 US cents at the market exchange rate.\nAccording to Vostok Intur’s itineraries, the tourists’ lunches and dinners are ordered and paid for separately, with an average cost of US$20 per meal. This amount is equivalent to approximately five and a half times the average worker’s annual salary.\nA group of Russian tourists arrive at the Pyongyang International Airport in Pyongyang, North Korea, Friday, Feb. 9, 2024.\n(Cha Song Ho/AP) “ Russians travel to North Korea like this, pay US$2,000, and enjoy a luxurious trip for three nights and four days,” said Lee. “I wonder how many people in North Korea can actually afford to pay US$2,000 and enjoy that kind of luxury. Even the wealthy elites in the country simply cannot spend like that.”\nAccording to South Korea’s Ministry of Unification, the cash-strapped North Korean government regards tourism as a key means of earning badly needed foreign currency.\n“These tourism profits will also eventually be handed over to Kim Jong Un through the General Administration of National Tourism,” said Lee.\nEdited by Yi Yongin in Korean and Eugene Whong in English.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/MHUIRCGD5VEVLERASHT3F7MTLA.jpg?auth=4a9c7fa7675fa1921df0dcf1395828c0939c8f2026c8b1869c6aacc7cb8a5c2e&smart=true&width=1500",
+      "publishedAt": "2026-11-19T04:54:46.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/korea/2026/11/19/north-korea-russia-tourism-sanctions/"
     }
   ]
 }
