@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T05:45:20.216Z",
-  "checkedAt": "2026-12-08T06:15:23.954Z",
+  "generatedAt": "2026-12-08T06:30:38.705Z",
+  "checkedAt": "2026-12-08T06:30:38.705Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -302,6 +302,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/major-financial-data-breach-hits-3-3m-people"
+    },
+    {
+      "id": "789cb6d0abbe4bab",
+      "title": "HK hosts global medical device meet",
+      "excerpt": "Secretary for Health Prof Lo Chung-mau today officiated at the opening ceremony of the 30th Annual Meeting & Technical Committee…",
+      "fullText": "Secretary for Health Prof Lo Chung-mau today officiated at the opening ceremony of the 30th Annual Meeting & Technical Committee Meeting of the Global Harmonization Working Party held in Hong Kong.\n\nThe four-day event, hosted by the Department of Health’s (DH) newly established Centre for Medical Products Regulation (CMPR), drew over 300 representatives from medical device regulatory authorities and industry experts across 39 member countries and regions.\n\nParticipants will engage in high-level dialogue and professional discussions on the latest developments in global medical device regulation, the opportunities and challenges of artificial intelligence medical devices, and opportunities for future collaboration.\n\nAddressing the opening ceremony, Prof Lo highlighted that, benefitting from the country's staunch support and Hong Kong's close global connectivity, the city will fully leverage its significant role as a “super connector” and “super value-adder” to support the research and development, registration and clinical application of innovative drugs and medical devices, enabling safe and effective medical innovations to benefit the general public.\n\n“The translation of Hong Kong’s strategic positioning into tangible results must be supported by a high-standard, credible regulatory regime that aligns with international standards.\n\n“The establishment of the CMPR recently marks an important step toward improving Hong Kong’s regulatory framework, and building independent evaluation and approval capacity for drugs and medical devices. It also signifies that the regulatory reform of drugs and medical devices has entered a new phase.\n\n“We are referencing international practices and the valuable experience of the GHWP, transitioning the medical device regulatory regime from the current ‘Medical Device Administrative Control System’ (MDACS) toward a statutory regulatory regime, thereby safeguarding public health while fostering medical innovation,” said Prof Lo.\n\nDirector of Health Dr Ronald Lam, in a welcome address at the ceremony, noted that since the DH introduced the MDACS in 2004, more than 11,000 devices have been listed.\n\nTo ensure that patients can benefit from breakthrough technologies in a timely manner, the DH also established the expedited “Novo Lane” pathway, which has successfully accelerated the listing of over 110 innovative medical devices, Dr Lam added.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_122802_568/images/20261208134913957.jpg",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_122802_568.html"
     },
     {
       "id": "46bdce2aa8326335",
@@ -1036,8 +1047,8 @@
       "fullText": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to develop the city into an international education hub.\n\n“Apart from advancing the development of the Northern Metropolis University Town to create fresh space for international academic and research collaboration, we are adopting a multipronged approach in building the city as a magnet for international talent of high calibre by stepping up both the scale and reach of our ‘Study in Hong Kong’ initiatives,” Ms Choi said at the event.\n\nHeld ahead of the Yidan Prize Awards Ceremony on the same day, the reception preceded an event that has celebrated leading contributors to educational research and development since its inception. Ms Choi said hosting the ceremony in Hong Kong caps a year of major international education gatherings that have drawn global attention and strengthened the city’s voice in international education dialogue.\n\nShe highlighted that under the Chief Executive’s 2026 Policy Address, the annual quota for the Belt & Road Scholarship will increase to 200 places to attract more outstanding talent to Hong Kong. Ms Choi said expanding the quota will open the city’s doors to even more top students, ensuring they can thrive in an open, diverse and supportive environment.\n\nShe added that the Government is tapping into the scholarship’s growing global alumni network so graduates returning home can serve as lifelong ambassadors, encouraging peers to study or conduct research in Hong Kong.\n\nThe reception also featured a panel discussion in which Belt & Road Scholarship Student Ambassadors shared their experiences of studying in the city.\n\nSince its launch in the 2016-17 academic year, the scholarship has supported more than 980 students from 58 Belt & Road countries and regions up to the 2026-27 academic year. All awardees receive full tuition coverage for full-time, publicly funded university studies in Hong Kong.",
       "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119/images/20261205220955013.jpeg",
       "publishedAt": "2026-12-04T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/11/19/north-korea-russia-tourism-sanctions/"
-    },
-    {
-      "id": "8b2a1417a884bc02",
-      "title": "Rohingya hope for justice as UN court prepares to rule on Myanmar genocide case",
-      "excerpt": "An activist who fled Myanmar’s 2017 military crackdown says a historic ruling must lead to real change for refugees",
-      "fullText": "A Rohingya activist who fled Myanmar as a teenager hopes a landmark ruling by the United Nations’ highest court on Thursday will bring long-awaited recognition of her community’s suffering, she told Radio Free Asia.\nThe International Court of Justice (ICJ) in The Hague is set to rule Nov. 19 on whether Myanmar violated the 1948 Genocide Convention during a military crackdown against the predominantly Muslim Rohingya minority in 2017, which forced more than 730,000 people to flee to neighboring Bangladesh.\nThough she hopes for a favorable ruling, Lucky Karim, a Rohingya who escaped the violence at the age of 14 and is now a human rights activist, warned that justice will mean little without action to protect refugees and allow them to return home.\n“For Rohingya to have a positive outcome, it will be a historic moment, a historic victory for us,” she told RFA, adding that such a ruling could also offer hope to other ethnic minority communities in Myanmar, where years of conflict and military repression have displaced millions of people.\nLucky Karim, in front row on the left, with classmates at a primary school in Hlaing Thi village, Maungdaw Township, Rakhine State.\n(Lucky Karim) Originally from Hlaing Thi village in Rakhine State’s Maungdaw township, Karim spent six years in a refugee camp in Bangladesh. In 2022, she founded Refugee Women for Peace and Justice, an organization advocating for the rights and education of Rohingya women.\nHer hopes reflect the significance of a case that has taken seven years to reach a judgment and could establish Myanmar’s legal responsibility for one of the worst episodes of mass displacement in recent decades.\nWhat happened to the Rohingya?\nThe Rohingya are a predominantly Muslim ethnic minority from Myanmar’s western Rakhine State who have faced decades of discrimination, restrictions on movement and denial of citizenship in the Buddhist-majority country.\nIn August 2017, Myanmar’s military launched what it described as clearance operations after Rohingya militants attacked security posts. Soldiers were accused of killing civilians, raping women and burning entire villages, driving hundreds of thousands of people across the border into Bangladesh.\nA United Nations fact-finding mission later concluded that there were reasonable grounds to infer genocidal intent behind the military campaign and called for senior military officials to be investigated and prosecuted.\nMyanmar has rejected accusations of genocide, maintaining that its operations were legitimate responses to attacks by the Arakan Rohingya Salvation Army, a Rohingya insurgent group.\nThe Gambia, a small West African nation, brought the case against Myanmar in November 2019 with the backing of the Organization of Islamic Cooperation.\nIt accused Myanmar of violating the Genocide Convention, an international treaty adopted after World War II that obliges countries to prevent and punish genocide.\nA view of the Great Hall of Justice, the courtroom of the International Court of Justice (ICJ), at the Peace Palace in The Hague, Netherlands, June 18, 2026. (Nicolas Economou/Reuters)\n(Reuters) The ICJ ordered Myanmar in January 2020 to take measures to prevent genocidal acts against the Rohingya and preserve evidence.\nMyanmar’s government filed objections to the case in January 2021, just days before the country’s military took control of the country in a coup.\nThe court rejected the objections in 2022, and held hearings on the allegations in January this year.\nDuring those hearings, The Gambia argued that the pattern of killings, sexual violence and destruction demonstrated an intent to destroy the Rohingya as a group. Myanmar’s military government disputed that interpretation, arguing that the evidence did not meet the legal threshold required to establish genocide.\nWhat could the ruling change?\nThursday’s judgment will determine whether Myanmar bears responsibility under international law for violations of the Genocide Convention.\nUnlike the International Criminal Court, which prosecutes individuals, the ICJ settles disputes between countries. Its ruling cannot directly send military commanders to prison or compel the immediate return of refugees.\nBut a finding against Myanmar would carry legal and diplomatic weight and could require the country to take further measures to address violations and provide reparations.\nFor Karim, the distinction between a legal victory and improvements in refugees’ lives is crucial.\n“The judgment from the International Court of Justice does not immediately change the ground reality. It doesn’t immediately repatriate refugees from refugee camps to Burma either,” she said, using Myanmar’s former name.\nThe challenges facing the Rohingya have only deepened since the 2017 crackdown.\nAfter the 2021 coup, the country was plunged into a wider civil war. Renewed fighting in Rakhine State between the military and the Arakan Army, an ethnic Rakhine armed group, has exposed Rohingya civilians to further violence and displacement.\nThe United Nations said in May that approximately 150,000 Rohingya had arrived in Bangladesh since early 2024, adding to the pressure on already overcrowded refugee settlements.\nAround 1.2 million Rohingya refugees were living in Bangladesh, according to the UN’s May estimate, most of them in and around Cox’s Bazar, home to one of the world’s largest refugee settlements.\nTheir return to Myanmar remains fraught with uncertainty, with concerns over safety, citizenship rights and protection from persecution still unresolved.\nLucky Karim is seen in front of the house where he lived in refugee camp number 8 in Cox's Bazar, Bangladesh, in March 2019.\n(Lucky Karim) “Until it is safe for everyone, it’s not safe for any one of us in Burma,” Karim said.\nShe urged governments and international organizations to ensure that any judgment leads to concrete measures to protect refugees and create conditions for their safe, voluntary and dignified return.\nThe ICJ’s judgments are legally binding, although the court has no independent enforcement force. If a country fails to comply, the other party may seek action through the UN Security Council.\nKarim said achieving lasting change would require sustained international commitment and the implementation of the court’s ruling, rather than simply recognizing the atrocities committed against the Rohingya.\n“So the judgment should not be a piece of paper,” she said. “It shouldn’t be another genocide declaration.”\nEdited by Eugene Whong.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/KJVOA43FVFDFZH3MP4QZZ4BB5A.jpg?auth=feacb53c7bbf3b3dd98aac615ffad2886555b44964dc6f00c168d47863dd7ee6&smart=true&width=1500",
-      "publishedAt": "2026-11-18T18:39:27.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/myanmar/2026/11/18/icj-prepares-rule-myanmar-genocide-case/"
     }
   ]
 }
