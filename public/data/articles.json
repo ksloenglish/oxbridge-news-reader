@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T10:30:25.118Z",
-  "checkedAt": "2026-12-08T10:30:25.118Z",
+  "generatedAt": "2026-12-08T10:45:22.577Z",
+  "checkedAt": "2026-12-08T10:45:22.577Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -390,6 +390,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_122802_568.html"
+    },
+    {
+      "id": "d5eb5a1e1c23ff1b",
+      "title": "Olympic assembly opens in HK",
+      "excerpt": "The 28th Association of National Olympic Committees (ANOC) General Assembly opened in Hong Kong today, bringing together nearly 1,000 top…",
+      "fullText": "The 28th Association of National Olympic Committees (ANOC) General Assembly opened in Hong Kong today, bringing together nearly 1,000 top sports leaders, including representatives from more than 200 National Olympic Committees, the International Olympic Committee (IOC), International Sports Federations, and Olympic Games Organising Committees.\n\nSpeaking at the opening ceremony, Chief Secretary Chan Kwok-ki described hosting the event for the first time as an historic moment for Hong Kong. He said the city has long shared the core Olympic values of excellence, friendship and respect, and remains committed to promoting sports and to connecting local initiatives with the needs of the wider Olympic community.\n\n“Over the past decades, Hong Kong has steadily transformed its sporting culture,\" he remarked. \"We are dedicating our efforts and resources on five key policy objectives: promoting sports in the community, supporting elite sports development, enhancing sports professionalism, promoting Hong Kong as a centre for major international sports events, and developing sports as an industry.”\n\nMr Chan added that Hong Kong has consistently proven its ability to host major international sporting events. He cited last year’s co-hosting of the National Games, as well as flagship events such as the World Fencing Championships, the Hong Kong Rugby Sevens and the FIFA ASEAN Cup, at the city’s world-class Kai Tak Sports Park.\n\nDuring the first day of the assembly, IOC President Kirsty Coventry delivered a keynote address on the committee's “Fit for the Future” strategic direction. The ANOC election was also conducted.\n\nOver the coming days, interactive discussions and panel sessions will address the most pressing issues facing the global Olympic community – from the welfare of athletes and their career transitions, to good governance, youth engagement and preparations for Los Angeles 2028 and Brisbane 2032.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_162205_322/images/20261208180426610.jpg",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_162205_322.html"
     },
     {
       "id": "fe722d090e82cbd1",
@@ -907,17 +918,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261206/20261206_104729_030.html"
-    },
-    {
-      "id": "99742169371e0116",
-      "title": "FS to visit 3 Mainland cities",
-      "excerpt": "Financial Secretary Paul Chan will lead a delegation departing tomorrow for a visit to Xi’an, Chongqing and Chengdu. Comprising more…",
-      "fullText": "Financial Secretary Paul Chan will lead a delegation departing tomorrow for a visit to Xi’an, Chongqing and Chengdu. Comprising more than 20 representatives of public organisations, innovation and technology (I&T) parks and professional bodies, the group will showcase Hong Kong’s unique advantages as a springboard for international business.\n\nThe trip aims to demonstrate how Hong Kong’s diversified financial and professional services can help Mainland enterprises expand overseas. It will also foster I&T exchanges and industry collaboration between Hong Kong and the three centres.\n\nDuring the Xi’an leg of the visit, from December 7 to 8, the delegation will attend the “Shaanxi-Hong Kong Joining Hands, Setting Sail” promotion conference and share a working lunch with local chamber of commerce leaders. Members will also tour local firms specialising in aerospace, construction engineering and smart technology to better understand their expansion needs.\n\nFrom December 9 to 10, Mr Chan and the delegation will travel to Chongqing for a roundtable with local businesses on international expansion, I&T partnerships and joint commercial opportunities. Their itinerary also includes visits to a medical technology industrial park, a display technology innovation centre and an international logistics hub.\n\nMoving on to Chengdu from December 10 to 11, the delegation will hold another roundtable with enterprises from Sichuan Province and Chengdu Municipality to discuss global growth strategies and I&T co-operation. They will also tour local companies working in new energy materials and commercial aerospace.\n\nThroughout the trip, Mr Chan will meet leaders of Shaanxi Province, Xi’an Municipality, Chongqing Municipality, Sichuan Province and Chengdu Municipality. He will return to Hong Kong in the early evening of December 11, and Deputy Financial Secretary Michael Wong will serve as Acting Financial Secretary during his absence.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261206/20261206_113357_871/images/20261206144303472.jpg",
-      "publishedAt": "2026-12-05T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261206/20261206_113357_871.html"
     },
     {
       "id": "bf8c2b216bf67045",
