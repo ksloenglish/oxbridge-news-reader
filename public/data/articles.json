@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T04:45:20.763Z",
-  "checkedAt": "2026-12-08T05:00:31.115Z",
+  "generatedAt": "2026-12-08T05:15:20.387Z",
+  "checkedAt": "2026-12-08T05:15:20.387Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 6
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "6873f84b6f31fdbe",
+      "title": "IOMed hailed for rapid progress in first year",
+      "excerpt": "Vice Minister of Foreign Affairs Hua Chunying said on Tuesday that the International Organization for Mediation (IOMed) had made remarkable…",
+      "fullText": "Vice Minister of Foreign Affairs Hua Chunying said on Tuesday that the International Organization for Mediation (IOMed) had made remarkable achievements in just the one year since it started operating.\n\nIn a video speech to the IOMed Forum, Hua said the organisation had grown stronger with increasing membership.\n\n“Its operations have expanded, with several international dispute cases successfully accepted and concluded, which has won wide acclaim,” she said.\n\n“Its influence has increased, with dozens of mediation promotion and capacity-building activities held.\n\n“It is now an observer at the UN Commission on International Trade Law. All this fully demonstrates that IOMed meets the expectation of the international community.”\n\nHua said mediation serves as an important means for peacefully settling international disputes in a changing and turbulent world.\n\n“Mediation advocates harmony. It seeks to resolve conflicts through dialogue and settle disputes through consultation,” she said.\n\n“It helps to prevent conflicts, end hostilities and build harmonious international relations.”\n\nHua said the nation has always supported the development of IOMed, with 40 million yuan given to the organisation by the central government.\n\nChina will continue to support the organisation, she stressed, expressing hope for more countries to join in the efforts to advance the development of global mediation.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T05:01:45.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880713-20261208.htm"
+    },
     {
       "id": "cdee39fa1d0fc1cc",
       "title": "Growing IOMed membership 'shows interest in mediation'",
@@ -788,17 +799,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880494-20261206.htm"
     },
     {
-      "id": "9fae85c5850838da",
-      "title": "Search for long-missing flight MH370 resumes",
-      "excerpt": "The search for missing Malaysia Airlines flight MH370 resumed on Sunday, families of the victims said, bringing new hope that…",
-      "fullText": "The search for missing Malaysia Airlines flight MH370 resumed on Sunday, families of the victims said, bringing new hope that the aviation mystery will be solved after more than a decade.\n\nThe Boeing 777 carrying 239 people vanished from radar screens on March 8, 2014, en route from Kuala Lumpur to Beijing, with few traces ever found.\n\nTwo-thirds of the passengers were Chinese, and the rest included Malaysians, Indonesians and Australians, as well as Indian, American, Dutch and French nationals.\n\n\"We wish to notify you that Ocean Infinity's search operations for MH370 is scheduled to resume on December 6 2026,\" a post on a Facebook group for the victims said.\n\n\"We remain hopeful that this renewed search effort will bring us closer to the answers we have all been waiting for.\"\n\nNeither Ocean Infinity – the marine exploration firm conducting the search under a \"no-find, no-fee\" deal – nor the Malaysian government responded when approached for comment.\n\nThe post said relatives will be notified \"as soon as possible\" of any significant findings or developments.\n\nThe search for MH370 is the largest in aviation history.\n\nThe previous attempt took place in two stages, beginning in March 2025, but Ocean Infinity returned empty-handed.\n\nMalaysian Transport Minister Anthony Loke said in June that the contract with Ocean Infinity had been extended until June 30, 2027, under the same terms and conditions.\n\nThis includes a \"no find, no fee\" principle, meaning Ocean Infinity will only be paid US$70 million if the wreckage is located.\n\nLoke said at the time that the extension aimed to allow the company to complete the remaining search area of around 7,500 square kilometres.\n\nIn March, on the 12th anniversary of the disappearance, families of the plane's Chinese passengers published an open letter criticising a lack of information during the last search.\n\nOcean Infinity conducted previous unsuccessful searches in 2018, as did Australia for three years until January 2017. (AFP)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T09:26:05.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880493-20261206.htm"
-    },
-    {
       "id": "2f7bc25f8b48f04f",
       "title": "Hiker dies after collapsing on Wilson Trail",
       "excerpt": "A man in his 60s died after collapsing during a hike in Hong Kong Island on Sunday morning. According to…",
@@ -808,17 +808,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880486-20261206.htm"
-    },
-    {
-      "id": "994663dd2be2d72b",
-      "title": "Minister orders close watch on Route 6 rush hour",
-      "excerpt": "Transport minister Mable Chan has instructed authorities to pay close attention to traffic conditions on Route 6 during peak hours…",
-      "fullText": "Transport minister Mable Chan has instructed authorities to pay close attention to traffic conditions on Route 6 during peak hours on Monday – the first working day after its full commissioning.\n\nThe route connecting Yau Ma Tei with Tseung Kwan O was completed at 7am on Sunday with the opening of the final section of the Central Kowloon Bypass.\n\nIn a social media post, the Transport and Logistics Bureau said Chan was briefed on the final preparations for the full opening of Route 6 and learnt that the route was operating smoothly.\n\nChan said the full commissioning of Route 6 was the result of many years of effort, and thanked staff and frontline workers.\n\nShe also asked relevant departments to monitor traffic on Monday to ensure people can get to their destinations smoothly.\n\nThe Transport Department, meanwhile, said overall traffic and toll collection operations have been smooth since the full opening of the bypass.\n\nThe department said its Emergency Transport Coordination Centre monitored real-time traffic conditions, including traffic on road sections connecting existing road networks, such as Yau Ma Tei Interchange and Lam Tin Interchange.\n\nIt added that traffic on major trunk roads, such as Kwun Tong Bypass and Kwun Tong Road, had been mostly normal.\n\nThe Commissioner for Transport Winnie Tse said Route 6 aims to achieve effective traffic diversion.\n\nShe said the Kowloon Bay Section of the bypass was expected to relieve about 10 percent of the Kwun Tong Bypass traffic, benefitting more road users.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T08:18:29.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880483-20261206.htm"
     },
     {
       "id": "5ce214deea7cae9c",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/"
+    },
+    {
+      "id": "6069a539d29a69b7",
+      "title": "P1 school results drop next Mon",
+      "excerpt": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today. Of the 32,104…",
+      "fullText": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today.\n\nOf the 32,104 children who applied for discretionary places at government and aided primary schools, 18,148 will be offered a place.\n\nAmong them, 8,270 have siblings studying or parents working at the schools they have applied to. The remaining 9,878 have been selected according to the Points System.\n\nParents who have already activated their Primary One Admission e-Platform (ePOA) account can check the results via the e-platform from 10am on Monday.\n\nThey can also bring a copy of the paper application form and check the results at the school they applied to between 9am and 5pm.\n\nParents whose children have been offered a discretionary place should register them next Wednesday or Thursday.\n\nFor parents whose children have failed to secure a discretionary place or who have opted for Central Allocation only, the bureau will inform them in writing in mid-January 2027 to select schools for Central Allocation via ePOA from January 18 to 24, or at a designated Central Allocation Centre on January 23 or 24.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264/images/20261120130847993.jpg",
+      "publishedAt": "2026-11-19T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
     }
   ]
 }
