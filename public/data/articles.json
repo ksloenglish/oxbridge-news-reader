@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T00:04:13.637Z",
-  "checkedAt": "2026-12-08T01:45:18.895Z",
+  "generatedAt": "2026-12-08T02:00:30.107Z",
+  "checkedAt": "2026-12-08T02:00:30.107Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -50,7 +50,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "news-gov-hk-top",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 5
+      "articleCount": 6
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "106a758c3bca7a0e",
+      "title": "Shanghai Marathon winner hails China event organisers",
+      "excerpt": "The men's winner of the 2026 Shanghai Marathon has praised organisers of the event after his maiden victory at the…",
+      "fullText": "The men's winner of the 2026 Shanghai Marathon has praised organisers of the event after his maiden victory at the distance.\n\nUgandan distance runner Joshua Cheptegei crossed the finish line first at the weekend, clocking two hours and seven minutes.\n\nHe praised China's high standards of organisation and hospitality.\n\n\"I am very happy that finally I won my first marathon since shifting from the shorter races about two years ago. I thank China for the high level of good organisation of the event,\" Cheptegei told Xinhua.\n\nThe two-time Olympic champion finished more than a minute ahead of Eritrea's Samsom Amare (2:08:02) and fellow Ugandan Abel Chelangat (2:08:15).\n\nDespite the hot weather conditions, Cheptegei said his race strategy had worked well.\n\n\"Shanghai has given me my first marathon victory and I am so grateful,\" the 30-year-old added.\n\nThe world record holder in the 5,000 and 10,000 metres finished 12th at the London Marathon earlier this year before going on to claim bronze in the half marathon at the World Athletics Road Running Championships in Copenhagen in September.\n\nCheptegei's victory in Shanghai also secured him qualification for the 2028 Los Angeles Olympic Games.\n\nHe won the 5,000-metre gold medal at the Tokyo Olympics in 2021 and the 10,000-metre title at the 2024 Paris Olympics. (Xinhua)\n\nEdited by Altis Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T01:35:56.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880686-20261208.htm"
+    },
     {
       "id": "bc1d801d31b5e931",
       "title": "Mum escapes prison by swapping clothes with daughter",
@@ -1580,28 +1591,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1879834-20261201.htm"
     },
     {
-      "id": "7dfafbfd62b466a8",
-      "title": "Pochettino sends Utd warning ahead of transfer window",
-      "excerpt": "Mauricio Pochettino has warned Manchester United cannot spend their way out of trouble by bringing in new players during the…",
-      "fullText": "Mauricio Pochettino has warned Manchester United cannot spend their way out of trouble by bringing in new players during the January transfer window.\n\nThe Argentine's first two Premier League matches as United manager have both ended in humiliating 4-0 defeats, including Saturday's thumping loss to Brentford at Old Trafford.\n\nUnited travel to Newcastle on Wednesday seeking to end a 10-game winless league run, with the fallen English giants 19th in the 20-team Premier League and facing a battle for survival in the top flight.\n\n\"We will talk in the next few days,\" Pochettino said Monday when asked about what areas the club may seek to improve in January.\n\n\"First, we need to stop that situation that is like a snowball coming from the mountain, to try to stop (it) and start to grow.\"\n\nThe former Tottenham boss was clear he wants input into who United recruit and reiterated his confidence that the club's dismal situation can be turned around.\n\n\"You know that when the coach is involved, it's easier to be successful on the field,\" added Pochettino on the recruitment process.\n\n\"If you bring this (player) and this (player), and the basics are not here...you can bring the best player in the world, but (he) is not going to perform.\n\n\"That is why we are so focused on improving our platform to the player. We need to build the right environment.\n\n\"We are brave, we really believe in the power of this club. (It will) maybe take a little bit of time, but we are sure that we are going to be successful here.\"\n\nPochettino, meanwhile, defended the decision to send his players on a lap of honour at Old Trafford after the Brentford defeat, even as supporters booed the team off the field.\n\n\"My only instruction was to be all together. We need to accept the anger of the fans and the critics,\" he said.\n\nNewcastle manager Matthias Jaissle has told his side there is no room for complacency as they prepare for back-to-back home games against two of the bottom three in United and struggling local rivals Sunderland.\n\nThe Magpies have turned around a difficult start to Jaissle's reign with four points from their last two games against third-placed Brighton and leaders Arsenal.\n\n\"We talked so often about the setbacks we had, about the ups and downs this season, so it's smart from us to stay humble,\" said Jaissle.\n\n\"We got four points against big opponents but as you know Man United is a big club with a lot of quality in their squad and they try to do everything for sure to make the turnaround against us, so we need to be aware of that.\" (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T00:02:41.000Z",
-      "source": "RTHK English — Sport",
-      "sourceFeed": "rthk-sport",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879857-20261201.htm"
-    },
-    {
-      "id": "176a6b95b5816bd1",
-      "title": "'Kim Jong Un en route to Beijing for state visit'",
-      "excerpt": "Democratic People’s Republic of Korea leader Kim Jong Un departed Pyongyang by private train on Monday evening for a visit…",
-      "fullText": "Democratic People’s Republic of Korea leader Kim Jong Un departed Pyongyang by private train on Monday evening for a visit to China at the invitation of President Xi Jinping, state news agency KCNA reported on Tuesday.\n\nKim is accompanied by Foreign Minister Choe Son Hui and other senior party and government officials, KCNA said.\n\n\"Comrade Kim Jong Un left here by his private train on the evening of November 30,\" KCNA reported.\n\nKim is paying a state visit to China, the Xinhua new agency said, the first by a DPRK leader since his grandfather, state founder Kim Il Sung, visited in 1982.\n\nA special train believed to be carrying Kim crossed a bridge over the border between the DPRK and China at around 1.00 am on Tuesday, Japan's Fuji News Network reported, citing unnamed local security sources.\n\nOn previous trips to China, Kim Jong Un has taken an armoured train for the 1,300-kilometre journey to Beijing, taking around 20 hours.\n\nThe Foreign Ministry said on Monday that Xi will greet Kim with a welcome ceremony for the state visit, as well as a banquet and talks on \"issues of common concern\".\n\nMinistry spokesman Guo Jiakun told a regular news briefing on Monday that in recent years, China-DPRK relations have entered a new historic era, and exchanges and cooperation across various fields maintain positive momentum.\n\n\"This has contributed to the socialist cause in both countries, and to peace, stability, development and prosperity in the region and beyond,\" he added.\n\nXi and Kim last met in June in Pyongyang, when the two sides agreed to expand cooperation and strengthen strategic communication.\n\nIn October, Kim made an unannounced, one-day visit to Dandong, crossing a new bridge linking the countries, a symbol of their deepening economic ties.\n\nKim last travelled to Beijing in September 2025 by armoured train for a military parade, appearing alongside Xi and Russian President Vladimir Putin. (Agencies)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T23:41:07.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879858-20261201.htm"
-    },
-    {
       "id": "74654a8e536428f7",
       "title": "EXPLAINED: Why has a North Korean children’s camp sparked a row with Switzerland?",
       "excerpt": "The seaside retreat is accused of helping Russia indoctrinate children from occupied Ukrainian territories.",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/pacific/2026/11/23/png-bougainville-independence-vote/"
+    },
+    {
+      "id": "f67b63b802bd4b77",
+      "title": "CE meets WorldSkills HK team",
+      "excerpt": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception…",
+      "fullText": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception co-organised by the Government and the Vocational Training Council (VTC). He congratulated all contestants on their dedication and tireless efforts in preparing for and competing in the event.\n\nHeld in Shanghai from September 22 to 27, the 48th WorldSkills Competition saw the Hong Kong, China delegation send 41 competitors across 37 trades – setting new records for both team size and trade participation.\n\nThe delegation secured 15 awards in total, comprising a silver medal in Rail Vehicle Technology and 14 medallions for excellence across other trades.\n\nIn his remarks, Mr Lee noted that the event is hailed as the “Skills Olympics”, where Hong Kong’s representatives faced fierce competition from more than 1,400 contestants representing nearly 70 countries and regions.\n\nHe applauded the team for their superb craftsmanship and fighting spirit in achieving Hong Kong’s best-ever results, showcasing the outstanding talent of the city’s younger generation to the world and telling Hong Kong’s story through their actions.\n\nThe Chief Executive also pointed out that Hong Kong’s First Five-Year Plan explicitly calls for promoting the high-quality development of vocational and professional education and training, calling it a vital pillar of the local education system.\n\nHe added that the Government is implementing the strategy of “fostering industry-institution collaboration and diversified development” to offer young people of varying aspirations and abilities flexible, high-quality pathways for learning and career advancement.\n\nThe Government will continue working closely with the VTC and all sectors of society to expand career opportunities for young people, enabling them to apply their skills and realise their potential, Mr Lee said.\n\nDuring the reception, the award-winning competitors shared their competition experiences and insights.\n\nAmong them was Tang Kwong-tai, who won silver in Rail Vehicle Technology and was named Team Hong Kong’s top scorer. He said he felt deeply proud to stand on the podium and bring honour to Hong Kong, adding that the training and competition had been immensely beneficial to his railway engineering career.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452/images/20261123182327812.jpg",
+      "publishedAt": "2026-11-22T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452.html"
     }
   ]
 }
