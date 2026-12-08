@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T08:45:24.678Z",
-  "checkedAt": "2026-12-08T08:45:24.678Z",
+  "generatedAt": "2026-12-08T09:00:44.768Z",
+  "checkedAt": "2026-12-08T09:00:44.768Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "rthk-world",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "ede7ae6b658c7f84",
+      "title": "Tech chief gauges cybersecurity plugs for loopholes",
+      "excerpt": "Secretary for Innovation, Technology and Industry Sun Dong has met AI and cybersecurity experts in an attempt to enhance the…",
+      "fullText": "Secretary for Innovation, Technology and Industry Sun Dong has met AI and cybersecurity experts in an attempt to enhance the defence capabilities of the city’s information system.\n\nIn a social media post on Tuesday, the Innovation, Technology and Industry Bureau said Sun exchanged views with experts on artificial intelligence and representatives from cybersecurity companies on the current cyber safety landscape.\n\nThey also discussed the latest technological developments involving the use of artificial intelligence to detect, warn and respond to cyberattacks, as well as AI tools available in the market, it said.\n\nThe bureau added that Sun and industry leaders sought to formulate forward-looking and practical plans to prevent and defend against potential cyber risks in the future.\n\nIt said the government would continue to monitor technological developments, introduce creative plans and enhance cross-sector collaboration to consolidate the digital defences of information systems, ensuring safe and secure public services.\n\nSun's moves came as the Office of the Privacy Commissioner for Personal Data released a new version of guidance on the protection of personal data privacy while using social media and instant messaging apps.\n\nThe city’s privacy watchdog said there had been an increasing number of data breaches given the rising global threat of cyberattacks.\n\nIt said the guidance seeks to comprehensively review the privacy risks of social media use in the era of artificial intelligence and provide advice for users to lower such risks, covering ways to prevent online scams and the use of users’ data by social media for training AI models.\n\nThe office urged users to carefully read the privacy policies and terms of social media platforms, assess personal data risks associated with changes to the policies, and review their privacy settings regularly.\n\nUsers, it added, should also think twice before sharing information on social media and not fully trust photos and videos on social media.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T08:49:09.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880741-20261208.htm"
+    },
     {
       "id": "e5f3a764ec926a49",
       "title": "At least 11 injured in Tseung Kwan O collision",
@@ -805,8 +816,8 @@
       "fullText": "The SAR government on Sunday strongly condemned a statement made by the United States and a few other countries that smeared the territory's efforts in safeguarding national security and protecting human rights.\n\nIt said that it \"strongly condemns and must resolutely refute the untrue and biased slanders and smears\" against such efforts made in the so-called Joint Statement on the Human Rights Situation in China, which mentioned the national security offences of former media tycoon Jimmy Lai.\n\n\"The HKSAR government must stress again that the court decided the case strictly in accordance with the evidence and all applicable laws and handed down severe sentences for Lai and the other defendants in accordance with the law,\" it said.\n\n\"The government noticed foreign forces led by the US and the West keep smearing the HKSAR's law enforcement actions and judicial proceedings in Lai's case... These despicable schemes will inevitably collapse of their own accord following the impartial judgments delivered by the courts of HKSAR.\n\n\"It is however such a disgrace for the US, with some other countries, when being faced with these ironclad facts, to continue to distort the truth and maliciously attack.\"\n\nThe joint statement also mentioned former activist Joshua Wong.\n\n\"In the face of overwhelming facts and evidence, it was impossible for Wong to deny his wrongdoing,\" the SAR government said.\n\n\"In fact, apart from the present case, Wong repeatedly broke the law, including taking part in unlawful assemblies and contempt of court, demonstrating his utter disregard for the law. The punishment that he has received in accordance with the law across all these criminal cases is fully justified, and he has only himself to blame.\"\n\nThe government statement added that \"the HKSAR steadfastly safeguards national sovereignty, security and development interests, and fully and faithfully lives up to this top priority of the 'one country, two systems' principle\".\n\n\"At the same time, it will firmly adhere to the principle of the rule of law and safeguard the rights and freedoms enjoyed by Hong Kong people in accordance with the law, ensuring the steadfast and successful implementation of 'one country, two systems'.\n\n\"The HKSAR Government once again strongly urges the US and the other countries to discern facts from fallacies, respect the international law and basic norms governing international relations, and immediately stop interfering with Hong Kong matters, which are purely China's internal affairs,\" it added.\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-06T13:26:39.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880508-20261206.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/11/19/trump-xi-putin-apec-summit/"
-    },
-    {
-      "id": "205fc07ddd4fc252",
-      "title": "Could caviar served on gourmet food tour of North Korea violate UN sanctions?",
-      "excerpt": "Russian tour company offers a tour of high-end Pyongyang restaurants inaccessible to average North Koreans.",
-      "fullText": "Read a version of this story in Korean .\nCaviar, wine, and foie gras served to Russian tourists in high-end Pyongyang restaurants is not necessarily evidence that exporters are violating sanctions that prohibit luxury items shipments to North Korea, but in the spirit of the sanctions these should be considered luxury items, a former member of the U.N. sanctions committee told Radio Free Asia.\nRussian travel agency Vostok Intur is offering a gourmet tour that includes meals at many of the places frequented by North Korean elites: the twin-tower Koryo Hotel; the iconic Okryu-gwan restaurant, ground zero for Pyongyang’s high-class food culture; and a cruise ship sailing down the Taedong River which runs through the city.\nThe Russian Union of Travel Industry reported Monday that the travel company had completed its first gourmet tour with each participant paying roughly US$2,000 for the experience. The tour package includes an itinerary visiting restaurants inaccessible on standard tours, Inna Mukhina, the director of the travel agency, said in the report. The tour route and the restaurants are approved by North Korean tourism authorities, and it includes a stop at a restaurant called Rungra, where caviar and foie gras is served.\nA table setting at a high-end Pyongyang restaurant, released by Vostok Intour, a travel agency based in Vladivostok, Russia.\n(Vostok Intur) But whether this is a violation of sanctions depends on the interpretation of U.N. resolution 1718 – adopted by the U.N. Security Council in 2006 as a means to prevent the flow of cash and resources into North Korea’s nuclear missile programs. The resolution lists 14 luxury items that are banned for sale to North Korea, but caviar and foie gras are not among them.\nThe sanctions document should be viewed broadly rather than narrowly, Shuji Sue, a former member of the U.N. Panel of Experts on North Korea sanctions, told RFA Tuesday.\n“Because the luxury goods are not specifically exemplified, this has always been a subject of debate when the panel of experts drafts reports,” he said. “I reiterate that I view caviar as a luxury item and consider it to be a luxury product prohibited by the Security Council.”\nThe European Union designates caviar and its substitutes as prohibited luxury goods, and the U.K., Japan, and Singapore also ban the export of caviar to North Korea. Wine is also subject to the luxury goods export ban by the E.U., the U.S., and the U.K.\nVostok Intur plans to regularize gourmet tourism starting in 2027, once a month with a maximum of 10 people per trip. According to the itinerary released on the agency’s website, tourists will visit the Koryo Hotel restaurant, the Hwasong Kumgang restaurant at the top of the Pyongyang Clock Tower, the Taedong River floating restaurant, and Okryu-gwan.\nThe price of next year’s group tour package announced by the travel agency is approximately US$1,100, which includes a basic cost of 45,000 rubles (about US$550) plus US$550 for local accommodation expenses. Meal costs are calculated separately.\nEven if the sanctions resolution is interpreted broadly, the caviar would not be a violation if it were produced domestically. RFA asked Vostok Intur about the source of the ingredients, but they did not respond.\nDomestic production?\nThough the source of the caviar has not been confirmed, North Korea has been farming sturgeon since the reign of Kim Jong Il, the father and predecessor of current leader Kim Jong Un. The state-run Korean Central News Agency reported in 2013 that the younger Kim visited a fish farm in South Hwanghae province, and said that his father’s last order before he died in 2011 was to raise as many sturgeon as possible so they could be prepared and served at Okryu-gwan.\nThis undated picture released by North Korea's official Korean Central News Agency on Feb. 21, 2017 shows North Korean leader Kim Jong-Un visiting the Samchon catfish farm in South Hwanghae Province, North Korea.\n(KCNA via AFP) RFA was not able to confirm whether North Korea produces caviar domestically, but if it does, it can only be in small quantities, Lee Hyunseung, a former member of the North Korean elite whose family fled North Korea in 2014 and who now resides in the United States, told RFA.\n“We cannot confirm the exact production volume, but as long as fish farms exist, domestic production is possible,” said Lee, who works as a senior researcher at the Maryland-based Global Peace Foundation. “However, mass production is not feasible. Clearly, if the number of tourists increases and tourism programs are operated more frequently, imports would be necessary to guarantee the required quantity.”\nChina is the world’s largest producer and exporter of sturgeon caviar but Beijing’s official export statistics show no record of the delicacy being sent to North Korea between 2018 and 2025. Russia, meanwhile, has not disclosed bilateral trade statistics since 2022, meaning that potentially Chinese caviar could enter North Korea via Russia.\nInequality exposed\nThe gourmet food tours are a stark contrast to the lifestyles of the typical resident of North Korea, a country that struggles with chronic food shortages, where a month’s salary cannot even buy a bag of rice.\nLee said that restaurants such as the Koryo Hotel or the Taedong River cruise ship can cost up to hundreds of dollars for a single meal, making them inaccessible to most people living in North Korea.\nRFA reported last month that an average factory worker earns 20,000 North Korean won, about 30 US cents at the market exchange rate.\nAccording to Vostok Intur’s itineraries, the tourists’ lunches and dinners are ordered and paid for separately, with an average cost of US$20 per meal. This amount is equivalent to approximately five and a half times the average worker’s annual salary.\nA group of Russian tourists arrive at the Pyongyang International Airport in Pyongyang, North Korea, Friday, Feb. 9, 2024.\n(Cha Song Ho/AP) “ Russians travel to North Korea like this, pay US$2,000, and enjoy a luxurious trip for three nights and four days,” said Lee. “I wonder how many people in North Korea can actually afford to pay US$2,000 and enjoy that kind of luxury. Even the wealthy elites in the country simply cannot spend like that.”\nAccording to South Korea’s Ministry of Unification, the cash-strapped North Korean government regards tourism as a key means of earning badly needed foreign currency.\n“These tourism profits will also eventually be handed over to Kim Jong Un through the General Administration of National Tourism,” said Lee.\nEdited by Yi Yongin in Korean and Eugene Whong in English.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/MHUIRCGD5VEVLERASHT3F7MTLA.jpg?auth=4a9c7fa7675fa1921df0dcf1395828c0939c8f2026c8b1869c6aacc7cb8a5c2e&smart=true&width=1500",
-      "publishedAt": "2026-11-19T04:54:46.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/korea/2026/11/19/north-korea-russia-tourism-sanctions/"
     }
   ]
 }
