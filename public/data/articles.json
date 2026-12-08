@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T22:45:21.554Z",
-  "checkedAt": "2026-12-08T22:45:21.554Z",
+  "generatedAt": "2026-12-08T23:00:31.982Z",
+  "checkedAt": "2026-12-08T23:00:31.982Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 16
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "3bc46f1a28d6ce75",
+      "title": "US indicts Megaspeed intermediary in Nvidia case",
+      "excerpt": "The US Justice Department on Tuesday announced charges against a Chinese national who allegedly coordinated the illegal shipment of Nvidia…",
+      "fullText": "The US Justice Department on Tuesday announced charges against a Chinese national who allegedly coordinated the illegal shipment of Nvidia chips to China using front firms for Megaspeed and Chinese companies.\n\nShuwei \"Sam\" Shao was named in a superseding indictment in an existing case brought in March against employees of US company Super Micro Computer who allegedly collaborated to direct state-of-the-art chips for artificial intelligence to China.\n\nThe alleged conspiracy included the use of \"dummy\" servers to pass US inspections – fake replicas of servers containing chips that had already been shipped to China.\n\nShao was alleged to have collaborated with co-conspirators to provide false addresses for the servers after Super Micro Computer placed a compliance hold on transactions with Megaspeed in February 2025, according to the indictment.\n\nBesides naming Shao for the first time, Tuesday's updated indictment also focuses on the role of Megaspeed, the Singapore-based company led until 2025 by Alice Huang, who had an affair with Nvidia CEO Jensen Huang.\n\nShao, 52, a Chinese citizen, allegedly \"coordinated the shipment of Nvidia GPUs to China and used his companies as a front to conceal that server orders he placed were on behalf of Megaspeed and customers in China,\" Attorney General Todd Blanche said in a press release that described Shao as a fugitive.\n\nThe US Department of Justice also named Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang, who were previously indicted for conspiring to divert about US$2.5 billion worth of servers with Nvidia chips to China without a license.\n\nAll three are charged with conspiring to violate export controls, smuggle goods and defraud the United States.\n\nAlice Huang's name does not appear in the indictment.\n\nMegaspeed, which was not charged in the case, did not immediately respond to a request for comment. Last month, the company said in a statement that it conducts \"legitimate and lawful business\" and maintains frameworks to comply with US export control requirements and other applicable laws. (Agencies)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T22:41:59.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880818-20261209.htm"
+    },
     {
       "id": "bcbaf24fb1db4a4b",
       "title": "Wall Street indexes advance as tech rebounds",
@@ -832,17 +843,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880536-20261207.htm"
     },
     {
-      "id": "4c8e9ee6aee3450b",
-      "title": "'F16 brought down by another US aircraft'",
-      "excerpt": "A preliminary assessment indicates that \"incorrect targeting\" by another American aircraft brought down a US Air Force F-16 jet near…",
-      "fullText": "A preliminary assessment indicates that \"incorrect targeting\" by another American aircraft brought down a US Air Force F-16 jet near the Strait of Hormuz on Friday, the US military said on Sunday.\n\nThe statement posted to social media by US Central Command represented the first public explanation of the downing offered by the American military.\n\n\"Centcom's preliminary assessment indicates that a US Air Force F-16 pilot conducted an emergency ejection on December 4 due to incorrect targeting by another US aircraft,\" Central Command stated.\n\n\"The incident occurred in a highly dynamic operating environment and followed multiple IRGC-initiated aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz,\" it added, referring to Iran's Islamic Revolutionary Guard Corps.\n\nA full investigation into the circumstances of the incident is ongoing, it said.\n\nThe F-16 pilot was rescued and was \"in good condition,\" the US military said on Friday. US President Donald Trump told reporters on Saturday that the rescued pilot was \"in great shape.\"\n\nIran gave conflicting accounts on Saturday, with its armed forces saying the American jet had been mistakenly shot down by another US F-16 while the semi-official Mehr news agency said the aircraft was downed by the Iranian army's 15 Khordad air defense system.\n\nA US F-15E jet was shot down ⁠over Iran in April, and one of the crewmen was rescued within hours, while US special forces recovered another days later. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T23:28:54.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880535-20261207.htm"
-    },
-    {
       "id": "1a6d1e6fd18c7c0e",
       "title": "$650 3D-printed robotic hand could change robotics",
       "excerpt": "NJIT's 3D-printed PHD-Hand costs under $650, can open containers and tools and perform sign language gestures, aiming to be a…",
@@ -1448,17 +1448,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880078-20261202.htm"
     },
     {
-      "id": "b7ea0b68b33e3011",
-      "title": "HK shares close 0.6pc lower",
-      "excerpt": "The Hang Seng Index fell 0.6 percent to close at 22,663 on Wednesday while the Hang Seng China Enterprises Index…",
-      "fullText": "The Hang Seng Index fell 0.6 percent to close at 22,663 on Wednesday while the Hang Seng China Enterprises Index dropped 0.92 percent, and the Hang Seng Tech Index finished 1.3 percent lower.\n\nMeanwhile, mainland stocks consolidated on Wednesday, holding steady after several volatile sessions in the wake of Beijing's pledge last week to support the capital market, while tech shares outperformed, buoyed by gains in domestic chipmakers.\n\nBy the close, the Shanghai Composite index had inched up 0.4 percent, while the blue-chip CSI300 index lost 0.2 percent.\n\nThe Shenzhen index rose 0.8 percent, the startup board ChiNext Composite index gained 0.6 percent and Shanghai's tech-focused STAR50 index was up 1.9 percent.\n\nOver in Japan, the Nikkei ended fractionally higher, as investors tempered their early enthusiasm for AI and chip stocks and took profits.\n\nThe Nikkei rose 0.46 percent to close at 60,632, extending its rally to five straight sessions after paring gains of as much as 2.33 percent earlier in the session.\n\nThe broader Topix climbed 0.31 percent to 3,917. (Xinhua/Reuters)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T09:17:47.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880075-20261202.htm"
-    },
-    {
       "id": "f4d6465936ab2448",
       "title": "Kim’s rare state visit to China raises prospects of renewed talks with Trump",
       "excerpt": "The timing, format, and prior disclosure of the trip convey urgency ahead of G20 in Miami, experts told RFA.",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
+    },
+    {
+      "id": "449e517eee492786",
+      "title": "Trump, Xi, Putin meeting was a spectacle that yielded little progress: analysts",
+      "excerpt": "Leaders discussed nuclear tensions, U.S.-China rivalry over AI and Taiwan’s status, but status quo remains.",
+      "fullText": "Updated on Nov. 20, 2026 at 12:48 a.m. ET\nThe leaders of the United States, China and Russia concluded their first-ever trilateral summit in Shenzhen on Thursday, but their meeting was more about “optics over substance,” experts told Radio Free Asia.\nU.S. President Donald Trump met Chinese President Xi Jinping and Russian President Vladimir Putin for more than an hour on the sidelines of the Asia-Pacific Economic Cooperation (APEC) forum, describing the gathering as a historic diplomatic occasion.\nNuclear arms control and regional conflicts were high on the agenda amid deepening geopolitical and technological competition among the world’s major powers.\n“As the world’s three largest nuclear powers by far, the United States, Russia and China are uniquely positioned to discuss how to reduce the number of nuclear weapons on Earth and also to lessen the risk that those weapons will ever be used,” Trump said in his opening remarks.\nAlthough the meeting may have been historic, the three leaders have national interests that do not quite align on the nuclear question, David Fedor, a Stephenson Policy Fellow at Stanford University’s Hoover Institution, told RFA.\n“Other than President Trump’s comments before the meetings about nuclear weapons, ... there was little signaling ahead of time that substantive decisions would be made,” said Fedor.\nXi called for the prohibition and destruction of nuclear weapons and the establishment of a world free of them, according to Chinese state broadcaster CCTV.\nThe summit marked the first leader-level talks on nuclear arms control since New START expired in February. Its lapse ended the last remaining bilateral nuclear treaty between Washington and Moscow, raising concerns about an unrestricted arms race.\nTrump Xi Putin trilateral in China\nTrump has called for a new agreement that would bring Beijing into nuclear arms control negotiations. China, however, has long maintained that Washington and Moscow should substantially reduce their stockpiles before asking it to accept limitations on its comparatively smaller arsenal.\nChina is estimated to possess more than 600 nuclear warheads, while the United States and Russia hold more than 5,000 each.\n“Once you have the nuclear weapons, it’s very hard not to have them,” Trump said. “So it’s not an easy thing to do, give them up.”\nXi also proposed regular high-level exchanges and the creation of a crisis communication mechanism among the three powers to help manage tensions.\nNo concrete agreement on nuclear arms control was immediately announced following the summit.\nThe White House released a statement that said the three leaders “reaffirmed that a nuclear war cannot be won and must never be fought.”\nRussian President Vladimir Putin attends a trilateral meeting with Chinese President Xi Jinping and U.S. President Donald Trump on the sidelines of the Asia-Pacific Economic Cooperation Leaders' Summit in Shenzhen, China, November 19, 2026.\n(Vyacheslav Prokofyev/Sputnik via Reuters) The statement also said that the three countries would hold dialogues on preventing the spread of nuclear weapons and minimizing nuclear risks.\nTaiwan’s security concerns\nAhead of Thursday’s trilateral meeting, Taiwan’s government downplayed expectations that the island would feature prominently in discussions among the three leaders.\n“From what we know, Taiwan is not the focus,” Mainland Affairs Council (MAC) spokesperson Liang Wen-chieh told a news briefing in Taipei.\nLiang said the discussions were more likely to prioritize securing a ceasefire in Ukraine and addressing Iran’s nuclear program.\n“Even if Taiwan is mentioned, it will be a relatively peripheral issue,” he said.\nLiang also expressed doubts about whether the three leaders could reach substantive agreements given their competing interests and the limited time available for negotiations.\n“The three parties want different things, and their priorities are also different,” he said.\nTaiwan nevertheless featured in a separate bilateral meeting between Trump and Xi earlier on Thursday, their third face-to-face meeting this year.\nXi told Trump that Washington should “stick to doing the right thing” on Taiwan to avoid major setbacks in relations between the two countries, China’s official Xinhua News Agency reported.\nAccording to Xinhua, Trump told Xi that the United States “does not support Taiwan independence.”\nThe White House had not released its own account of the bilateral meeting at the time of Xinhua’s report.\nThese statements, and others on Ukraine, seemed to be a repeat of previous statements, Ian Chong, an associate professor of political science at the National University of Singapore, told RFA.\n\" This whole series of meetings have been big on optics and small on deliverables,\" said Chong. “⁠⁠There were general declaratory statements but little visible substantive progress, at least on to the public. ... I suppose repeating the basic principles are better than nothing.\"\nPeople pass a sign for the Asia-Pacific Economic Cooperation summit in Shenzhen, China, Nov. 17, 2026.\n(Pedro Pardo/AFP) During the trilateral summit, Xi also called on major powers to respect each other’s sovereignty, territorial integrity and core interests, warning against crossing red lines on sensitive issues.\nTaiwan, which joined APEC in 1991 under the name Chinese Taipei, is represented at this year’s summit by Acer founder and honorary chairman Stan Shih, appointed by President Lai Ching-te to attend on his behalf.\nThe lack of substance in statements regarding Taiwan was likely an outcome Taipei was hoping for, William Yang, senior analyst for North East Asia at the Belgium-based International Crisis Group.\n“On Taiwan, an issue where there is very little basis for bilateral consensus, they basically treated it as a formality — something they had to mention briefly as part of the routine agenda, and then move on,” said Yang. “I think, overall, when the two sides’ readouts came out yesterday, the immediate reaction from the Taiwan government was probably one of relief.”\nNeither Xi’s nor Trump’s statement did much to change the status quo for Taiwan, he said.\n“Basically, Taiwan made it through another Trump-Xi meeting without any rhetoric being put forward that would cause major harm to Taiwan.”\nCompetition over artificial intelligence\nThe summit took place against a backdrop of mounting technological rivalry between Washington and Beijing, particularly over artificial intelligence (AI) and access to advanced semiconductors.\nTrump has held off on imposing tougher restrictions on China’s access to advanced chips used to develop AI models, indicating that additional measures could aggravate bilateral tensions.\nXi urged Washington and Moscow to work with Beijing to maintain stable global supply chains and called on the three powers to “abandon Cold War mentality, not pursue decoupling and breaking chains.”\nCompetition over emerging technologies has become a major point of friction between the world’s two largest economies, alongside disagreements over trade and access to strategically important raw materials.\nChina's President Xi Jinping, U.S. President Donald Trump and Russia's President Vladimir Putin arrive for a trilateral meeting at Kylin Villa on the sidelines of the Asia-Pacific Economic Cooperation summit in Shenzhen, China, Nov. 19, 2026.\n(Doug Mills/AFP) U.S. officials have accused Beijing of failing to fully implement commitments made during a Trump-Xi meeting last year, including pledges to purchase more American agricultural products and ease export restrictions on rare earth minerals used in electronics manufacturing.\nA trade truce reached last year following successive tariff increases is due to expire on Jan. 10, 2027, adding another source of uncertainty to bilateral relations.\nThe meeting between Xi and Trump did little to ease this uncertainty, Riley Walters, deputy director of the Japan Chair at the Washington-based Hudson Institute, told RFA.\n“It sounds like Trump and U.S. officials are still waiting on China to buy more soybeans and export more rocks, meaning maybe no progress is being made since their last meeting,” said Riley.\n“Instead, it sounds like Trump and Xi simply meeting and talking has become the baseline for this relationship, and so long as they continue meeting then it’s construction.”\nFedor said that Trump seems to feel a sense of responsibility in managing relationships with Xi and Putin.\nThat sentiment is what drives him to ”stage these very public interactions with leaders like Chairman Xi and President Putin,\" he said.\n“But I do not think those visits substantively change the underlying interests of the relevant parties, at least some of which are fundamentally contradictory.”\nEdited by Eugene Whong.\nUpdate adds comments from experts.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/7A23ANAD6RDIVJLJ2RS6FFMSMM.JPG?auth=de81abcfdeba961c3cc718fe7a87ac65bb1a23ce46ddbcb59fbf971fbf92192b&smart=true&width=1500",
+      "publishedAt": "2026-11-19T15:07:24.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/china/2026/11/19/trump-xi-putin-apec-summit/"
     }
   ]
 }
