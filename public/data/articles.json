@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T22:15:19.737Z",
-  "checkedAt": "2026-12-08T22:39:31.149Z",
+  "generatedAt": "2026-12-08T22:45:21.554Z",
+  "checkedAt": "2026-12-08T22:45:21.554Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "bcbaf24fb1db4a4b",
+      "title": "Wall Street indexes advance as tech rebounds",
+      "excerpt": "Wall Street's main indexes closed higher on Tuesday, led by the Nasdaq as investors returned to technology stocks after recent…",
+      "fullText": "Wall Street's main indexes closed higher on Tuesday, led by the Nasdaq as investors returned to technology stocks after recent declines while awaiting the US Federal Reserve's next policy decision on Wednesday.\n\nHeavyweight Nvidia gave up earlier gains to close down 0.8 percent for its fifth straight loss, but the AI chip leader slowed its declines after a more than 16 percent drop over the last four sessions.\n\n\"You've got a little bit of stabilisation in Nvidia after a four-day slide, and you're seeing the typical rotational churn in the markets right now when tech starts to catch a bid,\" said Garrett Melson, portfolio strategist at Natixis Investment Managers Solutions.\n\nBesides the rotation back into technology stocks, Melson said that \"a lot of investors are sitting on their hands until tomorrow's press conference\" led by Fed Chair Kevin Warsh. The US central bank is widely expected to end its two-day meeting with a 25-basis-point hike on Wednesday, according to the CME's FedWatch Tool.\n\nMelson said investors are waiting to see if there are changes to the dot plot, a chart of Fed policymakers' projections for interest rates in 2027.\n\n\"A lot of investors are pretty wary about what the signaling is going to be from the dots, as well as from what, if anything, we get from Warsh tomorrow,\" he said.\n\nAfter the Fed meeting, Wall Street participants will turn their focus to a consumer inflation report due on Thursday for more clues on the direction of interest rates.\n\nThe Dow Jones Industrial Average rose 318.19 points, or 0.6 percent, to 50,738.80, the S&P 500 gained 34.54 points, or 0.5 percent, to 7,257.08 and the Nasdaq Composite added 200.07 points, or 0.8 percent, to 24,026.11.\n\nSome of the S&P 500's biggest boosts from single stocks came from the technology sector, with Microsoft providing the biggest index-point advance with its 4 percent gain, followed by Apple, Amazon and Cisco Systems.\n\nCisco shares rose 5.8 percent for their fourth straight gain. US District Judge Robert Schroeder III ruled that Swedish technology company Sectra Communications cannot use artificial intelligence to review Cisco and Fortinet's software source code in a pair of US patent lawsuits, as courts weigh AI risks. Fortinet shares rose 9.6 percent.\n\nTesla shares lost 0.9 percent after BNP Paribas downgraded the electric vehicle maker to \"underperform\" from \"neutral.\" This added to its more than 10 percent loss on Monday after it terminated merger talks with SpaceX over valuation.\n\nJPMorgan Chase shares finished down 1 percent. The biggest US bank said it was investigating social media claims that it suffered a client data breach but that it had found no evidence to support them. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T22:29:14.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880814-20261209.htm"
+    },
     {
       "id": "ac30f84af17bf01e",
       "title": "Thailand urged to release detained Myanmar rebel leader",
@@ -1468,17 +1479,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880008-20261202.htm"
-    },
-    {
-      "id": "d6e7eaecaae3d737",
-      "title": "Hong Kong opens down after Wall Street rally",
-      "excerpt": "Hong Kong's Hang Seng Index fell 165.87 points, or 0.73 percent, to open at 22,635.02 points on Wednesday, after three…",
-      "fullText": "Hong Kong's Hang Seng Index fell 165.87 points, or 0.73 percent, to open at 22,635.02 points on Wednesday, after three main US stock indexes closed higher on the previous day.\n\nSouth Korea's benchmark Kospi was up 130.48 points or nearly 2.5 percent at midday, while Japan's Nikkei share average rose to a near three-week high.\n\nMeanwhile, stocks on the mainland opened higher with the Shanghai Composite Index up 0.06 percent to open at 3,655. The Shenzhen Component Index opened 0.41 percent higher at 11,046.\n\nIt comes as AI and chip stocks rallied on investors' return to risk-on sentiment.\n\nWall Street closed higher overnight as Nvidia and other AI-linked shares extended their recovery, reflecting growing confidence in AI stocks after a steep drop in November over circular financing, a leadership crisis at Nvidia and strong gains by Democrats in the US midterm elections. (Reuters/Xinhua)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T02:42:17.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880014-20261202.htm"
     },
     {
       "id": "430c43cc44bb2cba",
