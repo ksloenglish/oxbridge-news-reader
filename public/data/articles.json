@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T12:45:24.366Z",
-  "checkedAt": "2026-12-08T12:45:24.366Z",
+  "generatedAt": "2026-12-08T13:00:43.393Z",
+  "checkedAt": "2026-12-08T13:00:43.393Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a61104548870ba37",
+      "title": "Evening News on TV32 - Dec 8",
+      "excerpt": "Top stories for Tuesday, Dec 8, 2026 - Bus fares for three franchised operators are to go up in January…",
+      "fullText": "Top stories for Tuesday, Dec 8, 2026\n\n- Bus fares for three franchised operators are to go up in January.\n\n- The International Organization for Mediation holds its first forum in Hong Kong.\n\n- China is on track for a record full-year trade surplus.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T12:41:33.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880779-20261208.htm"
+    },
     {
       "id": "3683eae7c9b1ebc9",
       "title": "Water pipe-replacement works loom for Fairview Park",
@@ -632,17 +643,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880565-20261207.htm"
-    },
-    {
-      "id": "ee9f7190e230ec88",
-      "title": "Commuters all aboard with Central Kowloon Bypass rides",
-      "excerpt": "Commuters have praised the Central Kowloon Bypass for offering a faster option on trips. Their remarks came after the full…",
-      "fullText": "Commuters have praised the Central Kowloon Bypass for offering a faster option on trips.\n\nTheir remarks came after the full commissioning of the bypass and Route 6.\n\nThree franchised bus routes have begun operations along the route, connecting Tseung Kwan O with Cheung Sha Wan, Tsuen Wan and the airport.\n\nBus companies said commuters would need only around 15 minutes to get from Tseung Kwan O to West Kowloon High-Speed Rail Station and Jordan and 25 and 40 minutes, respectively, to Kwai Fong and the airport.\n\nCommuters among the first to try out the new bus routes on the first weekday said the commissioning of the bypass could save them travel time.\n\nA man heading to Jordan from Tseung Kwan O said he expected savings of 10 minutes on travel time with the new route.\n\n“It’s much faster now, so we no longer need to rush,” he said.\n\n“I hope the bus services can be more frequent.”\n\nAnother man travelling to Lai Chi Kok also said his trip could be 15 to 20 minutes shorter, giving him greater flexibility.\n\nAt least 20 bus services will use at least part of the route by the end of the year, according to the government.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T04:53:09.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880571-20261207.htm"
     },
     {
       "id": "862f1866f0c5ab9f",
