@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T03:30:25.760Z",
-  "checkedAt": "2026-12-09T03:30:25.760Z",
+  "generatedAt": "2026-12-09T03:45:21.385Z",
+  "checkedAt": "2026-12-09T03:45:21.385Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "4aa983689aed6aff",
+      "title": "HKO issues first-ever December rainstorm warning",
+      "excerpt": "The Observatory on Wednesday issued its first-ever rainstorm warning in December since the warning system was established in 1998. The…",
+      "fullText": "The Observatory on Wednesday issued its first-ever rainstorm warning in December since the warning system was established in 1998.\n\nThe Amber Rainstorm Warning was issued at 7.50am.\n\nThunderstorms were also recorded at the forecaster's headquarters in Tsim Sha Tsui, marking the first time they have been logged in December since full records began in 1947.\n\nThe Observatory warned that there would be flooding in some low-lying and poorly drained areas, adding that heavy rain may bring about flash floods.\n\nAccording to the Observatory's database, the Amber Rainstorm Warning has been issued once in January, in 2016; twice in February, in 2019 and 2020; and three times in November, in 2006, 2022 and 2026.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T03:23:31.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880848-20261209.htm"
+    },
     {
       "id": "4b897cdb35ad3dfb",
       "title": "HSI opens lower ahead of Fed rate decision",
@@ -786,17 +797,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880602-20261207.htm"
-    },
-    {
-      "id": "994522418a5f5617",
-      "title": "Think tank calls for solar power boost in NM",
-      "excerpt": "The Our Hong Kong Foundation on Monday urged the government to push forward the development of solar power plants in…",
-      "fullText": "The Our Hong Kong Foundation on Monday urged the government to push forward the development of solar power plants in the Northern Metropolis in a bid to boost renewable energy generated in the SAR.\n\nThe think tank said local renewable energy currently only accounts for less than one percent of the city's fuel mix for electricity generation – far lower than the government’s target of 7.5 - 10 percent by 2035.\n\n\"Developing local renewable energy actually is an indispensable strategy because it would help Hong Kong to strengthen our energy security,\" said Pascal Siu, the head of green and sustainability at the foundation.\n\n\"The other point is to diversify electricity transmission risk.\n\n\"At the same time, I think local [renewable energy] can also help hedge against fuel price volatility and also help meet an increasing need from data centres or corporates to have more like green energy and to fulfil their ESG goals.\"\n\nThe think tank said the Northern Metropolis brings opportunities to the development of large-scale solar power plants.\n\nAround 500 hectares of land across the Northern Metropolis have the potential for developing solar farms, where more than 400 million kilowatt-hours of electricity could be generated per year, it said.\n\nThe foundation called on the government to offer preferential policies to encourage land owners or private developers to build solar farms.\n\nAuthorities are also urged to set up a cross-departmental task force on solar power development, streamlining approval procedures and providing technical guidelines.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T08:01:51.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880599-20261207.htm"
     },
     {
       "id": "af365f823f3411b2",
