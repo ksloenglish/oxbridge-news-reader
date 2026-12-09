@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T06:30:37.232Z",
-  "checkedAt": "2026-12-09T07:30:24.490Z",
+  "generatedAt": "2026-12-09T07:45:20.336Z",
+  "checkedAt": "2026-12-09T07:45:20.336Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "4846f46ee570885b",
+      "title": "Check-in disruption for airport passengers",
+      "excerpt": "Some travellers had to spend longer on check-in procedures at the Hong Kong International Airport on Wednesday due to service…",
+      "fullText": "Some travellers had to spend longer on check-in procedures at the Hong Kong International Airport on Wednesday due to service disruptions.\n\nThe Airport Authority said one of the international providers of the airline passenger check-in system experienced disruption, affecting the check-in operations of a number of airlines, including Cathay Pacific, from around noon.\n\nThe authority said it had taken longer for passengers to complete check-in procedures, which had to be conducted manually by ground staff.\n\nIt said operations gradually returned to normal from 1.45pm.\n\nThe authority added that it deployed additional manpower to assist passengers, and appealed to travellers to check the latest flight information as some flights might be delayed.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T07:13:00.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880883-20261209.htm"
+    },
     {
       "id": "f420d6fac83fd4ea",
       "title": "'Help the elderly brave the cold'",
@@ -786,17 +797,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880632-20261207.htm"
-    },
-    {
-      "id": "5291749bf545da3f",
-      "title": "Police remove two cluster munition remnants",
-      "excerpt": "Explosives officers removed two suspected cluster munition remnants found on Monday at a Sham Shui Po construction site, the Urban…",
-      "fullText": "Explosives officers removed two suspected cluster munition remnants found on Monday at a Sham Shui Po construction site, the Urban Renewal Authority (URA) said.\n\nThe find came after earlier discoveries of shell fragments at the same site near Sham Shui Po Sports Ground.\n\nAccording to the URA, the contractor had been carrying out 3D underground scanning there as a precaution following the earlier finds.\n\nOn Monday morning, workers noticed two cylinder-shaped objects at the edge of a pile of excavated soil.\n\nThe URA said they resembled the cluster munition debris found at the site on November 27, prompting the contractor to alert police at about 2.30pm.\n\nOfficers arrived and sealed off the area before calling in explosives specialists.\n\nAt around 4.30pm, the Explosive Ordnance Disposal Bureau removed the two suspected cluster munition remnants along with 20 bullet heads.\n\nThe cordon was then lifted.\n\nThe URA said no one was injured in the incident.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T12:21:55.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880631-20261207.htm"
     },
     {
       "id": "f06c6ee5a2ea73a4",
