@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T07:45:20.336Z",
-  "checkedAt": "2026-12-09T07:45:20.336Z",
+  "generatedAt": "2026-12-09T08:00:32.452Z",
+  "checkedAt": "2026-12-09T08:00:32.452Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "1a5801815eefa24e",
+      "title": "'Suppliers face penalties if recycling targets missed'",
+      "excerpt": "Beverage suppliers will face penalties if they fail to meet mandatory recycling targets under the government's proposed producer responsibility scheme…",
+      "fullText": "Beverage suppliers will face penalties if they fail to meet mandatory recycling targets under the government's proposed producer responsibility scheme for plastic bottles and drink cartons – with the HK$0.10 rebate for consumers described as \"just the minimum\" incentive, environment minister Tse Chin-wan said.\n\nTse told a Legislative Council panel meeting on Wednesday that under the proposed scheme, the public would receive a HK$0.10 rebate for each container returned at designated points.\n\nLawmaker Lothair Lam asked whether the government could adjust the rebate.\n\nThe secretary for environment and ecology responded that apart from offering the rebate as an incentive, beverage suppliers also have a recycling target to meet.\n\n\"Our current scheme doesn't just rely on that HK$0.10 rebate. HK$0.10 is just the minimum. Our requirement is that we'll set a recycling target to the suppliers,\" Tse said.\n\n\"If they don't hit the target, there will be penalties. So they really do have to do their best to collect as much as they can.\n\n\"So HK$0.10 provides an incentive, but as for actually hitting the target, what we are using is a mandatory target forcing the suppliers to get them collected.\n\n\"If they find that for whatever reason they can't hit the target, they'll have to up the ante, figure out how to do it, what methods to use to attract people and so on, to make sure it happens.\"\n\nLawmakers also raised questions about the accessibility of 1,000 designated return points.\n\nDirector of Environmental Protection Samuel Chui said about 600 would be located in housing estates and government facilities.\n\nHe said the government would ensure the designated return points are easily accessible to the public, and remote areas are also covered.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T07:33:10.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880869-20261209.htm"
+    },
     {
       "id": "4846f46ee570885b",
       "title": "Check-in disruption for airport passengers",
@@ -786,17 +797,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880638-20261207.htm"
-    },
-    {
-      "id": "0db36754805fc34e",
-      "title": "Evening News on TV32 - Dec 7",
-      "excerpt": "Top stories for Monday, Dec 7, 2026 - Officials say the opening of the Kowloon Bay section of the Central…",
-      "fullText": "Top stories for Monday, Dec 7, 2026\n\n- Officials say the opening of the Kowloon Bay section of the Central Kowloon Bypass has been effective in diverting traffic.\n\n- No-showers will be barred from making new bookings to visit the Po Pin Chau trail from Christmas.\n\n- Around 33 people were hurt in a collision involving two KMB buses.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T12:26:12.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880632-20261207.htm"
     },
     {
       "id": "f06c6ee5a2ea73a4",
