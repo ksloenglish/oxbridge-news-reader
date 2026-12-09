@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T16:45:21.177Z",
-  "checkedAt": "2026-12-09T19:00:44.839Z",
+  "generatedAt": "2026-12-09T19:15:19.188Z",
+  "checkedAt": "2026-12-09T19:15:19.188Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 6
     },
     {
       "id": "rfa-english",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "ab38d49557b69be9",
+      "title": "Mining in Myanmar and Laos likely caused heightened Mekong arsenic levels: experts",
+      "excerpt": "Laos says arsenic levels are only slightly higher, and the water is safe, but environmentalists want a solution.",
+      "fullText": "After authorities in Laos detected arsenic in Mekong River water, experts told Radio Free Asia that pollution from upstream gold mining operations was the likely cause and an environmental advocacy group urged regional leaders to address the problem.\nLaos’ Ministry of Agriculture and Environment conducted two weeks of testing on the water in four spots in the capital Vientiane.\nThe results showed that arsenic levels slightly exceeded environmental standard limits, Oudomsack Philavong, director general of the Lao Department of Water Resources, told reporters Dec. 1. Four other basic water quality measurements—pH level, electrical conductivity, dissolved oxygen, and turbidity—were all within standard limits.\nHealth and water safety officials confirmed that treated tap water in Laos is safe, and does not contain dangerous levels of arsenic and other harmful substances.\nThe testing came after the public expressed concern over water quality amid broader regional concerns – Thai authorities earlier this year detected dangerous levels of arsenic in the Mekong, even warning residents to avoid eating river fish, or avoid untreated river water completely in some areas, the U.S.-based environmental news outlet Mongabay reported.\nThe most likely culprit is mining along the Mekong and its tributaries, not only in far-flung upstream areas, but also in Laos itself, Brian Eyler, a senior fellow and director of the Southeast Asia energy, water, and sustainability programs at the Washington-based Stimson Center, told RFA Lao.\n“There are more than 260 mines mining different types of minerals along 12 Mekong tributaries within Laos and this also flows into the Mekong mainstream,” said Eyler. “We suspect these mines are polluting because the satellite imagery does not show collection pools for mitigation and for remediation and cleaning up the mining discharge.”\nBeyond Thailand and Laos, the Mekong system has tributaries in Myanmar, and the mainstream flows along most of Laos’ border with Thailand before entering Cambodia and Vietnam.\nMyanmar mining\nThe Stimson Center last year launched an interactive dashboard that uses data from satellite imagery to track thousands of unregulated mines along 43 rivers in Myanmar, Laos and Cambodia.\nAs of December 2026, there are 2,905 unregulated mines in the region, about 43% of which are leach mines – the type which use chemicals to extract gold and other valuable minerals from crushed rock or rock formations. The process also releases naturally occurring arsenic in the rock.\n🌏Check out the full interactive dashboard from our Southeast Asia Program team, which visualizes and analyzes the impact of mining operations on rivers in mainland Southeast Asia.\n\nTry out the dashboard today 🗺️ https://t.co/J7g5zZeu39\n— Stimson Center (@StimsonCenter) November 24, 2025\nThe remaining 57% of the unregulated mines are alluvial, meaning they filter sediment to find loose bits of valuable minerals deposited by the river. Alluvial mines carry low risk of arsenic contamination, but disturbing the sediment on a massive scale still damages the environment.\nAll except one of the 1,240 leach mines on the dashboard are located in Myanmar or Laos, while more than 1,000 were located in Myanmar.\nBut the Stimson Center was not able to explain who was responsible for higher arsenic levels in the Mekong River, Reagan Kwan, a research analyst from Eyler’s team at Stimson, told RFA Lao.\n“We don’t know who is responsible for it in terms of where they are coming from,” said Kwan. “We do believe that it’s the mines that are obviously contributing to the water pollution that we are seeing. It really depends on who is involved.”\nRegional response needed\nEven though the Lao authorities assured people that their drinking water is safe, the impact is clear that the mines are affecting water quality in the Mekong, Niwat Roykaew, an environmentalist with the Chiang Khong Conservation Group, a northern Thailand-based grassroots environmental advocacy group, told RFA Lao.\n“Right now, at present, it is already clear. It’s already in the Mekong River,” he said. “Testing shows that sometimes the arsenic levels may be high, and sometimes they may be low; it depends on how the mines release it.”\nRegardless of pollution levels, the mines will continue to operate, he said.\n“What is frightening is that these mines haven’t stopped,” said Roykaew. “They are still operating, so they keep releasing these toxic substances into the river continuously.”\nRoykaew called on regional leaders to join forces to address the issue.\n“I think every relevant country should realize this is harmful to the lives of all the people,” he said. “We have to think beyond local politics and cooperate with one another, because it will save our peoples’ lives.”\nEdited by Eugene Whong and Charlie Dharapak.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/LSJZFBWDIBHCJC6PTNQEBA3LXI.jpg?auth=c8b85af6344ee1d50389489a7a6d69e48a56b55103b01d38395ec2ceb59c9963&smart=true&width=1500",
+      "publishedAt": "2026-12-09T19:00:33.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/laos/2026/12/09/laos-mekong-arsenic-water-safety/"
+    },
     {
       "id": "9d8feb5e7057eb76",
       "title": "Burst water pipe floods To Kwa Wan streets",
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/pacific/2026/11/23/png-bougainville-independence-vote/"
-    },
-    {
-      "id": "f67b63b802bd4b77",
-      "title": "CE meets WorldSkills HK team",
-      "excerpt": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception…",
-      "fullText": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception co-organised by the Government and the Vocational Training Council (VTC). He congratulated all contestants on their dedication and tireless efforts in preparing for and competing in the event.\n\nHeld in Shanghai from September 22 to 27, the 48th WorldSkills Competition saw the Hong Kong, China delegation send 41 competitors across 37 trades – setting new records for both team size and trade participation.\n\nThe delegation secured 15 awards in total, comprising a silver medal in Rail Vehicle Technology and 14 medallions for excellence across other trades.\n\nIn his remarks, Mr Lee noted that the event is hailed as the “Skills Olympics”, where Hong Kong’s representatives faced fierce competition from more than 1,400 contestants representing nearly 70 countries and regions.\n\nHe applauded the team for their superb craftsmanship and fighting spirit in achieving Hong Kong’s best-ever results, showcasing the outstanding talent of the city’s younger generation to the world and telling Hong Kong’s story through their actions.\n\nThe Chief Executive also pointed out that Hong Kong’s First Five-Year Plan explicitly calls for promoting the high-quality development of vocational and professional education and training, calling it a vital pillar of the local education system.\n\nHe added that the Government is implementing the strategy of “fostering industry-institution collaboration and diversified development” to offer young people of varying aspirations and abilities flexible, high-quality pathways for learning and career advancement.\n\nThe Government will continue working closely with the VTC and all sectors of society to expand career opportunities for young people, enabling them to apply their skills and realise their potential, Mr Lee said.\n\nDuring the reception, the award-winning competitors shared their competition experiences and insights.\n\nAmong them was Tang Kwong-tai, who won silver in Rail Vehicle Technology and was named Team Hong Kong’s top scorer. He said he felt deeply proud to stand on the podium and bring honour to Hong Kong, adding that the training and competition had been immensely beneficial to his railway engineering career.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452/images/20261123182327812.jpg",
-      "publishedAt": "2026-11-22T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452.html"
     }
   ]
 }
