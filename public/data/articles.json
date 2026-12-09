@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T05:30:24.321Z",
-  "checkedAt": "2026-12-09T06:04:03.134Z",
+  "generatedAt": "2026-12-09T06:15:19.397Z",
+  "checkedAt": "2026-12-09T06:15:19.397Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "f420d6fac83fd4ea",
+      "title": "'Help the elderly brave the cold'",
+      "excerpt": "People are being urged to take care of their elderly loved ones this winter even though it may not be…",
+      "fullText": "People are being urged to take care of their elderly loved ones this winter even though it may not be as cold as in the previous years.\n\nAt a press conference held jointly by the Observatory and the Senior Citizen Home Safety Association on Wednesday, the forecaster said the average temperature this winter is expected to be \"normal to above normal\".\n\nBut it warned of large day-to-day fluctuations as well as cold spells at times.\n\nWith a cold front approaching, the mercury is expected to drop to as low as 16 degrees Celsius in the urban areas on Thursday and Friday.\n\nThe Observatory called on the public to keep warm and look after the elderly and chronically ill.\n\nThe chief executive officer of the Senior Citizen Home Safety Association, Maura Wong, urged the elderly to seek immediate medical assistance if they experience any discomfort.\n\n\"We strongly encourage them to measure their blood pressure regularly and pay closer attention to their physical condition. If they feel any discomfort, or feel unsteady when walking, they should seek assistance early,\" Wong said.\n\nShe also called on seniors to make use of community services such as Care-on-Call, which is an around-the-clock emergency response service run by the association.\n\nAs for carers, Wong said they should make sure anyone with a medical alert device knows how to operate it.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T05:54:08.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880872-20261209.htm"
+    },
     {
       "id": "a3fb998b24f6f2ed",
       "title": "2 dead at Hiroshima clinic in suspected shooting",
@@ -786,17 +797,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880631-20261207.htm"
-    },
-    {
-      "id": "e1bcaca7e36254ba",
-      "title": "Groundwork laid out for Muslim-friendly tourism push",
-      "excerpt": "Researchers from the School of Hotel and Tourism Management at Polytechnic University have developed a framework to help Hong Kong…",
-      "fullText": "Researchers from the School of Hotel and Tourism Management at Polytechnic University have developed a framework to help Hong Kong evaluate how well it serves Muslim travellers and pinpoint gaps in tourism infrastructure.\n\nIn the nine months spent on the project, the team first reviewed academic literature and engaged stakeholders through interviews and focus groups, including the Hong Kong Tourism Board and the Incorporated Trustees of the Islamic Community Fund of Hong Kong.\n\nBetween August and October, the team surveyed 726 Muslim travellers, asking them about their experiences in Hong Kong.\n\nAnalysing the survey results, the researchers established seven major indicators to assess a city's Muslim-friendliness: policy and halal certification governance; destination accessibility and digital access to Muslim travel-related information; halal dining and certification ecosystem; prayer facilities and religious infrastructure; accommodation and physical facilities; social cultural and recreational environment; as well as service culture and inclusivity cues.\n\nPrincipal investigator Catherine Cheung said respondents generally spoke positively of their experience in Hong Kong, noting the city has the potential to establish itself as a leading Muslim-friendly destination.\n\n\"Our key finding is that Hong Kong is already perceived positively by Muslim travellers, and Hong Kong also demonstrates strength in policy and certification governance, a safe and clean environment, destination accessibility and overall visitor experience using our Muslim-friendly tourism indicators,\" the professor said.\n\n\"Hong Kong can establish itself as a leading Muslim-friendly destination in a Muslim-minority context by combining policy leadership, infrastructure investment, service excellence and service innovation.\"\n\nPointing to areas for improvement, Cheung stressed that the service industry needs to provide more staff training to build halal knowledge.\n\nShe stressed that Muslim travellers also want more halal dining options, alongside more prayer and washroom facilities at tourist attractions and transport hubs, adding that authorities should think of ways to differentiate the city.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T10:05:53.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880618-20261207.htm"
     },
     {
       "id": "f06c6ee5a2ea73a4",
