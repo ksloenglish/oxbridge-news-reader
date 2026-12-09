@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T20:00:30.842Z",
-  "checkedAt": "2026-12-09T22:30:29.717Z",
+  "generatedAt": "2026-12-09T22:45:27.600Z",
+  "checkedAt": "2026-12-09T22:45:27.600Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "2c2e8a8a2ca524ab",
+      "title": "Wall Street ends volatile day with indexes nearly flat",
+      "excerpt": "The S&P 500 erased earlier losses to finish slightly higher on Wednesday after the US Federal Reserve raised rates by…",
+      "fullText": "The S&P 500 erased earlier losses to finish slightly higher on Wednesday after the US Federal Reserve raised rates by a quarter percentage point and signalled it could hike rates twice in 2027.\n\nMarking its second rate hike this year, the US central bank said it was tightening policy to help return inflation to its 2 percent goal and indicated a willingness to raise rates another half percentage point by the end of 2027.\n\nUS equity indexes extended earlier losses after the policy statement before paring declines as Fed Chair Kevin Warsh took questions at a press conference. Warsh told reporters inflation is too high and that trends showed action was needed. But he also said he does not believe the inflation situation is deteriorating.\n\n\"The market's initial reaction was that the statement was more hawkish than was expected... But after Warsh started talking, which is kind of surprising, he was able to calm markets,\" said Lindsey Bell, chief investment strategist at 248 Ventures, in Charlotte, North Carolina.\n\n\"Warsh did a really good job of easing concerns about inflation. Clearly his focus is inflation, but he made it very clear that he doesn't think inflation is getting out of hand,\" she said. \"His stance is that inflation, while it remains elevated, it's not getting worse. Markets and investors gave a little sigh of relief when he said that.\"\n\nHowever, trading continued to be choppy after the policy update before equity indexes finished the session close to flat.\n\nBell said a key takeaway from the statement was the Federal Open Market Committee's signal that rates could stay higher for longer than previously expected with a change to its projected neutral rate – a rate that does not stimulate or slow the economy – to 3.4 percent from 3.2 percent.\n\nThe CBOE volatility index, known as Wall Street's fear gauge, added to gains after the Fed decision but finished its session down 1.1 points at 20.73.\n\nThe Dow Jones Industrial Average fell 3.63 points, or 0.01 percent, to 50,735.17, the S&P 500 gained 0.99 points, or 0.01 percent, to 7,258.07 and the Nasdaq Composite gained 37.28 points, or 0.2 percent, to 24,063.38.\n\nInvestors are awaiting Thursday's consumer price release, which could offer further clues on the rate outlook. Recent data has pointed to a resilient US labour market, even as inflation has ticked up on elevated oil prices stemming from the US-Israeli war with Iran.\n\nMarket heavyweight Nvidia rose 2.3 percent even as investors waited for its quarterly filing with regulators, which the AI chip company delayed on Friday.\n\nSynopsys shares rallied 8.9 percent after the electronic design automation software company forecast 2027 adjusted profit and revenue above expectations.\n\nCrypto-linked stocks jumped, as bitcoin rallied. Coinbase Global and Strategy finished up nearly 9 percent while Mara Holdings added 16.6 percent. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T22:30:39.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880965-20261210.htm"
+    },
     {
       "id": "1086f11ad31dc4fd",
       "title": "AI toys face Christmas crackdown after safety failures",
@@ -1435,17 +1446,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/new-space-armor-stops-debris-traveling-16100-mph"
-    },
-    {
-      "id": "ced1da5e9e723ace",
-      "title": "HK stocks retreat as interest rate hike looms large",
-      "excerpt": "Mainland share benchmarks edged lower on Thursday as optimism from a sharp rally triggered by Beijing's call for \"national team\"…",
-      "fullText": "Mainland share benchmarks edged lower on Thursday as optimism from a sharp rally triggered by Beijing's call for \"national team\" state investors to buy stocks faded.\n\nIn Hong Kong, the benchmark Hang Seng Index ended 126 points, or 0.6 percent, in the red at 22,536 on turnover of HK$174.25 billion.\n\nThe tech index fell 22 points, or 0.6 percent, to 3,517 while the China enterprises index lost 73 points, or one percent, to end at 7,532.\n\nOn the mainland, the Shanghai Composite Index edged down three points, or 0.1 percent, to close at 3,664, on turnover of 728.72 billion yuan.\n\nThe Shenzhen Component Index fell 27 points, or 0.25 percent, to 11,035 on turnover of 899.55 billion yuan while the ChiNext Index lost 19 points, or 0.8 percent, to end at 2,464 on turnover of 421.72 billion yuan.\n\nThe losses came as investors instead cast their eyes on the prospect of slower domestic growth next year, and the impact of higher US interest rates on Chinese assets.\n\nThey also came after the gauges surged the most in two years on Friday after Beijing pledged a bigger role for state-backed investors, and jumped further on Monday.\n\n\"Beijing's firmer pledges to rescue its stock market through the newly formalised 'national team' look more like a market safety net than the start of significant stimulus,\" Louise Loo, economist at Oxford Economics, wrote in a note.\n\n\"Over time, onshore equities may come to resemble the managed renminbi from a macro perspective, with the state leaning against one-way bets in either direction.\"\n\nGoldman Sachs said, in a report, that \"China should slow from 4.6 percent in 2026 to 4.2 percent in 2027 as weak domestic demand and excess capacity persist, keeping China a source of goods deflation.\"\n\n\"The US should continue growing slightly above potential and outpacing other developed economies,\" Goldman said, expecting two more US rate hikes.\n\nOn Thursday, stocks of Chinese chip-making equipment and material makers rose on news that tighter US scrutiny of Nvidia's business in China is boosting demand for local chips.\n\nBut shares of Chinese AI companies fell on concerns restricted access to advanced chips may slow their AI model development and business expansion.\n\nIn Tokyo, the Nikkei ended trading up 977 points, or 1.61 percent, at 61,609 in a winning streak that has lasted sixth consecutive days, with gains of 6.53 percent for Advantest, 4.48 percent for Tokyo Electron and 8.74 percent for technology investor SoftBank Group.\n\nThe broader Topix climbed 68 points, or 1.74 percent, to 3,985.\n\nIn Seoul, the Kospi closed up 169 points, or 3.17 percent, at 5,518, with gains of 2.81 percent for Samsung Electronics and 3.56 percent for SK Hynix as the two chipmakers shrugged off overnight Wall Street losses in AI-related stocks. (Agencies)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T09:33:27.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880197-20261203.htm"
     },
     {
       "id": "4116d934c8834277",
