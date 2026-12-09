@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T08:45:21.853Z",
-  "checkedAt": "2026-12-09T09:00:32.486Z",
+  "generatedAt": "2026-12-09T09:15:20.632Z",
+  "checkedAt": "2026-12-09T09:15:20.632Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -95,6 +95,17 @@
   ],
   "articles": [
     {
+      "id": "21d33050cc1434e4",
+      "title": "HK, regional stocks lose ground on rate, Nvidia fears",
+      "excerpt": "Most Asian stocks fell on Wednesday as investors jockeyed for position ahead of the US Federal Reserve's policy meeting, with…",
+      "fullText": "Most Asian stocks fell on Wednesday as investors jockeyed for position ahead of the US Federal Reserve's policy meeting, with a close eye also on the Nvidia crisis as the chip titan faces a deadline to file its latest earnings.\n\nIn Hong Kong, the Hang Seng Index closed 109 points or 0.49 percent lower at 22,443.\n\nMainland stocks finished in the red too, with the benchmark Shanghai Composite Index down 0.12 percent to 3,635 and the Shenzhen Component Index losing 0.94 percent at 10,667.\n\nJapan’s benchmark Nikkei 225 shed 1.1 percent to 59,354. Shares of semiconductor maker Kioxia plunged 5.7 percent and computer chip equipment maker Tokyo Electron slumped 8 percent.\n\nSouth Korea’s Kospi slipped 1.3 percent to 5,260.\n\nDealers said while concerns about the AI buildout continue to fuel volatility on global markets, the main focus is the US central bank's interest rate announcement and comments on its outlook.\n\nThe Fed is widely expected to hike borrowing costs 25 basis points to bring down stubbornly high inflation.\n\nInvestors are also on edge ahead of Nvidia's delayed quarterly filing, due by Wednesday, and chip firm Broadcom's third-quarter results, also due that day.\n\nDoubts about the circular financing behind AI investment and the durability of demand for Asian chipmakers have grown, as tighter US curbs on chip exports and fears that AI advances could break encryption long deemed secure add to the uncertainty. (Agencies)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T08:50:49.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880897-20261209.htm"
+    },
+    {
       "id": "742a78438ef1fe2e",
       "title": "Ocean Park deficit widens to HK$385m",
       "excerpt": "Ocean Park reported a widening annual deficit of HK$385 million in the 2025-2026 financial year. That's up from a HK$274…",
@@ -151,7 +162,7 @@
     },
     {
       "id": "5f65a3d2a37006cc",
-      "title": "'Fare hike requests for buses carefully scrutinisied'",
+      "title": "'Fare hike requests for buses carefully scrutinised'",
       "excerpt": "A Transport Department official on Wednesday said the government struck a balance between the financial positions of franchised bus companies…",
       "fullText": "A Transport Department official on Wednesday said the government struck a balance between the financial positions of franchised bus companies and public affordability when it signed off on fare increases.\n\nThe remarks by Assistant Commissioner for Transport Patrick Wong came a day after the Chief Executive in Council approved higher bus fares for KMB, Citybus and New Lantao Bus, but the increases were smaller than what they had proposed.\n\nSpeaking on an RTHK programme, Wong said the fare hikes were approved after officials carefully weighed a basket of factors, including public affordability and financial sustainability of the bus operators.\n\nHe said they have been under financial pressure.\n\n\"This fare increase is not due to a single factor. The war in the Middle East caused oil prices to surge, with fuel expenditure being a major part of bus companies' costs,\" he said.\n\n\"Aside from fuel, the bus companies have also been raising drivers' salaries to maintain a sufficient number of drivers to provide safe and efficient services to the public.\"\n\nWong said the authorities will continue to play a gatekeeping role and strike a balance between the needs of the firms and the public.\n\n\"Without this fare increase, we forecast that over the next two years, pretty much every bus company could end up in the red,\" he said.\n\n\"So, having weighed up what the public can reasonably accept, we're hoping to keep the increase as low as possible to balance things out.\"\n\nThe assistant commissioner added that the authorities will actively explore other non-farebox revenue options for the bus operators.\n\nEdited by Edmond Fong",
       "imageUrl": null,
@@ -1380,17 +1391,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880173-20261203.htm"
-    },
-    {
-      "id": "835bb0a0374057b7",
-      "title": "HK and regional markets mixed amid rates concern",
-      "excerpt": "Stocks made tentative gains at the start of Asian trading on Thursday although a six-day rally in equities looked to…",
-      "fullText": "Stocks made tentative gains at the start of Asian trading on Thursday although a six-day rally in equities looked to be losing some steam as expectations of higher US interest rates and Nvidia's drama in Washington, DC, weighed on investor confidence.\n\nIn Hong Kong, the Hang Seng Index opened up 29 points, or 0.13 percent, at 22,692 before a fairly steep plunge to put the benchmark down 155 points at one stage in early trading.\n\nThe tech index edged up five points, or 0.16 percent, to 3,546 while the China Enterprises Index fell four points, or 0.05 percent, to 7,601.\n\nAcross the border, the Shanghai Composite Index opened down nine points, or 0.27 percent, at 3,657.\n\nThe Shenzhen Component Index was down 52 points, or 0.47 percent, at 11,010 while the ChiNext Index fell 19 points, or 0.8 percent, to 2,464.\n\nIn Tokyo, the Nikkei opened 200 points, or 0.33 percent, higher at 60,832 before clambering up 739 points at one stage before lunch.\n\nIn Seoul, the Kospi inched up six points, or 0.12 percent, to 5,355 before working its way higher to be 119 points higher at one stage before noon.\n\nBut S&P 500 e-mini futures were down 0.5 percent, with semiconductor shares weighing on returns.\n\n\"As we enter December, several of the forces that amplified November's selloff are beginning to reverse,\" said Scott Rubner, head of equity and equity derivatives strategy at Citadel Securities in New York. \"Yet systematic exposure remains depressed, volatility is still elevated, and much of the damage has yet to be repaired.\"\n\nOvernight, stocks on Wall Street were mixed as investors weighed the prospect of higher interest rates against decent private-sector jobs numbers for November from ADP Research, ahead of Friday's more closely watched jobs report from the Bureau of Labor Statistics.\n\nNvidia shares slid percent in after-hours trading, extending losses after chief executive Jensen Huang returned to Capitol Hill on Wednesday after a nearly 12-hour grilling a day earlier. US lawmakers said the chipmaker's top lawyer, Tim Teter, was forthright in answering their questions in a closed-door hearing on Wednesday about how its coveted AI chips ended up in China.\n\n\"Jensen Huang’s big day in Congress watered down bullish sentiment, with the headline risk alone enough to keep the so-called dip buyers on the sidelines for the time being,\" said Kyle Rodda, senior market analyst at Capital.com in Melbourne.\n\n\"Even if Huang himself is safe, there could be policy implications for the business and the entire tech industry from what US lawmakers discover.\"\n\nIn rates, traders are ramping up expectations that the US Federal Reserve will accelerate the pace of interest rate hikes. Citigroup said on Wednesday it expects the Fed to raise interest rates by 25 basis points at its review this month and then again in January. (Agencies)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T03:05:02.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880157-20261203.htm"
     },
     {
       "id": "c900b69c4db032cd",
