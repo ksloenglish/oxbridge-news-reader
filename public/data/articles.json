@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T09:15:20.632Z",
-  "checkedAt": "2026-12-09T09:30:28.207Z",
+  "generatedAt": "2026-12-09T09:45:19.677Z",
+  "checkedAt": "2026-12-09T09:45:19.677Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "0721fbe011873ec2",
+      "title": "'Strong interest in Hung Shui Kiu Industry Park'",
+      "excerpt": "A \"double-digit number\" of local, mainland and overseas enterprises have expressed interest in setting up operations at the Hung Shui…",
+      "fullText": "A \"double-digit number\" of local, mainland and overseas enterprises have expressed interest in setting up operations at the Hung Shui Kiu Industry Park, with the first batch of tenants expected to be announced in the first half of next year, according to the government-owned company tasked with planning, developing and operating the facility.\n\nSpeaking at a media gathering on Wednesday, the chairman of the Hung Shui Kiu Industry Park Company, Jeffrey Lam, also said admission requirements for qualifying businesses were also expected to be released in the first half of next year.\n\nWhen bringing in enterprises to the park, he said the company would consider the benefits and returns they bring to Hong Kong, such as investment scale, the creation of high-paying jobs, potential tax revenue and the ability to drive upstream and downstream supply chains.\n\nLam said the interested parties included overseas firms, alongside Hong Kong, mainland and joint-venture companies.\n\nThey spanned sectors such as commodities, testing and certification, pharmaceutical research and manufacturing, and food processing.\n\nLam said that under preliminary plans, half of the 27.5 hectares in the industry park would be allocated to enterprises in these target industries, while the other half would be reserved for future use to respond to market changes.\n\nHe added that he had urged the government to allocate more land to the park.\n\n\"I also hope to push the government to provide more industrial land for further development,\" Lam said.\n\n\"Looking ahead, I hope the Hung Shui Kiu Industry Park will not just be an industrial project, but a platform that brings together enterprises, talent, innovation and investment to inject fresh impetus into Hong Kong's economy, and become a key demonstration project for the Northern Metropolis.\n\n\"In the future, when Hong Kong people talk about heading north, they will mean heading north to the Northern Metropolis.\"\n\nNewly appointed chief executive Yiu Hing-leung said the park company would offer flexibility for businesses to develop.\n\nHe outlined three main public-private partnership models.\n\nUnder the self-development and leasing model, the Hung Shui Kiu Industry Park Company would design and build industrial facilities and lease out floor space.\n\nUnder land disposal, it would allocate specific sites within the park through tenders or direct land grants.\n\nThe park could also form joint ventures to co-develop and co-invest in individual projects through equity shareholding, or by offering land as capital.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T09:39:44.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880903-20261209.htm"
+    },
     {
       "id": "21d33050cc1434e4",
       "title": "HK, regional stocks lose ground on rate, Nvidia fears",
@@ -797,17 +808,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/tiny-brainbots-change-treat-brain-cancer"
-    },
-    {
-      "id": "b88e6c085a00d4a1",
-      "title": "Broadway Circuit cyberattack affects 30,000 members",
-      "excerpt": "Hong Kong cinema chain Broadway Circuit on Monday said that a cyberattack on its membership system involved the personal data…",
-      "fullText": "Hong Kong cinema chain Broadway Circuit on Monday said that a cyberattack on its membership system involved the personal data of about 30,000 members.\n\nThe most recent company to report that it had been hacked said it detected the data leak last Saturday.\n\nThe affected information includes members’ names, phone numbers, email addresses and dates of birth.\n\nSome records may also include member numbers, points balances and ticket-purchase histories.\n\nBroadway Circuit said no financial data, such as credit card details, was involved. All credit card transactions are processed by banks and payment gateways, and the company does not store credit card information, it said.\n\nA spokesperson said Broadway Circuit immediately took action to contain the incident.\n\nAs an initial step, it will reset the passwords of all affected members, who will need to set a new password before logging in again.\n\nThe cinema chain advised customers to remain vigilant, monitor their accounts for unusual activity and be cautious about suspicious calls, text messages, emails or links.\n\nThe spokesperson said Broadway Circuit attaches great importance to protecting customer data and is conducting a comprehensive investigation.\n\nThe company has notified police and the Office of the Privacy Commissioner for Personal Data, and said it will cooperate with authorities and update its assessment as the probe progresses.\n\nBroadway Circuit’s website and mobile app ticketing services are operating normally, though a small number of functions may be temporarily affected.\n\nThe company apologised to affected members and said it would take all feasible measures to reduce the impact on them.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T13:52:58.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880642-20261207.htm"
     },
     {
       "id": "067ef12c4de2769c",
