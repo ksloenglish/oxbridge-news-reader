@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T23:30:31.464Z",
-  "checkedAt": "2026-12-09T23:30:31.464Z",
+  "generatedAt": "2026-12-09T23:45:19.135Z",
+  "checkedAt": "2026-12-09T23:45:19.135Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 6
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "818a9810ee3aaad1",
+      "title": "US House approves Chinese car ban bill",
+      "excerpt": "The US House of Representatives on Wednesday unanimously passed legislation by voice vote that would ban Chinese cars until at…",
+      "fullText": "The US House of Representatives on Wednesday unanimously passed legislation by voice vote that would ban Chinese cars until at least 2042 in the US, the most significant auto legislation in decades, but it still faces an uncertain future in the Senate.\n\nLawmakers have warned that Chinese automakers could win a significant share of the US auto market, forcing domestic plant closures and imperilling US national security because the cars collect data from American drivers.\n\nRepublican Senator Bernie Moreno of Ohio and Democrat Elissa Slotkin of Michigan are trying to get fast-track approval in the Senate, where the measure has overwhelming support. But Republican Senator Rand Paul of Kentucky remains opposed, and the bill may not be able to get approval before the current Congress adjourns this month.\n\nThe legislation could effectively keep Chinese vehicles out of the US market, the world's most profitable place to sell cars, for at least a generation.\n\nA regulation imposed by former US President Joe Biden's administration in early 2025 effectively banned most Chinese automakers from selling or building passenger vehicles in the US because they could send sensitive driver data to China.\n\n\"If we allow Chinese-made cars into America, there will be devastating job losses and factory closures that ensure we will never again have an arsenal of democracy,\" said Representative John Moolenaar, a Michigan Republican who chairs the House Select Committee on China.\n\nRepresentative Debbie Dingell, a Michigan Democrat, added: \"This legislation blocks Chinese vehicles and automotive technology from flooding our market.\"\n\nLawmakers cited massive job losses in Europe, where Chinese automakers have gained significant market share, including Ford's announcement last week it would close its century-old factory in Germany.\n\nThe Chinese Embassy in Washington did not immediately respond to a request for comment.\n\nThe bill would ban Chinese cars until at least 2042 in the United States, but would allow the US Commerce Department to extend the ban indefinitely on national security grounds.\n\nCritics say the bill will keep out low-cost, high-quality electric vehicles at a time when US companies are dropping EV models.\n\n\"US automakers and their congressional buddies are afraid Americans will prefer better made, higher tech and money-saving Chinese EVs over American gas guzzlers. So rather than compete, they’re banning them,” said Dan Becker, director of the Center for Biological Diversity’s Safe Climate Transport Campaign. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T23:33:05.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880973-20261210.htm"
+    },
     {
       "id": "15318471e307b70c",
       "title": "Nvidia says it faces fines amid probes, cuts CEO pay",
@@ -819,17 +830,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880655-20261208.htm"
-    },
-    {
-      "id": "62f8aac5f4dcfb20",
-      "title": "Gunmen attack Bolivia clinic in bid to free crime boss",
-      "excerpt": "Dozens of gunmen staged a brazen raid on a hospital in Bolivia on Monday aimed at freeing the leader of…",
-      "fullText": "Dozens of gunmen staged a brazen raid on a hospital in Bolivia on Monday aimed at freeing the leader of a powerful organised crime gang from neighbouring Brazil who faces extradition.\n\nBolivian police repelled the attack by 32 members of what the government called a Brazilian \"narco-terrorist commando\" unit attempting to liberate a drug trafficker dubbed the \"Pablo Escobar of Goias,\" a state in central-west Brazil.\n\nDramatic CCTV footage from inside the Clinica de las Americas in the eastern city of Santa Cruz showed at least seven masked gunmen with assault rifles and bulletproof vests engaging in a shootout on the staircase of the building with security forces on a higher floor.\n\nThey are seen pushing two unarmed men in civilian clothing to the floor and then forcing them to ascend the stairs ahead of them, apparently to use them as cover under fire.\n\nThere were no reports of injuries in the early-morning assault, which was repelled by police officers guarding Engri Junior de Almeida Maia, according to National Police Commander General Adrian Alvarez.\n\nInterior Minister Marco Antonio Oviedo confirmed that the target of the raid was De Almeida, who is linked to the Primeiro Comando da Capital (PCC) or First Capital Command, one of Brazil's most powerful gangs.\n\nHe is under police guard in the hospital, where he is recovering from a gunshot wound sustained in a clash with police in October in the eastern Bolivian town of Concepcion.\n\nAlvarez said several people had been arrested in connection with Monday's attack but did not give details.\n\nOviedo said a nationwide hunt for the perpetrators was underway.\n\nThe prosecutor's office of Goias state in Brazil accuses De Almeida of being one of the founders and \"main leaders\" of Amigos do Estado, a criminal faction from Goias with ties to the PCC.\n\nGoias authorities say the 38-year-old gang leader, who is nicknamed \"Maluco\" (crazy), has been on the run since escaping from a prison in Goias in February 2017.\n\nBrazilian media reported that he lived a life of luxury in Bolivia, in a mansion with an artificial beach, drawing comparisons with the lavish lifestyle of late Colombian drug baron Escobar.\n\nThe PCC and its major Brazilian rival Comando Vermelho (Red Command, known as CV) both have pushed deep into Bolivia, the world's third-largest cocaine producer, in recent years.\n\nSanta Cruz, the country's economic capital, is the scene of recurring clashes between groups vying for control of drug trafficking routes, including between the PCC and CV.\n\nOviedo described Monday's assault on the clinic as \"unprecedented\" in Bolivia's history.\n\nHe said De Almeida, who was unharmed, is wanted by Brazilian authorities for \"40 murders\" and that Bolivian authorities are seeking to extradite him. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T23:12:18.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880662-20261208.htm"
     },
     {
       "id": "2e15f737c1627056",
@@ -1613,17 +1613,6 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_173828_522.html"
     },
     {
-      "id": "1a51dc3447c669d2",
-      "title": "Xi, Kim highlight cooperation in talks in Beijing",
-      "excerpt": "President Xi Jinping on Tuesday told the visiting leader of the Democratic People's Republic of Korea, Kim Jong Un, that…",
-      "fullText": "President Xi Jinping on Tuesday told the visiting leader of the Democratic People's Republic of Korea, Kim Jong Un, that China and the DPRK should work to unleash their potential for practical cooperation.\n\nXi made the remarks during talks with Kim who's on a state visit to China.\n\nThe president called on Beijing and Pyongyang to advance cross-border infrastructure development, facilitate the movement of people and goods, and promote the sound and steady development of bilateral economic and trade relations.\n\nXi, who's also general secretary of the Communist Party of China (CPC) Central Committee, added that the firm position of the CPC and Chinese government to attach great importance to the traditional friendship between the two countries will remain unchanged.\n\nXi stressed the firm support for Kim in leading the DPRK's socialist cause will remain unchanged, and the determination to safeguard the common interests of both sides and maintain a favourable strategic environment will remain unchanged.\n\nPrior to the talks, Xi held a welcoming ceremony for the DPRK leader at the Great Hall of the People in Beijing.\n\nKim said developing ties with China was his most steadfast strategic choice and pledged to build “the most special, most consolidated and most sincere relationship,” CCTV reported.\n\nHe also described Beijing as Pyongyang's most trusted neighbour and congratulated China on its domestic and international achievements.\n\nThe meeting is Kim's second with Xi this year, and the visit his seventh to China since 2018.\n\nThe DPRK leader had arrived in China earlier on Tuesday aboard his private train.\n\nHe was accompanied by Foreign Minister Choe Son Hui, party secretary Jo Yong Won and other senior officials, state news agency KCNA said.\n\nAnalysts see Kim's visit as an opportunity to bolster his leverage before any potential renewed diplomacy with the United States. (Xinhua and agencies)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T15:09:59.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879956-20261201.htm"
-    },
-    {
       "id": "2903e76b2f67296e",
       "title": "North Korea unveils AI chatbot, but puts ideological control before innovation",
       "excerpt": "Pyongyang’s answer to ChatGPT limits questions to science and technology, barring political and social topics.",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/pacific/2026/11/23/png-bougainville-independence-vote/"
+    },
+    {
+      "id": "f67b63b802bd4b77",
+      "title": "CE meets WorldSkills HK team",
+      "excerpt": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception…",
+      "fullText": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception co-organised by the Government and the Vocational Training Council (VTC). He congratulated all contestants on their dedication and tireless efforts in preparing for and competing in the event.\n\nHeld in Shanghai from September 22 to 27, the 48th WorldSkills Competition saw the Hong Kong, China delegation send 41 competitors across 37 trades – setting new records for both team size and trade participation.\n\nThe delegation secured 15 awards in total, comprising a silver medal in Rail Vehicle Technology and 14 medallions for excellence across other trades.\n\nIn his remarks, Mr Lee noted that the event is hailed as the “Skills Olympics”, where Hong Kong’s representatives faced fierce competition from more than 1,400 contestants representing nearly 70 countries and regions.\n\nHe applauded the team for their superb craftsmanship and fighting spirit in achieving Hong Kong’s best-ever results, showcasing the outstanding talent of the city’s younger generation to the world and telling Hong Kong’s story through their actions.\n\nThe Chief Executive also pointed out that Hong Kong’s First Five-Year Plan explicitly calls for promoting the high-quality development of vocational and professional education and training, calling it a vital pillar of the local education system.\n\nHe added that the Government is implementing the strategy of “fostering industry-institution collaboration and diversified development” to offer young people of varying aspirations and abilities flexible, high-quality pathways for learning and career advancement.\n\nThe Government will continue working closely with the VTC and all sectors of society to expand career opportunities for young people, enabling them to apply their skills and realise their potential, Mr Lee said.\n\nDuring the reception, the award-winning competitors shared their competition experiences and insights.\n\nAmong them was Tang Kwong-tai, who won silver in Rail Vehicle Technology and was named Team Hong Kong’s top scorer. He said he felt deeply proud to stand on the podium and bring honour to Hong Kong, adding that the training and competition had been immensely beneficial to his railway engineering career.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452/images/20261123182327812.jpg",
+      "publishedAt": "2026-11-22T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452.html"
     }
   ]
 }
