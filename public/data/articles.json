@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T05:15:27.237Z",
-  "checkedAt": "2026-12-09T05:15:27.237Z",
+  "generatedAt": "2026-12-09T05:30:24.321Z",
+  "checkedAt": "2026-12-09T05:30:24.321Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a3fb998b24f6f2ed",
+      "title": "2 dead at Hiroshima clinic in suspected shooting",
+      "excerpt": "Two people were dead after a suspected shooting on Wednesday at a dental clinic in the western Japanese city of…",
+      "fullText": "Two people were dead after a suspected shooting on Wednesday at a dental clinic in the western Japanese city of Hiroshima, police and media said.\n\nJapan has one of the world's lowest murder rates and some of the toughest gun laws, and there are few instances of violent crime.\n\nA Hiroshima regional police spokesman told AFP that they had confirmed the death of two individuals at a dental office in Hiroshima City.\n\n\"A gun-like object has been found at the scene. We are investigating the case, and our investigation does not exclude the possibility of murder,\" he told AFP.\n\nHe said that the incident happened around 9.17am and local police had yet to establish the identity of the two people found dead.\n\nKyodo and other media reported that the people had died in an \"apparent shooting\".\n\nLocal police believe one individual might have killed the other before killing himself, public broadcaster NHK said, citing unnamed sources.\n\nTelevision footage showed police and emergency medical technicians swarming the area, which is located away from the urban core and tourist attractions of Hiroshima, a city known worldwide as the scene of the first atomic attack at the end of World War II.\n\nGun violence is extremely rare in Japan, which has strict laws over firearms.\n\nBut the nation sees occasional shootings, including the 2022 assassination of former prime minister Shinzo Abe.\n\nThat kind of incident is rare in Japan that security officials at the scene failed to immediately identify the sound made by the first shot, and came to Abe's rescue too late, a police report after the attack said.\n\nIn 2023, a new military recruit shot and killed two fellow soldiers and wounded a third at a training range.\n\nThere are also occasional stabbing rampages.\n\nIn 2021, a 24-year-old man stabbed a passenger and started a fire on a train in Tokyo on Halloween while wearing an outfit resembling comic book villain the Joker. (AFP)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T05:19:35.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880867-20261209.htm"
+    },
     {
       "id": "5f65a3d2a37006cc",
       "title": "'Fare hike requests for buses carefully scrutinisied'",
@@ -588,17 +599,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880674-20261208.htm"
-    },
-    {
-      "id": "ee400c12be108924",
-      "title": "'No green light for Iran-US nuclear talks'",
-      "excerpt": "Iran's nuclear chief Mohammad Eslami on Monday said the country's supreme leader Ayatollah Mojtaba Khamenei has not given the permission…",
-      "fullText": "Iran's nuclear chief Mohammad Eslami on Monday said the country's supreme leader Ayatollah Mojtaba Khamenei has not given the permission for nuclear negotiations with the United States.\n\n\"Up until now, he has not given any permission regarding nuclear negotiations. The other side principally wants it and insists on nuclear negotiations, but we do not have such an order,\" Eslami said during remarks aired on state TV.\n\nEslami said Iran's negotiating team operates on the basis of decisions made by a committee within the country's Supreme National Security Council, with issues to be raised with the other side reviewed and submitted to the supreme leader in advance.\n\nHe said the supreme leader has the final say on such matters and his decisions determine the negotiating team's position.\n\nThe head of Iran's Atomic Energy Organisation also downplayed US President Donald Trump's threats of attacking the Pickaxe Mountain in central Iran, a suspected nuclear site which Tehran denies is such a facility.\n\n\"Look at the Pickaxe Mountain that they are highlighting so much now. They are constantly stirring it up. So, go and hit that mountain. It is a mountain. They can go and hit it until they die,\" he told a group of university students in Tehran.\n\nIn late October, Trump said he still had to \"take care\" of one or two targets in Iran including the so-called Pickaxe Mountain.\n\n\"You probably could look at Pickaxe Mountain, and you have to take care of that. We can do that all very quickly,\" the US president said.\n\nThe United States and Israel launched the Middle East war on February 28, killing Iran's supreme leader and many other high-ranking military and political officials.\n\nThe war plunged the region into chaos, with Tehran's retaliatory strikes targeting Washington's Gulf allies, while it argues that it only targets US military bases and facilities in those countries.\n\nTehran has since insisted that Washington meet conditions including the release of frozen assets abroad, sanctions removal and an end to the US naval blockade of Iranian ports in exchange for reopening the strategic Strait of Hormuz, which in normal circumstances carries about one-fifth of global oil supplies. (Xinhua/AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T22:46:33.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880672-20261208.htm"
     },
     {
       "id": "c7a457fff5b32afe",
