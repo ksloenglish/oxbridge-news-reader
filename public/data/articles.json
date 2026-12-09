@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T04:15:23.798Z",
-  "checkedAt": "2026-12-09T04:15:23.798Z",
+  "generatedAt": "2026-12-09T04:30:27.710Z",
+  "checkedAt": "2026-12-09T04:30:27.710Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -98,18 +98,18 @@
       "id": "35a39c3c636c9a8f",
       "title": "China CPI up 0.6pc last month",
       "excerpt": "China's consumer price index, a main gauge of inflation, rose 0.6 percent year on year in November, the National Bureau…",
-      "fullText": "China's consumer price index, a main gauge of inflation, rose 0.6 percent year on year in November, the National Bureau of Statistics said on Wednesday.\n\nThat compared with a 0.7 percent rise the month before.\n\nOn a monthly basis, the CPI was down 0.2 percent.\n\nIn the first 11 months of the year, the index rose 0.9 percent year on year on average.\n\nIn November, food prices fell 3.7 percent year on year, while non-food prices rose 1.6 percent. Prices of consumer goods increased 0.4 percent and service prices went up 1 percent\n\nAnalysts said a recent rally in stocks, sparked by Beijing's pledge to expand the role of state-backed investors in stabilising the market, has helped steady retail investor sentiment.\n\nMeanwhile, the producer price index, which measures costs for goods at the factory gate, went up 5.3 percent year on year in November.\n\nThe index rose 5.7 percent in October.\n\nThe moderation from a near 4-1/2-year high comes as price pressures eased due to lower oil prices.\n\nIn November, crude posted its first monthly decline since June as Middle Eastern producers exported at a robust pace despite the US-Israeli war on Iran, easing a key source of imported inflation pressure in China. (Xinhua/Reuters)\n\nEdited by Edmond Fong",
+      "fullText": "China's consumer price index, a main gauge of inflation, rose 0.6 percent year on year in November, the National Bureau of Statistics said on Wednesday.\n\nThat compared with a 0.7 percent rise the month before.\n\nOn a monthly basis, the CPI was down 0.2 percent.\n\nIn the first 11 months of the year, the index rose 0.9 percent year on year on average.\n\nIn November, food prices fell 3.7 percent year on year, while non-food prices rose 1.6 percent. Prices of consumer goods increased 0.4 percent and service prices went up 1 percent.\n\nAnalysts said a recent rally in stocks, sparked by Beijing's pledge to expand the role of state-backed investors in stabilising the market, has helped steady retail investor sentiment.\n\nMeanwhile, the producer price index, which measures costs for goods at the factory gate, went up 5.3 percent year on year in November.\n\nThe index rose 5.7 percent in October.\n\nThe moderation from a near 4-1/2-year high comes as price pressures eased due to lower oil prices.\n\nIn November, crude posted its first monthly decline since June as Middle Eastern producers exported at a robust pace despite the US-Israeli war on Iran, easing a key source of imported inflation pressure in China. (Xinhua/Reuters)\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-09T04:07:53.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880860-20261209.htm"
     },
     {
       "id": "4aa983689aed6aff",
       "title": "HKO issues first-ever December rainstorm warning",
       "excerpt": "The Observatory on Wednesday issued its first-ever rainstorm warning in December since the warning system was established in 1998. The…",
-      "fullText": "The Observatory on Wednesday issued its first-ever rainstorm warning in December since the warning system was established in 1998.\n\nThe Amber Rainstorm Warning was issued at 7.50am.\n\nThunderstorms were also recorded at the forecaster's headquarters in Tsim Sha Tsui, marking the first time they have been logged in December since full records began in 1947.\n\nThe Observatory warned that there would be flooding in some low-lying and poorly drained areas, adding that heavy rain may bring about flash floods.\n\nAccording to the Observatory's database, the Amber Rainstorm Warning has been issued once in January, in 2016; twice in February, in 2019 and 2020; and three times in November, in 2006, 2022 and 2026.\n\nEdited by Edmond Fong",
+      "fullText": "The Observatory on Wednesday issued its first-ever rainstorm warning in December since the warning system was established in 1998.\n\nThe Amber Rainstorm Warning was issued at 7.50am.\n\nThe signal was in effect for nearly four hours before it was cancelled at 11.45am.\n\nThunderstorms were also recorded at the forecaster's headquarters in Tsim Sha Tsui, marking the first time they have been logged in December since full records began in 1947.\n\nThe Observatory warned that there would be flooding in some low-lying and poorly drained areas, adding that heavy rain may bring about flash floods.\n\nAccording to the Observatory's database, the Amber Rainstorm Warning has been issued once in January, in 2016; twice in February, in 2019 and 2020; and three times in November, in 2006, 2022 and 2026.\n_____________________________\nLast updated: 2026-12-09 HKT 12:10\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-09T03:23:31.000Z",
       "source": "RTHK English — Local",
@@ -1569,17 +1569,6 @@
       "link": "https://www.foxnews.com/tech/nearly-2-billion-login-credentials-exposed-online"
     },
     {
-      "id": "8bf915b42408053e",
-      "title": "Chinese cuisine spices Unesco intangible culture list",
-      "excerpt": "Chinese cuisine was on Tuesday added to Unesco's representative list of intangible cultural heritage as a committee of the UN…",
-      "fullText": "Chinese cuisine was on Tuesday added to Unesco's representative list of intangible cultural heritage as a committee of the UN body met to consider scores of new nominations.\n\n\"Chinese cuisine: knowledge and practices of the Chinese people regarding the preparation and enjoyment of food\" won approval at the 21st session of the Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage, held in Xiamen.\n\nFor a nation that believes \"food is the first necessity of the people\", Chinese cuisine is woven into everyday meals, rites of passage, traditional festivals and social gatherings. It offers a way for people to pass on their culture, express emotions, connect with others and appreciate beauty, according to the Chinese delegation.\n\nChinese cuisine draws on seasonal ingredients and diverse cooking techniques. It seeks harmony in colour, aroma, flavour, presentation, tableware, symbolism and nourishment.\n\nThese practices reflect Chinese ideas about harmony between humanity and nature, the role of food in maintaining health and the balance of various flavours, said the nomination file.\n\n\"Chinese culinary culture has a long and rich history, serving as a vivid testament to the continuity and vitality of Chinese civilisation,\" Vice Minister of Culture and Tourism Rao Quan, who heads the Chinese delegation, said after the inscription.\n\nHe said that Chinese cuisine is a living expression of culture, reflecting traditional wisdom, aesthetic sensibilities and values of the Chinese people.\n\n\"What the recognition honours is not a single dish or a particular cooking technique but an entire system spanning how the Chinese people select, process and pair ingredients, cook, and share and savour food,\" said Chen Ji, vice president of the China Intangible Cultural Heritage Safeguarding Association.\n\n\"Simply put, a good meal served at the table offers more than just flavour,\" he said.\n\nLong before its Unesco inscription, Chinese cuisine had already won worldwide acclaim. Dishes such as hotpot, dumplings, Peking duck and mapo tofu are well known around the world.\n\nBy the end of 2025, the global Chinese cuisine market had exceeded US$390 billion while around 200 Chinese restaurant brands had opened more than 700,000 outlets overseas, according to the World Federation of Chinese Catering Industry.\n\n\"Through the flavours of China, we also tell China's story to the world,\" Rao said.\n\nHe said China will work with Unesco and countries around the world to safeguard this precious cultural heritage and pass it on to future generations.\n\nThe latest inscription follows earlier Unesco listings of traditions deeply rooted in everyday Chinese life, including traditional tea-processing techniques in 2022 and Spring Festival in 2024.\n\nChina now has 46 elements included in Unesco's intangible cultural heritage lists and Register of Good Safeguarding Practices, the highest number of entries of any country in the world. (Xinhua)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T10:00:22.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1879930-20261201.htm"
-    },
-    {
       "id": "2903e76b2f67296e",
       "title": "North Korea unveils AI chatbot, but puts ideological control before innovation",
       "excerpt": "Pyongyang’s answer to ChatGPT limits questions to science and technology, barring political and social topics.",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/"
+    },
+    {
+      "id": "6069a539d29a69b7",
+      "title": "P1 school results drop next Mon",
+      "excerpt": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today. Of the 32,104…",
+      "fullText": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today.\n\nOf the 32,104 children who applied for discretionary places at government and aided primary schools, 18,148 will be offered a place.\n\nAmong them, 8,270 have siblings studying or parents working at the schools they have applied to. The remaining 9,878 have been selected according to the Points System.\n\nParents who have already activated their Primary One Admission e-Platform (ePOA) account can check the results via the e-platform from 10am on Monday.\n\nThey can also bring a copy of the paper application form and check the results at the school they applied to between 9am and 5pm.\n\nParents whose children have been offered a discretionary place should register them next Wednesday or Thursday.\n\nFor parents whose children have failed to secure a discretionary place or who have opted for Central Allocation only, the bureau will inform them in writing in mid-January 2027 to select schools for Central Allocation via ePOA from January 18 to 24, or at a designated Central Allocation Centre on January 23 or 24.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264/images/20261120130847993.jpg",
+      "publishedAt": "2026-11-19T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
     }
   ]
 }
