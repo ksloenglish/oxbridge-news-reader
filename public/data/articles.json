@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T12:15:24.781Z",
-  "checkedAt": "2026-12-09T13:15:22.108Z",
+  "generatedAt": "2026-12-09T13:30:32.114Z",
+  "checkedAt": "2026-12-09T13:30:32.114Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "rthk-world",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "2dcfe9f0ed301bcf",
+      "title": "Evening News on TV32 - Dec 9",
+      "excerpt": "Top stories for Wednesday, Dec 9, 2026 - Hong Kong sees its first-ever thunderstorm warning in December. - A system…",
+      "fullText": "Top stories for Wednesday, Dec 9, 2026\n\n- Hong Kong sees its first-ever thunderstorm warning in December.\n\n- A system malfunction disrupts check-in procedures at the airport.\n\n- Ocean Park's money woes get a bit worse.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T13:18:27.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880933-20261209.htm"
+    },
     {
       "id": "b932fbc69d8a2aa3",
       "title": "Seminar to promote spirit of Fifth Plenary Session",
@@ -109,7 +120,7 @@
       "id": "478f1d7901452347",
       "title": "CM hospital to roll out 24-hour inpatient services",
       "excerpt": "The Chinese Medicine Hospital will begin 24-hour inpatient services on Friday, extending its services beyond those for outpatient and day…",
-      "fullText": "The Chinese Medicine Hospital will begin 24-hour inpatient services on Friday, extending its services beyond those for outpatient and day care.\n\nThe hospital located in Tseung Kwan O will start off with 32 beds on the first day of a phased roll-out that will reach a first-phase complement of 93 inpatient beds, the Health Bureau said on Wednesday.\n\nThe hospital is also boosting its radiological diagnostics capacity with CT, MRI and ultrasound scanning technology coming on stream to support the inpatient launch. However, it will not have an intensive care unit or an accident and emergency department.\n\nSpeaking at a press conference on Wednesday, the hospital's chair Wong Kwai-huen said the hospital plans to expand its services and training further, while promoting traditional Chinese medicine across all 18 districts.\n\n\"To continue increasing outpatient and day-patient service volumes and the number of special disease programmes as planned, we will also further expand training programmes for Chinese medicine students, Chinese medicine practitioners, and cross-disciplinary healthcare professionals, actively advance research work, build the Clinical Trial and Research Centre, and continue promoting research on herb-drug interactions.\"\n\nWong noted that public demand had consistently exceeded the original forecast.\n\n\"As at November 30 this year, the outpatient service volume of the hospital has already exceeded 140 000 patients in less than a year since commencing services, more than double the original target of 60 000,\" he said.\n\nSecretary for Health Lo Chung-mau described the the launch of 24-hour inpatient services as a \"major breakthrough in Hong Kong's healthcare development\".\n\nThe government-subsidised inpatient package at the Chinese Medicine Hospital will be priced at HK$980 per day.\n\nIt will cover accommodation, visits by both Chinese and Western medicine doctors, Chinese medicine treatments as well as routine lab and X-ray tests. CT and MRI scans will be charged separately.\n\nEdited by Aaron Tam",
+      "fullText": "The Chinese Medicine Hospital will begin 24-hour inpatient services on Friday, extending its services beyond those for outpatient and day care.\n\nThe hospital located in Tseung Kwan O will start off with 32 beds on the first day of a phased roll-out that will reach a first-phase complement of 93 inpatient beds, the Health Bureau said on Wednesday.\n\nThe hospital is also boosting its radiological diagnostics capacity with CT, MRI and ultrasound scanning technology coming on stream to support the inpatient launch. However, it will not have an intensive care unit or an accident and emergency department.\n\nSpeaking at a press conference, the hospital's chair Wong Kwai-huen said the hospital plans to expand its services and training further, while promoting traditional Chinese medicine across the territory.\n\n\"To continue increasing outpatient and day-patient service volumes and the number of special disease programmes as planned, we will also further expand training programmes for Chinese medicine students, Chinese medicine practitioners, and cross-disciplinary healthcare professionals, actively advance research work, build the Clinical Trial and Research Centre, and continue promoting research on herb-drug interactions.\"\n\nWong noted that public demand had consistently exceeded the original forecast.\n\n\"As at November 30 this year, the outpatient service volume of the hospital has already exceeded 140,000 patients in less than a year since commencing services, more than double the original target of 60,000,\" he said.\n\nSecretary for Health Lo Chung-mau described the the launch of 24-hour inpatient services as a \"major breakthrough in Hong Kong's healthcare development\".\n\nThe government-subsidised inpatient package at the Chinese Medicine Hospital will be priced at HK$980 per day.\n\nIt will cover accommodation, visits by both Chinese and Western medicine doctors, Chinese medicine treatments as well as routine lab and X-ray tests. CT and MRI scans will be charged separately.\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-09T11:24:09.000Z",
       "source": "RTHK English — Local",
@@ -596,8 +607,8 @@
       "fullText": "Vice Minister of Foreign Affairs Hua Chunying said on Tuesday that the International Organization for Mediation (IOMed) had made remarkable achievements in just the one year since it started operating.\n\nIn a video speech to the IOMed Forum, Hua said the organisation had grown stronger with increasing membership.\n\n“Its operations have expanded, with several international dispute cases successfully accepted and concluded, which has won wide acclaim,” she said.\n\n“Its influence has increased, with dozens of mediation-promotion and capacity-building activities held.\n\n“It is now an observer at the UN Commission on International Trade Law. All this fully demonstrates that IOMed meets the expectation of the international community.”\n\nHua said mediation serves as an important means for peacefully settling international disputes in a changing and turbulent world.\n\n“Mediation advocates harmony. It seeks to resolve conflicts through dialogue and settle disputes through consultation,” she said.\n\n“It helps to prevent conflicts, end hostilities and build harmonious international relations.”\n\nHua said the nation has always supported the development of IOMed, with 40 million yuan given to the organisation by the central government.\n\nChina will continue to support the organisation, she stressed, expressing hope for more countries to join in the efforts to advance the development of global mediation.\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-08T05:01:45.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880713-20261208.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/pacific/2026/11/20/taiwan-representative-office-png-closure/"
-    },
-    {
-      "id": "81d6f0a45ed22d79",
-      "title": "World Court finds Myanmar responsible for Rohingya genocide in landmark ruling",
-      "excerpt": "Experts say the judgment marks a historic victory for the Rohingya but enforcement remains a challenge.",
-      "fullText": "Updated on Nov. 19, 2026 at 11:21 a.m. ET\nThe International Court of Justice (ICJ) ruled on Thursday that Myanmar committed genocide against the Rohingya, in a landmark judgment that could increase diplomatic pressure on its military-led government.\nIn a 9-6 decision, the United Nations’ top court found that Myanmar had violated the 1948 Genocide Convention during a military crackdown that drove more than 730,000 Rohingya to neighboring Bangladesh in 2017.\nIt was the first time the court had found a state responsible for committing genocide.\nThe judgment comes as Myanmar’s President Min Aung Hlaing, who commanded the military during the crackdown, seeks to restore his country’s international standing.\n“This is a historic ruling. For the first time, the world court has found a state responsible for committing genocide – and the man who commanded those operations is now Myanmar’s president,” Richard Horsey, senior adviser for Asia at the Belgium-based International Crisis Group, said in a statement.\n“The Rohingya have waited nine years to hear a court say this. It will not change their lives quickly, but it puts what was done to them on the legal record, and no amount of denial in Naypyidaw can remove it.”\nUN top court rules Myanmar committed genocide against Rohingya\nICJ President Yuji Iwasawa said evidence showed that Myanmar’s security forces had killed some 10,000 Rohingya during the crackdown.\n“The Court finds that Myanmar’s security forces killed thousands of Rohingya ⁠civilians, perpetrated widespread acts ⁠of sexual violence as well as acts of ⁠extreme violence against children and ⁠attacked fleeing Rohingya ⁠as they sought to flee in large numbers to ‌Bangladesh,” Iwasawa said.\nThe court concluded that the only reasonable inference from the evidence was that Myanmar’s security forces intended to destroy a substantial part of the Rohingya population.\nIt also found that Myanmar had failed to fulfill its obligation to prevent genocide.\nThe case was brought in 2019 by The Gambia, which accused Myanmar of violating the Genocide Convention and sought to hold the Southeast Asian nation accountable for atrocities against the predominantly Muslim ethnic minority.\nMyanmar has maintained that its military operations were in response to attacks on police posts by the Arakan Rohingya Salvation Army, a Rohingya armed group.\nDiplomatic pressure\nWhile the judgment establishes Myanmar’s legal responsibility for genocide, questions remain over its practical consequences and whether other governments will reconsider their engagement with Naypyitaw.\n“Governments rolling out the red carpet for Min Aung Hlaing will now be doing so for the head of a state found responsible for genocide. Most will carry on regardless, but it will be harder to present this as business as usual,” Horsey said.\n“The court has no means of enforcing this ruling. What matters now is whether the governments engaging Naypyitaw are prepared to attach any cost to ignoring it.”\nMyanmar's Union Minister for the Ministry of the President's Office Ko Ko Hlaing attends a hearing on the day the International Court of Justice delivers its judgment in the case brought by Gambia accusing Myanmar of genocide against the Rohingya Muslim minority, in The Hague, Netherlands, Nov. 19, 2026.\n(Piroschka Van De Wouw/Reuters) Horsey added that the ruling was likely to make Myanmar’s government more defensive in its dealings with the United Nations as it sought to regain its seat at the world body.\nHuman rights advocates called on governments to use the judgment to press Myanmar to end abuses against the Rohingya.\n“The International Court of Justice’s landmark ruling is long-awaited recognition of the suffering the Rohingya have endured from Myanmar’s military. The ruling also provides a significant precedent for victims of genocide, and other grave crimes, across the world in their own quest for justice,” Maria Elena Vignoli, senior international justice counsel at New York-based Human Rights Watch, said in a statement.\nIn response to the ruling, the United Kingdom will order the expulsion of the Myanmar defense attaché and call on the U.N. Security Council to address it, the UK’s foreign secretary, Ed Miliband, said in a statement.\n“The Rohingya have endured years of appalling violence, displacement and persecution.” Miliband said. “Myanmar must comply fully with the judgement. The international community must now play its part in supporting implementation, accountability, and justice for the Rohingya.”\nUncertain future for refugees\nThe ruling comes amid a humanitarian crisis compounded by renewed fighting in Myanmar’s western Rakhine state, where the military has lost control of large areas to the Arakan Army, an ethnic Rakhine armed group.\n“Most of the land the Rohingya fled is now held by the Arakan Army, an ethnic Rakhine armed group fighting Naypyitaw. For Rohingya still in Myanmar’s Rakhine State, how the Arakan Army treats them will matter more than anything Naypyitaw says,” Horsey said.\nA Rohingya refugee gives a thumbs up while another person holds a placard following the announcement of the International Court of Justice verdict, at a refugee camp in Cox's Bazar, Bangladesh, Nov. 19, 2026.\n(Mohammad Ponir Hossain/REUTERS) Nearly 1.2 million Rohingya remain in refugee camps in Bangladesh, where international aid funding cuts have led to reductions in food rations.\n“Hopefully this ruling will be a reminder of their plight to donors, who need to step up,” Horsey said.\nVignoli urged the international community to ensure that the ruling translated into tangible improvements for the persecuted minority.\n“Myanmar should swiftly comply with the court’s judgment and end its oppression of the Rohingya. Concerned governments should strongly support the Rohingya and promote justice for atrocities, press Myanmar’s junta to comply with the judgment, and ensure the safe and voluntary return of Rohingya refugees to Myanmar.”\nEdited by Eugene Whong.\nUpdate adds Miliband’s statement.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/CAYER72FVFGK3MKU5OEVOAP4IY.jpg?auth=81d8c0b7e0b5381ce8674a9803d8d2dfcd4e27ffae9395cb06afeed7b5f14320&smart=true&width=1500",
-      "publishedAt": "2026-11-19T16:10:43.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/"
     }
   ]
 }
