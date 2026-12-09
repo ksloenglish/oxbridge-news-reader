@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T03:45:21.385Z",
-  "checkedAt": "2026-12-09T04:00:32.602Z",
+  "generatedAt": "2026-12-09T04:15:23.798Z",
+  "checkedAt": "2026-12-09T04:15:23.798Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "35a39c3c636c9a8f",
+      "title": "China CPI up 0.6pc last month",
+      "excerpt": "China's consumer price index, a main gauge of inflation, rose 0.6 percent year on year in November, the National Bureau…",
+      "fullText": "China's consumer price index, a main gauge of inflation, rose 0.6 percent year on year in November, the National Bureau of Statistics said on Wednesday.\n\nThat compared with a 0.7 percent rise the month before.\n\nOn a monthly basis, the CPI was down 0.2 percent.\n\nIn the first 11 months of the year, the index rose 0.9 percent year on year on average.\n\nIn November, food prices fell 3.7 percent year on year, while non-food prices rose 1.6 percent. Prices of consumer goods increased 0.4 percent and service prices went up 1 percent\n\nAnalysts said a recent rally in stocks, sparked by Beijing's pledge to expand the role of state-backed investors in stabilising the market, has helped steady retail investor sentiment.\n\nMeanwhile, the producer price index, which measures costs for goods at the factory gate, went up 5.3 percent year on year in November.\n\nThe index rose 5.7 percent in October.\n\nThe moderation from a near 4-1/2-year high comes as price pressures eased due to lower oil prices.\n\nIn November, crude posted its first monthly decline since June as Middle Eastern producers exported at a robust pace despite the US-Israeli war on Iran, easing a key source of imported inflation pressure in China. (Xinhua/Reuters)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T04:07:53.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880860-20261209.htm"
+    },
     {
       "id": "4aa983689aed6aff",
       "title": "HKO issues first-ever December rainstorm warning",
@@ -1424,17 +1435,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/tibet/2026/12/02/tibet-pilgrimage-retired-pension-risk/"
-    },
-    {
-      "id": "13e9910986a4cf14",
-      "title": "Wall Street mixed as Nvidia weighs on Nasdaq",
-      "excerpt": "Wall Street ended mixed on Wednesday as Nvidia and other AI-related stocks retreated, while Amgen fueled gains in the healthcare…",
-      "fullText": "Wall Street ended mixed on Wednesday as Nvidia and other AI-related stocks retreated, while Amgen fueled gains in the healthcare sector.\n\nThe Dow Jones Industrial Average rose, while the S&P 500 and Nasdaq ended lower, as chip designer Nvidia declined 3 percent ahead of CEO Jensen Huang's testimony before the Senate Banking Committee on Thursday.\n\n\"Investors have basically decided to give Jensen a pass, but lawmakers and regulators have not,\" said Jed Ellerbroek, portfolio manager at Argent Capital in St Louis. \"The market is struggling to price the importance of congressional anger at Nvidia and Jensen.\"\n\nThe S&P 500 healthcare sector index rose 1.7 percent, with Amgen up 3.4 percent after Wells Fargo upgraded the drugmaker to \"overweight\" from \"equal weight.\"\n\nThe S&P 500 declined 0.04 percent to 7,401.26 points.\n\nThe Nasdaq declined 0.5 percent to 24,689.01 points, while the Dow Jones Industrial Average rose 0.6 percent to 51,257.32 points.\n\nOther AI-linked stocks were mostly weaker. Storage component seller Sandisk dropped over 4 percent while server maker Hewlett Packard Enterprise lost 1.2 percent.\n\nData on Wednesday showed US private payrolls increased moderately in November, leading up to the November jobs report due on Friday.\n\nTraders are nearly fully pricing in the US central bank raising interest rates by 25 basis points next week, according to the CME FedWatch Tool.\n\nYields on US government bonds rose across the curve, with the yield on the 10-year note sitting above 5 percent for the second straight session, further signalling expectations of an aggressive Federal Reserve.\n\nRocket Companies gained 3.4 percent after S&P Dow Jones Indices said the mortgage lender will join the S&P 500, effective before market open on Friday. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T22:36:38.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880128-20261203.htm"
     },
     {
       "id": "ecf7a6769a29d3c8",
