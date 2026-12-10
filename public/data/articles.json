@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T03:15:20.570Z",
-  "checkedAt": "2026-12-10T03:15:20.570Z",
+  "generatedAt": "2026-12-10T03:30:35.171Z",
+  "checkedAt": "2026-12-10T03:30:35.171Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "fea5981092a87df9",
+      "title": "HKMA raises base rate by 0.25bp, in line with US Fed",
+      "excerpt": "The Hong Kong Monetary Authority (HKMA) has raised its base rate by 25 basis points to 4.5 percent with immediate…",
+      "fullText": "The Hong Kong Monetary Authority (HKMA) has raised its base rate by 25 basis points to 4.5 percent with immediate effect, after the US Federal Reserve lifted its target range for the federal funds rate to 4 to 4.25 percent, HKMA Chief Executive Eddie Yue said.\n\nSpeaking on Thursday morning after the Fed's latest decision, Yue said Hong Kong's monetary and financial markets continue to operate in an orderly manner.\n\nThe city's de facto central banker estimated that the interest rate differential between the Hong Kong dollar and the greenback may encourage carry trade activity, pushing the local currency towards the weak side of the band.\n\nHe added that the near-term direction of the Hong Kong dollar and interbank rates can vary because of local factors.\n\n\"On Hong Kong dollar deposits and lending rates, banks will normally take into account factors such as the funding supply and demand, the level of interest rates, and their own funding cost structure to assess the merit and extent of adjustment,\" Yue said.\n\n\"US interest rate adjustments are subject to considerable uncertainty and may influence the interest rate environment in Hong Kong. The public should carefully manage interest rate risk when making financial decisions.\"\n\nTurning to card fraud, Yue urged members of the public to be cautious if they have activated their bank card's overseas withdrawal function.\n\nThat's after reports that several HSBC customers in Hong Kong have had money withdrawn from their accounts at ATMs overseas without their consent.\n\nYue dismissed the case as a cyberattack, saying fraudsters instead obtained magnetic stripe data from victims when they made withdrawals at older ATMs abroad.\n\nHe suggested that travellers set their overseas withdrawal limit back to zero upon returning to Hong Kong, while the function is disabled for ordinary cardholders by default.\n\nThe HKMA head reassured the public that it always treats cybersecurity as a supervisory priority, with banks instructed to conduct periodic self-assessments and stress tests.\n\nAdditional guidance was issued to lenders in June to strengthen prevention, detect and patch vulnerabilities faster and improve system recovery and contingency readiness, in view of rising risks from AI-enabled attacks.\n\nEdited by Raymond Yeung",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T03:19:47.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881002-20261210.htm"
+    },
     {
       "id": "a359095708f2728f",
       "title": "Hang Seng Index falls as Fed boss eases market jitters",
@@ -1336,17 +1347,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/sound-off-bill-gates-ai-warnings-spark-big-reaction"
-    },
-    {
-      "id": "19c0c3eb870b045a",
-      "title": "US economy unexpectedly shed jobs in November",
-      "excerpt": "The US economy unexpectedly lost jobs in November, but the unemployment rate fell to four percent, suggesting that the labour…",
-      "fullText": "The US economy unexpectedly lost jobs in November, but the unemployment rate fell to four percent, suggesting that the labour market was not rapidly deteriorating.\n\nNonfarm payrolls dropped by 6,000 jobs last month after rising by a downwardly revised 144,000 in October, the Labor Department's Bureau of Labor Statistics said on Friday. Economists polled by Reuters had forecast payrolls advancing by 90,000 jobs after a previously reported 165,000 jump in October.\n\nEstimates ranged from 50,000 to 210,000 jobs added. Some economists said nonfarm payrolls were boosted in the last quarter by increased government spending, with the funds deployed in the private sector. November's midterm elections, which were marked by record spending by both Republicans and Democrats, also powered job growth, especially in October.\n\nEconomists estimate that the economy needs to create anywhere from zero to 40,000 jobs per month to keep up with growth in the working-age population. The so-called breakeven rate has declined from above 150,000 in 2024 as retirements accelerate and the Trump administration cracks down on immigration. The unemployment rate fell from 4.1 percent in October. It has dropped from 4.5 percent in November 2025, reflecting a smaller workforce.\n\nEconomists expected the Federal Reserve to raise interest rates next Wednesday. Financial markets are leaning towards another hike in January, CME's FedWatch tool showed.\n\nNovember's employment report, which also showed wages maintained a moderate pace of growth last month, could cast doubts on some economists' belief that the labour market was tightening, a theme that gained traction after the Labor Department reported on Thursday that first-time applications for unemployment benefits dropped to a 57-1/2-year low last week.\n\nThe government also reported this week that job openings increased to a near 2-1/2-year high of 7.739 million in October, translating to 1.09 jobs for every unemployed person.\n\nEconomists say a smaller workforce and uncertainty, some of it related to AI and the drawn-out US-Israeli war with Iran, are holding back companies from filling those jobs. Young Americans have virtually been locked out of the labour market. Robust domestic demand, mostly consumer spending and businesses aggressively investing in AI, is limiting job cuts. (Reuters)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T14:11:34.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880365-20261204.htm"
     },
     {
       "id": "72351cea132bc3b7",
