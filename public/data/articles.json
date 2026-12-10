@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-10T21:45:21.649Z",
-  "checkedAt": "2026-12-10T21:45:21.649Z",
+  "checkedAt": "2026-12-10T22:00:33.329Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -78,8 +78,8 @@
       "url": "https://www.rfa.org/english/rss",
       "category": "international",
       "enabled": true,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "response was not RSS or Atom",
       "articleCount": 20
     },
     {
