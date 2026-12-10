@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T07:45:24.121Z",
-  "checkedAt": "2026-12-10T07:45:24.121Z",
+  "generatedAt": "2026-12-10T08:00:41.570Z",
+  "checkedAt": "2026-12-10T08:00:41.570Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "579bf634aca8f6be",
+      "title": "HKMA 'highly concerned' about AI-driven cyberattacks",
+      "excerpt": "The Hong Kong Monetary Authority (HKMA) is deeply concerned about recent cybersecurity and data-leak incidents, including attacks in which criminals…",
+      "fullText": "The Hong Kong Monetary Authority (HKMA) is deeply concerned about recent cybersecurity and data-leak incidents, including attacks in which criminals made use of artificial intelligence.\n\nHKMA chief executive Eddie Yue noted that such cases are happening not only in Hong Kong but around the world.\n\nHe reassured the public that it always treats cybersecurity as a supervisory priority, with banks instructed to conduct periodic self-assessments and stress tests.\n\nThe use of AI models to carry out attacks this year may increase cyber risks, Yue said, adding that the HKMA will keep working to strengthen the industry's defences as a whole.\n\nOn a separate note, Yue urged members of the public to exercise caution if they have activated their bank card's overseas withdrawal function.\n\nThat's after reports that several HSBC customers in Hong Kong had money withdrawn from their accounts at overseas ATMs without their consent.\n\n\"To be clear, this was not a cyberattack,\" Yue stressed.\n\nThe HKMA head said fraudsters appeared to have obtained victims' magnetic stripe data and made withdrawals at older ATMs abroad.\n\nHe suggested that travellers set their overseas withdrawal limit back to zero upon returning to Hong Kong – which is the default for ordinary cardholders.\n\nIn another case involving Standard Chartered, Yue said the bank detected abnormal activity on its network on Saturday and carried out preventive and emergency cybersecurity work.\n\nElectronic banking services were suspended as a result. Mobile banking was restored on Sunday, and online banking on Tuesday.\n\nYue said there was no loss of customers' money and no leakage of customer data, though a review is still under way.\n\nThe HKMA would follow up with the bank, particularly to see if its contingency, response and communication arrangements could be further strengthened and improved.\n\nOn quantum readiness, Yue said the HKMA will announce a post-quantum expert group within days, made up of banks, leading academics and cybersecurity and technology firms, to study how best and quickly it can carry out the transition to post-quantum cryptography.\n\nEdited by Raymond Yeung",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T07:45:20.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881033-20261210.htm"
+    },
     {
       "id": "c842ccc0c754aa45",
       "title": "Cathay set on winning over hearts with cabin upgrade",
@@ -797,17 +808,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880778-20261208.htm"
-    },
-    {
-      "id": "a61104548870ba37",
-      "title": "Evening News on TV32 - Dec 8",
-      "excerpt": "Top stories for Tuesday, Dec 8, 2026 - Bus fares for three franchised operators are to go up in January…",
-      "fullText": "Top stories for Tuesday, Dec 8, 2026\n\n- Bus fares for three franchised operators are to go up in January.\n\n- The International Organization for Mediation holds its first forum in Hong Kong.\n\n- China is on track for a record full-year trade surplus.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T12:41:33.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880779-20261208.htm"
     },
     {
       "id": "a6cfd8da495ca25c",
