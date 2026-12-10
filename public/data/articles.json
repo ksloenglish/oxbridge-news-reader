@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T04:45:20.780Z",
-  "checkedAt": "2026-12-10T05:00:30.214Z",
+  "generatedAt": "2026-12-10T05:15:27.409Z",
+  "checkedAt": "2026-12-10T05:15:27.409Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "99d26c7a5f988fd3",
+      "title": "Cyberattackers stronger than HK's defences: Sun Dong",
+      "excerpt": "Hong Kong is in a very difficult position in terms of fending off AI-driven cyberattacks because the hackers are currently…",
+      "fullText": "Hong Kong is in a very difficult position in terms of fending off AI-driven cyberattacks because the hackers are currently stronger than the city's defences, Secretary for Innovation, Technology and Industry Sun Dong admitted on Thursday.\n\nThe admission came as he revealed that 500 small and medium enterprises have so far signed up for a one-off AI cybersecurity scan offered by the government free of charge.\n\nThe vulnerability scan is one of 18 measures the government announced last month in response to a wave of cyberattacks and data leaks blamed on AI-driven automation.\n\nSun added that a pilot programme designed to help affected SMEs patch technical vulnerabilities would be launched ahead of schedule.\n\nOriginally planned for after April 1 next year, the programme is being fast-tracked with details to be announced by Cyberport.\n\nBut the battle is far from over, the IT chief stressed, so longer-term fixes are essential with AI being used to counter AI.\n\nSun said in the meantime, he had asked his team to deploy special AI agents to protect the government's internal systems.\n\n\"Right now, the overall situation is [that] the attack ability is stronger than our defending ability. This is the situation,\" he said.\n\n\"In this regard, I also suggest some organisations... as long as they find out some potential dangers, they may need to adopt immediate action, including temporarily shutting down their online services.\"\n\nSun said he believed that the AI cybersecurity scans would find that many problems were not high-level technical issues but are rather management problems, including structural flaws that date back to when the IT systems were designed.\n\nHe urged organisations to act as soon as vulnerabilities are identified, stressing that cybersecurity and personal data protection are a shared responsibility of the government and society.\n\nEdited by Raymond Yeung",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T05:09:51.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881011-20261210.htm"
+    },
     {
       "id": "1f896cb093acc3dd",
       "title": "Ocean Park to keep Water World open this winter",
@@ -258,6 +269,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/laos/2026/12/09/laos-mekong-arsenic-water-safety/"
+    },
+    {
+      "id": "b3ad50e2f5a8fbf1",
+      "title": "Base rate raised to 4.5%",
+      "excerpt": "The Monetary Authority today announced that it has increased the base rate to 4.5 % with immediate effect. The increase…",
+      "fullText": "The Monetary Authority today announced that it has increased the base rate to 4.5 % with immediate effect.\n\nThe increase follows a 25-basis point upward shift in the target range for the US federal funds rate on December 9.\n\nThe base rate is the benchmark rate used to compute Discount Rates for repurchase transactions at the authority's Discount Window.\n\nIt is currently set at either 50 basis points above the lower end of the prevailing target range for the US federal funds rate or the average of the five-day moving averages of the overnight and one-month Hong Kong Interbank Offered Rates, whichever is the higher.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_112924_821/images/20261210120647036.jpg",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_112924_821.html"
     },
     {
       "id": "c32a9e0c236d234d",
@@ -799,17 +821,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880743-20261208.htm"
     },
     {
-      "id": "ede7ae6b658c7f84",
-      "title": "Tech chief gauges cybersecurity plugs for loopholes",
-      "excerpt": "Secretary for Innovation, Technology and Industry Sun Dong has met AI and cybersecurity experts in an attempt to enhance the…",
-      "fullText": "Secretary for Innovation, Technology and Industry Sun Dong has met AI and cybersecurity experts in an attempt to enhance the defence capabilities of the city’s information system.\n\nIn a social media post on Tuesday, the Innovation, Technology and Industry Bureau said Sun exchanged views with experts on artificial intelligence and representatives from cybersecurity companies on the current cyber safety landscape.\n\nThey also discussed the latest technological developments involving the use of artificial intelligence to detect, warn and respond to cyberattacks, as well as AI tools available in the market, it said.\n\nThe bureau added that Sun and industry leaders sought to formulate forward-looking and practical plans to prevent and defend against potential cyber risks in the future.\n\nIt said the government would continue to monitor technological developments, introduce creative plans and enhance cross-sector collaboration to consolidate the digital defences of information systems, ensuring safe and secure public services.\n\nSun's moves came as the Office of the Privacy Commissioner for Personal Data released a new version of guidance on the protection of personal data privacy while using social media and instant messaging apps.\n\nThe city’s privacy watchdog said there had been an increasing number of data breaches given the rising global threat of cyberattacks.\n\nIt said the guidance seeks to comprehensively review the privacy risks of social media use in the era of artificial intelligence and provide advice for users to lower such risks, covering ways to prevent online scams and the use of users’ data by social media for training AI models.\n\nThe office urged users to carefully read the privacy policies and terms of social media platforms, assess personal data risks associated with changes to the policies, and review their privacy settings regularly.\n\nUsers, it added, should also think twice before sharing information on social media and not fully trust photos and videos on social media.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T08:49:09.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880741-20261208.htm"
-    },
-    {
       "id": "5f5f77f1e9b0b7bb",
       "title": "Hong Kong hosts Olympic assembly for first time",
       "excerpt": "Hong Kong is hosting the 28th Association of National Olympic Committees (ANOC) General Assembly for the first time, bringing leaders…",
@@ -962,17 +973,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_163445_341.html"
-    },
-    {
-      "id": "364c4f46a048423b",
-      "title": "HK signs pacts with Belarus, Morocco",
-      "excerpt": "The Hong Kong Special Administrative Region Government’s Department of Justice today signed memoranda of co-operation (MoCs) with the Ministries of…",
-      "fullText": "The Hong Kong Special Administrative Region Government’s Department of Justice today signed memoranda of co-operation (MoCs) with the Ministries of Justice of the Republic of Belarus and the Kingdom of Morocco today, strengthen Hong Kong's co-operation with the two jurisdictions on issues relating to dispute avoidance and resolution.\n\nSecretary for Justice Paul Lam signed the MoCs with Belarus’ Deputy Minister of Justice Irina Stepuro and Morocco’s Minister of Justice Abdellatif Ouahbi.\n\nThe MoCs provide frameworks for Hong Kong to strengthen communication, collaboration and co-operation with Belarus and Morocco on issues relating to dispute avoidance and resolution, and to facilitate the development of related services in the relevant jurisdictions.\n\nThe two MoCs are the first to be signed by the department with jurisdictions in Europe and in Africa. They bring the total number of such MoCs signed between the department and other jurisdictions to 11.\n\nThe department said that the signing of the MoC will deepen Hong Kong's status as a centre for international legal and dispute resolution services, contribute to building the city's legal capacity, and foster exchanges in regions along the Belt & Road.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_164448_129/images/20261208182935810.jpg",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_164448_129.html"
     },
     {
       "id": "45696ab241aa678f",
