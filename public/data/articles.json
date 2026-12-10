@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T03:30:35.171Z",
-  "checkedAt": "2026-12-10T03:30:35.171Z",
+  "generatedAt": "2026-12-10T03:45:20.443Z",
+  "checkedAt": "2026-12-10T03:45:20.443Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -247,6 +247,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/laos/2026/12/09/laos-mekong-arsenic-water-safety/"
+    },
+    {
+      "id": "f11737aeccc20660",
+      "title": "Global AI conference opens in HK",
+      "excerpt": "The 2027 WAIC Hong Kong Global AI Conference, a two-day event bringing together an expected 5,000 industry leaders, business representatives…",
+      "fullText": "The 2027 WAIC Hong Kong Global AI Conference, a two-day event bringing together an expected 5,000 industry leaders, business representatives, and innovators from around the world, opened today at Hong Kong Science Park.\n\nOne of the participants, 2025 Nobel laureate in Chemistry Omar Yaghi remarked that the Chinese Mainland has achieved world-class results in science and technology and should now focus on pioneering new fields of research.\n\nHe added that he sees vast opportunities for Hong Kong, which he said has significant capabilities, including well-educated and skilled scientists, as well as abundant research funding.\n\n“As I became more and more involved in academia, I realised that Hong Kong has strong academic institutions, world-renowned, great students, great capabilities, great resources and great ambition, which is important.”\n\nHighlighting the city’s international status, he said it serves as a crossroads between China and the international community.\n\nMeanwhile, United Nations Development Programme (UNDP) China Officer-in-Charge James George commented that Hong Kong has the potential to help narrow the artificial intelligence (AI) “adoption gap” between countries at different stages of development.\n\n“We have seen throughout the years, whether it be it from the technology firms, from academia, the research, the think tanks, there is a lot frontier work on AI that is being advanced from Hong Kong.\n\n“Your policy regulatory sandboxes, where you’re looking at some of the new frontier sandboxing of policies or technologies, are the kinds of things that other countries can learn from.”\n\nHe added that Hong Kong’s ability to attract a deep pool of talent to explore innovative models is a key reason UNDP China is taking part in the event.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261209/20261209_190244_071/images/20261210005508782.jpg",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261209/20261209_190244_071.html"
     },
     {
       "id": "9d8feb5e7057eb76",
@@ -984,17 +995,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_162205_322.html"
-    },
-    {
-      "id": "fe722d090e82cbd1",
-      "title": "Bus fare rises approved",
-      "excerpt": "The Chief Executive in Council (CE in C) today approved fare increases of 7.3%, 9% and 8.5% for Kowloon Motor…",
-      "fullText": "The Chief Executive in Council (CE in C) today approved fare increases of 7.3%, 9% and 8.5% for Kowloon Motor Bus (KMB), Citybus and New Lantao Bus (NLB) respectively, while rejecting the application from Long Win Bus.\n\nThe current fare adjustment arrangement for franchised buses will remain intact, with an update to the productivity factor to reflect market changes.\n\nWith the new fares taking effect on January 3 next year, the increase for commuter routes will be $2 or less for 99.9% of passenger trips, and $1 or less for over 90% of trips.\n\nUnder the Government Public Transport Fare Concession Scheme for the Elderly and Eligible Persons with Disabilities (the $2 Scheme), over half of the passenger trips on commuter routes will remain unaffected, with passengers continuing to pay $2 per trip.\n\nThe Government noted that it took a basket of factors into account when assessing the adjustments, such as changes in operating costs and revenue since the last review, the need to provide operators with a reasonable rate of return, and public acceptability and affordability.\n\nIt also highlighted that overall patronage has yet to return to pre-pandemic levels, and the operating environment is expected to remain challenging. Furthermore, the outbreak of conflict in the Middle East has caused a sharp rise in diesel prices, which are expected to remain high and impose significant financial pressure on operators.\n\nMeanwhile, operators need to continue making long-term investments and attracting quality staff with reasonable remuneration packages.\n\nAfter careful consideration of the overall situation, the Government is satisfied that appropriate fare adjustments are necessary to help operators maintain reasonable financial capability to continue operating and investing.\n\nThe CE in C decided to substantially moderate the requested fare increases and reject one application to minimise the impact on people’s livelihoods. This approach maintains the operators’ financial sustainability so they can continue to provide reliable, safe, and quality public transport services.\n\nIn addition, the Transport & Logistics Bureau and the Transport Department are actively co-ordinating with relevant bureaux and departments to identify ways to expand non-farebox revenue sources for operators and provide relevant policy support.\n\nThese initiatives include displaying advertisements on bus bodies, bus compartments, external walls of bus depots and bus shelters; soliciting commercial co-operation or sponsorship to offer free rides to the public; providing repair, refuelling, car washing and maintenance services to non-franchised buses at bus depots.\n\nThe Government will continue to advance this work, strive to provide assistance, and co-ordinate with operators to optimise resource utilisation through service rationalisation and improvement, thereby enhancing operational efficiency and the overall franchised bus network.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_150819_145/images/20261208172300641.jpg",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_150819_145.html"
     },
     {
       "id": "46bdce2aa8326335",
