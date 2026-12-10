@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T05:45:22.577Z",
-  "checkedAt": "2026-12-10T05:45:22.577Z",
+  "generatedAt": "2026-12-10T06:00:30.508Z",
+  "checkedAt": "2026-12-10T06:00:30.508Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 6
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "2fbdf83ca652665a",
+      "title": "HK businesses broadly optimistic on 2027 outlook",
+      "excerpt": "Businesses in Hong Kong remain broadly optimistic about the city's economic outlook amid some moderation in its growth potential, with…",
+      "fullText": "Businesses in Hong Kong remain broadly optimistic about the city's economic outlook amid some moderation in its growth potential, with strong turnover expected in the IT and telecommunications sectors, according to an annual survey by the Hong Kong General Chamber of Commerce (HKGCC).\n\nThe chamber also forecast Hong Kong's GDP to grow by three percent in 2027, moderating from an estimated 4.9 percent in 2026.\n\nIt also projected a four percent rise in retail sales and a year-end unemployment rate of 3.7 percent.\n\nThe chamber's director of business policy and research, Xiong Weibo, explained the lower anticipated growth next year.\n\n\"Now, why three percent for 2027? Why does it look lower than the previous year?\" he asked.\n\n\"Because we believe this year we have an exceptional boom in the export sector and also AI-driven demand. So, against such a high base, three percent is already very solid economic growth.\n\n\"In fact, if we compare the level of 2027 not to 2026 but to 2025, we still see Hong Kong's economy will grow by about eight percent, which is very impressive.\"\n\nOf 245 companies polled, 42.9 percent expressed confidence in the coming year's economic prospects, versus 20.8 percent holding a negative view. Over 48 percent of firms expressed optimism in the same survey last year.\n\nSome 39.2 percent of respondents reported higher turnover over the past year, compared to 28 percent in 2025.\n\nAround 46 percent expect higher turnover in 2027, marking the third consecutive year that figure has risen.\n\nHKGCC chief executive Patrick Yeung said the chamber expected economic recovery to be uneven with a clear divergence across sectors.\n\n\"Heading into 2027, the strongest turnover expectation comes from innovation – IT and telecommunications with a net balance of 73.3 percent – followed by financial services at 57.1 percent, (and) consumer-facing businesses at 44.4 percent,\" he said.\n\n\"Traditional traders and non-AI manufacturers remain far more cautious, reflecting both the narrow AI-led export boom and tighter cash flow among smaller firms.\"\n\nYeung noted that high operating costs topped the list of business concerns, followed by a global economic slowdown and geopolitical tensions.\n\nCompanies, he said, see Asean and the Greater Bay Area as their leading regional expansion destinations, noting that nearly two thirds of businesses are ramping up AI investment next year to drive productivity.\n\nThose investing the most in AI, Yeung pointed out, are also the ones hiring and raising pay the most.\n\nOverall, 26 percent of firms are planning to expand their headcount over the next 12 months, compared with 22.5 percent in 2025. Nearly 81 percent expect to either grow or maintain their current workforce.\n\nEdited by Raymond Yeung",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T05:45:30.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881012-20261210.htm"
+    },
     {
       "id": "99d26c7a5f988fd3",
       "title": "Cyberattackers stronger than HK's defences: Sun Dong",
@@ -805,8 +816,8 @@
       "fullText": "Chief Executive John Lee said on Tuesday Hong Kong is naturally positioned to work with the International Organization for Mediation (IOMed) in developing its reach.\n\nDelivering closing remarks for the IOMed Forum held in the city, he said it has been an honour for the SAR to serve as the organisation’s headquarters.\n\n\"We are the world's only bilingual common law jurisdiction where both the Chinese and English languages are used in legal proceedings,\" Lee said.\n\n\"In keeping with the national 15th Five-Year Plan and Hong Kong's first five-year plan, we will continue to support the IOMed with a view to establishing our city as the global capital of mediation.\"\n\nLee said this year's Policy Address stated that the government would include the IOMed as a dispute resolution option in government contracts involving international commercial matters, as well as international agreements to which Hong Kong is a party.\n\nHong Kong, he noted, has become home to a growing community of international legal organisations.\n\nThe city is equipped with a deep pool of legal professionals who possess extensive experience in international legal services, especially in commercial disputes, he added.\n\n\"Their services, both as mediators and as trainers in capacity building programmes, will certainly support the development of the peaceful resolution of disputes of the IOMed,\" Lee said.\n\nA global mediation community is taking shape, he added, which will inspire the IOMed in its mission of building a more just and equitable global governance system.\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-08T09:37:59.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880757-20261208.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/pacific/2026/11/23/png-bougainville-independence-vote/"
-    },
-    {
-      "id": "f67b63b802bd4b77",
-      "title": "CE meets WorldSkills HK team",
-      "excerpt": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception…",
-      "fullText": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception co-organised by the Government and the Vocational Training Council (VTC). He congratulated all contestants on their dedication and tireless efforts in preparing for and competing in the event.\n\nHeld in Shanghai from September 22 to 27, the 48th WorldSkills Competition saw the Hong Kong, China delegation send 41 competitors across 37 trades – setting new records for both team size and trade participation.\n\nThe delegation secured 15 awards in total, comprising a silver medal in Rail Vehicle Technology and 14 medallions for excellence across other trades.\n\nIn his remarks, Mr Lee noted that the event is hailed as the “Skills Olympics”, where Hong Kong’s representatives faced fierce competition from more than 1,400 contestants representing nearly 70 countries and regions.\n\nHe applauded the team for their superb craftsmanship and fighting spirit in achieving Hong Kong’s best-ever results, showcasing the outstanding talent of the city’s younger generation to the world and telling Hong Kong’s story through their actions.\n\nThe Chief Executive also pointed out that Hong Kong’s First Five-Year Plan explicitly calls for promoting the high-quality development of vocational and professional education and training, calling it a vital pillar of the local education system.\n\nHe added that the Government is implementing the strategy of “fostering industry-institution collaboration and diversified development” to offer young people of varying aspirations and abilities flexible, high-quality pathways for learning and career advancement.\n\nThe Government will continue working closely with the VTC and all sectors of society to expand career opportunities for young people, enabling them to apply their skills and realise their potential, Mr Lee said.\n\nDuring the reception, the award-winning competitors shared their competition experiences and insights.\n\nAmong them was Tang Kwong-tai, who won silver in Rail Vehicle Technology and was named Team Hong Kong’s top scorer. He said he felt deeply proud to stand on the podium and bring honour to Hong Kong, adding that the training and competition had been immensely beneficial to his railway engineering career.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452/images/20261123182327812.jpg",
-      "publishedAt": "2026-11-22T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452.html"
     }
   ]
 }
