@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T09:56:28.041Z",
-  "checkedAt": "2026-12-10T10:00:34.793Z",
+  "generatedAt": "2026-12-10T10:15:20.183Z",
+  "checkedAt": "2026-12-10T10:15:20.183Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "0a475a7af63ea8ba",
+      "title": "Record-size machine completes tunnel excavation",
+      "excerpt": "The world's largest-diameter shield tunnelling machine built for high-speed railway construction broke through the final section of the Chongming-Taicang Yangtze…",
+      "fullText": "The world's largest-diameter shield tunnelling machine built for high-speed railway construction broke through the final section of the Chongming-Taicang Yangtze River tunnel in Taicang in Jiangsu province on Thursday.\n\nNamed \"Linghang,\" the domestically developed machine completed a single tunnelling drive of 13.2km after beginning excavation in Shanghai's Chongming District in April 2024.\n\nOnce operational, the tunnel will allow high-speed trains to cross beneath the Yangtze River at speeds of up to 350km per hour without speed reduction. It will also bring high-speed rail services to Chongming, China's third-largest island, for the first time.\n\nLocated near the mouth of the Yangtze River and linking Chongming with Taicang, the tunnel is a key engineering project on the Shanghai-Nanjing section of the Shanghai-Chongqing-Chengdu high-speed railway.\n\nStretching 14.25km, including a 13.2km shield-excavated section, the tunnel ranks among China's most technically challenging river-crossing tunnels for high-speed rail.\n\nThe shield machine measures 148 metres in length and weighs about 4,000 tonnes, with a cutterhead 15.4 metres in diameter.\n\nThe sheer scale of the excavation was made more difficult by challenging underground conditions, with water pressure reaching 0.9 megapascals and a maximum tunnel burial depth of 89 metres, said Hong Kairong, chief expert at China Railway Tunnel Group Co., Ltd.\n\nEquipped with an intelligent tunnelling system, the shield machine can make autonomous decisions, collect key data in real time and issue early warnings of potential risks. The system also enables millimetre-level precision in tunnel alignment.\n\nLi Bin, chief engineer of the tunnel project with China Railway Tunnel Group Co., Ltd., said a suite of advanced tunneling technologies enabled the shield machine to excavate up to 28 metres in a single day and 758 metres in a single month.\n\n\"The technologies also helped minimise soil deformation beneath the riverbed and disturbances to the aquatic ecosystem, contributing to the protection of the Yangtze River and Chongming Island's ecological environment,\" Li said.\n\nThe Shanghai-Chongqing-Chengdu high-speed railway is one of the main lines of the high-speed rail corridor along the Yangtze River, which forms part of China's high-speed rail network featuring eight north-south vertical lines and eight east-west horizontal lines.\n\nOnce fully operational, the railway is expected to improve rail connectivity along the Yangtze River and support the development of the Yangtze River Economic Belt.\n\nUnder national plans, the country's high-speed rail network is projected to reach 70,000km by 2035, connecting major cities, city clusters and key economic zones across the country. (Xinhua)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T10:04:43.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881007-20261210.htm"
+    },
     {
       "id": "bebb89586c3aee22",
       "title": "China denounces US bill banning auto imports",
@@ -368,6 +379,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/laos/2026/12/09/laos-mekong-arsenic-water-safety/"
+    },
+    {
+      "id": "92d12cb04c7f6073",
+      "title": "Conference explores AI trends",
+      "excerpt": "The 2027 WAIC Hong Kong Global AI Conference opened today at the Hong Kong Science Park. The two-day event is…",
+      "fullText": "The 2027 WAIC Hong Kong Global AI Conference opened today at the Hong Kong Science Park.\n\nThe two-day event is supported by the Innovation, Technology & Industry Bureau, the Digital Policy Office and the Hong Kong Artificial Intelligence Research & Development Institute (AIRDI).\n\nThemed “Open to More”, it aims to promote open-source development, sharing and co-operation, and to foster AI technological innovation in support of the country’s Global AI Governance Initiative.\n\nThousands of representatives from home and abroad, spanning government, business, and the academic, research, investment and professional services sectors, are attending the conference, jointly exploring AI frontier developments, technological innovation and industry applications.\n\nAt this morning’s opening ceremony, Chief Executive John Lee and a representative of the WAIC Organising Committee both delivered remarks.\n\nSecretary for Innovation, Technology & Industry Prof Sun Dong then addressed the morning’s main forum, during which 2025 Nobel Laureate in Chemistry Prof Omar Yaghi and University of Hong Kong President and Vice-Chancellor Prof Zhang Xiang shared their insights on global AI development.\n\nIn the afternoon, another main forum convened leading international experts to discuss breakthroughs and trends in frontier areas such as computing power and infrastructure, robotics and embodied AI.\n\nFurthermore, AIRDI hosted a panel discussion, bringing together figures from government, industry and academia to examine how multi-stakeholder governance spearheads and drives AI innovation.\n\nTomorrow’s agenda will focus on industry applications and global ecosystem deployment. It will examine core trends and practical case studies involving science, life and health, advanced manufacturing, and the global expansion of I&T enterprises.\n\nThe conference also features an exhibition showcasing the latest AI research outcomes and business solutions, as well as project roadshows and interactive robot experiences.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_153812_956/images/20261210172021834.JPG",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_153812_956.html"
     },
     {
       "id": "b3ad50e2f5a8fbf1",
@@ -986,17 +1008,6 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_185608_854.html"
     },
     {
-      "id": "2aa10190a050bbd6",
-      "title": "Care home supply incentives to stay",
-      "excerpt": "Pilot enhancement measures to the “Incentive Scheme to Encourage Provision of Residential Care Homes for Persons with Disabilities (RCHD) in…",
-      "fullText": "Pilot enhancement measures to the “Incentive Scheme to Encourage Provision of Residential Care Homes for Persons with Disabilities (RCHD) in New Private Developments” will be made permanent from December 20.\n\nAnnouncing the arrangement today, the Labour & Welfare Bureau said that all pilot arrangements currently in place will remain unchanged.\n\nSince the scheme ’s launch in 2023, and the addition of pilot enhancement measures , the industry has responded positively, with one land exchange application being filed.\n\nThe bureau said it will continue to provide incentives to the market and encourage private developers to provide RCHDs in their development projects, thereby helping to increase the overall supply of residential care service places for disabled people.\n\nThe Lands Department and the Social Welfare Department will update their Practice Note and Guidance Note respectively to facilitate the industry’s compliance.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_163445_341/images/20261208191226384.jpg",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_163445_341.html"
-    },
-    {
       "id": "45696ab241aa678f",
       "title": "HK signs sports arbitration pact",
       "excerpt": "Hong Kong today signed a memorandum of understanding (MOU) on international sports arbitration to develop the city into an international…",
@@ -1402,17 +1413,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880268-20261204.htm"
-    },
-    {
-      "id": "ab8d34edb159476c",
-      "title": "China visit advanced ties to new stage: Kim Jong Un",
-      "excerpt": "Democratic People's Republic of Korea leader Kim Jong Un returned home on Friday after concluding his first state visit to…",
-      "fullText": "Democratic People's Republic of Korea leader Kim Jong Un returned home on Friday after concluding his first state visit to China and said the trip had advanced relations between the two countries to a \"new higher stage,\" state media KCNA reported.\n\nKim crossed the border into the DPRK at dawn aboard his private train after leaving the port city of Tianjin on Thursday, KCNA said.\n\nThe visit was the first state visit to China by a DPRK leader in more than four decades.\n\nDuring talks in Beijing on Tuesday, Kim and President Xi Jinping pledged to deepen ties, while Xi called for greater practical cooperation, cross-border infrastructure development and trade.\n\nKim was seen off at Tianjin Railway Station by senior Chinese officials, including Wang Huning, a member of the Standing Committee of the Political Bureau of the Communist Party of China Central Committee, the report said.\n\nKim said the visit had succeeded under the “special care and sincere hospitality” of Xi and the Chinese government.\n\nBefore departing, Kim toured Tianjin’s Haihe Dairy Smart Factory and Tianjin Port, where he was briefed on automated production and port operations, KCNA said.\n\nThe agency described the visit as a historic event that would strengthen a relationship centred on socialism and further develop longstanding friendship.\n\nKim also praised China's development under Xi and wished Beijing further success in pursuing Chinese-style modernisation. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T00:13:25.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880277-20261204.htm"
     },
     {
       "id": "e6752a4c13ab18c9",
