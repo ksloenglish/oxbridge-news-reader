@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T13:45:22.417Z",
-  "checkedAt": "2026-12-10T14:00:36.816Z",
+  "generatedAt": "2026-12-10T14:15:24.557Z",
+  "checkedAt": "2026-12-10T14:15:24.557Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "55e07cfe29d60503",
+      "title": "Wang Fuk residents warned of false messaging account",
+      "excerpt": "The Social Welfare Department (SWD) on Thursday issued a warning about a fraudulent messaging application account targeting Wang Fuk Court…",
+      "fullText": "The Social Welfare Department (SWD) on Thursday issued a warning about a fraudulent messaging application account targeting Wang Fuk Court residents.\n\n\"The fraudulent account, bearing the departmental logo of the SWD, falsely claimed to be representing a member of the SWD staff, luring Wang Fuk Court residents to respond to its messages or click on unknown hyperlinks embedded for stealing their personal and bank account information,\" the department said in a statement.\n\n\"The SWD emphasises that the account has no connection with the department.\"\n\nThe department has referred the case to the police for follow-up.\n\nWang Fuk Court residents were told not to respond to any messages from the account or provide any personal information.\n\nAnd anyone who has offered personal information to the account should contact the police.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T14:00:32.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881072-20261210.htm"
+    },
     {
       "id": "1b1c5f2b1901ae6e",
       "title": "Key conference highlights economic priorities",
@@ -502,6 +513,17 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_160012_866.html"
     },
     {
+      "id": "dc1145bb9b919533",
+      "title": "FS begins Chengdu visit",
+      "excerpt": "Financial Secretary Paul Chan today led a Hong Kong delegation at a roundtable meeting in Chongqing on supporting Mainland enterprises…",
+      "fullText": "Financial Secretary Paul Chan today led a Hong Kong delegation at a roundtable meeting in Chongqing on supporting Mainland enterprises in going global, before heading to Chengdu in the afternoon to begin his visit there.\n\nSpeaking at the \"Chongqing-Hong Kong Joining Hands, Setting Sail\" roundtable, Mr Chan pointed out that the way Mainland enterprises go global is changing, from selling products overseas in the past to exporting technology, setting up plants overseas and building sales and service networks nowadays.\n\n“What enterprises need is not only capital, but also a base from which they can co-ordinate their global operations,” he said.\n\nHe put forward four suggestions for business and enterprise co-operation between Chongqing and Hong Kong.\n\nThe first is financing. He said Hong Kong offers a wide range of financing options which meet enterprises' funding needs at different stages of development and when they expand overseas.\n\nThe second is treasury and risk management. Given that Hong Kong is a free port with free flow of capital and a full range of tools for managing foreign exchange and interest rate risks, he said he looks forward to seeing Chongqing enterprises with overseas markets and treasury in Hong Kong.\n\nThe third is international research and development (R&D) and business headquarters, as well as supply chain management. Mr Chan said Hong Kong can assist enterprises in co-ordinating procurement, logistics, supply chain management, trade financing, compliance and brand building.\n\nThe fourth is R&D and talent co-operation. He highlighted that the development of the Northern Metropolis is in full swing, adding that the University Town and various talent admission schemes will promote the integrated development of education, technology, talent and industry.\n\nMr Chan said that Hong Kong is ready to walk side by side with Chongqing as Mainland enterprises expand their global business. Hong Kong will support more Chongqing enterprises in growing into multinational corporations with global influence.\n\nAfter arriving in Chengdu in the afternoon, Mr Chan visited a new energy materials enterprise specialising in lithium and toured its science museum. Listed in both Shenzhen and Hong Kong, the enterprise became a strategic enterprise of the Office for Attracting Strategic Enterprises (OASES) in April and uses Hong Kong as its financing platform and international headquarters. Its international R&D centre in the Hong Kong-Shenzhen Innovation & Technology Park is expected to commence operations next year, focusing on areas such as the R&D of lithium battery materials and battery recycling.\n\nThe finance chief and the delegation exchanged views with company representatives to learn about its international business presence and its progress in promoting green transformation, the circular economy and sustainable development.\n\nHe expressed the hope that the enterprise would make good use of Hong Kong as a platform to showcase its products and services to the world, play a greater exemplary role in environmental, social and governance matters, and strengthen cross-sector R&D and applications in areas such as healthcare.\n\nThe delegation then visited a commercial aerospace enterprise focusing on artificial intelligence satellites and space computing, touring its exhibition hall and exchanging views with its management. The enterprise was established in Chengdu in 2018 and was listed in Hong Kong last month.\n\nMr Chan said that for an enterprise to move from technological leadership to global commercial operations, it needs international capital operation, data management and professional services. He encouraged the enterprise to set up R&D, data and operation centres in Hong Kong and welcomed it to establish a presence in the Northern Metropolis.\nIn the evening, Mr Chan met with Ren Jingdong, member of the Leading Party Members Group of the Sichuan Provincial People's Government and Sichuan Vice Governor, to exchange views on deepening co-operation between Sichuan and Hong Kong.\n\nThe Financial Secretary said that Hong Kong and Sichuan enjoy close ties, highlighting that Hong Kong has been Sichuan's largest source of foreign investment for years, with 43 Sichuan enterprises currently listed in Hong Kong.\n\nHe pointed out that Sichuan has a solid industrial foundation in areas such as electronic information, equipment manufacturing, biomedicine, aerospace and new energy, while Hong Kong has strengths in international financing, professional services, scientific research and intellectual property protection. The two places are highly complementary.\n\nHe expressed the hope that the two places would deepen co-operation in areas such as economic, trade and investment matters, I&T, culture and tourism, and youth exchanges, and support more Sichuan enterprises in using Hong Kong as a platform to tap international markets.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_194121_103/images/20261210211301191.jpg",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_194121_103.html"
+    },
+    {
       "id": "f11737aeccc20660",
       "title": "Global AI conference opens in HK",
       "excerpt": "The 2027 WAIC Hong Kong Global AI Conference, a two-day event bringing together an expected 5,000 industry leaders, business representatives…",
@@ -610,17 +632,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880890-20261209.htm"
-    },
-    {
-      "id": "1a5801815eefa24e",
-      "title": "'Suppliers face penalties if recycling targets missed'",
-      "excerpt": "Beverage suppliers will face penalties if they fail to meet mandatory recycling targets under the government's proposed producer responsibility scheme…",
-      "fullText": "Beverage suppliers will face penalties if they fail to meet mandatory recycling targets under the government's proposed producer responsibility scheme for plastic bottles and drink cartons – with the HK$0.10 rebate for consumers described as \"just the minimum\" incentive, environment minister Tse Chin-wan said.\n\nTse told a Legislative Council panel meeting on Wednesday that under the proposed scheme, the public would receive a HK$0.10 rebate for each container returned at designated points.\n\nLawmaker Lothair Lam asked whether the government could adjust the rebate.\n\nThe secretary for environment and ecology responded that apart from offering the rebate as an incentive, beverage suppliers also have a recycling target to meet.\n\n\"Our current scheme doesn't just rely on that HK$0.10 rebate. HK$0.10 is just the minimum. Our requirement is that we'll set a recycling target to the suppliers,\" Tse said.\n\n\"If they don't hit the target, there will be penalties. So they really do have to do their best to collect as much as they can.\n\n\"So HK$0.10 provides an incentive, but as for actually hitting the target, what we are using is a mandatory target forcing the suppliers to get them collected.\n\n\"If they find that for whatever reason they can't hit the target, they'll have to up the ante, figure out how to do it, what methods to use to attract people and so on, to make sure it happens.\"\n\nLawmakers also raised questions about the accessibility of 1,000 designated return points.\n\nDirector of Environmental Protection Samuel Chui said about 600 would be located in housing estates and government facilities.\n\nHe said the government would ensure the designated return points are easily accessible to the public, and remote areas are also covered.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T07:33:10.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880869-20261209.htm"
     },
     {
       "id": "a3fb998b24f6f2ed",
@@ -874,17 +885,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261209/20261209_171539_916.html"
-    },
-    {
-      "id": "fa5d116fd11fa09c",
-      "title": "Justice Secretary to visit Europe",
-      "excerpt": "Secretary for Justice Paul Lam will depart for Europe tomorrow to visit Rome, Madrid and Vienna. During the trip, he…",
-      "fullText": "Secretary for Justice Paul Lam will depart for Europe tomorrow to visit Rome, Madrid and Vienna. During the trip, he will promote Hong Kong’s strengths in legal and dispute resolution services while exploring further collaboration on international capacity building.\n\nIn Rome, Mr Lam will attend the Joint Session of the International Institute for the Unification of Private Law Governing Council & General Assembly, as well as its centenary celebration event. He will then travel to Madrid for a Department of Justice networking event aimed at introducing Hong Kong’s legal and dispute resolution services to local legal and business leaders.\n\nWhile in Vienna, he will attend the UNCITRAL@60 Culminating Event hosted by the United Nations Commission on International Trade Law and speak at a thematic session.\n\nMr Lam will return to Hong Kong on December 19. Deputy Secretary for Justice Cheung Kwok-kwan will serve as Acting Secretary during his absence.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261209/20261209_150245_412/images/20261209154335645.jpg",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261209/20261209_150245_412.html"
     },
     {
       "id": "76adb63e4e106708",
