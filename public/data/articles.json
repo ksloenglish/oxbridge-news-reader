@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T09:15:21.294Z",
-  "checkedAt": "2026-12-10T09:15:21.294Z",
+  "generatedAt": "2026-12-10T09:28:52.812Z",
+  "checkedAt": "2026-12-10T09:28:52.812Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 14
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 8
+      "articleCount": 9
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "d069ed1a8f7f0200",
+      "title": "Local banks raise interest rates",
+      "excerpt": "Leading local banks HSBC, Bank of China (Hong Kong) and Standard Chartered on Thursday announced higher interest rates following a…",
+      "fullText": "Leading local banks HSBC, Bank of China (Hong Kong) and Standard Chartered on Thursday announced higher interest rates following a 0.25 percent rate hike by the US Federal Reserve overnight.\n\nHSBC said it will raise both prime lending and savings rates, the first time since 2023.\n\nFrom Friday, its prime lending rate will go up by 12.5 basis points to 5.125 percent, while its Hong Kong dollar savings rate will be raised by 12.4 basis points.\n\nSavings accounts with balances of HK$5,000 and above will earn 0.125 percent per annum, while those holding below HK$5,000 will earn no interest.\n\n\"Our decision takes account of the latest US rates move and Hong Kong funding conditions. We'll continue to monitor market developments and the local economic outlook and adjust as appropriate,\" said Maggie Ng, CEO of HSBC Hong Kong.\n\nBank of China (Hong Kong) and Standard Chartered also announced increases of 12.5 basis points in their prime lending rates, effective Monday.\n\nThe key lending rate at Bank of China (Hong Kong) will be raised from 5 percent to 5.125 percent per annum, while at Standard Chartered it will go up from 5.25 percent to 5.375 percent.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T09:12:29.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881052-20261210.htm"
+    },
     {
       "id": "d9ce4aabbd5be415",
       "title": "HK stocks slip as mainland shrugs off new tech curbs",
@@ -544,17 +555,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880860-20261209.htm"
-    },
-    {
-      "id": "4aa983689aed6aff",
-      "title": "HKO issues first-ever December rainstorm warning",
-      "excerpt": "The Observatory on Wednesday issued its first-ever rainstorm warning in December since the warning system was established in 1998. The…",
-      "fullText": "The Observatory on Wednesday issued its first-ever rainstorm warning in December since the warning system was established in 1998.\n\nThe Amber Rainstorm Warning was issued at 7.50am.\n\nThe signal was in effect for nearly four hours before it was cancelled at 11.45am.\n\nThunderstorms were also recorded at the forecaster's headquarters in Tsim Sha Tsui, marking the first time they have been logged in December since full records began in 1947.\n\nThe Observatory warned that there would be flooding in some low-lying and poorly drained areas, adding that heavy rain may bring about flash floods.\n\nAccording to the Observatory's database, the Amber Rainstorm Warning has been issued once in January, in 2016; twice in February, in 2019 and 2020; and three times in November, in 2006, 2022 and 2026.\n\nBenjamin Horton, the dean of the School of Energy and Environment at City University of Hong Kong, said the unseasonally wet conditions are caused by multiple factors.\n\n\"It's resolving around some unusual weather conditions that are occurring in South China that are interacting with weather fronts to cause this warning regarding thunderstorms,\" he said.\n\n\"The second aspect is that it's associated with El Niño. El Niño is causing it to be abnormally warm, it's a very, very strong El Niño. Hong Kong has just recorded its warmest day in December since records began.\n\n\"And then thirdly we have climate change, which is making things or extremes much more frequent nowadays.\"\n_____________________________\nLast updated: 2026-12-09 HKT 14:02\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T03:23:31.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880848-20261209.htm"
     },
     {
       "id": "4b897cdb35ad3dfb",
@@ -1083,17 +1083,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880586-20261207.htm"
-    },
-    {
-      "id": "862f1866f0c5ab9f",
-      "title": "HK rises as rate hikes loom, US starts 23-hour trading",
-      "excerpt": "Asian share markets edged lower on Monday as investors kept a wary eye on Nvidia and its essential role in…",
-      "fullText": "Asian share markets edged lower on Monday as investors kept a wary eye on Nvidia and its essential role in the circular financing of artificial intelligence while five central banks meet this week with at least three expected to raise interest rates.\n\nIn Hong Kong, the benchmark Hang Seng Index opened the week up 64 points, or 0.29 percent, at 22,337.\n\nThe China enterprises index rose 24 points, or 0.33 percent, to 7,483 while the tech index inched up just under a point at 3,469.\n\nUp north, the Shanghai Composite Index opened down 12 points, or 0.35 percent, at 3,606.\n\nThe Shenzhen Component Index was 95 points, or 0.9 percent, lower at 10,605 while the ChiNext Index fell 30 points, or 1.28 percent, to 2,324.\n\nIn Tokyo, the Nikkei opened 462 points, or 0.77 percent, up at 60,407 before slipping to be 60 points lower at one stage before noon.\n\nIn Seoul, the Kospi opened close to 100 points, or 1.9 percent, higher at 5,341 before losing ground to be 33 points up at one stage before lunch.\n\nThe mixed start came with Nvidia having until Wednesday to file its 10-Q financial report after delaying it due to \"material weaknesses\" in internal controls, while its embattled chief executive, Jensen Huang, testifies in a closed-door session before the full House Intelligence Committee on Thursday.\n\n\"It is important the 10-Q gets filed this week as the worries around the street will grow if this continues to get delayed and the auditors do not sign off,\" said Dan Ives, a senior managing director at Yorkville Ives.\n\n\"Jensen and Nvidia are a core linchpin of the AI revolution and this is an important period to navigate for Jensen over the coming weeks and months to get through this firestorm.\"\n\nAlready, Washington's new chip export controls have led to more scrutiny of borrowers and delays to loan syndication plans as banks weigh the possibility that some AI infrastructure firms in Asia may not get the licences they need.\n\nNvidia's shares slumped more than 11 percent on Friday, vapourising US$2.6 trillion in market value since its October peak. S&P 500 AI infrastructure stocks have shed 22 percent in the same period.\n\nMonday will see the start of 23-hour trading of US stocks, in a move that is supposed to help investors react more quickly to news that breaks outside US market hours.\n\nThe pullback in AI-linked shares combined with a weak US payrolls report to support bonds, with yields on 10-year Treasuries holding at 5.016 percent after falling five basis points on Friday.\n\nThe market faces a major test when the Federal Reserve meets on Wednesday and is widely expected to raise rates by 25 basis points despite the disappointing jobs data.\n\nAnalysts are focused on Fed members' dot plots for how high rates might go in future, and how hawkish Fed chairman Kevin Warsh chooses to be in his media conference.\n\n\"Fed officials are likely to remain hawkishly focused on inflation for the next couple months and we expect another 25bp hike in January,\" said Andrew Hollenhorst, chief US economist at Citi.\n\n\"But plans to raise policy rates are already running into the reality of a US economy that is highly dependent on AI-related investment that is in turn highly dependent on the availability and cost of funding.\"\n\nCentral banks in Canada and New Zealand meet on Wednesday and are considered likely to raise rates. The Reserve Bank of Australia holds its meeting on Tuesday and is seen holding steady at 4.85 percent, having already lifted rates five times this year.\n\nThe Swiss National Bank is likely to leave rates at zero on Thursday, though the market implies a 22 percent chance of a hike. (Agencies)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T02:46:22.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880560-20261207.htm"
     },
     {
       "id": "580efb65ad360151",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
+    },
+    {
+      "id": "aa2d72d998547d31",
+      "title": "Govt to fund sub-degree progs",
+      "excerpt": "The Education Bureau announced today that the Study Subsidy Scheme for Designated Professions/Sectors will subsidise 2,196 places in 35 sub-degree…",
+      "fullText": "The Education Bureau announced today that the Study Subsidy Scheme for Designated Professions/Sectors will subsidise 2,196 places in 35 sub-degree programmes at five post-secondary institutions for the 2027/28 academic year.\n\nThe programmes span seven disciplines facing strong manpower demand: architecture and engineering, computer science, creative industries, healthcare, sports and recreation, testing and certification, and tourism and hospitality.\n\nAnnual subsidies for the 2027/28 academic year will be $40,730 for laboratory-based programmes and $23,390 for non-laboratory-based programmes.\n\nThe subsidy applies to both new and continuing eligible students and covers the normal duration of the programmes.\n\nStudents in need may still apply for assistance from the Student Finance Office under the Working Family & Student Financial Assistance Agency to help cover the remaining tuition fees payable.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399/images/20261119160849761.jpg",
+      "publishedAt": "2026-11-18T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399.html"
     }
   ]
 }
