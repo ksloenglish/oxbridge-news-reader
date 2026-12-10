@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T08:15:18.595Z",
-  "checkedAt": "2026-12-10T08:30:31.884Z",
+  "generatedAt": "2026-12-10T08:45:27.189Z",
+  "checkedAt": "2026-12-10T08:45:27.189Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-world",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -95,10 +95,21 @@
   ],
   "articles": [
     {
+      "id": "e2775997d473e94b",
+      "title": "Media reps get to nation's roots with Sun Yat-sen tour",
+      "excerpt": "A delegation of Hong Kong media representatives visited Zhongshan on Thursday in a trip organised by the government's Working Group…",
+      "fullText": "A delegation of Hong Kong media representatives visited Zhongshan on Thursday in a trip organised by the government's Working Group on Patriotic Education as part of events marking the 160th anniversary of the birth of Sun Yat-sen.\n\nThe delegation visited the Memorial Hall of Sun Yat-sen's Former Residence and the Sun Yat-sen Memorial Hall.\n\nThe working group said the trip was intended to deepen the patriotic sentiment of frontline journalists and to strengthen Hong Kong society's sense of national identity.\n\nEliza Chan, convenor of the working group and an Executive Council member, said Sun had devoted his life to revitalising China and made outstanding contributions to the Chinese people and the nation.\n\nShe noted that Zhongshan is Sun's hometown and preserves rich and precious historical relics and sites.\n\nHong Kong has deep ties with Sun – it provided an important base for his studies and his revolutionary thinking, she pointed out, reflecting the city's shared destiny with the motherland.\n\nChan said she hoped the media delegation would encourage more Hong Kong residents, teachers, students and organisations to travel to the Greater Bay Area and other mainland cities to gain a full understanding of the country's history and development achievements.\n\nShe said the working group would continue to closely follow the national development agenda and to arrange educational study routes around important historical and cultural themes.\n\nDirector of Information Services John Tse said the SAR government had held a number of commemorative events this year for Sun's birth anniversary and that the Zhongshan media delegation echoed those local activities.\n\nHe said many schools and groups plan to hold one-day Greater Bay Area study trips at weekends to experience patriotic education and national history and culture, and that the media's own one-day trip could serve as a reference for their itineraries.\n\nThe Hong Kong Monetary Authority (HKMA) said it's highly concerned about recent cybersecurity and data-leak incidents, including attacks in which criminals made use of artificial intelligence.\n\nHKMA chief executive Eddie Yue noted that such cases are happening not only in Hong Kong but around the world.\n\nHe reassured the public that it always treats cybersecurity as a supervisory priority, with banks instructed to conduct periodic self-assessments and stress tests.\n\nThe use of AI models to carry out attacks this year may increase cyber risks, Yue said, adding that the HKMA will keep working to strengthen the industry's defences as a whole.\n\nOn a separate note, Yue urged members of the public to exercise caution if they have activated their bank card's overseas withdrawal function.\n\nThat's after reports that several HSBC customers in Hong Kong had money withdrawn from their accounts at overseas ATMs without their consent.\n\n\"To be clear, this was not a cyberattack,\" Yue stressed.\n\nThe HKMA head said fraudsters appeared to have obtained victims' magnetic stripe data and made withdrawals at older ATMs abroad.\n\nHe suggested that travellers set their overseas withdrawal limit back to zero upon returning to Hong Kong – which is the default for ordinary cardholders.\n\nIn another case, involving Standard Chartered, Yue said the bank detected abnormal activity on its network on Saturday and carried out preventive and emergency cybersecurity work.\n\nElectronic banking services were suspended as a result. Mobile banking was restored on Sunday, and online banking on Tuesday.\n\nYue said there was no loss of customers' money and no leakage of customer data, though a review is still under way.\n\nThe HKMA would follow up with the bank, particularly to see if its contingency, response and communication arrangements could be further strengthened and improved.\n\nOn quantum readiness, Yue said the HKMA will announce a post-quantum expert group within days, made up of banks, leading academics and cybersecurity and technology firms, to study how best and quickly it can carry out the transition to post-quantum cryptography.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T08:40:24.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881038-20261210.htm"
+    },
+    {
       "id": "579bf634aca8f6be",
       "title": "HKMA 'highly concerned' about AI-driven cyberattacks",
-      "excerpt": "The Hong Kong Monetary Authority (HKMA) is highly concerned about recent cybersecurity and data-leak incidents, including attacks in which criminals…",
-      "fullText": "The Hong Kong Monetary Authority (HKMA) is highly concerned about recent cybersecurity and data-leak incidents, including attacks in which criminals made use of artificial intelligence.\n\nHKMA chief executive Eddie Yue noted that such cases are happening not only in Hong Kong but around the world.\n\nHe reassured the public that it always treats cybersecurity as a supervisory priority, with banks instructed to conduct periodic self-assessments and stress tests.\n\nThe use of AI models to carry out attacks this year may increase cyber risks, Yue said, adding that the HKMA will keep working to strengthen the industry's defences as a whole.\n\nOn a separate note, Yue urged members of the public to exercise caution if they have activated their bank card's overseas withdrawal function.\n\nThat's after reports that several HSBC customers in Hong Kong had money withdrawn from their accounts at overseas ATMs without their consent.\n\n\"To be clear, this was not a cyberattack,\" Yue stressed.\n\nThe HKMA head said fraudsters appeared to have obtained victims' magnetic stripe data and made withdrawals at older ATMs abroad.\n\nHe suggested that travellers set their overseas withdrawal limit back to zero upon returning to Hong Kong – which is the default for ordinary cardholders.\n\nIn another case involving Standard Chartered, Yue said the bank detected abnormal activity on its network on Saturday and carried out preventive and emergency cybersecurity work.\n\nElectronic banking services were suspended as a result. Mobile banking was restored on Sunday, and online banking on Tuesday.\n\nYue said there was no loss of customers' money and no leakage of customer data, though a review is still under way.\n\nThe HKMA would follow up with the bank, particularly to see if its contingency, response and communication arrangements could be further strengthened and improved.\n\nOn quantum readiness, Yue said the HKMA will announce a post-quantum expert group within days, made up of banks, leading academics and cybersecurity and technology firms, to study how best and quickly it can carry out the transition to post-quantum cryptography.\n\nEdited by Raymond Yeung",
+      "excerpt": "The Hong Kong Monetary Authority (HKMA) said it's highly concerned about recent cybersecurity and data-leak incidents, including attacks in which…",
+      "fullText": "The Hong Kong Monetary Authority (HKMA) said it's highly concerned about recent cybersecurity and data-leak incidents, including attacks in which criminals made use of artificial intelligence.\n\nHKMA chief executive Eddie Yue noted that such cases are happening not only in Hong Kong but around the world.\n\nHe reassured the public that it always treats cybersecurity as a supervisory priority, with banks instructed to conduct periodic self-assessments and stress tests.\n\nThe use of AI models to carry out attacks this year may increase cyber risks, Yue said, adding that the HKMA will keep working to strengthen the industry's defences as a whole.\n\nOn a separate note, Yue urged members of the public to exercise caution if they have activated their bank card's overseas withdrawal function.\n\nThat's after reports that several HSBC customers in Hong Kong had money withdrawn from their accounts at overseas ATMs without their consent.\n\n\"To be clear, this was not a cyberattack,\" Yue stressed.\n\nThe HKMA head said fraudsters appeared to have obtained victims' magnetic stripe data and made withdrawals at older ATMs abroad.\n\nHe suggested that travellers set their overseas withdrawal limit back to zero upon returning to Hong Kong – which is the default for ordinary cardholders.\n\nIn another case, involving Standard Chartered, Yue said the bank detected abnormal activity on its network on Saturday and carried out preventive and emergency cybersecurity work.\n\nElectronic banking services were suspended as a result. Mobile banking was restored on Sunday, and online banking on Tuesday.\n\nYue said there was no loss of customers' money and no leakage of customer data, though a review is still under way.\n\nThe HKMA would follow up with the bank, particularly to see if its contingency, response and communication arrangements could be further strengthened and improved.\n\nOn quantum readiness, Yue said the HKMA will announce a post-quantum expert group within days, made up of banks, leading academics and cybersecurity and technology firms, to study how best and quickly it can carry out the transition to post-quantum cryptography.\n\nEdited by Raymond Yeung",
       "imageUrl": null,
       "publishedAt": "2026-12-10T07:45:20.000Z",
       "source": "RTHK English — Local",
@@ -799,17 +810,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880788-20261208.htm"
     },
     {
-      "id": "33726d9c0bde7053",
-      "title": "Asian Sports Lawyers Association to be based in HK",
-      "excerpt": "The Asian Sports Lawyers Association is set to establish its headquarters and secretariat in Hong Kong following the signing of…",
-      "fullText": "The Asian Sports Lawyers Association is set to establish its headquarters and secretariat in Hong Kong following the signing of a memorandum of understanding (MoU) to promote the SAR as an international centre for resolving sports disputes.\n\nThe signing ceremony took place on Tuesday evening during the 28th General Assembly of the Association of National Olympic Committees, which is currently being held in Hong Kong.\n\nThe Department of Justice, the Sports Federation & Olympic Committee of Hong Kong, China, the Olympic Council of Asia, the Asian Sports Lawyers Association, and the Asian International Centre of Arbitration for Sport jointly signed the MoU.\n\nSpeaking at the ceremony before witnessing the signing, Chief Executive John Lee highlighted three reasons why Hong Kong was chosen as the association's headquarters and secretariat.\n\nHe pointed out that the territory sits at the heart of Asia, where East meets West, and is the only bilingual common law jurisdiction in the world operating in both Chinese and English.\n\nHong Kong, he said, is a leading centre for international arbitration, ranked first in the Asia-Pacific region and second globally as a preferred seat of arbitration, according to the 2025 Queen Mary University of London International Arbitration Survey.\n\nHong Kong is also home to a thriving hub of international legal organisations, the CE said, adding that the SAR receives strong backing from China in deepening its role as an international legal and dispute resolution services centre.\n\nHe expressed confidence that Hong Kong will become a home for sports lawyers across Asia.\n\n\"Sportsmanship is the rule of law written into the human heart. And it is exactly what Hong Kong stands for: a level playing field, transparent rules, and merit rewarded,\" he said.\n\n\"I have every confidence that the association, with its headquarters and secretariat to be located in downtown Central, will become a home for sports lawyers and dispute resolution practitioners across the region.\"\n\nLee added that Hong Kong's five-year plan also sets a clear goal of promoting the city's rise as an international sports dispute resolution centre.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T12:59:14.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880778-20261208.htm"
-    },
-    {
       "id": "a6cfd8da495ca25c",
       "title": "HK wants to be 'global capital of mediation': CE",
       "excerpt": "Chief Executive John Lee said on Tuesday Hong Kong is naturally positioned to work with the International Organization for Mediation…",
@@ -1481,17 +1481,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880173-20261203.htm"
     },
     {
-      "id": "c900b69c4db032cd",
-      "title": "DPRK's Kim Jong Un visits Tianjin: KCNA",
-      "excerpt": "The leader of the Democratic People's Republic of Korea, Kim Jong Un, visited Tianjin on Wednesday after arriving in his…",
-      "fullText": "The leader of the Democratic People's Republic of Korea, Kim Jong Un, visited Tianjin on Wednesday after arriving in his private train, Pyongyang's state media KCNA reported.\n\nKim was greeted at the railway station by Wang Huning, a member of the Standing Committee of the Political Bureau of the Communist Party of China, KCNA said.\n\nHe visited the Tianjin City Plan Exhibition, where he was briefed about the city's layout and long-term development projects, the report said.\n\nThe visit helped him understand China's success in urban development and infrastructure construction, KCNA quoted Kim as saying.\n\nThen he toured Tianjin Zhang's Nut Shop and the Tianjin Clay Figurine Zhang Shop in the city's Ancient Culture Street, KCNA said. That was followed by a reception that Wang hosted for Kim and then a night city tour on a cruise ship.\n\nBefore his visit to Tianjin, Kim met with President Xi Jinping on Wednesday at the Zhongnanhai compound in Beijing.\n\nAt the meeting, the leaders \"reached a unanimous common understanding on the new important tasks,\" KCNA said, without disclosing details. They \"expressed their firm will\" to implement the agreements and then exchanged farewells, the report said.\n\nKim departed Tianjin by private train on Wednesday to return to Pyongyang, South Korea's Yonhap news agency reported, citing sources.\n\nTianjin is seen as a model for regional development, with a high-speed railway system enabling commuters to reach Beijing in an hour.\n\nChina has invested heavily over the years to develop the port city into a manufacturing and high-tech hub, attracting major companies including Airbus and Toyota, which have large operations there.\n\nKim is pushing his so-called \"regional development 20 x 10 policy,\" which he unveiled in 2024 with the aim of developing 20 smaller cities in the DPRK over the next decade by opening modernised factories every year. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T23:55:45.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880138-20261203.htm"
-    },
-    {
       "id": "1bdab15da02882fb",
       "title": "Yamal shines as Barcelona beat rivals Atletico",
       "excerpt": "Teenage winger Lamine Yamal shone as Barcelona beat Atletico Madrid 2-1 on Wednesday to move six points clear at the…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/"
+    },
+    {
+      "id": "6069a539d29a69b7",
+      "title": "P1 school results drop next Mon",
+      "excerpt": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today. Of the 32,104…",
+      "fullText": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today.\n\nOf the 32,104 children who applied for discretionary places at government and aided primary schools, 18,148 will be offered a place.\n\nAmong them, 8,270 have siblings studying or parents working at the schools they have applied to. The remaining 9,878 have been selected according to the Points System.\n\nParents who have already activated their Primary One Admission e-Platform (ePOA) account can check the results via the e-platform from 10am on Monday.\n\nThey can also bring a copy of the paper application form and check the results at the school they applied to between 9am and 5pm.\n\nParents whose children have been offered a discretionary place should register them next Wednesday or Thursday.\n\nFor parents whose children have failed to secure a discretionary place or who have opted for Central Allocation only, the bureau will inform them in writing in mid-January 2027 to select schools for Central Allocation via ePOA from January 18 to 24, or at a designated Central Allocation Centre on January 23 or 24.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264/images/20261120130847993.jpg",
+      "publishedAt": "2026-11-19T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
     }
   ]
 }
