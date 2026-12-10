@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T08:45:27.189Z",
-  "checkedAt": "2026-12-10T08:45:27.189Z",
+  "generatedAt": "2026-12-10T09:00:32.695Z",
+  "checkedAt": "2026-12-10T09:00:32.695Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -10,7 +10,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "rthk-greater-china",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "rthk-world",
@@ -95,14 +95,25 @@
   ],
   "articles": [
     {
+      "id": "3533f423565a3098",
+      "title": "Eight held over alleged HK$18m card-laundering ring",
+      "excerpt": "Police said eight people have been arrested after officers dismantled a money-laundering syndicate suspected of processing over HK$18 million in…",
+      "fullText": "Police said eight people have been arrested after officers dismantled a money-laundering syndicate suspected of processing over HK$18 million in crime proceeds obtained through stolen credit card information.\n\nThe six men and two women are suspected of conspiracy to defraud and money laundering.\n\nThey are made up of two alleged syndicate masterminds, four holders of fake merchant accounts and two people responsible for recruitment, officers said.\n\nSenior Inspector Choi Ho-yin, of the Hong Kong Island regional intelligence unit, said the police had received reports from multiple victims whose credit cards had not been lost but were suspected of being misused, involving more than HK$2 million.\n\nInvestigators found that scammers posing as customer service or bank staff persuaded victims to download unknown mobile apps and enable the near-field communication function on their phones, then got them to place their credit cards near the scammers’ phones to enable malware to read the card data.\n\n\"This data was then transmitted remotely to the scammers over the network,\" Choi said.\n\n\"At the other end, in the money-laundering centre, the scammers used simulation devices to perform transaction verification on point-of-sale terminals. The whole method was like remote card swiping.\"\n\nThe syndicate also recruited \"mule\" account holders and rented shop premises and made them look operational, deceiving financial institutions into issuing payment terminals for purported business use.\n\nThe stolen card data was then used to conduct remote transactions, police said.\n\nMichael Chan, security and risk director at electronic payment platform AsiaPay, called on the industry to ensure terminals are issued only to contracted merchants and handed over to appropriate personnel.\n\nHe said banks should watch out for inconsistencies in merchants’ operating patterns, transaction amounts and business hours.\n\nChan also urged the public not to disclose personal information or respond to unknown text messages or emails.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T08:48:37.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881027-20261210.htm"
+    },
+    {
       "id": "e2775997d473e94b",
       "title": "Media reps get to nation's roots with Sun Yat-sen tour",
       "excerpt": "A delegation of Hong Kong media representatives visited Zhongshan on Thursday in a trip organised by the government's Working Group…",
       "fullText": "A delegation of Hong Kong media representatives visited Zhongshan on Thursday in a trip organised by the government's Working Group on Patriotic Education as part of events marking the 160th anniversary of the birth of Sun Yat-sen.\n\nThe delegation visited the Memorial Hall of Sun Yat-sen's Former Residence and the Sun Yat-sen Memorial Hall.\n\nThe working group said the trip was intended to deepen the patriotic sentiment of frontline journalists and to strengthen Hong Kong society's sense of national identity.\n\nEliza Chan, convenor of the working group and an Executive Council member, said Sun had devoted his life to revitalising China and made outstanding contributions to the Chinese people and the nation.\n\nShe noted that Zhongshan is Sun's hometown and preserves rich and precious historical relics and sites.\n\nHong Kong has deep ties with Sun – it provided an important base for his studies and his revolutionary thinking, she pointed out, reflecting the city's shared destiny with the motherland.\n\nChan said she hoped the media delegation would encourage more Hong Kong residents, teachers, students and organisations to travel to the Greater Bay Area and other mainland cities to gain a full understanding of the country's history and development achievements.\n\nShe said the working group would continue to closely follow the national development agenda and to arrange educational study routes around important historical and cultural themes.\n\nDirector of Information Services John Tse said the SAR government had held a number of commemorative events this year for Sun's birth anniversary and that the Zhongshan media delegation echoed those local activities.\n\nHe said many schools and groups plan to hold one-day Greater Bay Area study trips at weekends to experience patriotic education and national history and culture, and that the media's own one-day trip could serve as a reference for their itineraries.\n\nThe Hong Kong Monetary Authority (HKMA) said it's highly concerned about recent cybersecurity and data-leak incidents, including attacks in which criminals made use of artificial intelligence.\n\nHKMA chief executive Eddie Yue noted that such cases are happening not only in Hong Kong but around the world.\n\nHe reassured the public that it always treats cybersecurity as a supervisory priority, with banks instructed to conduct periodic self-assessments and stress tests.\n\nThe use of AI models to carry out attacks this year may increase cyber risks, Yue said, adding that the HKMA will keep working to strengthen the industry's defences as a whole.\n\nOn a separate note, Yue urged members of the public to exercise caution if they have activated their bank card's overseas withdrawal function.\n\nThat's after reports that several HSBC customers in Hong Kong had money withdrawn from their accounts at overseas ATMs without their consent.\n\n\"To be clear, this was not a cyberattack,\" Yue stressed.\n\nThe HKMA head said fraudsters appeared to have obtained victims' magnetic stripe data and made withdrawals at older ATMs abroad.\n\nHe suggested that travellers set their overseas withdrawal limit back to zero upon returning to Hong Kong – which is the default for ordinary cardholders.\n\nIn another case, involving Standard Chartered, Yue said the bank detected abnormal activity on its network on Saturday and carried out preventive and emergency cybersecurity work.\n\nElectronic banking services were suspended as a result. Mobile banking was restored on Sunday, and online banking on Tuesday.\n\nYue said there was no loss of customers' money and no leakage of customer data, though a review is still under way.\n\nThe HKMA would follow up with the bank, particularly to see if its contingency, response and communication arrangements could be further strengthened and improved.\n\nOn quantum readiness, Yue said the HKMA will announce a post-quantum expert group within days, made up of banks, leading academics and cybersecurity and technology firms, to study how best and quickly it can carry out the transition to post-quantum cryptography.\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-10T08:40:24.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881038-20261210.htm"
     },
     {
@@ -786,17 +797,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261209/20261209_150245_412.html"
-    },
-    {
-      "id": "4d81683a413b0038",
-      "title": "Elderly services group data breach hits 41,000",
-      "excerpt": "The Senior Citizen Home Safety Association said on Tuesday that a cyber attack on its emergency alarm system has exposed…",
-      "fullText": "The Senior Citizen Home Safety Association said on Tuesday that a cyber attack on its emergency alarm system has exposed the personal data of about 40,000 account holders and users.\n\nThe elderly services group said it discovered unauthorised third-party access to staff accounts on its \"EasyHome\" system on Monday.\n\nPreliminary investigations indicate that the compromised information included names, genders, addresses, emails and phone numbers, though identification numbers were not exposed, the group said.\n\nIt added that the personal data of around 1,000 contract workers could also be affected.\n\nThe association said it took immediate response measures, including restricting access to EasyHome, closely monitoring the system's access status, and conducting a comprehensive security assessment.\n\nThe association has reported the incident to the Office of the Privacy Commissioner for Personal Data and the police, and will also notify affected individuals.\n\nEasyHome users are urged to stay alert to suspicious calls, emails, text messages or links, and not to disclose any personal information to third parties.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T14:20:58.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880789-20261208.htm"
     },
     {
       "id": "76adb63e4e106708",
