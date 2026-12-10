@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T09:28:52.812Z",
-  "checkedAt": "2026-12-10T09:30:26.912Z",
+  "generatedAt": "2026-12-10T09:45:22.578Z",
+  "checkedAt": "2026-12-10T09:45:22.578Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "bebb89586c3aee22",
+      "title": "China denounces US bill banning auto imports",
+      "excerpt": "China slammed as \"protectionist\" on Thursday legislation approved by the US House of Representatives to ban imports of Chinese automobiles…",
+      "fullText": "China slammed as \"protectionist\" on Thursday legislation approved by the US House of Representatives to ban imports of Chinese automobiles.\n\n\"Such protectionist measures harm the interests of American consumers,\" Foreign Ministry spokeswoman Mao Ning told a regular briefing a day after the \"Connected Vehicle Security Act of 2026\" passed.\n\n\"Politicising and securitising economic and trade issues does nothing to foster the development of US industries; instead, it only serves to undermine the stability of global industrial chains,\" Mao said.\n\nThe bill would ban Chinese cars until at least 2042 in America, but would allow the US Commerce Department to extend the ban indefinitely on national security grounds.\n\nIt now requires Senate approval.\n\nSeparately, data from an industry group showed China exported a record of more than 10 million vehicles in the first 11 months of this year, including nearly 9 million passenger cars.\n\nThe China Association of Automobile Manufacturers said passenger vehicle exports jumped 66.5 percent year-on-year in January-November.\n\nIn November, China exported 891,000 passenger vehicles, up 42.8 percent from the same month last year. (Agencies)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T09:36:52.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881055-20261210.htm"
+    },
     {
       "id": "d069ed1a8f7f0200",
       "title": "Local banks raise interest rates",
@@ -1457,17 +1468,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/new-space-armor-stops-debris-traveling-16100-mph"
-    },
-    {
-      "id": "4116d934c8834277",
-      "title": "Jakarta to start building 'smart' cities like Shenzhen",
-      "excerpt": "Indonesia will start construction of three new \"smart\" cities in collaboration with China in March 2027, President Prabowo Subianto said…",
-      "fullText": "Indonesia will start construction of three new \"smart\" cities in collaboration with China in March 2027, President Prabowo Subianto said on Thursday.\n\nPrabowo said he hoped the cities, on Java island, would be like China's innovation hub Shenzhen.\n\nIndonesia, he added, is considering setting up an international financial centre on Batam or Bintan, which are islands that are close to Singapore.\n\nThe country had started building financial hubs on its resort island of Bali and the capital Jakarta.\n\nThat came as Prabowo said Indonesia has discovered new rare earth deposits worth more than US$200 billion. (Reuters)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T04:50:17.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880173-20261203.htm"
     },
     {
       "id": "1bdab15da02882fb",
