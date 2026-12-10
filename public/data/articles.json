@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T09:45:22.578Z",
-  "checkedAt": "2026-12-10T09:45:22.578Z",
+  "generatedAt": "2026-12-10T09:56:28.041Z",
+  "checkedAt": "2026-12-10T09:56:28.041Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 14
+      "articleCount": 13
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 9
+      "articleCount": 10
     },
     {
       "id": "rfa-english",
@@ -222,8 +222,8 @@
       "fullText": "The Hong Kong Monetary Authority raised its base rate by 25 basis points to 4.5 percent with immediate effect on Thursday, tracking a hike by the US Federal Reserve.\n\nHKMA Chief Executive Eddie Yue said Hong Kong's monetary and financial markets continue to operate in an orderly manner.\n\nHe told reporters that if the interest rate differential between the Hong Kong dollar and the US dollar widens, carry trade activity may gradually push the local currency towards the weak side of the band.\n\nHe added that the near-term direction of the Hong Kong dollar and interbank rates can vary because of local factors.\n\n\"On Hong Kong dollar deposits and lending rates, banks will normally take into account factors such as the funding supply and demand, the level of interest rates, and their own funding cost structure to assess the merit and extent of adjustment,\" Yue said.\n\n\"US interest rate adjustments are subject to considerable uncertainty and may influence the interest rate environment in Hong Kong. The public should carefully manage interest rate risk when making financial decisions.\"\n\nEdited by Raymond Yeung",
       "imageUrl": null,
       "publishedAt": "2026-12-10T03:19:47.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881002-20261210.htm"
     },
     {
@@ -544,17 +544,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880867-20261209.htm"
-    },
-    {
-      "id": "5f65a3d2a37006cc",
-      "title": "'Fare hike requests for buses carefully scrutinised'",
-      "excerpt": "A Transport Department official on Wednesday said the government struck a balance between the financial positions of franchised bus companies…",
-      "fullText": "A Transport Department official on Wednesday said the government struck a balance between the financial positions of franchised bus companies and public affordability when it signed off on fare increases.\n\nThe remarks by Assistant Commissioner for Transport Patrick Wong came a day after the Chief Executive in Council approved higher bus fares for KMB, Citybus and New Lantao Bus, but the increases were smaller than what they had proposed.\n\nSpeaking on an RTHK programme, Wong said the fare hikes were approved after officials carefully weighed a basket of factors, including public affordability and financial sustainability of the bus operators.\n\nHe said they have been under financial pressure.\n\n\"This fare increase is not due to a single factor. The war in the Middle East caused oil prices to surge, with fuel expenditure being a major part of bus companies' costs,\" he said.\n\n\"Aside from fuel, the bus companies have also been raising drivers' salaries to maintain a sufficient number of drivers to provide safe and efficient services to the public.\"\n\nWong said the authorities will continue to play a gatekeeping role and strike a balance between the needs of the firms and the public.\n\n\"Without this fare increase, we forecast that over the next two years, pretty much every bus company could end up in the red,\" he said.\n\n\"So, having weighed up what the public can reasonably accept, we're hoping to keep the increase as low as possible to balance things out.\"\n\nThe assistant commissioner added that the authorities will actively explore other non-farebox revenue options for the bus operators.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T05:06:35.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880861-20261209.htm"
     },
     {
       "id": "35a39c3c636c9a8f",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399.html"
+    },
+    {
+      "id": "b060752a678fb71c",
+      "title": "Working Holiday Scheme signed",
+      "excerpt": "Hong Kong and Chile today signed an agreement to establish a bilateral Working Holiday Scheme (WHS) for their youth. Secretary…",
+      "fullText": "Hong Kong and Chile today signed an agreement to establish a bilateral Working Holiday Scheme (WHS) for their youth.\n\nSecretary for Labour & Welfare Chris Sun and Minister of Foreign Affairs of Chile Francisco Pérez Mackenna signed the agreement on the sidelines of the 33rd Asia-Pacific Economic Cooperation Economic Leaders’ Meeting in Shenzhen. Chief Executive John Lee and President of Chile José Antonio Kast witnessed the signing.\n\nWelcoming the agreement, Mr Sun said: “Chile is Hong Kong’s first WHS partner in Latin America. The scheme will provide young people from Hong Kong and Chile with opportunities to broaden their horizons and gain first-hand experience of living and working in a different cultural environment.”\n\nMr Pérez Mackenna said: “We are pleased to provide young people from Chile and Hong Kong with new opportunities to experience life in each other’s communities. Hong Kong’s unique blend of Eastern and Western cultures, international outlook and dynamic economy will offer Chilean youth an enriching experience. We also look forward to welcoming young people from Hong Kong to discover Chile’s rich culture, warm hospitality and natural beauty, thereby strengthening mutual understanding and people-to-people ties.”\n\nUnder the agreement, successful applicants can stay for up to 12 months in either Hong Kong or Chile. Participants may take up employment to finance their stay or enrol in short-term courses, subject to an annual quota of 100 places for each side.\n\nThis marks the 15th Working Holiday Scheme Hong Kong has established since 2001. Similar arrangements are already in place with New Zealand, Australia, Ireland, Germany, Japan, Canada, Korea, France, the United Kingdom, Austria, Hungary, Sweden, the Netherlands and Italy.\n\nOver 109,000 Hong Kong youths have benefited from these schemes to date. Details on visa application procedures will soon be available on the websites of the Immigration Department and Chile’s National Migration Service .",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261118/20261118_182002_711/images/20261118201828222.jpg",
+      "publishedAt": "2026-11-17T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261118/20261118_182002_711.html"
     }
   ]
 }
