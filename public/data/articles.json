@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T00:15:33.336Z",
-  "checkedAt": "2026-12-10T02:45:22.240Z",
+  "generatedAt": "2026-12-10T03:00:29.864Z",
+  "checkedAt": "2026-12-10T03:00:29.864Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a359095708f2728f",
+      "title": "Hang Seng Index rises as Fed boss eases market jitters",
+      "excerpt": "Stocks gained at the start of Asian trading on Thursday after the US Federal Reserve hiked interest rates as expected…",
+      "fullText": "Stocks gained at the start of Asian trading on Thursday after the US Federal Reserve hiked interest rates as expected and Nvidia released a delayed quarterly report, with bullish forecasts from AI chip designer Broadcom lifting investor confidence.\n\nIn Hong Kong, the benchmark Hang Seng Index opened down 94 points, or 0.42 percent, at 22,348.\n\nThe tech index slipped six points, or 0.19 percent, to 3,516 while the China enterprises index fell 22 points, or 0.3 percent, to 7,496.\n\nUp north, the Shanghai Composite Index opened up 11 points, or 0.32 percent, at 3,646.\n\nThe Shenzhen Component Index was 59 points, or 0.55 percent, higher at 10,726 while the ChiNext Index rose 21 points, or 0.95 percent, to 2,326.\n\nIn Tokyo, the Nikkei opened 367 points, or 0.62 percent, at 59,722 and lost ground to be 188 points up at one stage before noon.\n\nIn Seoul, the Kospi opened 163 points, or 3.1 percent, higher at 5,424 and paralleled the Nikkei's downward trajectory to be 79 points lower at one stage before lunch.\n\nOvernight, the US central bank lifted its policy rate by 25 basis points to a four percent to 4.25 percent range in a unanimous decision and signalled more increases next year, brushing off calls from President Donald Trump for a rate cut.\n\n\"The relatively contained market reaction suggests that investors were already positioned for a hawkish Fed,\" said James Ooi, chief market strategist at Tiger Brokers in Singapore. \"Resilient US demand could help cushion the impact of tighter monetary policy on Asia’s export-oriented economies.\"\n\nLindsey Bell, chief investment strategist at 248 Ventures, in North Carolina said of Fed chairman Kevin Warsh's press conference: \"The market's initial reaction was that the statement was more hawkish than was expected... But after Warsh started talking, which is kind of surprising, he was able to calm markets.\n\n\"Warsh did a really good job of easing concerns about inflation. Clearly his focus is inflation, but he made it very clear that he doesn't think inflation is getting out of hand,\" she said. \"His stance is that inflation, while it remains elevated, it's not getting worse. Markets and investors gave a little sigh of relief when he said that.\"\n\nNvidia's shares rose 2.7 percent in after-hours trading after the AI chip designer released its delayed 10-Q report on Wednesday. The filing laid bare how far the scandal around chief executive Jensen Huang has spread, from federal and state investigations and a grand jury subpoena to shareholder lawsuits and possible export-control penalties.\n\nBroadcom shares rose 3.8 percent in after-hours trading after the company forecast first-quarter revenue above Wall Street estimates, a sign that custom chip demand from Alphabet's Google and other cloud firms is still holding up.\n\nThe US dollar index, which measures the greenback's strength against a basket of six currencies, rose 0.1 percent to 104.70 as US lawmakers rushed to avert a federal government shutdown.\n\nWith funding for federal agencies due to expire after midnight on Friday, the House of Representatives overwhelmingly approved a spending bill to avert a weekend shutdown, while the Senate failed to advance its own competing package. (Agencies)\n\nEdited by Wendy Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T02:49:51.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880999-20261210.htm"
+    },
     {
       "id": "de24c6fc5b80168e",
       "title": "Fury, Joshua trade insults ahead of heavyweight clash",
@@ -1336,17 +1347,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880365-20261204.htm"
-    },
-    {
-      "id": "b44437d78cf06243",
-      "title": "HK, regional markets retreat as OpenAI fuels AI fears",
-      "excerpt": "Mainland and Hong Kong stock benchmarks each fell more than 1 percent on Friday to log a weekly loss as…",
-      "fullText": "Mainland and Hong Kong stock benchmarks each fell more than 1 percent on Friday to log a weekly loss as a policy-driven rally faded and mood in Asian markets soured, even as cybersecurity shares surged amid mounting fears over data security.\n\nIn Hong Kong, the Hang Seng Index ended 264 points, or 1.2 percent, lower at 22,272 on turnover of HK$255.43 billion, wiping out early-week gains.\n\nThe tech index fell 48 points, or 1.4 percent, to 3,469 while the China enterprises index was 73 points, or one percent, lower at 7,459.\n\nUp north, the Shanghai Composite Index ended 45 points, or 1.24 percent, down at 3,618 on turnover of 934.16 billion yuan.\n\nThe Shenzhen Component Index dived 334 points, or 3.03 percent, to 10,701 on turnover of 1.09 trillion yuan while the ChiNext Index plunged 110 points, or 4.48 percent, to 2,354 on turnover of 518.06 billion yuan.\n\nThe losses come after a sharp rally triggered by Beijing's call last Friday for \"national team\" state investors to buy stocks.\n\nState investor Central Huijin ploughed in roughly 479 billion yuan over the past month into the stock market via several exchange-traded funds, according to a Reuters estimate.\n\nChina's cybersecurity stocks jumped after US technology companies urged organisations to urgently adopt more advanced encryption standards, following warnings from US security officials about AI-related discoveries that could threaten data security.\n\n\"AI has undermined confidence in long-term security of cyberspace, highlighting the growing importance of cryptographic technologies,\" Kaiyuan Securities said in a report, recommending cybersecurity stocks including Quantum CTek and Jilin University Zhengyuan Information Technologies.\n\nGuotai Haitong Securities estimates China's AI security sector revenue will grow 50 percent annually over the next five years, reaching 34 billion yuan in 2030.\n\nShanghai-listed shares of Quantum CTek jumped five percent, bringing this week's gain to 49 percent. Peer Koal Software surged 10 percent while Sansec Technology shot up 20 percent.\n\nElsewhere, AI stocks fell amid fears that US moves to further restrict Chinese access to Nvidia chips could slow their model and business development.\n\nNew energy vehicle stocks dropped sharply as the US House of Representatives is set to vote next week on a ban on Chinese vehicles, while Chinese car exports also face growing protectionism in Europe.\n\nIn Tokyo, a pessimistic report on OpenAI earnings weighed on stocks, sending the Nikkei down 1,665 points, or 2.7 percent, to 59,944 and SoftBank, a major investor in the AI pioneer, surging up 15.1 percent in the morning and diving up to 10.3 percent in the afternoon. For the week, the 225 benchmark was up 2.1 percent.\n\nThe broader Topix slipped 69 points, or 1.73 percent, to 3,916.\n\nIn Seoul, the Kospi closed down 276 points, or 5.01 percent, at 5,241 after, like with the Nikkei, hitting a one-month high in the morning and seeing losses of 6.07 percent for Samsung Electronics and 6.28 percent for SK Hynix. The benchmark still rose 6.6 percent for the week. (Agencies)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T09:26:55.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880329-20261204.htm"
     },
     {
       "id": "72351cea132bc3b7",
