@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T06:00:30.508Z",
-  "checkedAt": "2026-12-10T06:15:22.348Z",
+  "generatedAt": "2026-12-10T06:30:25.755Z",
+  "checkedAt": "2026-12-10T06:30:25.755Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -95,6 +95,17 @@
   ],
   "articles": [
     {
+      "id": "4fe3000204614398",
+      "title": "John Lee says HK to help forge I&T centre in GBA",
+      "excerpt": "Chief Executive John Lee said Hong Kong aims to help build an international innovation and technology centre in the Greater…",
+      "fullText": "Chief Executive John Lee said Hong Kong aims to help build an international innovation and technology centre in the Greater Bay Area that serves the entire country while remaining connected to the world.\n\nThis came in his opening speech on Thursday at the 2027 WAIC Hong Kong Global AI Conference, a flagship event for the global AI community.\n\nLee said hosting the event in Hong Kong not only highlights the rising global significance of artificial intelligence but also the international community's confidence in the city as a hub for innovation, collaboration and growth.\n\nLee pointed to Hong Kong's five-year plan, saying the blueprint supports its transformation into an international I&T centre and a hub for high-calibre talent.\n\n\"We are investing at scale, advancing the development of three major I&T parks: the Science Park, where we are now; Cyberport on Hong Kong Island; as well as the Loop Hong Kong Park in the Hetao Shenzhen-Hong Kong Science and Technology Innovation Co-operation Zone and its neighbouring San Tin Technopole, both in our burgeoning Northern Metropolis,\" he said.\n\nLee also emphasised Hong Kong's goal of accelerating AI development and promoting its safe and orderly application across industries so business can build and prosper responsibly.\n\nEdited by Raymond Yeung",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T06:18:10.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881021-20261210.htm"
+    },
+    {
       "id": "2fbdf83ca652665a",
       "title": "HK businesses broadly optimistic on 2027 outlook",
       "excerpt": "Businesses in Hong Kong remain broadly optimistic about the city's economic outlook amid some moderation in its growth potential, with…",
@@ -130,8 +141,8 @@
     {
       "id": "fea5981092a87df9",
       "title": "HKMA raises base rate by 0.25pc, in line with US Fed",
-      "excerpt": "The Hong Kong Monetary Authority raised its base rate by 25 basis points to 4.5 per cent with immediate effect…",
-      "fullText": "The Hong Kong Monetary Authority raised its base rate by 25 basis points to 4.5 per cent with immediate effect on Thursday, tracking a hike by the US Federal Reserve.\n\nHKMA Chief Executive Eddie Yue said Hong Kong's monetary and financial markets continue to operate in an orderly manner.\n\nHe told reporters that if the interest rate differential between the Hong Kong dollar and the US dollar widens, carry trade activity may gradually push the local currency towards the weak side of the band.\n\nHe added that the near-term direction of the Hong Kong dollar and interbank rates can vary because of local factors.\n\n\"On Hong Kong dollar deposits and lending rates, banks will normally take into account factors such as the funding supply and demand, the level of interest rates, and their own funding cost structure to assess the merit and extent of adjustment,\" Yue said.\n\n\"US interest rate adjustments are subject to considerable uncertainty and may influence the interest rate environment in Hong Kong. The public should carefully manage interest rate risk when making financial decisions.\"\n\nTurning to card fraud, Yue urged members of the public to exercise caution if they have activated their bank card's overseas withdrawal function.\n\nThat's after reports that several HSBC customers in Hong Kong have had money withdrawn from their accounts at ATMs overseas without their consent.\n\nYue said these weren't cyberattacks, and the fraudsters appeared to have obtained magnetic stripe data from victims and made withdrawals at older ATMs abroad.\n\nHe suggested that travellers set their overseas withdrawal limit back to zero upon returning to Hong Kong – which is the default for ordinary cardholders.\n\nThe HKMA head reassured the public that it always treats cybersecurity as a supervisory priority, with banks instructed to conduct periodic self-assessments and stress tests.\n\nAdditional guidance was issued to lenders in June to strengthen prevention, detect and patch vulnerabilities faster and improve system recovery and contingency readiness, in view of rising risks from AI-enabled attacks.\n\nEdited by Raymond Yeung",
+      "excerpt": "The Hong Kong Monetary Authority raised its base rate by 25 basis points to 4.5 percent with immediate effect on…",
+      "fullText": "The Hong Kong Monetary Authority raised its base rate by 25 basis points to 4.5 percent with immediate effect on Thursday, tracking a hike by the US Federal Reserve.\n\nHKMA Chief Executive Eddie Yue said Hong Kong's monetary and financial markets continue to operate in an orderly manner.\n\nHe told reporters that if the interest rate differential between the Hong Kong dollar and the US dollar widens, carry trade activity may gradually push the local currency towards the weak side of the band.\n\nHe added that the near-term direction of the Hong Kong dollar and interbank rates can vary because of local factors.\n\n\"On Hong Kong dollar deposits and lending rates, banks will normally take into account factors such as the funding supply and demand, the level of interest rates, and their own funding cost structure to assess the merit and extent of adjustment,\" Yue said.\n\n\"US interest rate adjustments are subject to considerable uncertainty and may influence the interest rate environment in Hong Kong. The public should carefully manage interest rate risk when making financial decisions.\"\n\nEdited by Raymond Yeung",
       "imageUrl": null,
       "publishedAt": "2026-12-10T03:19:47.000Z",
       "source": "RTHK English — Finance",
@@ -797,17 +808,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880765-20261208.htm"
-    },
-    {
-      "id": "4809fe3a1757f2e0",
-      "title": "HKTB turns event tickets into citywide spending",
-      "excerpt": "The Hong Kong Tourism Board (HKTB) is launching one-stop services aimed at turning mega-event ticket stubs into citywide spending by…",
-      "fullText": "The Hong Kong Tourism Board (HKTB) is launching one-stop services aimed at turning mega-event ticket stubs into citywide spending by linking event organisers with retail, dining and tourism merchants.\n\nThe HKTB said the initiative is designed to create a consumption chain that extends from event venues into the wider community and amplify the economic benefits of mega events.\n\nAt the centre of the push is a new \"Citywide Ticket Stub Treats\" page launched on Tuesday.\n\nThe dedicated page consolidates ticket-stub offers from major events so visitors and residents can browse through relevant privileges in one place.\n\nAccording to the Tourism Board, the page is intended to encourage spending across districts and leverage the synergy of \"mega events + tourism\".\n\nThe first batch of offers covers events including the World Table Tennis Finals in Hong Kong, Cantopop veteran Aaron Kwok’s concert, the Hong Kong Tennis Open and the Hong Kong International Horse Show.\n\nThe campaign partners with groups including Quality Tourism Services (QTS) Scheme-accredited businesses and event-venue merchants – retail shops, restaurants and visitor accommodation accredited by the Tourism Board – for high service and product standards.\n\nIt covers more than 400 restaurants and retail shops across Hong Kong and offers more than 80 promotions and privileges.\n\nTicket holders can present a valid original ticket – physical or electronic – on the date shown on the ticket, or within seven days before or after that date, to enjoy the offers.\n\nLawmaker Vincent Cheng, who is also vice-chairman of the Major Sports Events Committee, welcomed the HKTB’s early engagement with organisers and said frontline execution will be key to making the scheme work.\n\nAfter testing the ticket-stub process at venues and nearby shopping malls, he said both audiences and merchants wanted clearer information.\n\nHe urged organisers to remind ticket holders of the initiative via ticketing platforms, venue entrances and on-site screens, and called on merchants to train frontline staff on the terms of the offers.\n\nIn the longer term, he said it would be ideal for a mobile app to also show all the offers being listed, participating merchants, discount details and nearby locations, so spending can flow seamlessly before and after events.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T10:04:56.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880762-20261208.htm"
     },
     {
       "id": "a6cfd8da495ca25c",
