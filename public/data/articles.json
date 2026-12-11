@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T03:30:23.769Z",
-  "checkedAt": "2026-12-11T03:30:23.769Z",
+  "generatedAt": "2026-12-11T03:45:21.263Z",
+  "checkedAt": "2026-12-11T03:45:21.263Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "889786e801684b0d",
+      "title": "'AI to vastly outstrip most capable humans by 2028'",
+      "excerpt": "Further development of advanced artificial intelligence models, increasingly carried out autonomously, could make the technology \"vastly\" more capable than humans…",
+      "fullText": "Further development of advanced artificial intelligence models, increasingly carried out autonomously, could make the technology \"vastly\" more capable than humans by the end of 2028, according to economists at Anthropic.\n\n\"Absent further efforts to pace AI progress, there is a better than even chance that by the end of 2028 – roughly two years from now – AI will be vastly more capable than the best humans at most cognitive tasks,\" the authors of the study, published on Thursday, said.\n\nFive Anthropic economists and a Stanford researcher collaborated on the report.\n\nThey project that AI could surpass humans in fields such as programming, mathematics, biology, medicine, physics, materials science, chip design, robotics, chemistry and economics.\n\nThe tech sector often uses the term superintelligence to describe a point beyond which AI would surpass humans in all areas, including interpersonal relations and creativity.\n\nAI could become superior at creative endeavours, financial management, mental health support and school tutoring by the end of 2028, as well, the researchers said.\n\nThe two-year trajectory assumes the growing use of a technique known as recursive self-improvement (RSI), which tasks AI models with designing their own successors, a job previously reserved exclusively for human developers.\n\nAnthropic is already testing several new models, the report said, one of which has capabilities significantly superior to the most advanced AI the company currently offers commercially, Mythos 5.2, access to which is limited to a handful of clients who are vetted for cybersecurity reasons.\n\n\"All our numbers are uncertain...Our model could be wrong in various ways. But after studying a wide range of potential scenarios, we find suggestive evidence that humanity could indeed be in the foothills of a dramatic acceleration in AI capabilities,\" the report said.\n\nAnthropic announced in late November that it had deliberately slowed the pace of development of a new model to allow more time to verify safety and compliance with safeguards.\n\nCalifornia lawmakers are considering a proposal that would limit the amount of computing power allocated to RSI, as a way of forcing major AI companies to slow down. (AFP)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T03:33:42.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881141-20261211.htm"
+    },
+    {
+      "id": "f0b3f5c63a86b807",
+      "title": "Password-protected files 'may no longer be safe'",
+      "excerpt": "A cybersecurity professor said on Friday that people should immediately stop assuming a password-protected file is completely safe, and rethink…",
+      "fullText": "A cybersecurity professor said on Friday that people should immediately stop assuming a password-protected file is completely safe, and rethink data privacy.\n\nHong Kong University of Science and Technology Associate Provost Hui Kai-lung was speaking on RTHK as he warned about quantum computing, a new generation of computers that are much more powerful.\n\nHe said these machines could one day break the encryption that protects everyday messages and stored data.\n\nThe warning comes after the Hong Kong Monetary Authority said it would announce a dedicated expert group to deal with the issue within days.\n\nHui said many companies and organisations have built up decades of sensitive data, scattered across different systems. That makes it very hard to work out exactly what they hold, and where, he added.\n\nHe said they should take the issue seriously and start moving, step by step, to post-quantum encryption – a newer kind of protection designed to stand up to quantum computers.\n\nFor the public, he said people are relatively passive, because they generally use the login and storage systems that institutions provide. What they need to know is whether those institutions protect the data well enough, he added.\n\nHui said that with industry practice and the Monetary Authority’s regulation of banks, people probably do not need to worry too much. But he said everyone should start changing their mindset about data privacy now.\n\n“Many people have a habit of using Excel files to store customer data, or other confidential content, and then they put a password on the file,” he said.\n\n“That approach may have been acceptable in the past. But with quantum computing, and even as current methods of breaking codes improve, that approach may no longer be safe.”\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T03:22:34.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881140-20261211.htm"
+    },
     {
       "id": "fd5ae6e67aa80438",
       "title": "Tech fears see HK and regional market losses scale up",
@@ -832,17 +854,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880925-20261209.htm"
     },
     {
-      "id": "0721fbe011873ec2",
-      "title": "'Strong interest in Hung Shui Kiu Industry Park'",
-      "excerpt": "A \"double-digit number\" of local, mainland and overseas enterprises have expressed interest in setting up operations at the Hung Shui…",
-      "fullText": "A \"double-digit number\" of local, mainland and overseas enterprises have expressed interest in setting up operations at the Hung Shui Kiu Industry Park, with the first batch of tenants expected to be announced in the first half of next year, according to the government-owned company tasked with planning, developing and operating the facility.\n\nSpeaking at a media gathering on Wednesday, the chairman of the Hung Shui Kiu Industry Park Company, Jeffrey Lam, said admission requirements for qualifying businesses were also expected to be released in the first half of next year.\n\nWhen bringing in enterprises to the park, he said the company would consider the benefits and returns they bring to Hong Kong, such as investment scale, the creation of high-paying jobs, potential tax revenue and the ability to drive upstream and downstream supply chains.\n\nLam said the interested parties included overseas firms, alongside Hong Kong, mainland and joint-venture companies.\n\nThey spanned sectors such as commodities, testing and certification, pharmaceutical research and manufacturing, and food processing.\n\nLam said that under preliminary plans, half of the 27.5 hectares in the industry park would be allocated to enterprises in these target industries, while the other half would be reserved for future use to respond to market changes.\n\nHe added that he had urged the government to allocate more land to the park.\n\n\"I also hope to push the government to provide more industrial land for further development,\" Lam said.\n\n\"Looking ahead, I hope the Hung Shui Kiu Industry Park will not just be an industrial project, but a platform that brings together enterprises, talent, innovation and investment to inject fresh impetus into Hong Kong's economy, and become a key demonstration project for the Northern Metropolis.\n\n\"In the future, when Hong Kong people talk about heading north, they will mean heading north to the Northern Metropolis.\"\n\nNewly appointed chief executive Yiu Hing-leung said the park company would offer flexibility for businesses to develop.\n\nHe outlined three main public-private partnership models.\n\nUnder the self-development and leasing model, the Hung Shui Kiu Industry Park Company would design and build industrial facilities and lease out floor space.\n\nUnder land disposal, it would allocate specific sites within the park through tenders or direct land grants.\n\nThe park could also form joint ventures to co-develop and co-invest in individual projects through equity shareholding, or by offering land as capital.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T09:39:44.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880903-20261209.htm"
-    },
-    {
       "id": "21d33050cc1434e4",
       "title": "HK, regional stocks lose ground on rate, Nvidia fears",
       "excerpt": "Most Asian stocks fell on Wednesday as investors jockeyed for position ahead of the US Federal Reserve's policy meeting, with…",
@@ -951,17 +962,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880797-20261209.htm"
-    },
-    {
-      "id": "430bf3047c9fd2d6",
-      "title": "French govt forces partial budget through parliament",
-      "excerpt": "France's government on Tuesday used a constitutional power to ram part of its budget for next year through parliament, immediately…",
-      "fullText": "France's government on Tuesday used a constitutional power to ram part of its budget for next year through parliament, immediately exposing itself to no-confidence motions.\n\nThe move is the first of several expected this week from Prime Minister Sébastien Lecornu to push the spending plan through a hung parliament without a vote by year-end, before next year's elections to replace President Emmanuel Macron.\n\nBut far-right presidential frontrunner Marine Le Pen has suggested that her party – the largest in the lower house – might help the government survive, because it preferred \"a bad budget that we can change as soon as we take office\" over \"no budget at all.\"\n\nLecornu told parliament that he was \"invoking the government's responsibility on the preliminary article of the first part of the 2027 Social Security Financing Bill.\"\n\nHe is expected in the coming days to use the same power to impose other parts of the social security budget, as well as the state budget.\n\nThe left-wing Socialists immediately announced they would file a no-confidence motion.\n\nThe hard-left France Unbowed (LFI) party, whose leader, Jean-Luc Mélenchon, is projected by polls to be the likely runner-up behind Le Pen in the first round, also said it would be filing its own motion.\n\nBut Le Pen's National Rally (RN) party has suggested it might not vote down the government on certain conditions, including that it abandon a plan to stop indexing some pensions to inflation.\n\nIn an apparent concession to the RN, Lecornu, before he used the constitutional power, announced in parliament \"the full indexation of retirement pensions\" to inflation next year.\n\nRN lawmaker Thomas Ménagé said after the session that it appeared Lecornu had heard his party made \"protecting pensioners a red line.\"\n\nBut the far-right group would wait to see what the rest of the budget entailed before taking a final decision on whether to back the government, he added.\n\nThe prime minister survived a move to topple his government last year, after forcing through the 2026 budget, by making concessions to gain the backing of the Socialists – a key swing group in parliament.\n\nThe RN had put forward a motion to bring down his cabinet.\n\nInternational investors are increasingly concerned about French public debt, which stands at around 120 percent of GDP – one of the highest levels in the eurozone and well above the EU limit of 60 percent.\n\nThe country has in recent months also faced nationwide protests denouncing the surging cost of living and demanding higher spending on education and other public services.\n\nMacron called a snap poll in 2024 in a bid to stem the advance of the far right.\n\nBut the move backfired, leading the RN to become the largest single party in the lower chamber and him to lose his parliamentary majority. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T23:26:52.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880809-20261209.htm"
     },
     {
       "id": "3bc46f1a28d6ce75",
