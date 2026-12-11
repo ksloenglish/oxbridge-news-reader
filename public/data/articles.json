@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T02:15:20.361Z",
-  "checkedAt": "2026-12-11T02:15:20.361Z",
+  "generatedAt": "2026-12-11T02:30:29.482Z",
+  "checkedAt": "2026-12-11T02:30:29.482Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,17 +94,6 @@
     }
   ],
   "articles": [
-    {
-      "id": "c87b3b43c44be99e",
-      "title": "Nvidia boss Jensen Huang apologises to House hearing",
-      "excerpt": "Nvidia CEO Jensen Huang apologised on Thursday for exercising “poor judgment about security”, but did little to ease the mounting…",
-      "fullText": "Nvidia CEO Jensen Huang apologised on Thursday for exercising “poor judgment about security”, but did little to ease the mounting anger and outrage on Capitol Hill from lawmakers.\n\nThe House Intelligence Committee's Republican chairman, Representative Rick Crawford of Arkansas, said he was “disappointed” at Huang's inability to answer their questions during a nearly three-hour closed-door session.\n\nThe ranking Democrat, Representative Jim Himes of Connecticut, called the Nvidia situation a “counter-intelligence catastrophe”.\n\n“I feel like literally, physically ill,” said Representative Pat Fallon, the Republican from Texas on the committee.\n\nFallon said he was “sickened” by what he heard, explaining there are days in Congress where \"your heart sinks. This is one of those days”.\n\nHuang’s questioning at the House Intelligence Committee marked his third appearance before Congress in a widening probe that is touching President Donald Trump's relationship with the CEO.\n\nIn prepared remarks, Huang said his affair with a Chinese businesswoman and his use of his personal devices while visiting China were “mistakes” he is making sure won't happen again. He also unveiled a new security framework for sales of his company’s latest generation system, Vera Rubin.\n\n“I should have been more careful,” Huang said, according to a copy of his opening statement at the hearing. “I’m sorry.”\n\nHuang also described how the company plans to adopt an “end-to-end compliance business model” for its latest AI chips.\n\nUnder this new framework, he said that for some customers, Nvidia “will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it”.\n\nBut lawmakers on the Intelligence Committee were unimpressed.\n\n“Here’s what I’d say as a general thing: This is a company that had such lax procedures or no procedures at all. Should we trust them?” asked Representative Ami Bera, a Democrat from California.\n\nRepresentative. Dan Crenshaw, a Republican from Texas, emerged from the interview saying that Huang’s naivete about the national security risks “has surprised a lot of members of Congress”.\n\n“I was hoping to come out of this and be less concerned,” Crenshaw said. “I'm not.”\n\nHuang has confounded some lawmakers and angered others with his professed ignorance of the security risks involved, particularly over his relationship with Alice Huang, the Chinese businesswoman who the US accuse of being a spy -- an allegation China has dismissed.\n\nHe resigned from Nvidia last month after the affair was disclosed, only to be swiftly reinstated as CEO once Trump leaned on the board to bring him back. (AP)\n\nEdited by Altis Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T02:08:37.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881131-20261211.htm"
-    },
     {
       "id": "19e0c4a9306c0672",
       "title": "Uzbekistan's Sindarov wins World Chess Championship",
@@ -951,6 +940,17 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880797-20261209.htm"
+    },
+    {
+      "id": "430bf3047c9fd2d6",
+      "title": "French govt forces partial budget through parliament",
+      "excerpt": "France's government on Tuesday used a constitutional power to ram part of its budget for next year through parliament, immediately…",
+      "fullText": "France's government on Tuesday used a constitutional power to ram part of its budget for next year through parliament, immediately exposing itself to no-confidence motions.\n\nThe move is the first of several expected this week from Prime Minister Sébastien Lecornu to push the spending plan through a hung parliament without a vote by year-end, before next year's elections to replace President Emmanuel Macron.\n\nBut far-right presidential frontrunner Marine Le Pen has suggested that her party – the largest in the lower house – might help the government survive, because it preferred \"a bad budget that we can change as soon as we take office\" over \"no budget at all.\"\n\nLecornu told parliament that he was \"invoking the government's responsibility on the preliminary article of the first part of the 2027 Social Security Financing Bill.\"\n\nHe is expected in the coming days to use the same power to impose other parts of the social security budget, as well as the state budget.\n\nThe left-wing Socialists immediately announced they would file a no-confidence motion.\n\nThe hard-left France Unbowed (LFI) party, whose leader, Jean-Luc Mélenchon, is projected by polls to be the likely runner-up behind Le Pen in the first round, also said it would be filing its own motion.\n\nBut Le Pen's National Rally (RN) party has suggested it might not vote down the government on certain conditions, including that it abandon a plan to stop indexing some pensions to inflation.\n\nIn an apparent concession to the RN, Lecornu, before he used the constitutional power, announced in parliament \"the full indexation of retirement pensions\" to inflation next year.\n\nRN lawmaker Thomas Ménagé said after the session that it appeared Lecornu had heard his party made \"protecting pensioners a red line.\"\n\nBut the far-right group would wait to see what the rest of the budget entailed before taking a final decision on whether to back the government, he added.\n\nThe prime minister survived a move to topple his government last year, after forcing through the 2026 budget, by making concessions to gain the backing of the Socialists – a key swing group in parliament.\n\nThe RN had put forward a motion to bring down his cabinet.\n\nInternational investors are increasingly concerned about French public debt, which stands at around 120 percent of GDP – one of the highest levels in the eurozone and well above the EU limit of 60 percent.\n\nThe country has in recent months also faced nationwide protests denouncing the surging cost of living and demanding higher spending on education and other public services.\n\nMacron called a snap poll in 2024 in a bid to stem the advance of the far right.\n\nBut the move backfired, leading the RN to become the largest single party in the lower chamber and him to lose his parliamentary majority. (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T23:26:52.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1880809-20261209.htm"
     },
     {
       "id": "3bc46f1a28d6ce75",
