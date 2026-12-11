@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T21:30:48.434Z",
-  "checkedAt": "2026-12-11T22:15:25.624Z",
+  "generatedAt": "2026-12-11T22:30:25.776Z",
+  "checkedAt": "2026-12-11T22:30:25.776Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 17
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 8
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "ecaf66a95a570360",
+      "title": "US markets end mixed, helped by fall in oil prices",
+      "excerpt": "The US stock market held firmer on Friday, following its sell-off from the day before. Easing oil prices helped support…",
+      "fullText": "The US stock market held firmer on Friday, following its sell-off from the day before. Easing oil prices helped support it, along with stability for stocks tied to the build-out of artificial intelligence data centres.\n\nThe S&P 500 rose 19.60 points, or 0.3 percent, to 7,066.17. The Dow Jones Industrial Average dropped 154.71, or 0.3 percent, to 48,993.88, and the Nasdaq composite climbed 253.62 to 23,587.96.\n\nOn Wall Street, airlines led the way on hopes for lower fuel costs after the price for a barrel of Brent crude dropped 6 percent to US$84.77. Earlier in the day, it touched its lowest price in four months.\n\nDemand for oil may be falling , according to the International Energy Agency. And even with the war with Iran still ongoing, oil continues to flow worldwide.\n\nNvidia climbed 1.4 percent following its 5.5 percent drop from Thursday. Another company that sells AI chips, Broadcom, rallied 8.7 percent and was the strongest single force lifting the S&P 500.\n\nStocks were also lifted by lower yields in the bond market, which could make it more affordable to borrow money. (AP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T22:18:40.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881237-20261212.htm"
+    },
+    {
+      "id": "1dd770abbd879ce8",
+      "title": "Iran to have fresh public holiday to save energy",
+      "excerpt": "Iran said that Saturday - the first day of the working week, will be a public holiday - extending a…",
+      "fullText": "Iran said that Saturday - the first day of the working week, will be a public holiday - extending a shutdown aimed at saving fuel as war worsens shortages amid a winter cold snap.\n\nIran had already declared a nationwide public holiday on Wednesday in an effort to save resources, closing government offices, public institutions and schools for the day.\n\n\"Today we approved the decision to declare Saturday a public holiday, as Wednesday already was, in order to curb fuel consumption and slow the spread of the flu,\" government spokesperson Fatemeh Mohajerani said on Friday on state TV.\n\nIran has the world's second-largest natural gas reserves, but has long experienced shortages of the fuel, which runs almost all power plants and heating systems in the country.\n\nSimilar measures to conserve energy in Iran have been rolled out in previous winters, shoring up ageing, inefficient power plants struggling from years of underinvestment caused by Western sanctions.\n\nBut the energy shortfalls have worsened since war broke out in late February with US and Israeli strikes, which hit critical infrastructure including gas facilities.\n\n\"We still need to save 20 percent of our energy to get through the winter,\" Mohajerani added, as the country faces a cold spell that has sent temperatures below 0C in many regions.\n\nWinters are harsh in Iran, particularly in the north and the mountainous west.\n\nAuthorities had repeatedly called on the country's 85 million people in recent days to turn down the heat and wear warmer clothes to save fuel.\n\nIranian President Masoud Pezeshkian had sought to set an example, turning out the lights in his office.\n\nWhen those energy-saving measures failed to produce sufficient results, the authorities put the country on holidays.\n\nUnder the measure, schools and universities will be closed for at least 10 days nationwide, with classes given online.\n\nGas consumption reached 601 million cubic metres on Thursday, an increase of 41 million cubic metres from the previous day, ISNA news agency said, citing the oil ministry.\n\nSchools and universities will be closed for at least 10 days across almost the entire country, with classes held online. (AFP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T22:12:53.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881235-20261212.htm"
+    },
     {
       "id": "b8ee8f31ea44d318",
       "title": "Google AI helps fight resistant cancer cells in lab",
@@ -1118,17 +1140,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880821-20261209.htm"
     },
     {
-      "id": "3bc46f1a28d6ce75",
-      "title": "US indicts Megaspeed intermediary in Nvidia case",
-      "excerpt": "The US Justice Department on Tuesday announced charges against a Chinese national who allegedly coordinated the illegal shipment of Nvidia…",
-      "fullText": "The US Justice Department on Tuesday announced charges against a Chinese national who allegedly coordinated the illegal shipment of Nvidia chips to China using front firms for Megaspeed and Chinese companies.\n\nShuwei \"Sam\" Shao was named in a superseding indictment in an existing case brought in March against employees of US company Super Micro Computer who allegedly collaborated to direct state-of-the-art chips for artificial intelligence to China.\n\nThe alleged conspiracy included the use of \"dummy\" servers to pass US inspections – fake replicas of servers containing chips that had already been shipped to China.\n\nShao was alleged to have collaborated with co-conspirators to provide false addresses for the servers after Super Micro Computer placed a compliance hold on transactions with Megaspeed in February 2025, according to the indictment.\n\nBesides naming Shao for the first time, Tuesday's updated indictment also focuses on the role of Megaspeed, the Singapore-based company led until 2025 by Alice Huang, who had an affair with Nvidia CEO Jensen Huang.\n\nShao, 52, a Chinese citizen, allegedly \"coordinated the shipment of Nvidia GPUs to China and used his companies as a front to conceal that server orders he placed were on behalf of Megaspeed and customers in China,\" Attorney General Todd Blanche said in a press release that described Shao as a fugitive.\n\nThe US Department of Justice also named Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang, who were previously indicted for conspiring to divert about US$2.5 billion worth of servers with Nvidia chips to China without a licence.\n\nAll three are charged with conspiring to violate export controls, smuggle goods and defraud the United States.\n\nAlice Huang's name does not appear in the indictment.\n\nMegaspeed, which was not charged in the case, did not immediately respond to a request for comment. Last month, the company said in a statement that it conducts \"legitimate and lawful business\" and maintains frameworks to comply with US export control requirements and other applicable laws. (Agencies)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T22:41:59.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880818-20261209.htm"
-    },
-    {
       "id": "ac30f84af17bf01e",
       "title": "Thailand urged to release detained Myanmar rebel leader",
       "excerpt": "Myanmar civil society groups warn that the Arakan Army commander could face torture if handed to Myanmar military.",
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452.html"
-    },
-    {
-      "id": "6069a539d29a69b7",
-      "title": "P1 school results drop next Mon",
-      "excerpt": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today. Of the 32,104…",
-      "fullText": "Primary One discretionary places for September 2027 will be released next Monday, the Education Bureau announced today.\n\nOf the 32,104 children who applied for discretionary places at government and aided primary schools, 18,148 will be offered a place.\n\nAmong them, 8,270 have siblings studying or parents working at the schools they have applied to. The remaining 9,878 have been selected according to the Points System.\n\nParents who have already activated their Primary One Admission e-Platform (ePOA) account can check the results via the e-platform from 10am on Monday.\n\nThey can also bring a copy of the paper application form and check the results at the school they applied to between 9am and 5pm.\n\nParents whose children have been offered a discretionary place should register them next Wednesday or Thursday.\n\nFor parents whose children have failed to secure a discretionary place or who have opted for Central Allocation only, the bureau will inform them in writing in mid-January 2027 to select schools for Central Allocation via ePOA from January 18 to 24, or at a designated Central Allocation Centre on January 23 or 24.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264/images/20261120130847993.jpg",
-      "publishedAt": "2026-11-19T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
     }
   ]
 }
