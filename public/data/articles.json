@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T13:00:33.560Z",
-  "checkedAt": "2026-12-11T13:30:25.898Z",
+  "generatedAt": "2026-12-11T13:45:22.182Z",
+  "checkedAt": "2026-12-11T13:45:22.182Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 14
+      "articleCount": 15
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 9
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "c5a30d45bf750002",
+      "title": "Farm minister Amran chosen as Indonesia vice president",
+      "excerpt": "Indonesia's parliament selected a businessman-turned-minister to serve as vice president to Prabowo Subianto on Friday, at a time of plummeting…",
+      "fullText": "Indonesia's parliament selected a businessman-turned-minister to serve as vice president to Prabowo Subianto on Friday, at a time of plummeting public support for the government and investigations into an alleged treason plot.\n\nLawmakers chose Agriculture Minister Andi Amran Sulaiman between two candidates nominated by the president himself, whose term since 2024 has been marked by societal grumbling and widespread protests over the economy, graft and deadly wildfires.\n\nThe former vice president, Gibran Rakabuming Raka, was forced to resign last month following a scandal over his high school diploma.\n\nLower house speaker Ahmad Muzani announced to the chamber that \"Andi Amran Sulaiman has been appointed by consensus as vice president of Indonesia for the remainder of the 2026-2029 term.\"\n\nAmran promised in a speech to the legislature \"to be of service to others, to do my work to the best of my ability and to live up to every responsibility entrusted to me\".\n\nThe 58-year-old, who is not a member of any political party, pipped longtime Prabowo loyalist Sugiono, a former foreign minister who was moved in October to the human development and culture portfolio.\n\nGibran, the former vice president, is the son of former president Joko Widodo, popularly known as Jokowi – a former political rival whose support was seen as crucial to Prabowo's 2024 election victory.\n\nThe vice president's departure came days after the arrest of Prabowo's chief of staff Listyo Sigit Prabowo – a former national police chief seen as close to Jokowi – on treason and illegal wiretapping charges, adding to the president's mounting woes.\n\nPrabowo claimed Listyo \"wanted to kill me\".\n\nGibran's resignation sparked speculation of a possible rift between Prabowo and Jokowi, the two strongmen of Indonesian politics.\n\nArya Fernandes of the Centre for Strategic and International Studies think tank said Amran's appointment could help bring some stability.\n\n\"The vice president is crucial to prevent a power vacuum and assist the president in running the government,\" he said.\n\nAmran was an agribusiness entrepreneur before serving as agriculture minister under Jokowi between 2014 and 2019.\n\nHe returned to the post following a corruption scandal involving his successor, and kept his job when Prabowo came to power in 2024.\n\nWith a doctorate in agricultural science and several patents to his name, Amran headed the Tiran Group mining, energy and trading conglomerate before becoming the \"wealthiest minister\" in cabinet, according to a government resume of his career.\n\n\"With his professional background and service as agriculture minister, he can help Prabowo achieve the food self-sufficiency programme and manage national strategic programmes,\" Arya said.\n\n\"He can take policy initiatives without relying heavily on Prabowo's decisions.\" (AFP)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T13:23:42.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881196-20261211.htm"
+    },
     {
       "id": "672f56565cd4523c",
       "title": "Evening News on TV32 - Dec 11",
@@ -513,6 +524,17 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_161033_804.html"
     },
     {
+      "id": "7fcc8001cdfa38ea",
+      "title": "SJ pitches HK legal edge in Italy",
+      "excerpt": "Secretary for Justice Paul Lam kicked off a European tour in Rome yesterday, pitching Hong Kong’s common law credentials while…",
+      "fullText": "Secretary for Justice Paul Lam kicked off a European tour in Rome yesterday, pitching Hong Kong’s common law credentials while hailing the upcoming launch of a major international legal liaison office in the city as a \"timely and right\" step for regional integration.\n\nAs part of the Chinese delegation, Mr Lam attended the Special Joint Session of the Governing Council & General Assembly marking the Centenary of UNIDROIT (International Institute for the Unification of Private Law), as well as its centenary celebration event.\n\nSpeaking at the meeting, Mr Lam said opening UNIDROIT's first office outside its Rome headquarters in Hong Kong is a significant development marking the beginning of the institute's second century, and that the decision to set up its Asia-Pacific Liaison Office in the city is timely and right.\n\nHe highlighted that with the unique strengths of its common law system under the principle of \"one country, two systems\", Hong Kong can support UNIDROIT in pursuing its work across the Asia-Pacific region.\n\nMr Lam added that different jurisdictions and organisations have already expressed interest in collaborating with the liaison office, and that Hong Kong will spare no effort in supporting UNIDROIT's work. He then attended a reception celebrating the institute's centenary.\n\nThis morning, Mr Lam attended the closing ceremony of the Special Joint Session of the Governing Council & General Assembly of UNIDROIT, during which he met with Georgia’s Minister of Justice Paata Salia.\n\nThis afternoon, he was scheduled to meet Rome Bar Association President Alessandro Graziani to discuss co-operation in legal training and capacity building, and to encourage Italian businesses to use Hong Kong's legal and dispute resolution services. His itinerary also includes a visit to the Supreme Court of Italy.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_193255_589/images/20261211205216771.jpg",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_193255_589.html"
+    },
+    {
       "id": "b95efdb630dc559e",
       "title": "Microelectronics pilot lines launch",
       "excerpt": "Chief Executive John Lee today officiated at the launch ceremony for pilot lines at the Hong Kong Microelectronics Research &…",
@@ -871,8 +893,8 @@
       "fullText": "Nvidia said on Wednesday that it may be facing fines and penalties as lawsuits and investigations into its export controls proceed, while announcing that it was cutting CEO\nJensen Huang’s salary to one dollar a year.\n\nIn a delayed filing of its quarterly earnings report to regulators, Nvidia said weaknesses in its financial reporting controls uncovered during internal investigations did not result in a misstatement of its previously issued financial statements or its results for the quarter ended October 25.\n\nIt warned, however, that they could lead to a material misstatement in future reports that would not be prevented or detected in time.\n\nThe company said it was reviewing some Taiwan deliveries of controlled products involving one customer, and added that it would report if Nvidia violated export rules.\n\nIt said fines and penalties are \"reasonably possible and could be material,\" but it cannot estimate a range because the matter is at an early stage.\n\nThe US Securities and Exchange Commission (SEC), the Justice and Commerce departments and multiple state authorities are investigating matters including Megaspeed, export-control compliance, Huang's relationships and the board's decisions about him, Nvidia said.\n\nNvidia said in a separate filing that it was cutting Huang's salary to US$1 a year following his resignation and swift reinstatement last month.\n\nHuang, whose Nvidia stake is worth billions of dollars, also forfeited all unvested equity awards – valued at approximately US$189 million – when he quit after violating Nvidia policy, the company said in the filing.\n\nHe will also not get any new equity awards for the fiscal 2028 annual executive compensation process this coming March, the company said, or participate in any cash incentive plan in fiscal year 2028.\n\nIn a filing with the SEC on Friday, where Nvidia said it would delay its 10-Q, the company admitted that senior management had failed to set an appropriate \"tone at the top,\" leaving the chipmaker without effective internal controls.\n\nThe company said it was examining possible export control violations and reviewing its disclosures following the congressional hearings.\n\nThe SEC gives a five-day extension to companies that give notice of a delay. Nvidia, which typically files its 10-Q on the day it reports earnings, reported third-quarter results on November 17.\n\nThe concerns centre around Nvidia CEO Jensen Huang's affair with Alice Huang. The former executive of Singaporean cloud firm Megaspeed has been accused by US officials of having links to Chinese intelligence, an allegation Beijing denies.\n\nMegaspeed, which bought billions of dollars' worth of Nvidia chips, is under investigation by US and Singaporean authorities for potentially smuggling some of those chips into China. Megaspeed has said it conducted \"lawful business.\"\n\nHuang has maintained that he did not believe Megaspeed was diverting Nvidia chips to China, while the company's general counsel, Tim Teter, has said that the company's diligence on Megaspeed found no red flags.\n\nNvidia has sought to ease concerns about corporate governance by creating a chief compliance officer role last month, after operating for 33 years without one. It has also rolled out new chip tracking technology.\n\nNvidia said the timing of remediation measures, including appointment of a chief compliance officer is uncertain, the steps \"may not be sufficient,\" and more weaknesses may be found. (Agencies)\n\nEdited by Cecil Wong",
       "imageUrl": null,
       "publishedAt": "2026-12-09T23:20:52.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880971-20261210.htm"
     },
     {
@@ -962,17 +984,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_153812_956.html"
-    },
-    {
-      "id": "b3ad50e2f5a8fbf1",
-      "title": "Base rate raised to 4.5%",
-      "excerpt": "The Monetary Authority today announced that it has increased the base rate to 4.5 % with immediate effect. The increase…",
-      "fullText": "The Monetary Authority today announced that it has increased the base rate to 4.5 % with immediate effect.\n\nThe increase follows a 25-basis point upward shift in the target range for the US federal funds rate on December 9.\n\nThe base rate is the benchmark rate used to compute Discount Rates for repurchase transactions at the authority's Discount Window.\n\nIt is currently set at either 50 basis points above the lower end of the prevailing target range for the US federal funds rate or the average of the five-day moving averages of the overnight and one-month Hong Kong Interbank Offered Rates, whichever is the higher.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_112924_821/images/20261210120647036.jpg",
-      "publishedAt": "2026-12-09T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_112924_821.html"
     },
     {
       "id": "cb35dfead9a2b7dc",
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
-    },
-    {
-      "id": "aa2d72d998547d31",
-      "title": "Govt to fund sub-degree progs",
-      "excerpt": "The Education Bureau announced today that the Study Subsidy Scheme for Designated Professions/Sectors will subsidise 2,196 places in 35 sub-degree…",
-      "fullText": "The Education Bureau announced today that the Study Subsidy Scheme for Designated Professions/Sectors will subsidise 2,196 places in 35 sub-degree programmes at five post-secondary institutions for the 2027/28 academic year.\n\nThe programmes span seven disciplines facing strong manpower demand: architecture and engineering, computer science, creative industries, healthcare, sports and recreation, testing and certification, and tourism and hospitality.\n\nAnnual subsidies for the 2027/28 academic year will be $40,730 for laboratory-based programmes and $23,390 for non-laboratory-based programmes.\n\nThe subsidy applies to both new and continuing eligible students and covers the normal duration of the programmes.\n\nStudents in need may still apply for assistance from the Student Finance Office under the Working Family & Student Financial Assistance Agency to help cover the remaining tuition fees payable.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399/images/20261119160849761.jpg",
-      "publishedAt": "2026-11-18T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399.html"
     }
   ]
 }
