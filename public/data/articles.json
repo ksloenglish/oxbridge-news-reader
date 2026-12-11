@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T03:15:23.478Z",
-  "checkedAt": "2026-12-11T03:20:49.385Z",
+  "generatedAt": "2026-12-11T03:30:23.769Z",
+  "checkedAt": "2026-12-11T03:30:23.769Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "fd5ae6e67aa80438",
+      "title": "Tech fears see HK and regional market losses scale up",
+      "excerpt": "Asian stocks slumped on Friday as renewed financing concerns hit the AI sector, triggering a rout in technology shares and…",
+      "fullText": "Asian stocks slumped on Friday as renewed financing concerns hit the AI sector, triggering a rout in technology shares and driving investors to the safety of bonds and the US dollar.\n\nIn Hong Kong, the benchmark Hang Seng Index opened for trading down 380 points, or 1.7 percent, at 22,044.\n\nThe China Enterprises Index was 113 points, or 1.51 percent, lower at 7,427 while the tech index fell 82 points, or 2.34 percent, to 3,466.\n\nAcross the border, the Shanghai Composite Index opened down 36 points, or 0.99 percent, at 3,616.\n\nThe Shenzhen Component Index fell 223 points, or 2.07 percent, to 10,571 while the ChiNext Index plunged 65 points, or 2.78 percent, to 2,274.\n\nIn Tokyo, the Nikkei fell 997 points, or 1.67 percent, to open at 58,816 before its losses piled up to 1972 points at one stage before noon.\n\nIn Seoul, the Kospi plunged 211 points, or 3.95 percent, at 5,139 and was 231 points down at one stage before lunch.\n\nThe losses in Asia tracked US stocks, where the Nasdaq fell over three percent and the S&P 500 fell 2.9 percent. In Asian hours, Nasdaq futures were 0.6 percent lower while European stock futures fell one percent.\n\n\"It does feel like there is a real fear in the market today that we could see further downside as the day progresses,\" said Nick Twidale, chief market analyst at ATFX in Sydney.\n\nThe selloff erupted after Nvidia-backed Nscale said it was pausing work at its West Virginia data centre while it sought financing, worsening investor fears about the durability and profitability of the AI trade.\n\nThose concerns have dented sentiment, stoking bouts of steep selloffs in stock markets as investors fret about the massive debt-fuelled spending on AI infrastructure and when it will pay off.\n\n\"The AI financing debate is moving beyond the cost of capital and towards the availability of capital itself,\" said Chris Weston, head of research at Pepperstone.\n\n\"Demand for compute may remain incredibly strong, but demand alone doesn't finance a data centre. What starts as a financing problem for a neoscaler can quickly become a revenue growth problem for its suppliers.\"\n\nInvestors are also weighing the Federal Reserve's quarter-percentage-point interest rate increase on Wednesday and its projection of two rate hikes in 2027. The rate hike wagers and safe-haven flows lifted the dollar against major currencies. (Agencies)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T03:01:59.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881133-20261211.htm"
+    },
     {
       "id": "bbb4f6d1d2fca8cc",
       "title": "Two injured in Mei Foo gas explosion",
@@ -1083,17 +1094,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261209/20261209_171539_916.html"
-    },
-    {
-      "id": "fe4216501e0eee92",
-      "title": "HK stocks climb after Politburo pledge, trade rise",
-      "excerpt": "Hong Kong stocks gained ground while mainland shares snapped a five-day losing streak, led by tech and non-ferrous metal shares…",
-      "fullText": "Hong Kong stocks gained ground while mainland shares snapped a five-day losing streak, led by tech and non-ferrous metal shares, after the Politburo pledged market stability and data showed a record trade surplus.\n\nThe benchmark Hang Seng Index ended 200 points, or 0.9 percent, higher at 22,552 on turnover of HK$177.87 billion on Tuesday.\n\nThe tech index rose 46 points, or 1.3 percent, to 3,548 while the China enterprises index was 57 points, or 0.8 percent, up at 7,552.\n\nOn the mainland, the Shanghai Composite Index rose 38 points, or 1.08 percent, to close at 3,639 on turnover of 743.14 billion yuan.\n\nThe Shenzhen Component Index was 168 points, or 1.59 percent, higher at 10,768 on turnover of 814.59 billion yuan while the ChiNext Index put on 34 points, or 1.51 percent, to close at 2,335 on turnover of 361.31 billion yuan.\n\nArtificial intelligence shares gained 2.4 percent while the CSI Robot Index climbed 3.6 percent.\n\nThe gains came after China's trade surplus swelled to a record US$1.16 trillion in the first 11 months of the year, supporting economic growth.\n\nNon-ferrous metal shares jumped nearly 4 percent, leading gains onshore. Materials stocks listed in Hong Kong were up 2.6 percent.\n\nChina's top leaders pledged to stabilise the property sector and capital markets, and promised to modernise the country's industrial complex and \"lead a technological revolution\" next year.\n\n\"This builds on November's State Council pledge for a more active National Team role, reinforcing expectations of a policy backstop at current levels,\" UBS analysts said in a note to clients.\n\nThe State Council used the term \"national team\" for the first time in a press release in late November, referring to state-backed investors.\n\n\"Volumes have yet to follow through, with full-day turnover tracking around 1.6 trillion yuan, suggesting limited conviction behind the bounce,\" UBS analysts said.\n\nTraditional sectors such as financials and consumer staples edged down 0.4 percent and 0.2 percent, respectively.\n\nInvestors are focused on the upcoming Central Economic Work Conference, where top leaders are expected to set out economic priorities for 2027.\n\nIn Tokyo, the Nikkei reversed course to end 388 points, or 0.65 percent, higher at 60,012, supported by gains such as 5.37 percent for chip-making equipment maker Tokyo Electron and 7.52 percent for SoftBank Group.\n\nThe broader Topix also recouped earlier losses to nudge its way up to 3,893.\n\nIn Seoul, the Kospi closed up 104 points, or 2 percent, at 5,328 after declining more than 5 percent in the last two sessions, with gains of 2.92 percent for chipmaker SK Hynix and 7.95 percent for Tesla battery maker LG Energy Solution following the resumption of operations at 13 of its 15 plants worldwide following a cyberattack. (Agencies)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T08:59:21.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880743-20261208.htm"
     },
     {
       "id": "5f5f77f1e9b0b7bb",
