@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T11:45:21.780Z",
-  "checkedAt": "2026-12-11T11:45:21.780Z",
+  "generatedAt": "2026-12-11T12:00:37.023Z",
+  "checkedAt": "2026-12-11T12:00:37.023Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -478,6 +478,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_161033_804.html"
+    },
+    {
+      "id": "b95efdb630dc559e",
+      "title": "Microelectronics pilot lines launch",
+      "excerpt": "Chief Executive John Lee today officiated at the launch ceremony for pilot lines at the Hong Kong Microelectronics Research &…",
+      "fullText": "Chief Executive John Lee today officiated at the launch ceremony for pilot lines at the Hong Kong Microelectronics Research & Development Institute (MRDI).\n\nAfter unveiling a commemorative plaque at the ceremony, Mr Lee said the new facilities will drive third-generation semiconductor research and development (R&D) and trial production. He added that the move will strengthen ties across the government, industry, academia and research sectors.\n\nComparing the launch to planting a seed, Mr Lee noted the Government will pair Hong Kong's research strengths with the country's extensive industrial chain to cultivate a vibrant microelectronics ecosystem.\n\nHe also toured the pilot lines alongside institute representatives to see how the facilities turn scientific research into real-world industrial applications.\n\nAlso attending the launch ceremony, Secretary for Innovation, Technology and Industry Prof Sun Dong said that launching the pilot lines enables the \"pilot production in Hong Kong, mass production in the Greater Bay Area (GBA)\" co-operation model. This approach leverages Hong Kong's strengths in connecting with international markets and standards as well as the GBA's comprehensive industrial chain.\n\nProf Sun also expressed hope that the MRDI will use this milestone to inject new momentum into Hong Kong's new industrialisation and microelectronics industry, while leading the operation of the first National Manufacturing Innovation Centre in Hong Kong.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_171050_310/images/20261211192809634.jpg",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_171050_310.html"
     },
     {
       "id": "cb3dfc84b463cb39",
@@ -962,17 +973,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_194121_103.html"
-    },
-    {
-      "id": "f11737aeccc20660",
-      "title": "Global AI conference opens in HK",
-      "excerpt": "The 2027 WAIC Hong Kong Global AI Conference, a two-day event bringing together an expected 5,000 industry leaders, business representatives…",
-      "fullText": "The 2027 WAIC Hong Kong Global AI Conference, a two-day event bringing together an expected 5,000 industry leaders, business representatives, and innovators from around the world, opened today at Hong Kong Science Park.\n\nOne of the participants, 2025 Nobel laureate in Chemistry Omar Yaghi remarked that the Chinese Mainland has achieved world-class results in science and technology and should now focus on pioneering new fields of research.\n\nHe added that he sees vast opportunities for Hong Kong, which he said has significant capabilities, including well-educated and skilled scientists, as well as abundant research funding.\n\n“As I became more and more involved in academia, I realised that Hong Kong has strong academic institutions, world-renowned, great students, great capabilities, great resources and great ambition, which is important.”\n\nHighlighting the city’s international status, he said it serves as a crossroads between China and the international community.\n\nMeanwhile, United Nations Development Programme (UNDP) China Officer-in-Charge James George commented that Hong Kong has the potential to help narrow the artificial intelligence (AI) “adoption gap” between countries at different stages of development.\n\n“We have seen throughout the years, whether it be it from the technology firms, from academia, the research, the think tanks, there is a lot frontier work on AI that is being advanced from Hong Kong.\n\n“Your policy regulatory sandboxes, where you’re looking at some of the new frontier sandboxing of policies or technologies, are the kinds of things that other countries can learn from.”\n\nHe added that Hong Kong’s ability to attract a deep pool of talent to explore innovative models is a key reason UNDP China is taking part in the event.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261209/20261209_190244_071/images/20261210005508782.jpg",
-      "publishedAt": "2026-12-09T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261209/20261209_190244_071.html"
     },
     {
       "id": "975a58d57d2c6516",
