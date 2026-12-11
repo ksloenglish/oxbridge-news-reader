@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T02:30:29.482Z",
-  "checkedAt": "2026-12-11T03:00:31.320Z",
+  "generatedAt": "2026-12-11T03:15:23.478Z",
+  "checkedAt": "2026-12-11T03:15:23.478Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "bbb4f6d1d2fca8cc",
+      "title": "Two injured in Mei Foo gas explosion",
+      "excerpt": "Two people were injured in what police say was a suspected liquefied petroleum gas explosion at a flat in Mei…",
+      "fullText": "Two people were injured in what police say was a suspected liquefied petroleum gas explosion at a flat in Mei Foo Sun Chuen on Friday morning, prompting the evacuation of dozens of residents.\n\nThe blast happened at around 6am in a unit in phase two of the estate. By the time firefighters arrived, a brief fire that broke out had already dissipated.\n\nA female resident suffered extensive burns while a man had burn injuries to his left hand and thigh. Both were taken to Princess Margaret Hospital.\n\nAbout 50 residents were evacuated during the incident.\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T02:54:01.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881137-20261211.htm"
+    },
     {
       "id": "19e0c4a9306c0672",
       "title": "Uzbekistan's Sindarov wins World Chess Championship",
@@ -830,17 +841,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880897-20261209.htm"
-    },
-    {
-      "id": "742a78438ef1fe2e",
-      "title": "Ocean Park deficit widens to HK$385m",
-      "excerpt": "Ocean Park reported a widening annual deficit of HK$385 million in the 2025-2026 financial year. That's up from a HK$274…",
-      "fullText": "Ocean Park reported a widening annual deficit of HK$385 million in the 2025-2026 financial year.\n\nThat's up from a HK$274 million deficit the year before.\n\nIn a financial report submitted to the Legislative Council on Wednesday, revenue at the theme park was down 7.6 percent to HK$1.19 billion, which it attributed to cautious consumer spending amid global economic and geopolitical uncertainty.\n\nBut revenue from the sales of panda-themed merchandise and panda-themed food and beverage sales recorded a 13 percent and 11 percent increase respectively.\n\nMeanwhile, the total number of visits to Ocean Park and Water World fell more than 3 percent to 3.35 million.\n\nLocal attendance dropped 7.7 percent, which Ocean Park said reflected a broader trend of Hong Kong residents visiting and spending on the mainland or overseas.\n\nBy contrast, international visitor numbers rose by 3.5 percent, driven by a 67 percent surge in travellers from Japan, along with significant growth from those from the United Kingdom, Australia and New Zealand.\n\nTotal sponsorship and donation funding for conservation, education and festive programmes grew by 28.7 percent to HK$67.2 million, with donations dedicated to giant pandas nearly doubled.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T08:33:34.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880890-20261209.htm"
     },
     {
       "id": "a3fb998b24f6f2ed",
