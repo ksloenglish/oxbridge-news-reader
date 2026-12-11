@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T14:15:23.458Z",
-  "checkedAt": "2026-12-11T14:30:29.231Z",
+  "generatedAt": "2026-12-11T14:45:20.608Z",
+  "checkedAt": "2026-12-11T14:45:20.608Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "06959d03b9cd5704",
+      "title": "Wai Yuen Tong database hit by unauthorised access",
+      "excerpt": "Wai Yuen Tong Medicine Holdings said on Friday that its subsidiary identified unauthorised access by an external party to information…",
+      "fullText": "Wai Yuen Tong Medicine Holdings said on Friday that its subsidiary identified unauthorised access by an external party to information in its membership database.\n\nWai Yuen Tong Medicine Company (WYT) found out about the cyberattack on Wednesday through an internal security review.\n\nThe database contained information relating to those belonging to the WYT membership programme, including names, gender, age, telephone numbers, email address and address.\n\nBut the company said patient health records, credit card details or payment information were not compromised.\n\n“While the investigation remains ongoing, the extent of any unauthorised access to or extraction of such information remains subject to further verification,” a statement read.\n\nThe parent company said it initiated the internal incident response right away following the incident, and took immediate steps to contain it and step up information security controls.\n\nIt has reported the case to the police as well as the Office of the Privacy Commissioner for Personal Data, and is assessing the need to notify those who are potentially affected.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T14:19:20.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881217-20261211.htm"
+    },
     {
       "id": "c5a30d45bf750002",
       "title": "Farm minister Amran chosen as Indonesia vice president",
@@ -786,17 +797,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881011-20261210.htm"
-    },
-    {
-      "id": "1f896cb093acc3dd",
-      "title": "Ocean Park to keep Water World open this winter",
-      "excerpt": "Ocean Park will keep Water World open this winter after heavy rain in the summer peak season dealt a blow…",
-      "fullText": "Ocean Park will keep Water World open this winter after heavy rain in the summer peak season dealt a blow to revenue in the 2025/26 financial year, chairman Paulo Pong said on Thursday.\n\nThe news came a day after the theme park reported a widening annual deficit of HK$385 million.\n\nPong said July, a crucial part of the peak season when many overseas and local visitors come, saw rain on about 28 days.\n\n\"Now, that's really, I mean, a massive season for us, summer is,\" he said during an RTHK programme.\n\n\"Loads of tourists from elsewhere, or even the locals, are out having fun over the summer holiday.\n\n\"But unfortunately, whether it's an amber rainstorm, a red rainstorm, or a black rainstorm, for sure it affects our business.\"\n\nPong cited rainy weather and the broader economic environment for a 7 percent drop in the park's overall income.\n\nMany Hong Kong residents, he added, also travelled north to spend weekends and longer holidays, which directly affected the park's business.\n\nLocal admissions fell 7.7 percent year on year, though overseas arrivals from places such as the United Kingdom, Australia and New Zealand rose significantly, with Japanese visitor numbers also up strongly.\n\nPong attributed the overseas growth to staff promotional efforts targeting the mainland and abroad.\n\nThe HK$385 million deficit is largely an accounting, non-cash loss, he said, adding that the park in fact recorded an operating surplus of about HK$12.3 million once amortisation, depreciation and impairment are taken into account.\n\nOperating loss for Water World narrowed to HK$146 million, from about HK$180 million in 2023/24, helped by popular music events, night activities and sports events.\n\nPong said the park has been looking at ways to cut operating costs for Water World, which opened only in 2021.\n\nHe noted that the unusually warm recent weather favours the water park's operations.\n\nLocal musicians and singers will perform at Water World on weekends, while non-water activities and a new carnival concept are in the pipeline for the coming months to lure visitors in winter, Pong said.\n\nOcean Park is also planning new attractions for its 50th anniversary next year, including a third giant panda facility, while there will be collaboration with local intellectual property products such as McDull and Hong Kong Machines.\n\nEdited by Raymond Yeung",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T04:36:26.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881000-20261210.htm"
     },
     {
       "id": "fea5981092a87df9",
