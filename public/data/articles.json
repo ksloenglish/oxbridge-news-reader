@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T03:45:21.263Z",
-  "checkedAt": "2026-12-11T04:15:18.809Z",
+  "generatedAt": "2026-12-11T04:30:25.078Z",
+  "checkedAt": "2026-12-11T04:30:25.078Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "911ceb8ef59f2477",
+      "title": "14 nabbed over substandard pillars at Tung Chung West",
+      "excerpt": "The ICAC has arrested 14 workers from the main contractor of the Tung Chung West station project for allegedly defrauding…",
+      "fullText": "The ICAC has arrested 14 workers from the main contractor of the Tung Chung West station project for allegedly defrauding the MTR Corporation to cover up construction defects.\n\nThe arrests came after the MTR earlier found dozens of substandard concrete pillars with gaps at the top, failing to reach the ceiling and exposing reinforcement bars.\n\nThe graft watchdog said the suspects allegedly used false documents to defraud the railway operator and carried out unauthorised repairs that failed to meet specifications in an attempt to conceal the defects.\n\nA total of 13 men and one woman, aged between 29 and 57, were arrested on Wednesday and Thursday. Those detained included seven project supervisors and seven frontline site staff.\n\nThey were arrested on suspicion of conspiracy to offer an advantage to an agent, conspiracy to use documents with intent to deceive a principal, and conspiracy to defraud under the Prevention of Bribery Ordinance.\n\nAccording to the watchdog, 24 out of 31 concrete pillars at the station platform were found to have construction defects, with gaps below the ceiling ranging from 0.5 centimetre to more than 20 centimetres.\n\nInstead of reporting the issue to the MTR Corporation in a timely manner, the ICAC said supervisors and frontline workers allegedly stuffed the gaps with polystyrene foam, sand and gravel.\n\nThe Buildings Department said the substandard pillars pose no immediate threat to structural safety because the station is supported by a temporary shoring system, which will only be removed once the project's registered structural engineering team confirms the works are properly completed.\n\nWong Kong-yeung, a government engineer from the Highways Department, said the department would ensure the 2029 commissioning target remains unchanged.\n\n“The Highways Department will closely monitor the MTRC to ensure their remedial proposal would be accepted by the relevant department – the Buildings Department – and also after they get the necessary approval to carry out their remedial action, measure as soon as possible, so as to ensure the target commissioning of 2029 remains unchanged,” he said.\n\nWong Wai-kit, a Director of Investigation at the ICAC, said its probe is ongoing, including looking into how much money and how many people are involved, adding that more arrests could follow.\n\nHe noted that there was no evidence indicating any MTR staff were involved, nor was there an issue with the quality of the concrete itself.\n\nAsked if the ICAC would proactively conduct random checks on other public infrastructure projects, Wong said there was an established work process involving tests at each stage.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T04:18:40.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881146-20261211.htm"
+    },
     {
       "id": "889786e801684b0d",
       "title": "'AI to vastly outstrip most capable humans by 2028'",
@@ -841,17 +852,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880922-20261209.htm"
-    },
-    {
-      "id": "478f1d7901452347",
-      "title": "CM hospital to roll out 24-hour inpatient services",
-      "excerpt": "The Chinese Medicine Hospital will begin 24-hour inpatient services on Friday, extending its services beyond those for outpatient and day…",
-      "fullText": "The Chinese Medicine Hospital will begin 24-hour inpatient services on Friday, extending its services beyond those for outpatient and day care.\n\nThe hospital located in Tseung Kwan O will start off with 32 beds on the first day of a phased roll-out that will reach a first-phase complement of 93 inpatient beds, the Health Bureau said on Wednesday.\n\nThe hospital is also boosting its radiological diagnostics capacity with CT, MRI and ultrasound scanning technology coming on stream to support the inpatient launch. However, it will not have an intensive care unit or an accident and emergency department.\n\nSpeaking at a press conference, the hospital's chair Wong Kwai-huen said the hospital plans to expand its services and training further, while promoting traditional Chinese medicine across the territory.\n\n\"To continue increasing outpatient and day-patient service volumes and the number of special disease programmes as planned, we will also further expand training programmes for Chinese medicine students, Chinese medicine practitioners, and cross-disciplinary healthcare professionals, actively advance research work, build the Clinical Trial and Research Centre, and continue promoting research on herb-drug interactions.\"\n\nWong noted that public demand had consistently exceeded the original forecast.\n\n\"As at November 30 this year, the outpatient service volume of the hospital has already exceeded 140,000 patients in less than a year since commencing services, more than double the original target of 60,000,\" he said.\n\nSecretary for Health Lo Chung-mau described the the launch of 24-hour inpatient services as a \"major breakthrough in Hong Kong's healthcare development\".\n\nThe government-subsidised inpatient package at the Chinese Medicine Hospital will be priced at HK$980 per day.\n\nIt will cover accommodation, visits by both Chinese and Western medicine doctors, Chinese medicine treatments as well as routine lab and X-ray tests. CT and MRI scans will be charged separately.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T11:24:09.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880925-20261209.htm"
     },
     {
       "id": "21d33050cc1434e4",
