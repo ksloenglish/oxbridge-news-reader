@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T04:45:20.432Z",
-  "checkedAt": "2026-12-11T05:45:19.651Z",
+  "generatedAt": "2026-12-11T06:00:31.983Z",
+  "checkedAt": "2026-12-11T06:00:31.983Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -335,6 +335,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/ai-newsletter-quantum-threat-rising"
+    },
+    {
+      "id": "090afc7ad8fbb95d",
+      "title": "HK-Qianhai Rail Link plan released",
+      "excerpt": "The railway scheme for the Hong Kong Section of the Hong Kong-Shenzhen Western Rail Link (Hung Shui Kiu–Qianhai) (HSWRL) was…",
+      "fullText": "The railway scheme for the Hong Kong Section of the Hong Kong-Shenzhen Western Rail Link (Hung Shui Kiu–Qianhai) (HSWRL) was published in the Government Gazette today.\n\nSpanning approximately 18.1km in total, the HSWRL project comprises a 7.3km Hong Kong Section and a 10.8 km Shenzhen Section.\n\nStarting west of the Hung Shui Kiu Station currently under construction on the Tuen Ma Line, the alignment will extend northwards through Ha Tsuen and Lau Fau Shan, cross Deep Bay, and connect to Qianhai via Shenzhen Bay Port. The Hong Kong Section will feature three new stations - at Hung Shui Kiu, Ha Tsuen, and Lau Fau Shan—as well as a new depot at Ha Tsuen, while the Shenzhen Section will include two new stations at Shenzhen Bay Port and Qianhai Bay.\n\nHighlighting that the HSWRL is a strategic railway project explicitly referenced in the National 15th Five-Year Plan Outline and listed among the key transport infrastructure projects in Hong Kong's First Five-Year Plan, the Government noted that its primary function is to serve as a cross-boundary intercity rail between Hong Kong and Shenzhen.\n\nIt added that upon the project's commissioning, a trip from Hung Shui Kiu to Qianhai will take only about 15 minutes. Coupled with a co-location arrangement, the link will significantly improve convenience and the travel experience for cross-boundary passengers, while promoting and deepening high-end economic collaboration between Hung Shui Kiu and the Qianhai Co-operation Zone and strengthening infrastructure connectivity across the Guangdong-Hong Kong-Macao Greater Bay Area.\n\nMeanwhile, the line will also serve as a local commuter rail within Hong Kong, connecting residents and industries in the Hung Shui Kiu/Ha Tsuen New Development Area and the Lau Fau Shan area, thereby helping to accelerate the development of the Northern Metropolis.\n\nThe Hong Kong Section of the HSWRL will advance through open tender. Relevant contractors and operators were previously invited to submit expressions of interest, drawing over 80 submissions amid a strong market response. Investigation and design work for the Hong Kong Section is currently underway, with plans to invite tenders next year and commission both the Hong Kong and Shenzhen Sections simultaneously in 2035.\n\nUnder the Railways Ordinance, members of the public may lodge objections to the Hong Kong Section scheme from today until February 10 next year. Additionally, individuals with a compensatable interest may file a claim.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_111113_676/images/20261211124053994.jpg",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_111113_676.html"
     },
     {
       "id": "220e4c54418461f4",
@@ -1061,17 +1072,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261209/20261209_183528_007.html"
-    },
-    {
-      "id": "855cf6c6c2467636",
-      "title": "Plenary session seminar scheduled",
-      "excerpt": "The CPC Central Committee Hong Kong & Macao Work Office and the State Council Hong Kong & Macao Affairs Office…",
-      "fullText": "The CPC Central Committee Hong Kong & Macao Work Office and the State Council Hong Kong & Macao Affairs Office have invited two members of the central authorities’ publicity delegation to speak at a seminar in Hong Kong about the spirit of the Fifth Plenary Session of the 20th CPC Central Committee.\n\nThe two members are CPC Central Committee Party School (National Academy of Governance) Executive Vice-President Xie Chuntao, and Chinese Academy of Engineering President Zhang Yuzhuo.\n\nThe Hong Kong Special Administrative Region Government will host the seminar at the Central Government Offices (CGO) on the morning of December 14. It will be used to promote the spirit of the Fifth Plenary Session among members of Hong Kong's governing team and attendees from various other sectors of the community.\n\nThe “Resolution of the Central Committee of the Communist Party of China on Certain Major Issues concerning Persevering with Full & Rigorous Party Self-Governance”, adopted at the Fifth Plenary Session, is considered to be of great significance to the implementation of “one country, two systems” and Hong Kong’s development. The Hong Kong SAR Government said members of the public should actively seek to understand the session's spirit.\n\nIn addition to the CGO, the seminar’s main venue, a satellite venue will be set up at Sheung Wan Civic Centre.\n\nThe seminar will run from 9.30am to noon and media will be invited to cover it.\n\nIn addition to a live broadcast on Radio Television Hong Kong TV 31, it will be streamed simultaneously on the RTHK website , the Information Services Department’s website , the news.gov.hk Facebook page , and the Constitutional & Mainland Affairs Bureau’s Facebook page .\n\nA full version of the seminar will also be uploaded to the Constitutional & Mainland Affairs Bureau website .\n\nThe Hong Kong SAR Government said the seminar offers an invaluable opportunity to hear delegation members speak about the spirit of the Fifth Plenary Session. It added that the public should grasp the opportunity to watch the seminar and understand its content.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261209/20261209_160453_868/images/20261209171425365.jpg",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261209/20261209_160453_868.html"
     },
     {
       "id": "977af7328cff844f",
