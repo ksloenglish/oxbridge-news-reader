@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T08:00:34.080Z",
-  "checkedAt": "2026-12-11T08:00:34.080Z",
+  "generatedAt": "2026-12-11T08:15:21.416Z",
+  "checkedAt": "2026-12-11T08:15:21.416Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 16
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 9
+      "articleCount": 10
     },
     {
       "id": "rfa-english",
@@ -95,14 +95,25 @@
   ],
   "articles": [
     {
+      "id": "1f3bbedd85878cab",
+      "title": "US Senate in race to avoid government shutdown",
+      "excerpt": "US senators scrambled on Friday to avert a holiday-season government shutdown, with a funding deal within reach but procedural hurdles…",
+      "fullText": "US senators scrambled on Friday to avert a holiday-season government shutdown, with a funding deal within reach but procedural hurdles threatening to push final approval past a midnight deadline.\n\nThe Senate was preparing to vote on a House-passed bill to keep most federal agencies funded until March 19, after Republican leaders abandoned efforts to assemble a sweeping year-end spending package.\n\nBut the first vote is only a procedural step, requiring 60 votes to advance the legislation.\n\nEven if successful, Senate rules allow up to 30 hours of further debate, potentially pushing final passage into the weekend unless lawmakers reach a unanimous agreement to speed up proceedings.\n\nThe legislation must also receive President Donald Trump's signature before funding expires at midnight Friday to prevent a government shutdown beginning Saturday.\n\nWithout a deal, hundreds of thousands of federal workers could be put on unpaid leave or required to work without pay, with airport security and other essential personnel particularly exposed during the busy holiday travel period.\n\nPublic services could also be disrupted, although a brief funding lapse over the weekend would not necessarily trigger widespread closures.\n\nThe White House budget office can delay ordering agencies to begin shutdown procedures if a funding agreement appears imminent.\n\nSenate Majority Leader John Thune turned on Thursday to the narrower House legislation after his own ambitions for a much larger package – which he said was backed by the White House – collapsed against a backdrop of Republican divisions and disagreements with Democrats.\n\nThe House approved the bill on Wednesday by an overwhelming 344 votes to 74, with support from both parties.\n\nIt includes full-year funding for veterans' programs, military construction and congressional operations, while extending most other government funding at existing levels through March 19.\n\nDemocratic Senate leader Chuck Schumer urged colleagues to support the measure.\n\n\"While far from perfect,\" he said, the House bill \"is a viable solution to avert a shutdown.\"\n\nTrump also signaled his willingness to accept the legislation.\n\n\"The House version is very simple,\" he said on Thursday. \"It's an extension, and maybe that will have to be used.\"\n\n\"I think we'll avert it,\" he added. (AFP)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T07:55:55.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881176-20261211.htm"
+    },
+    {
       "id": "15a0542865d4ecac",
       "title": "Xi to attend G20 summit and give important speech",
       "excerpt": "President Xi Jinping will travel to Miami from December 13 to 16 to attend the G20 summit at the invitation…",
-      "fullText": "President Xi Jinping will travel to Miami from December 13 to 16 to attend the G20 summit at the invitation of his US counterpart, Donald Trump, the Ministry of Foreign Affairs said on Friday.\n\nXi will give an important speech in Miami, it said.\n\n\"President Xi Jinping will attend the summit and deliver an important speech, in which he will articulate China's positions and proposals on promoting economic growth and prosperity,\" spokeswoman Mao Ning said.\n\n\"China stands ready to work with all parties to jointly address challenges, shape global governance, deliberate on global development,\" she said.\n\nMao added that the international community expects the G20 to fulfill its role as the primary forum for international economic cooperation.\n\nMiami will see the two leaders meet for a fourth time this year, during which they are expected to discuss extending their trade truce, which expires on January 10. (Agencies)\n\nEdited by Aaron Tam",
+      "fullText": "President Xi Jinping will travel to Miami from December 13 to 16 to attend the G20 summit at the invitation of his US counterpart, Donald Trump, the Ministry of Foreign Affairs said on Friday.\n\nXi will give an important speech in Miami, it said.\n\n\"President Xi Jinping will attend the summit and deliver an important speech, in which he will articulate China's positions and proposals on promoting economic growth and prosperity,\" spokeswoman Mao Ning said.\n\n\"China stands ready to work with all parties to jointly address challenges, shape global governance, deliberate on global development,\" she said.\n\nMao added that the international community expects the G20 to fulfil its role as the primary forum for international economic cooperation.\n\nMiami will see the two leaders meet for a fourth time this year, during which they are expected to discuss extending their trade truce, which expires on January 10. (Agencies)\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-11T07:50:35.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881174-20261211.htm"
     },
     {
@@ -975,17 +986,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880845-20261209.htm"
     },
     {
-      "id": "097aee99486e3220",
-      "title": "Houthis strikes Kingdom Tower, 13 injured",
-      "excerpt": "Saudi Arabia's Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in the…",
-      "fullText": "Saudi Arabia's Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in the early hours of Wednesday in yet another strike by the Iran-aligned group on a Saudi landmark.\n\nThirteen people were injured when a projectile launched by Yemen's Houthi movement struck a tower in Riyadh, Saudi Arabia's Civil Defence authority said on Wednesday, without naming the Kingdom Tower.\n\nThe injured included seven Saudi citizens and six residents, the Civil Defence spokesperson said in a statement. The type of projectile was still being determined by the relevant authorities, the statement said, adding that the incident had also caused material damage.\n\nIt marks the third time a building in Riyadh's busy central Olaya district has been hit in less than a week, and the sixth strike on a tall building since November, in a Houthi campaign that has targeted symbols of Riyadh's economic development.\n\nA Reuters reporter saw the bright streak of a projectile heading towards an area near the base of the 300-metre tower at 1.20am local time, followed by an orange flash, a resounding boom and a cloud of thick smoke.\n\nAt the scene, the glass doors of a high-end fashion store across the street from the tower had been blown out, but onlookers could not find any visible signs of damage to Kingdom Tower itself.\n\nSaudi billionaire Alwaleed bin Talal, who owns Kingdom Tower via his Kingdom Holding Company, said in a post on X that he had ordered the damage to be fixed starting \"tomorrow\".\n\nThe Saudi-led coalition, which has been engaged in an aerial campaign against the Houthis in Yemen, said it had intercepted two ballistic missiles but said a Riyadh tower had sustained material damage. It did not identify which building.\n\nPolice cars had blocked off the streets around Kingdom Tower and ambulances were parked near an entrance to a luxury mall at its base. Cafes and restaurants usually busy after midnight on Olaya Street, where the tower is located, had mostly emptied out.\n\nThe Houthis' cross-border attacks have intensified in recent weeks, with the group stepping up missile and drone strikes against Saudi infrastructure and energy facilities and Saudi Arabia responding with airstrikes in Yemen.\n\nThe escalation is part of a wider regional spillover following US and Israeli attacks on Iran, and has unravelled a 2022 UN-brokered truce that had largely halted fighting between the Saudi-led coalition, which backs Yemen's internationally recognised government, and the Houthis, who control the most populous parts of Yemen.\n\nEarlier this week, the Houthis struck the Faisaliah Tower, another prominent office tower in Riyadh.\n\nThey hit the offices of Saudi state oil company Aramco and the kingdom's sovereign wealth fund in November, and struck Riyadh's airport four times in one week in October, leaving more than a dozen people dead.\n\nHostilities have intensified since the Houthis captured strategic areas along Yemen's Red Sea coast in September and advanced towards the Bab el-Mandeb Strait, a key global shipping route for Gulf oil producers.\n\nThe Houthis had issued an evacuation warning for the Kingdom Tower on Tuesday, calling it a \"legitimate target.\"\n\nSaudi Civil Defence had issued a threat alert in Riyadh shortly before the blast, and later said the danger had passed. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T02:24:20.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880805-20261209.htm"
-    },
-    {
       "id": "316081c19d55dd16",
       "title": "Alisson willing to extend Liverpool stay",
       "excerpt": "Alisson Becker insisted he is willing to extend his stay with Liverpool as speculation whirls about the Brazilian's future. Alisson…",
@@ -1382,17 +1382,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880446-20261205.htm"
     },
     {
-      "id": "6a774699726a371d",
-      "title": "Tianwen-2 collects sample from Earth-circling asteroid",
-      "excerpt": "China's Tianwen-2 probe carried out its first sampling operation on asteroid 2016HO3 on Saturday, according to the China National Space…",
-      "fullText": "China's Tianwen-2 probe carried out its first sampling operation on asteroid 2016HO3 on Saturday, according to the China National Space Administration.\n\nThe probe, at an altitude of 30 metres above the asteroid, used autonomous navigation and control to match the asteroid's rotational velocity and attitude, aligning itself with the sampling site.\n\nIt then descended vertically and made high-precision contact with the sampling area at 11.59am.\n\nEmploying a sampling device with brushes and high-velocity gas, the probe collected samples before lifting off again, the agency said.\n\nVideo data from the probe's sampling-process monitoring camera confirmed the samples were successfully acquired, it said.\n\nChina launched its first asteroid sample-return mission, Tianwen-2, on May 29, 2026, aiming to achieve multiple goals over a decade-long expedition: collecting samples from the near-Earth asteroid 2016HO3 and exploring the main-belt comet 311P, which is more distant than Mars.\n\nAfter rendezvousing with the asteroid in July this year, the Tianwen-2 probe conducted scientific exploration at various altitudes above the asteroid, acquiring high-resolution images, spectral data and thermal radiation data.\n\nBy analysing and studying the acquired data, the mission team determined the asteroid's orbit, rotational characteristics, shape and size, morphological features and surface properties.\n\nKnown as a quasi-satellite of Earth, asteroid 2016HO3 orbits the sun and appears to circle around Earth as well, remaining a constant companion to our planet.\n\nDubbed as \"cosmic fossils,\" asteroids preserve critical information about the solar system's infancy, scientists say.\n\nThe study of 2016HO3 is akin to opening a window to the early history of the solar system, offering significant scientific value for unraveling the material composition, formation processes and evolutionary trajectory of the solar system in its primordial phase.\n\nAs the first spacecraft in history to approach asteroid 2016HO3 for close-up investigation, Tianwen-2 has overcome the limitations of previous ground-based and space telescope observations in terms of accuracy, deepening humanity's scientific understanding of near-Earth asteroids.\n\nThe asteroid has complex rotational characteristics and is the smallest celestial body ever sampled internationally, making the operation extremely difficult and risky.\n\nBefore embarking on its return journey to Earth in April, 2027, the Tianwen-2 mission will continue to perform sampling operations and scientific exploration, provided that the spacecraft's safety can be ensured, the agency said.\n\nAfter completing the sampling, the spacecraft will fly back to the vicinity of Earth. A return capsule will separate from the main probe and is expected to deliver the samples to Earth by the end of 2027.\n\nThe main probe will then continue its voyage to rendezvous with the more distant target, the main-belt comet 311P, to carry out subsequent exploration tasks. (Xinhua)\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T10:23:11.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880429-20261205.htm"
-    },
-    {
       "id": "83bfbcbe244936fd",
       "title": "Niemann four clear at Aus Open as McIlroy slips behind",
       "excerpt": "A rock-solid Joaquin Niemann opened up a four-shot lead at the Australian Open on Saturday, with Rory McIlroy nine off…",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399.html"
+    },
+    {
+      "id": "b060752a678fb71c",
+      "title": "Working Holiday Scheme signed",
+      "excerpt": "Hong Kong and Chile today signed an agreement to establish a bilateral Working Holiday Scheme (WHS) for their youth. Secretary…",
+      "fullText": "Hong Kong and Chile today signed an agreement to establish a bilateral Working Holiday Scheme (WHS) for their youth.\n\nSecretary for Labour & Welfare Chris Sun and Minister of Foreign Affairs of Chile Francisco Pérez Mackenna signed the agreement on the sidelines of the 33rd Asia-Pacific Economic Cooperation Economic Leaders’ Meeting in Shenzhen. Chief Executive John Lee and President of Chile José Antonio Kast witnessed the signing.\n\nWelcoming the agreement, Mr Sun said: “Chile is Hong Kong’s first WHS partner in Latin America. The scheme will provide young people from Hong Kong and Chile with opportunities to broaden their horizons and gain first-hand experience of living and working in a different cultural environment.”\n\nMr Pérez Mackenna said: “We are pleased to provide young people from Chile and Hong Kong with new opportunities to experience life in each other’s communities. Hong Kong’s unique blend of Eastern and Western cultures, international outlook and dynamic economy will offer Chilean youth an enriching experience. We also look forward to welcoming young people from Hong Kong to discover Chile’s rich culture, warm hospitality and natural beauty, thereby strengthening mutual understanding and people-to-people ties.”\n\nUnder the agreement, successful applicants can stay for up to 12 months in either Hong Kong or Chile. Participants may take up employment to finance their stay or enrol in short-term courses, subject to an annual quota of 100 places for each side.\n\nThis marks the 15th Working Holiday Scheme Hong Kong has established since 2001. Similar arrangements are already in place with New Zealand, Australia, Ireland, Germany, Japan, Canada, Korea, France, the United Kingdom, Austria, Hungary, Sweden, the Netherlands and Italy.\n\nOver 109,000 Hong Kong youths have benefited from these schemes to date. Details on visa application procedures will soon be available on the websites of the Immigration Department and Chile’s National Migration Service .",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261118/20261118_182002_711/images/20261118201828222.jpg",
+      "publishedAt": "2026-11-17T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261118/20261118_182002_711.html"
     }
   ]
 }
