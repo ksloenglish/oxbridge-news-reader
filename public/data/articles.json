@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T12:45:24.274Z",
-  "checkedAt": "2026-12-11T12:45:24.274Z",
+  "generatedAt": "2026-12-11T13:00:33.560Z",
+  "checkedAt": "2026-12-11T13:00:33.560Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 13
+      "articleCount": 14
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 10
+      "articleCount": 9
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "672f56565cd4523c",
+      "title": "Evening News on TV32 - Dec 11",
+      "excerpt": "Top stories for Friday, Dec 11, 2026 - 14 people are arrested in connection with construction defects at Tung Chung…",
+      "fullText": "Top stories for Friday, Dec 11, 2026\n\n- 14 people are arrested in connection with construction defects at Tung Chung West MTR station.\n\n- China confirms President Xi Jinping's attendance at the G20 summit in Miami next week.\n\n- Gadi Eisenkot has been sworn in as Israel's new prime minister.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T12:34:32.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881213-20261211.htm"
+    },
     {
       "id": "19bf10d1ecb76602",
       "title": "Punch, a Japan zoo crowd favourite, dies",
@@ -761,8 +772,8 @@
       "fullText": "The Hong Kong Monetary Authority raised its base rate by 25 basis points to 4.5 percent with immediate effect on Thursday, tracking a hike by the US Federal Reserve.\n\nHKMA Chief Executive Eddie Yue said Hong Kong's monetary and financial markets continue to operate in an orderly manner.\n\nHe told reporters that if the interest rate differential between the Hong Kong dollar and the US dollar widens, carry trade activity may gradually push the local currency towards the weak side of the band.\n\nHe added that the near-term direction of the Hong Kong dollar and interbank rates can vary because of local factors.\n\n\"On Hong Kong dollar deposits and lending rates, banks will normally take into account factors such as the funding supply and demand, the level of interest rates, and their own funding cost structure to assess the merit and extent of adjustment,\" Yue said.\n\n\"US interest rate adjustments are subject to considerable uncertainty and may influence the interest rate environment in Hong Kong. The public should carefully manage interest rate risk when making financial decisions.\"\n\nEdited by Raymond Yeung",
       "imageUrl": null,
       "publishedAt": "2026-12-10T03:19:47.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881002-20261210.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399.html"
-    },
-    {
-      "id": "b060752a678fb71c",
-      "title": "Working Holiday Scheme signed",
-      "excerpt": "Hong Kong and Chile today signed an agreement to establish a bilateral Working Holiday Scheme (WHS) for their youth. Secretary…",
-      "fullText": "Hong Kong and Chile today signed an agreement to establish a bilateral Working Holiday Scheme (WHS) for their youth.\n\nSecretary for Labour & Welfare Chris Sun and Minister of Foreign Affairs of Chile Francisco Pérez Mackenna signed the agreement on the sidelines of the 33rd Asia-Pacific Economic Cooperation Economic Leaders’ Meeting in Shenzhen. Chief Executive John Lee and President of Chile José Antonio Kast witnessed the signing.\n\nWelcoming the agreement, Mr Sun said: “Chile is Hong Kong’s first WHS partner in Latin America. The scheme will provide young people from Hong Kong and Chile with opportunities to broaden their horizons and gain first-hand experience of living and working in a different cultural environment.”\n\nMr Pérez Mackenna said: “We are pleased to provide young people from Chile and Hong Kong with new opportunities to experience life in each other’s communities. Hong Kong’s unique blend of Eastern and Western cultures, international outlook and dynamic economy will offer Chilean youth an enriching experience. We also look forward to welcoming young people from Hong Kong to discover Chile’s rich culture, warm hospitality and natural beauty, thereby strengthening mutual understanding and people-to-people ties.”\n\nUnder the agreement, successful applicants can stay for up to 12 months in either Hong Kong or Chile. Participants may take up employment to finance their stay or enrol in short-term courses, subject to an annual quota of 100 places for each side.\n\nThis marks the 15th Working Holiday Scheme Hong Kong has established since 2001. Similar arrangements are already in place with New Zealand, Australia, Ireland, Germany, Japan, Canada, Korea, France, the United Kingdom, Austria, Hungary, Sweden, the Netherlands and Italy.\n\nOver 109,000 Hong Kong youths have benefited from these schemes to date. Details on visa application procedures will soon be available on the websites of the Immigration Department and Chile’s National Migration Service .",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261118/20261118_182002_711/images/20261118201828222.jpg",
-      "publishedAt": "2026-11-17T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261118/20261118_182002_711.html"
     }
   ]
 }
