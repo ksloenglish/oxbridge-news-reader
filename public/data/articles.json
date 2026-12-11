@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T06:00:31.983Z",
-  "checkedAt": "2026-12-11T06:00:31.983Z",
+  "generatedAt": "2026-12-11T06:15:22.313Z",
+  "checkedAt": "2026-12-11T06:15:22.313Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "rthk-world",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 9
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "6c1c126c03fd5bce",
+      "title": "Reckoning looms for Netanyahu on 2023 attack failures",
+      "excerpt": "Newly ousted from power in Israel, Benjamin Netanyahu could face a reckoning over the security failures leading to the October…",
+      "fullText": "Newly ousted from power in Israel, Benjamin Netanyahu could face a reckoning over the security failures leading to the October 7, 2023, Hamas attack as his successor moves to establish a state commission of inquiry that the former prime minister had sought to avoid.\n\nBoth he and ex-military chief Gadi Eisenkot, who ousted Netanyahu from office on Thursday, could be called to testify at the commission, which legal experts said can make recommendations about individuals' responsibility for the attack, the deadliest day in Israel's history.\n\nNetanyahu has rejected blame and resisted calls from survivors and families of victims for an independent inquiry when he was in office, trying instead to establish a government-backed inquiry, which opposition lawmakers said at the time was an attempt to cover up the truth.\n\nEisenkot, a former general who was an opposition lawmaker when Hamas attacked more than three years ago, has committed, in an agreement with coalition partners, to creating the commission within 14 days of forming government.\n\nThe agreement says that the commission will examine the actions and policies of political, security and civilian authorities in the decade preceding the attack and throughout the subsequent war in Gaza.\n\nA state commission has \"quasi-judicial powers\" including compelling individuals and government bodies to testify and produce documents, according to Dana Blander, a research fellow at the non-partisan Israel Democracy Institute in Jerusalem. \"It has legal powers to investigate,\" she said.\n\nWhile the government sets the subject and scope of any state commission, the president of the Supreme Court is responsible for selecting its members, including its chair.\n\nEisenkot's coalition agreement suggests the state commission will examine a period of at least 13 years: the 10 years preceding the Hamas attack and the period of the Gaza war.\n\nThat decade prior to October 7 means that Eisenkot himself could also be called to give evidence given that he was Israel's military chief of staff from 2015 to 2019.\n\nMordechai Kremnitzer, a former dean of law at the Hebrew University of Jerusalem, said if the state inquiry found Netanyahu bore personal responsibility, it was possible it could recommend he be prohibited from serving in a position of power for a certain period of time – such as 10 years.\n\nAlthough the commission's findings and testimony cannot themselves be used as evidence in a criminal trial, he said they could prompt a criminal investigation.\n\nEisenkot's coalition agreement said that his government would implement the commission's conclusions in full. (Reuters)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T06:10:30.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881149-20261211.htm"
+    },
+    {
+      "id": "2113db0963bcdb3f",
+      "title": "Chip pilot lines 'can help make mass production jump'",
+      "excerpt": "Chief Executive John Lee said on Friday that third-generation semiconductor pilot lines at Hong Kong Microelectronics Research and Development Institute…",
+      "fullText": "Chief Executive John Lee said on Friday that third-generation semiconductor pilot lines at Hong Kong Microelectronics Research and Development Institute will help bridge the gulf that lies between research and mass production.\n\nHe said this in a speech marking the launch and plaque-unveiling ceremony of the institute's two pilot lines at the Microelectronics Centre in Yuen Long InnoPark.\n\nSince its establishment in 2024, the institute has been leading cooperative efforts in the research and development of third-generation semiconductor chips in such places as universities, enterprises and research institutions.\n\nLee emphasised the utmost importance that pilot lines hold in helping innovative research projects make the jump to mass production.\n\n\"With the launch of these two pilot lines today, the Microelectronics R&D Institute will offer strong support to the industry, providing key facilities for the process R&D equipment and materials validation that the sector needs,\" he said.\n\nLee also thanked the central government for its support in developing the National Manufacturing Innovation Centre in Hong Kong, saying it facilitates the integration of the city into overall national development.\n\nHe also laid out four expectations for the institute: helping assemble a public, neutral R&D platform for enterprises and universities; encouraging increased cooperation with corporates within the supply chain; promoting the development of talent in the high-tech industry; and expanding all-round connectivity, especially in the Greater Bay Area and with markets in the Belt and Road Initiative.\n\nCompetition in the semiconductor industry is, Lee said, never a sprint but a marathon, and the launch of the pilot lines will help Hong Kong's determination to develop microelectronics take root.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T06:06:28.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881163-20261211.htm"
+    },
     {
       "id": "911ceb8ef59f2477",
       "title": "14 nabbed over substandard pillars at Tung Chung West",
@@ -351,7 +373,7 @@
       "id": "220e4c54418461f4",
       "title": "ERB rebrands as Upskill Hong Kong",
       "excerpt": "The Government published the Employees Retraining (Amendment) Ordinance 2026 in the Gazette today, which will take effect on April 1…",
-      "fullText": "The Government published the Employees Retraining (Amendment) Ordinance 2026 in the Gazette today, which will take effect on April 1, 2027, when the Employees Retraining Board (ERB) will be renamed Upskill Hong Kong.\n\nUpskill Hong Kong will launch an 18-month AI Skills+ Scheme featuring a free online training course for all, focusing on workplace AI applications. Participants who complete the course may enrol in advanced courses for free.\n\nSecretary for Labour and Welfare Chris Sun said Upskill Hong Kong will take on the important role of promoting continuous upskilling for all while extending its mission of serving local grassroots workers.\n\nMr Sun added that the organisation will take the lead as a central platform in continuously identifying gaps in skills and course offerings through market trend research and the development of a skill-based training framework to meet Hong Kong's current and future development needs. It will also guide training bodies in developing and providing industry-recognised skills training.\n\nApart from the name change, the ordinance expands the statutory functions and powers of the ERB upon its upgrade to Upskill Hong Kong, enhances its financial flexibility and composition, streamlines the procedure for appointing training bodies and introduces other technical amendments.\n\nThe labour chief said the Government will continue to fully support Upskill Hong Kong in strengthening local training. Upskill Hong Kong will partner with training bodies, Industry Consultative Networks and enterprises to provide training and career services for the local workforce. It will also support career planning for local workers and develop continuous learning pathways.\n\nMr Sun noted that these efforts will enhance the local workforce’s competitiveness and unlock potential labour supply to meet the manpower needs of Hong Kong's economic development.",
+      "fullText": "The Government published the Employees Retraining (Amendment) Ordinance 2026 in the Gazette today, which will take effect on April 1, 2027, when the Employees Retraining Board (ERB) will be renamed Upskill Hong Kong.\n\nUpskill Hong Kong will launch an 18-month AI Skills+ Scheme featuring a free online training course for all, focusing on workplace AI applications. Participants who complete the course may enrol in advanced courses for free.\n\nSecretary for Labour & Welfare Chris Sun said Upskill Hong Kong will take on the important role of promoting continuous upskilling for all while extending its mission of serving local grassroots workers.\n\nMr Sun added that the organisation will take the lead as a central platform in continuously identifying gaps in skills and course offerings through market trend research and the development of a skill-based training framework to meet Hong Kong's current and future development needs. It will also guide training bodies in developing and providing industry-recognised skills training.\n\nApart from the name change, the ordinance expands the statutory functions and powers of the ERB upon its upgrade to Upskill Hong Kong, enhances its financial flexibility and composition, streamlines the procedure for appointing training bodies and introduces other technical amendments.\n\nThe labour chief said the Government will continue to fully support Upskill Hong Kong in strengthening local training. Upskill Hong Kong will partner with training bodies, Industry Consultative Networks and enterprises to provide training and career services for the local workforce. It will also support career planning for local workers and develop continuous learning pathways.\n\nMr Sun noted that these efforts will enhance the local workforce’s competitiveness and unlock potential labour supply to meet the manpower needs of Hong Kong's economic development.",
       "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_104817_540/images/20261211115131270.jpg",
       "publishedAt": "2026-12-10T16:00:00.000Z",
       "source": "news.gov.hk — Top Story",
@@ -882,8 +904,8 @@
       "fullText": "A seminar hosted by two members of the central government's publicity delegation will take place next Monday to promote the spirit of the Fifth Plenary Session of the 20th Communist Party of China (CPC) Central Committee.\n\nXie Chuntao, the executive vice president of the Party School of the CPC Central Committee (National Academy of Governance), and Zhang Yuzhuo, president of the Chinese Academy of Engineering, will lead the seminar.\n\nSenior SAR officials, as well as people from various sectors of the community, will attend the seminar either at government headquarters or a satellite venue at Sheung Wan Civic Centre.\n\n\"The Resolution of the Central Committee of the Communist Party of China on Certain Major Issues concerning Persevering with Full and Rigorous Party Self-Governance adopted at the Fifth Plenary Session of the 20th CPC Central Committee is of great positive impact to the implementation of 'one country, two systems' and Hong Kong's development,\" a government spokesman said.\n\n\"Members of the public should actively seek to understand the spirit of the Fifth Plenary Session.\"\n\nRTHK will broadcast the seminar live from 9:30am on its TV 31 and website. Alternatively, people can tune in by going onto the Facebook page of the Constitutional and Mainland Affairs Bureau.\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-09T11:26:41.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880922-20261209.htm"
     },
     {
@@ -984,17 +1006,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880824-20261209.htm"
-    },
-    {
-      "id": "5247852eb8008fac",
-      "title": "Iran's economy is collapsing: Scott Bessent",
-      "excerpt": "US Treasury Secretary Scott Bessent said on Tuesday that Iran's economic collapse is accelerating due to US pressure, as Washington…",
-      "fullText": "US Treasury Secretary Scott Bessent said on Tuesday that Iran's economic collapse is accelerating due to US pressure, as Washington imposed fresh sanctions targeting a shipping network accused of transporting millions of dollars' worth of oil for Tehran.\n\nBessent said Iran is no longer able to export its oil and its economy is collapsing at a quickening pace.\n\n\"We observe that they are now in the acceleration phase,\" he told a news conference. \"Iran has no oil on the water. Distress is coursing through the Iranian economy. We have proven to the world that it can live without Iranian oil.\"\n\nAny attack by Tehran would elicit a devastating response from the United States, he added.\n\n\"A rabid, cornered, and badly wounded animal is dangerous. If the Iranians want to lash out at our US forces or our allies, that will be met with a devastating response,\" Bessent said.\n\nThe US initiated new economic sanctions on Iran in February 2025, shortly after Donald Trump took office, and attacked Iran militarily on February 28 this year. Tehran has since struck vessels in the Strait of Hormuz to block Gulf oil and gas exports, while the US initiated a naval blockade of Iranian ports in April and intensified sanctions in what it called \"Operation Economic Outcast\" in August.\n\nIran is facing one of its worst inflation surges in decades, with food prices rising sharply and its currency recently hitting record lows against the US dollar. Bessent said the Treasury estimates that Iran's economic output will decline 25 percent from March 2026 to March 2027 due to the economic pressure, and said an Iranian public holiday to conserve fuel was evidence of hardship.\n\nThe International Monetary Fund in October forecast that Iran would see a real GDP contraction of 7.6 percent for all of 2026 from 2025 levels, followed by a rebound to growth of 3.6 percent in 2027.\n\nIran’s Foreign Ministry has described the US measures as a \"crime against humanity,\" putting the health and livelihood of millions of civilians at serious risk. It said all countries were obligated under international law to refrain from implementing the sanctions against Tehran.\n\nThe US Treasury imposed sanctions on Tuesday targeting a network of front companies and shipping facilitators linked to Viktor Baranskyi, whom the US Treasury described as a former Ukrainian parliamentarian turned Russian national. Baranskyi arranged shipments involving vessels linked to Iran's Islamic Revolutionary Guard Corps and the IRGC-Quds Force, the department said.\n\nEarlier this year, Baranskyi and his associates sought to break the US blockade of the Strait of Hormuz through deceptive shipping practices, the statement said.\n\nHe was tied to operations of the BELLA 1 tanker, which the US Coast Guard seized after a pursuit in the North Atlantic Ocean, as it carried Iranian oil bound for Venezuela, the statement added. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T23:35:16.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880797-20261209.htm"
     },
     {
       "id": "3bc46f1a28d6ce75",
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
-    },
-    {
-      "id": "aa2d72d998547d31",
-      "title": "Govt to fund sub-degree progs",
-      "excerpt": "The Education Bureau announced today that the Study Subsidy Scheme for Designated Professions/Sectors will subsidise 2,196 places in 35 sub-degree…",
-      "fullText": "The Education Bureau announced today that the Study Subsidy Scheme for Designated Professions/Sectors will subsidise 2,196 places in 35 sub-degree programmes at five post-secondary institutions for the 2027/28 academic year.\n\nThe programmes span seven disciplines facing strong manpower demand: architecture and engineering, computer science, creative industries, healthcare, sports and recreation, testing and certification, and tourism and hospitality.\n\nAnnual subsidies for the 2027/28 academic year will be $40,730 for laboratory-based programmes and $23,390 for non-laboratory-based programmes.\n\nThe subsidy applies to both new and continuing eligible students and covers the normal duration of the programmes.\n\nStudents in need may still apply for assistance from the Student Finance Office under the Working Family & Student Financial Assistance Agency to help cover the remaining tuition fees payable.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399/images/20261119160849761.jpg",
-      "publishedAt": "2026-11-18T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399.html"
     }
   ]
 }
