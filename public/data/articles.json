@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T08:15:21.416Z",
-  "checkedAt": "2026-12-11T09:00:39.008Z",
+  "generatedAt": "2026-12-11T09:15:22.647Z",
+  "checkedAt": "2026-12-11T09:15:22.647Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "865fd5452990c7d9",
+      "title": "HK slips as US AI concerns fuel Asia selloff",
+      "excerpt": "Mainland stocks fell on Friday as renewed financing concerns over the US AI sector fuelled a fresh selloff in Asia…",
+      "fullText": "Mainland stocks fell on Friday as renewed financing concerns over the US AI sector fuelled a fresh selloff in Asia.\n\nIn Hong Kong, the benchmark Hang Seng Index ended trading for the day down 197 points, or 0.9 percent, to 22,227 on turnover of HK$214.3 billion.\n\nThe tech index rose 11 points, or 0.3 percent, to 3,560 while the China Enterprises Index inched seven points, or 0.1 percent, down to 7,533.\n\nOn the mainland, the Shanghai Composite Index fell 37 points, or 1.02 percent, to 3,615 on turnover of 464.94 billion yuan.\n\nThe Shenzhen Component Index fell 205 points, or 1.91 percent, to 10,589 on turnover of 510.27 billion yuan while the ChiNext Index fell 50 points, or 2.14 percent, to 2,289 on turnover of 223.14 billion yuan.\n\nThe CSI AI Index slid 2.4 percent while the semiconductor industry index declined four percent. Shanghai's tech-focused Star50 index dropped 2.8 percent.\n\n\"Markets are looking for signs that the fundamentals behind the AI trade remain intact,\" analysts at Founders Securities said in a note to clients. \"Indicators to watch include cloud providers' capex guidance and whether their free cash flow is improving.\"\n\nBefore that happens, the market will lack clear directions to trade on and investors will shift to companies with stronger cash flow, attractive valuations, and less crowded trades, they added.\n\nMeanwhile, mainland AI startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering, lending some support to sentiment.\n\nThe startup aims to file documents for the planned Shanghai listing by early February, Reuters reported on Thursday.\n\nIn Tokyo, the Nikkei share average finished just below its low for the day to be 2,249 points, or 3.8 percent, down at 57,564, with 207 of its 225 component shares declining and losses of 9.9 percent for semiconductor materials maker Resonac, 8.2 percent for chipmaker Kioxia and 4.1 percent for AI-focused startup investor SoftBank Group.\n\nThe 225 benchmark ended the week down four percent. The broader Topix shed 115 points, or 2.96 percent, at 3,779.\n\nIn Seoul, the Kospi plunged 286 points, or 5.36 percent, to end the day at 5,064 and the week down 3.8 percent, with falls of 5.89 percent for Samsung Electronics and 8.12 percent for SK hynix. (Agencies)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T09:02:21.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881179-20261211.htm"
+    },
     {
       "id": "1f3bbedd85878cab",
       "title": "US Senate in race to avoid government shutdown",
@@ -1017,17 +1028,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880818-20261209.htm"
-    },
-    {
-      "id": "bcbaf24fb1db4a4b",
-      "title": "Wall Street indices advance as tech rebounds",
-      "excerpt": "Wall Street's main indices closed higher on Tuesday, led by the Nasdaq as investors returned to technology stocks after recent…",
-      "fullText": "Wall Street's main indices closed higher on Tuesday, led by the Nasdaq as investors returned to technology stocks after recent declines while awaiting the US Federal Reserve's next policy decision on Wednesday.\n\nHeavyweight Nvidia gave up earlier gains to close down 0.8 percent for its fifth straight loss, but the AI chip leader slowed its declines after a more than 16 percent drop over the last four sessions.\n\n\"You've got a little bit of stabilisation in Nvidia after a four-day slide, and you're seeing the typical rotational churn in the markets right now when tech starts to catch a bid,\" said Garrett Melson, portfolio strategist at Natixis Investment Managers Solutions.\n\nBesides the rotation back into technology stocks, Melson said that \"a lot of investors are sitting on their hands until tomorrow's press conference\" led by Fed Chair Kevin Warsh. The US central bank is widely expected to end its two-day meeting with a 25-basis-point hike on Wednesday, according to the CME's FedWatch Tool.\n\nMelson said investors are waiting to see if there are changes to the dot plot, a chart of Fed policymakers' projections for interest rates in 2027.\n\n\"A lot of investors are pretty wary about what the signalling is going to be from the dots, as well as from what, if anything, we get from Warsh tomorrow,\" he said.\n\nAfter the Fed meeting, Wall Street participants will turn their focus to a consumer inflation report due on Thursday for more clues on the direction of interest rates.\n\nThe Dow Jones Industrial Average rose 318.19 points, or 0.6 percent, to 50,738.80, the S&P 500 gained 34.54 points, or 0.5 percent, to 7,257.08 and the Nasdaq Composite added 200.07 points, or 0.8 percent, to 24,026.11.\n\nSome of the S&P 500's biggest boosts from single stocks came from the technology sector, with Microsoft providing the biggest index-point advance with its 4 percent gain, followed by Apple, Amazon and Cisco Systems.\n\nCisco shares rose 5.8 percent for their fourth straight gain. US District Judge Robert Schroeder III ruled that Swedish technology company Sectra Communications cannot use artificial intelligence to review Cisco and Fortinet's software source code in a pair of US patent lawsuits, as courts weigh AI risks. Fortinet shares rose 9.6 percent.\n\nTesla shares lost 0.9 percent after BNP Paribas downgraded the electric vehicle maker to \"underperform\" from \"neutral.\" This added to its more than 10 percent loss on Monday after it terminated merger talks with SpaceX over valuation.\n\nJPMorgan Chase shares finished down 1 percent. The biggest US bank said it was investigating social media claims that it suffered a client data breach but that it had found no evidence to support them. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T22:29:14.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880814-20261209.htm"
     },
     {
       "id": "ac30f84af17bf01e",
