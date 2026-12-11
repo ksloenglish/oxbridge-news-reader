@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T06:15:22.313Z",
-  "checkedAt": "2026-12-11T06:30:25.347Z",
+  "generatedAt": "2026-12-11T06:45:20.632Z",
+  "checkedAt": "2026-12-11T06:45:20.632Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 8
+      "articleCount": 9
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "207048ef351b8e8a",
+      "title": "Wuxia game Phantom Blade Zero wins best action title",
+      "excerpt": "A Chinese mainland action role-playing game, rooted in wuxia worldbuilding and authentic martial-arts gameplay, landed a huge win on one…",
+      "fullText": "A Chinese mainland action role-playing game, rooted in wuxia worldbuilding and authentic martial-arts gameplay, landed a huge win on one of the industry's biggest stages.\n\n\"Phantom Blade Zero\", developed by Beijing-based S-Game, took home the best action game at The Game Awards 2026 in Los Angeles on Friday, becoming the nation's second AAA high production values title after \"Black Myth: Wukong\" to win the award.\n\nBeating a field of global contenders like Ace Combat 8, it ends the debate over whether Wukong's success was only a flash in the pan for the global push of China's AAA titles.\n\nDeveloped for over four years on a reported budget of 300 million to 400 million yuan, the game presents an original \"kungfupunk\" world where traditional Chinese kung fu meets a dark steampunk fantasy.\n\nPlayers control martial arts master \"Soul\" as he crosses blades with sorcery-altered swordsmen and monsters, wielding more than 30 weapons in action sequences co-developed with global martial arts icon Donnie Yen.\n\nThe game sold over four million copies across all platforms within its first three days of release.\n\nIt has also received a score of 88 from 60 global media outlets on the game review website Metacritic, the highest for a Chinese video game, and amassed over 250,000 reviews with 95 percent positive across all languages on Steam.\n\nFollowing \"Black Myth: Wukong\", \"Phantom Blade Zero\" also earned a TGA Game of the Year nomination, but ultimately lost to the industrial juggernaut \"GTA VI\". Still, a nomination in this highly-contested year placed it among the top releases in the global industry.\n\nIn the first half of 2026, overseas revenue from Chinese homegrown video games stood at US$12.37 billion, up 30.22 percent year on year, according to a report released by Gamma Data, a Chinese research institute specialising in the gaming industry.\n\nObservers believe the latest achievement of S-Game marks another milestone for China's rapidly growing video game industry, highlighting the growing global reach of homegrown titles and the industry's ambitions to move up the value chain in game development. (Xinhua)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T06:22:41.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881154-20261211.htm"
+    },
     {
       "id": "6c1c126c03fd5bce",
       "title": "Reckoning looms for Netanyahu on 2023 attack failures",
@@ -997,17 +1008,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880821-20261209.htm"
     },
     {
-      "id": "f67b2944ac550673",
-      "title": "Afghan strikes target Pakistan intelligence site",
-      "excerpt": "Afghanistan's Defence Ministry said on Wednesday its forces carried out airstrikes in Pakistan's Balochistan province in retaliation for Pakistani strikes…",
-      "fullText": "Afghanistan's Defence Ministry said on Wednesday its forces carried out airstrikes in Pakistan's Balochistan province in retaliation for Pakistani strikes on Monday night, killing or wounding 24 Pakistani intelligence officers and military personnel.\n\nThe ministry said the strikes, carried out at about 10.30pm local time, targeted a facility linked to Pakistan's Inter-Services Intelligence agency in the Nushki area of Balochistan province. The agency is the country's main military intelligence arm.\n\nThe Afghan ministry accused the targets of being involved in training Islamic State militants intent on destabilising Afghanistan and supporting exile Afghan groups that aim to return to the country and create insecurity.\n\n\"According to preliminary reports, the operation left 24 Pakistani intelligence and military officers, who had been repeatedly involved in conspiracies and plots against Afghanistan, killed or wounded,\" Afghanistan's Defence Ministry said in English on X, adding that Pakistani military facilities sustained significant damage.\n\nAfghanistan said if Pakistani forces \"once again attempt to violate Afghanistan's territory, they will face an even stronger response.\"\n\nReuters could not independently confirm the details of the latest strikes, which have reignited tensions between the neighbours after repeated cross-border skirmishes since early last year. Pakistan's military did not immediately respond to a request for comment early on Wednesday.\n\nThe latest strikes followed Saturday's attack on the Reko Diq copper-gold mine project in Pakistan's Balochistan province, operated by Canada's Barrick Mining, which killed eight people, including two South Africans and an Australian. The separatist Baloch Liberation Front claimed responsibility.\n\nPakistan said its airstrikes on Afghanistan killed more than three dozen militants linked to the attack. Pakistani Information Minister Attaullah Tarar said in a statement on Tuesday those killed included Sudais Baloch, whom he accused of acting as a liaison between India's external intelligence agency and Afghanistan's Taliban rulers.\n\nIndia denied the allegations and urged Pakistan to address its internal problems rather than blame others. New Delhi also condemned the Pakistani airstrikes.\n\nIndia's Foreign Ministry did not immediately respond to a request for comment early on Wednesday.\n\nPakistan, which like India is a nuclear-armed nation, helped establish the Afghan Taliban in the early 1990s and initially welcomed its return to power in 2021. But relations have deteriorated over Islamabad's accusations that Kabul provides safe haven to militants responsible for attacks inside Pakistan.\n\nIslamabad has repeatedly accused Kabul of harbouring Pakistani Taliban and Baloch separatist militants. Afghanistan denies the allegations and accuses Pakistan of sheltering Islamic State militants, a charge Islamabad rejects.\n\nThe neighbours have engaged in repeated cross-border clashes since October 2025, with fighting escalating earlier this year and killing hundreds. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T23:51:44.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880824-20261209.htm"
-    },
-    {
       "id": "3bc46f1a28d6ce75",
       "title": "US indicts Megaspeed intermediary in Nvidia case",
       "excerpt": "The US Justice Department on Tuesday announced charges against a Chinese national who allegedly coordinated the illegal shipment of Nvidia…",
@@ -1404,17 +1404,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880424-20261205.htm"
     },
     {
-      "id": "ea48e590077b9845",
-      "title": "Twenty-six killed in Fujian expressway tunnel fire",
-      "excerpt": "A blaze in a tunnel on an expressway in Fujian killed at least 26 people who were trapped after a…",
-      "fullText": "A blaze in a tunnel on an expressway in Fujian killed at least 26 people who were trapped after a truck caught fire, mainland media reported on Saturday.\n\nAround 11.50 pm on Friday, \"a heavy duty semi-trailer truck caught fire, trapping vehicles and people\" in the Jikeng tunnel on the Shenyang-Haikou expressway in Fujian province, broadcaster CCTV reported.\n\nIt said that 26 people were found trapped on site, with 22 showing \"no signs of life\".\n\nFour people were taken to hospital for treatment, CCTV reported citing \"relevant departments\". Xinhua news agency later said the death toll in the tunnel incident had risen to 26. (AFP)\n\nEdited by Robert Kemp",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T03:01:58.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880402-20261205.htm"
-    },
-    {
       "id": "c4ae693d18439a9c",
       "title": "Delivery robots are learning sidewalk manners",
       "excerpt": "Serve Robotics' Shared-Space Foundation Model helps delivery robots learn sidewalk etiquette, with CEO Ali Kashani reporting 20% faster moves in…",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261120/20261120_113135_264.html"
+    },
+    {
+      "id": "aa2d72d998547d31",
+      "title": "Govt to fund sub-degree progs",
+      "excerpt": "The Education Bureau announced today that the Study Subsidy Scheme for Designated Professions/Sectors will subsidise 2,196 places in 35 sub-degree…",
+      "fullText": "The Education Bureau announced today that the Study Subsidy Scheme for Designated Professions/Sectors will subsidise 2,196 places in 35 sub-degree programmes at five post-secondary institutions for the 2027/28 academic year.\n\nThe programmes span seven disciplines facing strong manpower demand: architecture and engineering, computer science, creative industries, healthcare, sports and recreation, testing and certification, and tourism and hospitality.\n\nAnnual subsidies for the 2027/28 academic year will be $40,730 for laboratory-based programmes and $23,390 for non-laboratory-based programmes.\n\nThe subsidy applies to both new and continuing eligible students and covers the normal duration of the programmes.\n\nStudents in need may still apply for assistance from the Student Finance Office under the Working Family & Student Financial Assistance Agency to help cover the remaining tuition fees payable.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399/images/20261119160849761.jpg",
+      "publishedAt": "2026-11-18T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399.html"
     }
   ]
 }
