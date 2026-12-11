@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T23:45:21.372Z",
-  "checkedAt": "2026-12-10T23:45:21.372Z",
+  "generatedAt": "2026-12-11T00:00:36.818Z",
+  "checkedAt": "2026-12-11T00:00:36.818Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 12
+      "articleCount": 13
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 10
+      "articleCount": 9
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "3e31b77204a99cf3",
+      "title": "Rushdie attacker gets 10 more years in prison",
+      "excerpt": "The American-Lebanese man who attacked novelist Salman Rushdie with a knife in 2022 was sentenced on Thursday to an additional…",
+      "fullText": "The American-Lebanese man who attacked novelist Salman Rushdie with a knife in 2022 was sentenced on Thursday to an additional 10 years in prison on federal terror charges.\n\nHadi Matar, 29, is already serving a 25-year sentence after he was convicted at the state level of attempted murder and assault for the stabbing, which left Rushdie blind in one eye.\n\nThe assault at a New York cultural festival came three decades after Iran put a bounty on his head for his depiction of the Prophet Mohammed in his 1988 book \"The Satanic Verses,\" deemed blasphemous by some Muslims.\n\nProsecutors said that Matar had followed that fatwa calling for Rushdie's execution, first issued in 1989 by the late Iranian leader Ayatollah Ruhollah Khomeini.\n\nHe was found guilty earlier this year of terror offences, including supporting the Lebanese militant group Hezbollah.\n\nMatar will spend a total of 35 years in prison following Thursday's sentencing, Barbara Burns, a spokesperson for the US Attorney's Office for the Western District of New York, told AFP.\n\nA federal judge sentenced him to 30 years for the terror charges, ten of which he will serve after his 25-year state sentence, Burns said. The rest of the prison-term will be served concurrently.\n\n\"Today's sentence reflects the seriousness of his crimes and sends a clear message: those who commit acts of terrorism or provide support to terrorist organisations will be found, prosecuted, and held fully accountable,\" said US Attorney Michael DiGiacomo.\n\nHe said that Matar \"spent years embracing and promoting a terrorist cause before attempting to carry out a brutal act of violence in furtherance of a fatwa endorsed by Hezbollah.\"\n\nRushdie, 79, told AFP in an interview in November that he was initially unable to write fiction after the stabbing, which he recounted in his 2024 memoir \"Knife.\"\n\n\"It became clear to me that in order to get back to my normal life, I had to deal with this abnormal event,\" said Rushdie, who wears a dark glasses lens to conceal the loss of a right eye.\n\nOver the years, Rushdie had defied a multitude of death threats that turned him into a global symbol of freedom of speech.\n\nHe lived in seclusion in London for a decade after the 1989 fatwa, but for the past 20 years – until the attack – lived relatively normally in New York. (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T23:48:56.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881115-20261211.htm"
+    },
+    {
+      "id": "82ebb8be904c07c7",
+      "title": "US House demands end to Iran war in rebuke to Trump",
+      "excerpt": "The US House of Representatives voted on Thursday to demand an end to President Donald Trump's war with Iran, delivering…",
+      "fullText": "The US House of Representatives voted on Thursday to demand an end to President Donald Trump's war with Iran, delivering a fresh, largely symbolic rebuke in the first congressional verdict on the conflict since his party's crushing midterm defeat.\n\nThe resolution passed by 213 votes to 208, with four Republicans joining Democrats to challenge the president over a war now in its tenth month.\n\nThe bipartisan measure, championed by Republican Thomas Massie and Democrat Ro Khanna, directs Trump to withdraw US forces from hostilities against Iran unless Congress explicitly authorises military action.\n\nIt allows military operations necessary to defend the United States or its allies from imminent attack.\n\nBut because it is a concurrent resolution, the measure does not go to Trump's desk for signature and its legal force remains disputed.\n\nCongress delivered a similar rebuke in June when both chambers adopted a resolution demanding an end to the war, which began with US and Israeli strikes against Iran in February.\n\nThe White House has argued that such resolutions unconstitutionally restrict the president's authority as commander-in-chief.\n\nThursday's vote was the first test of congressional opposition to the war since Democrats swept November's midterm elections, winning control of both chambers from January.\n\n\"This is not a partisan question. It is a constitutional one,\" Democratic congressman Gregory Meeks said in remarks prepared for the debate.\n\n\"The American people deserve relief. Our troops deserve to come home.\"\n\nMeeks accused Trump of prolonging an unauthorised conflict that has killed American service members and driven up living costs.\n\nThe vote came as Democrats also pressed to restrict funding for offensive operations against Iran during negotiations to avert a US government shutdown.\n\nThe war has disrupted global energy markets and plunged the wider Middle East into violence, with US and Iranian forces enforcing competing restrictions on shipping through the Strait of Hormuz.\n\nOn Thursday, the International Monetary Fund said Iran's seaborne oil exports had effectively fallen to zero under a US naval blockade, while inflation in the country had exceeded 80 percent for seven months.\n\nDespite months of fighting and diplomatic efforts, no lasting settlement has been reached. (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T23:42:38.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881113-20261211.htm"
+    },
+    {
+      "id": "0bbb55ea7ef9bc7e",
+      "title": "Bournemouth made to wait for Europa League last 16",
+      "excerpt": "Bournemouth missed the chance to book a last-16 place in the Europa League losing 3-2 to Viktoria Plzen on Thursday…",
+      "fullText": "Bournemouth missed the chance to book a last-16 place in the Europa League losing 3-2 to Viktoria Plzen on Thursday, while AC Milan boosted their knock-out stage hopes by brushing aside sorry Sunderland.\n\nMarco Rose's Cherries saw their 12-match unbeaten run ended by Hull last weekend and they slipped to a second straight home defeat to lose their 100-per cent record in their maiden European campaign.\n\nBournemouth drop from first to fourth in the standings, one point behind new leaders Juventus, who thrashed Hapoel Beer Sheva 5-1.\n\n\"We didn't show the energy we had shown in other matches,\" midfielder Lewis Cook told TNT Sports.\n\n\"The games come thick and fast and we will try to turn it around. We've done really well this season but we have to keep going.\"\n\nThe English club forged ahead in only the sixth minute as Eli Kroupi jinked inside a defender and slotted home his first goal of an injury-disrupted season.\n\nPlzen equalised just 11 minutes later when Czech Republic international Christophe Kabongo tapped into an empty net after Patrik Hrosovsky's shot hit the post.\n\nThe home team restored their lead five minutes before half-time, though, through Amine Adli's leaping header.\n\nBut the away side bounced back again, in the first minute after the restart, thanks to Filip Prebsl's superb volley.\n\nPlzen then moved in front for the first time when teenager Tobias Paliscak curled into the top corner midway through the second half.\n\nMilan made it back-to-back Europa League victories to climb to 14th spot, just three points outside the top eight, by downing Sunderland 3-0.\n\nThe seven-time European champions never looked back after Goncalo Ramos's thumping long-range strike gave them an early advantage.\n\nFurther first-half goals from Ardon Jashari and 18-year-old Francesco Camarda killed off a sorry Sunderland who slipped to 22nd and are facing a fight just to reach the knock-out play-off round.\n\n\"I think we are improving a lot, some things are coming fast, results are happening now, but again I want to warn my players and fans, that it won't be like that all the time,\" said Milan coach Ruben Amorim.\n\nEarlier, Luciano Spalletti's Juve eased to their fifth win from six league-phase matches.\n\nJeff Ekhator tapped Juve in front from close range in the first minute in Bucharest, before Nicolas Gonzalez doubled the lead only six minutes later after Hapoel gave the ball away in calamitous fashion.\n\nRandal Kolo Muani killed the game as a contest just after the half-hour mark with a fine finish, and Ekhator slotted in his second early in the second period.\n\nFrance forward Kolo Muani completed a double with his fifth goal in the competition this season, before Joao Victor's late consolation for Israel's Hapoel.\n\nLast season's Conference League winners Palace, who are bottom of the Premier League this term, sit 13th in the table after a 2-2 draw at Polish club Jagiellonia.\n\nJorgen Strand Larsen fired Palace ahead in the 16th minute after Jagiellonia failed to clear a corner, but the hosts hit back through Ousmane Sow's header.\n\nJagiellonia grabbed the lead in the fifth minute of first-half added time, as Kajetan Szmyt calmly converted a penalty awarded for a foul by Anan Khalaili.\n\nBut Thomas Frank's visitors levelled in the 64th minute through Eddie Nketiah's superb header from substitute Jean-Philippe Mateta's cross.\n\nBayer Leverkusen sit second in the table, one point behind Juve and ahead of third-placed Benfica on goal difference, after a 4-0 home win over Besiktas in which Jarell Quansah scored twice.\n\nBenfica made short work of OFI Crete in Lisbon, cruising to a 6-1 victory in Lisbon.\n\nIn the Conference League, Brighton ended Monaco's 100-percent start despite blowing a two-goal lead to draw 2-2.\n\nIbrahim Osman and Yasin Ayari scored in either half to put Brighton in command, but Edan Diop scored twice in the space of three minutes to keep Monaco top ahead of surprise packages Sint-Truidense on goals scored. (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T23:41:02.000Z",
+      "source": "RTHK English — Sport",
+      "sourceFeed": "rthk-sport",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881112-20261211.htm"
+    },
     {
       "id": "b018abfd3ea70894",
       "title": "Bye bye, American Pie: Don McLean dead at 81",
@@ -909,25 +942,14 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880809-20261209.htm"
     },
     {
-      "id": "dc9a2bddf082909a",
-      "title": "AfD forms first far-right German state govt since WWII",
-      "excerpt": "The anti-immigrant Alternative for Germany (AfD) party took power in the eastern state of Saxony-Anhalt on Tuesday, giving the far…",
-      "fullText": "The anti-immigrant Alternative for Germany (AfD) party took power in the eastern state of Saxony-Anhalt on Tuesday, giving the far right control of a regional government in Germany for the first time since World War Two.\n\nChancellor Friedrich Merz said victory for a party whose regional branch is classified as extremist far right by security authorities marked \"a profound turning point for our country\" but said Germany was a stable country that would defend its democracy.\n\nThe regional parliament elected 36-year-old Ulrich Siegmund as state premier in a second round of voting after a secret ballot in which at least five unknown lawmakers from other parties gave him their votes.\n\nAs the speaker announced that Siegmund had won 44 votes in the 83-seat assembly, loud cheers from the AfD benches broke out. Siegmund was forced to wait several minutes before taking the oath of office as a fire alarm went off in the building.\n\nThe election was the culmination of a triumphant ascent for Siegmund, who led the AfD to its best-ever result in the state election in September, taking almost 44 percent of the vote.\n\n\"There is nothing to fear. We are democrats,\" Siegmund said after the vote. \"We want to move forward together democratically and on equal footing with all stakeholders in this country. My hand is extended.\"\n\nThe result was another setback for Merz's unpopular government in Berlin and is likely to intensify debate over the mainstream parties' long-standing \"firewall\" policy of refusing cooperation with the AfD.\n\nMerz said he understood that many people were afraid but said Germany's institutions were \"vigilant and capable of defending themselves\" and said he expected the new government to respect Germany's democratic order.\n\n\"We have the means to uphold and protect the freedom and rights of all citizens,\" he said in a statement.\n\nThe AfD, which has built up a solid lead over Merz's conservatives in opinion polls, sees Saxony-Anhalt, a state of some 2 million people in the formerly communist east, as a first step towards winning national power in an election due in 2029.\n\n\"This is a historic moment,\" party co-leader Alice Weidel said on social media after the vote, which she watched from the gallery.\n\nThe AfD rejects accusations that it is anti-democratic, accusing mainstream parties and institutions of trying to shut out alternative voices and not respecting the party's landslide victory in September.\n\nWith the far-right Vox party among the winners of last month's Spanish election and France, Poland and Italy all voting in the next 12 months, the AfD's victory underscored the prospect of a right-wing wave across Europe.\n\nItaly's right-wing League party congratulated Siegmund, and Kirill Dmitriev, special envoy of Russian President Vladimir Putin, also welcomed the victory, describing the AfD as \"the most popular and pragmatic party in Germany\".\n\nCharlotte Knobloch, one of Germany's best-known Jewish community leaders and a survivor of the Nazi Holocaust, who was present in parliament, said before the vote that a Siegmund victory would be \"the beginning of the end\".\n\nThe AfD has been designated as a \"confirmed right-wing extremist\" organisation in Saxony-Anhalt by the state's chapter of Germany's BfV security agency, and it is contesting in court a similar designation at the national level.\n\nThe outgoing state premier, Sven Schulze from Merz's mainstream conservative party, was close to tears as he denounced the five unknown lawmakers who had defied party orders to give Siegmund their votes.\n\n\"I can't imagine how anyone could look their children in the eye, knowing they were involved in it,\" he said.\n\nFirmly against immigration and sceptical about the European Union, the AfD puts emphasis on a specific form of German cultural identity that its critics say amounts to ethnic nationalism incompatible with the values of the postwar federal republic.\n\nSiegmund, who has promised action to constrain the state security agency, rejects the far-right label and accuses the security services of political interference, saying the AfD's election success shows broad public support for its policies. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T23:08:05.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880800-20261209.htm"
-    },
-    {
       "id": "3bc46f1a28d6ce75",
       "title": "US indicts Megaspeed intermediary in Nvidia case",
       "excerpt": "The US Justice Department on Tuesday announced charges against a Chinese national who allegedly coordinated the illegal shipment of Nvidia…",
       "fullText": "The US Justice Department on Tuesday announced charges against a Chinese national who allegedly coordinated the illegal shipment of Nvidia chips to China using front firms for Megaspeed and Chinese companies.\n\nShuwei \"Sam\" Shao was named in a superseding indictment in an existing case brought in March against employees of US company Super Micro Computer who allegedly collaborated to direct state-of-the-art chips for artificial intelligence to China.\n\nThe alleged conspiracy included the use of \"dummy\" servers to pass US inspections – fake replicas of servers containing chips that had already been shipped to China.\n\nShao was alleged to have collaborated with co-conspirators to provide false addresses for the servers after Super Micro Computer placed a compliance hold on transactions with Megaspeed in February 2025, according to the indictment.\n\nBesides naming Shao for the first time, Tuesday's updated indictment also focuses on the role of Megaspeed, the Singapore-based company led until 2025 by Alice Huang, who had an affair with Nvidia CEO Jensen Huang.\n\nShao, 52, a Chinese citizen, allegedly \"coordinated the shipment of Nvidia GPUs to China and used his companies as a front to conceal that server orders he placed were on behalf of Megaspeed and customers in China,\" Attorney General Todd Blanche said in a press release that described Shao as a fugitive.\n\nThe US Department of Justice also named Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang, who were previously indicted for conspiring to divert about US$2.5 billion worth of servers with Nvidia chips to China without a licence.\n\nAll three are charged with conspiring to violate export controls, smuggle goods and defraud the United States.\n\nAlice Huang's name does not appear in the indictment.\n\nMegaspeed, which was not charged in the case, did not immediately respond to a request for comment. Last month, the company said in a statement that it conducts \"legitimate and lawful business\" and maintains frameworks to comply with US export control requirements and other applicable laws. (Agencies)\n\nEdited by Cecil Wong",
       "imageUrl": null,
       "publishedAt": "2026-12-08T22:41:59.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880818-20261209.htm"
     },
     {
@@ -1459,17 +1481,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880248-20261204.htm"
     },
     {
-      "id": "63e5d8db30c87c57",
-      "title": "Tiger struggles to 77 in return to competitive golf",
-      "excerpt": "Tiger Woods struggled on Thursday in his long-awaited return to competitive golf, firing a five-over-par 77 in the first round…",
-      "fullText": "Tiger Woods struggled on Thursday in his long-awaited return to competitive golf, firing a five-over-par 77 in the first round of the Hero World Challenge.\n\nThe 15-time major winner, who had not played a top-level event since missing the cut at the 2024 British Open, showed flashes of his once-mighty form with birdies on two of the last four holes.\n\n\"I haven't played in over two years so it was nice to actually get out there and do that again,\" Woods said.\n\n\"You forget certain things and I've been away from it for a long time. But it's good to be out there. Shooting a couple of hockey sticks (77) is not very good but I did some really good things too.\"\n\nWoods, who hosted the 20-player invitational event at Albany Golf Club in the Bahamas, fired six bogeys, three birdies and a closing double bogey to stand last and 12 strokes adrift of leader Matt Fitzpatrick of England.\n\n\"I felt like I was racing all day. But that's just part of the deal. The more I play, the better I'll get,\" Woods said. \"It's testing the limits physically and also I need to hit shots better.\n\n\"It's a lot easier walk when you are shooting 66s and 65s instead of doing what I did today.\n\n\"If I can do the right things like I did for a little bit here and there, I need to do that a little more consistently. I'm feeling off. I know what the fixes are. I need to go with those and trust that's what the fix is. I certainly did not do that.\"\n\nWoods, who turns 51 later this month, has made multiple comebacks from back and leg injuries in his career, the latest after a break from golf to focus on his personal health.\n\nIn 2024 and 2025, Woods underwent his sixth and seventh back surgeries as well as another operation to repair a torn Achilles tendon.\n\nHe had been planning to play in this year's Masters but crashed his vehicle in Florida last March and was arrested on suspicion of driving under the influence.\n\nShortly after, Woods announced he was stepping away from golf to seek treatment.\n\nWhile his stride was improved from his 2024 difficulties, Woods still displayed an awkward gait at times as he strolled the island layout.\n\nWoods, whose 82 PGA Tour triumphs share the all-time record with Sam Snead, opened with a bogey after finding a left bunker off the first tee.\n\nHe bounced back with a tap-in birdie at the par-five third hole but stumbled again with a bogey at the par-five sixth after sending his tee shot left into a sandy native area.\n\nWoods then reeled off three bogeys in a row. He missed a par putt from just inside 10 feet to take a bogey at the par-three eighth, found a greenside bunker on the way to bogey at the par-five ninth and found the native area with his first two shots to begin the back nine on the way to his fifth bogey in 10 holes.\n\nAt 14, Woods missed the green with his approach on the way to another bogey but answered at the par-five 15th with a birdie.\n\nAt the par-three 17th, Woods drained a 47-foot birdie putt to excite the crowd and deliver a flash of the skills that once dominated the sport.\n\nWoods, however, missed the green with his approach at the 18th and missed a three-foot putt to make double bogey at the last.\n\nWoods played alongside two-time major winner Justin Thomas.\n\n\"I had forgotten how fast twosomes are. It's quick,\" Woods said. \"JT and I, we didn't talk all day because he was hitting it one way and I was hitting it the other.\" (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T00:15:48.000Z",
-      "source": "RTHK English — Sport",
-      "sourceFeed": "rthk-sport",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880266-20261204.htm"
-    },
-    {
       "id": "e6752a4c13ab18c9",
       "title": "Holiday shopping data and how to delete it before year's end",
       "excerpt": "Data brokers collect your holiday shopping habits from Amazon, Target and Walmart, fueling personalized ads and phishing scams. Here's how…",
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261119/20261119_150237_399.html"
-    },
-    {
-      "id": "b060752a678fb71c",
-      "title": "Working Holiday Scheme signed",
-      "excerpt": "Hong Kong and Chile today signed an agreement to establish a bilateral Working Holiday Scheme (WHS) for their youth. Secretary…",
-      "fullText": "Hong Kong and Chile today signed an agreement to establish a bilateral Working Holiday Scheme (WHS) for their youth.\n\nSecretary for Labour & Welfare Chris Sun and Minister of Foreign Affairs of Chile Francisco Pérez Mackenna signed the agreement on the sidelines of the 33rd Asia-Pacific Economic Cooperation Economic Leaders’ Meeting in Shenzhen. Chief Executive John Lee and President of Chile José Antonio Kast witnessed the signing.\n\nWelcoming the agreement, Mr Sun said: “Chile is Hong Kong’s first WHS partner in Latin America. The scheme will provide young people from Hong Kong and Chile with opportunities to broaden their horizons and gain first-hand experience of living and working in a different cultural environment.”\n\nMr Pérez Mackenna said: “We are pleased to provide young people from Chile and Hong Kong with new opportunities to experience life in each other’s communities. Hong Kong’s unique blend of Eastern and Western cultures, international outlook and dynamic economy will offer Chilean youth an enriching experience. We also look forward to welcoming young people from Hong Kong to discover Chile’s rich culture, warm hospitality and natural beauty, thereby strengthening mutual understanding and people-to-people ties.”\n\nUnder the agreement, successful applicants can stay for up to 12 months in either Hong Kong or Chile. Participants may take up employment to finance their stay or enrol in short-term courses, subject to an annual quota of 100 places for each side.\n\nThis marks the 15th Working Holiday Scheme Hong Kong has established since 2001. Similar arrangements are already in place with New Zealand, Australia, Ireland, Germany, Japan, Canada, Korea, France, the United Kingdom, Austria, Hungary, Sweden, the Netherlands and Italy.\n\nOver 109,000 Hong Kong youths have benefited from these schemes to date. Details on visa application procedures will soon be available on the websites of the Immigration Department and Chile’s National Migration Service .",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261118/20261118_182002_711/images/20261118201828222.jpg",
-      "publishedAt": "2026-11-17T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261118/20261118_182002_711.html"
     }
   ]
 }
