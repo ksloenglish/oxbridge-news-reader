@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T11:30:33.102Z",
-  "checkedAt": "2026-12-11T11:30:33.102Z",
+  "generatedAt": "2026-12-11T11:45:21.780Z",
+  "checkedAt": "2026-12-11T11:45:21.780Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "ba05b05c6aa8eae4",
+      "title": "Unregistered injections seized, 1 arrested",
+      "excerpt": "A medical centre manager was arrested and unregistered injections were seized during a two-day crackdown in Yau Tsim Mong, health…",
+      "fullText": "A medical centre manager was arrested and unregistered injections were seized during a two-day crackdown in Yau Tsim Mong, health authorities said.\n\nThe Department of Health said officers found 250 unregistered injections, including weight-loss jabs, at a medical centre in Mong Kok on Friday, and arrested a 61-year-old woman.\n\nIt followed a raid on a beauty parlour a day earlier in Tsim Sha Tsui during which more than 200 vials of suspected unregistered pharmaceutical products were seized.\n\nOfficials said the two businesses did not appear to be linked.\n\nThey also said they searched two other premises in their operation and no irregularities were found.\n\nNo complaints of adverse reactions have been received so far, but Frank Chan, head of the department’s strategic initiatives and regulatory compliance office, warned that unregistered products may be of unknown origin and quality.\n\n\"We have seen that some of the products we have seized require cold-chain storage, but they weren’t kept in refrigerators,\" he said.\n\n\"We are very worried that if drugs requiring cold-chain storage are not kept in refrigerators, their quality and efficacy will be affected.\n\n\"What we are even more concerned about is that if the products do not come through lawful sources, or are unregistered when they come to Hong Kong and are contaminated, members of the public may be at risk of bacterial infection after inoculation, and in serious cases leading to sepsis and death.\"\n\nThe department urged the public to check packaging for a Hong Kong registration number – a five-digit number prefixed by \"HK\" that can be verified online.\n\nIt also advised people to consult registered doctors or dentists before any injection treatment, and to ask for receipts or registration proof if in doubt.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T11:30:31.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881201-20261211.htm"
+    },
     {
       "id": "c8f966f2507fd9d0",
       "title": "Cyberattack disrupts major financial company",
@@ -962,17 +973,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261209/20261209_190244_071.html"
-    },
-    {
-      "id": "9d8feb5e7057eb76",
-      "title": "Burst water pipe floods To Kwa Wan streets",
-      "excerpt": "A number of streets in To Kwa Wan were flooded on Wednesday after a water pipe burst on Chatham Road…",
-      "fullText": "A number of streets in To Kwa Wan were flooded on Wednesday after a water pipe burst on Chatham Road North.\n\nIn a social media post, the Water Supplies Department said the pipe was a fresh water supply main with a diameter of 300 millimetres.\n\nIt said fresh water supply was not affected following water supply dispatch.\n\nThe department said its staff members had rushed to the scene to shut off the water valve and clear the site.\n\nAll lanes of Chatham Road North towards Kowloon City – between San Lau Street and Chi Kiang Street – had been closed to traffic due to the water pipe burst.\n\nThe Transport Department said affected bus routes had to be diverted and urged motorists to use alternative routes.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T15:06:57.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880942-20261209.htm"
     },
     {
       "id": "975a58d57d2c6516",
