@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T08:15:21.358Z",
-  "checkedAt": "2026-12-12T08:15:21.358Z",
+  "generatedAt": "2026-12-12T08:30:34.826Z",
+  "checkedAt": "2026-12-12T08:30:34.826Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -247,6 +247,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/google-ai-helps-fight-resistant-cancer-cells-lab"
+    },
+    {
+      "id": "713025babf24adaa",
+      "title": "First drug approval expected soon",
+      "excerpt": "Secretary for Health Prof Lo Chung-mau said today that the Department of Health's Drug Office and the Centre for Medical…",
+      "fullText": "Secretary for Health Prof Lo Chung-mau said today that the Department of Health's Drug Office and the Centre for Medical Product Regulation (CMPR) are reviewing applications, and that the first drug approval under the new primary evaluation system could occur within months.\n\nSpeaking at a media session after appearing on a radio programme this morning, Prof Lo said Hong Kong has launched the initial phase of its primary evaluation system, covering new indications and some new preparations, with plans to achieve full implementation of the system in or before 2030.\n\nHe explained that the \"1+\" registration mechanism and the primary evaluation system, coupled with the establishment of the CMPR and the appointment of its Controller, enable Hong Kong’s drug regulation and approvals to go faster, allowing patients to benefit from advanced therapeutics and diagnostics much earlier than before.\n\n“With more drug and device registration, there are more choices for our patients and at the same time for our healthcare professionals,\" he added. \"In the end, this will be translated into lower cost.\"",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261212/20261212_141752_634/images/20261212155443152.jpg",
+      "publishedAt": "2026-12-11T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261212/20261212_141752_634.html"
     },
     {
       "id": "b8499b92d023826b",
@@ -1094,17 +1105,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/laos/2026/12/09/laos-mekong-arsenic-water-safety/"
-    },
-    {
-      "id": "344d05ed09672818",
-      "title": "Wang Fuk Court app scam flagged",
-      "excerpt": "The Social Welfare Department (SWD) has alerted Wang Fuk Court residents to a fraudulent messaging app account purporting to be…",
-      "fullText": "The Social Welfare Department (SWD) has alerted Wang Fuk Court residents to a fraudulent messaging app account purporting to be associated with the department.\n\nBearing the department’s logo, the scam account falsely claims to represent an SWD staff member, attempting to lure Wang Fuk Court residents into responding to its messages or clicking on unknown hyperlinks intended to steal their personal and bank account information.\n\nThe SWD emphasises that the account has no connection with the department, and it has referred the case to the Police for follow-up.\n\nWang Fuk Court residents are advised not to respond to any messages from the fake account, nor should they send any personal information.\n\nAnyone who has provided personal information through the fraudulent app should contact Police. Call 2343 2255 for enquiries.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_190352_613/images/20261210194202377.jpg",
-      "publishedAt": "2026-12-09T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_190352_613.html"
     },
     {
       "id": "dc1145bb9b919533",
