@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T08:00:33.994Z",
-  "checkedAt": "2026-12-12T08:00:33.994Z",
+  "generatedAt": "2026-12-12T08:15:21.358Z",
+  "checkedAt": "2026-12-12T08:15:21.358Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 16
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -95,6 +95,17 @@
   ],
   "articles": [
     {
+      "id": "077feb0f62e84e6d",
+      "title": "Brands and products expo opens with 'rich rewards' vow",
+      "excerpt": "Crowds gathered at Victoria Park on Saturday for the opening of the annual Hong Kong Brands and Products Expo, a…",
+      "fullText": "Crowds gathered at Victoria Park on Saturday for the opening of the annual Hong Kong Brands and Products Expo, a 24-day event featuring 11 themed zones and more than 900 booths.\n\nOrganised by the Chinese Manufacturers’ Association of Hong Kong, this year’s expo includes zones dedicated to ginseng, dried seafood and soup packs; beauty and healthcare; and living and household goods.\n\nThe first day featured the expo’s diamond jubilee lucky bag promotion, with limited HK$1 lucky bags – including abalone, lingzhi or hairy crab sets – going on sale in small quantities on a first-come, first-served basis.\n\nAmong those waiting was a visitor, Wan, who said she had been queuing since Friday night in the hope of snagging one of the limited HK$1 lucky bags.\n\n\"I only brought a small cart so I won't be able to buy too much,\" she said.\n\nAnother visitor, Hung, said he arrived around 7am just for fun to see whether he could grab a lucky bag.\n\n\"I also want to buy a gas water heater. It is the Brands and Products Expo so I decided to check it out,\" he said.\n\n\"I checked the prices and it should be about HK$10,000.\"\n\nSpeaking at the opening ceremony, association president Wingco Lo said exhibitors had prepared a wide range of discounts and special offers.\n\n\"To give back to the public, exhibitors have prepared massive discounts and offers this year, and organisers have arranged rich rewards worth more than HK$4 million in total, using real offers to thank everyone for their support over the years,\" he said.\n\nLo added that this year’s expo also introduces new technology, including three artificial intelligence robots that will interact with visitors.\n\nChief Executive John Lee also officiated at the opening ceremony and later visited the stalls, buying more than HK$3,400 worth of goods.\n\nLee said he had purchased items including noodles, dried shiitake mushrooms and meatballs at his wife’s request.\n\nHe described his shopping trip as fruitful and said the expo marked the beginning of a series of festive events in the city, including WinterFest and the New Year countdown show.\n\nThe expo is open daily from 11am to 9pm, with the final day on January 4 closing an hour earlier at 8pm.\n\nEdited by Azam Khan",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T07:54:33.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881267-20261212.htm"
+    },
+    {
       "id": "fd865eae5781b398",
       "title": "Celtics down Spurs to deny Wemby yet another NBA Cup",
       "excerpt": "Paul George scored 22 points to spark the Boston Celtics over San Antonio 94-84 in the NBA Cup final, delivering…",
@@ -107,9 +118,9 @@
     },
     {
       "id": "65c62053dcd31cdf",
-      "title": "At least 300 injured in blasts at Serbian factory",
-      "excerpt": "Overnight blasts at a Serbian military explosives factory near the country's capital injured at least 300 people, a Belgrade hospital…",
-      "fullText": "Overnight blasts at a Serbian military explosives factory near the country's capital injured at least 300 people, a Belgrade hospital doctor told state television RTS on Saturday, with an official saying some deaths were feared.\n\n\"During the first wave, we received around 300 patients,\" said a doctor, Vladimir Arsenijevic, after the blasts southwest of the capital. An emergency services official said some fatalities were feared.\n\nThe blasts at the explosives factory, less than 30 kilometres from Belgrade, forced the evacuation of residents.\n\nThe blast occurred around 3.30am at a Prva Iskra factory warehouse in the town of Baric. Several smaller explosions followed the first. Local media published photos of a huge fire at the scene.\n\nN1 television reported that the local seismology institute registered a tremor from the blast.\n\nEmergency services sent teams as the blast shattered houses in the vicinity.\n\nEmergency official Luka Causic said, “there is hardly a house that wasn’t damaged.” (Agencies)\n\nEdited by Azam Khan",
+      "title": "At least 700 injured in blasts at Serbian factory",
+      "excerpt": "Overnight blasts at a Serbian military explosives factory near the country's capital injured at least 700 people, a Belgrade hospital…",
+      "fullText": "Overnight blasts at a Serbian military explosives factory near the country's capital injured at least 700 people, a Belgrade hospital doctor told state television RTS on Saturday, with an official saying some deaths were feared.\n\n\"During the first wave, we received around 300 patients,\" said a doctor, Vladimir Arsenijevic, after the blasts southwest of the capital. An emergency services official said some fatalities were feared.\n\nThe blasts at the explosives factory, less than 30 kilometres from Belgrade, forced the evacuation of residents.\n\nThe blast occurred around 3.30am at a Prva Iskra factory warehouse in the town of Baric. Several smaller explosions followed the first. Local media published photos of a huge fire at the scene.\n\nN1 television reported that the local seismology institute registered a tremor from the blast.\n\nEmergency services sent teams as the blast shattered houses in the vicinity.\n\nEmergency official Luka Causic said, “there is hardly a house that wasn’t damaged.” (Agencies)\n\nEdited by Azam Khan\n\n_____________________________\nLast updated: 2026-12-12 HKT 16:08",
       "imageUrl": null,
       "publishedAt": "2026-12-12T07:19:58.000Z",
       "source": "RTHK English — World",
@@ -236,6 +247,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/google-ai-helps-fight-resistant-cancer-cells-lab"
+    },
+    {
+      "id": "b8499b92d023826b",
+      "title": "Gold clearing and settlement tested",
+      "excerpt": "Secretary for Financial Services & the Treasury Christopher Hui said today that tests are underway to ensure Hong Kong's central…",
+      "fullText": "Secretary for Financial Services & the Treasury Christopher Hui said today that tests are underway to ensure Hong Kong's central clearing and settlement system for gold is ready before its target launch in the first quarter of 2027.\n\nAt a media session after appearing on a radio programme this morning, Mr Hui said tests are being conducted to connect the existing physical gold settlement system with the Real Time Gross Settlement system, allowing Delivery versus Payment to be completed in one go at the system’s launch.\n\nThe London Bullion Market Association signed an agreement with the Hong Kong Precious Metals Central Clearing Company yesterday, licensing its delivery list to Hong Kong.\n\nMr Hui said Hong Kong will make reference to the list to ensure the local market as a whole complies with global standards. He added that Hong Kong’s overall mission is to connect international standards with Asian liquidity.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261212/20261212_123526_140/images/20261212124013138.jpg",
+      "publishedAt": "2026-12-11T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261212/20261212_123526_140.html"
     },
     {
       "id": "a003dfa2f6d7c371",
@@ -937,8 +959,8 @@
       "fullText": "Cathay Group is aiming to become customers' most loved service brand, as it doubles down on a long-term investment aimed at upgrading its cabin products and passenger experience.\n\nChief executive Ronald Lam announced the goal on Thursday at a ceremony unveiling the airline's new regional business-class cabin.\n\nHe said the group's five-year plan forms part of a longer investment horizon.\n\n\"In the next 10 years, that is from 2026 to 2035, the Cathay Group has already committed to investing more than HK$150 billion in the future,\" he said.\n\n\"This investment includes our new aircraft, new cabin products, as well as our lounges and some digital innovations.\"\n\nErica Peng, director of customer travel, said the investment would deliver new products and services, including a new regional business class cabin to be retrofitted into its Airbus A330 fleet.\n\nCalled Aria Studio, the cabin will be rolled out in phases from next month. It features seats that convert fully into beds, movable dividers, storage space and a 4K resolution in-flight entertainment screen.\n\nPeng said the cabin is designed for short-haul routes, where passengers may want to either rest or work in a private space.\n\nOn passenger services, Cathay Pacific and its low-cost subsidiary HK Express now serve more than 100 destinations worldwide.\n\nThe group is aiming to expand to 150 destinations by 2035 by exploring both traditional and emerging markets.\n\nLam cited HK Express' new service to Hefei and an upcoming one to Nantong, while Cathay Pacific will fly to Harbin from early January, months after launching a service to Almaty in Kazakhstan.\n\nDescribing HK Express as a growth engine for the group's passenger business, the CEO said the budget carrier now operates more than 40 aircraft serving close to 40 destinations – more than double its pre-pandemic scale.\n\nOn its cargo business, Lam said Cathay ranks among the world's top five carriers by capacity. The group's freighter fleet consists of 20 Boeing 747s and 15 Airbus A330s operating under the guise of Air Hong Kong.\n\nAirbus A350 freighters are on the way, he said, with the first to enter service from 2028.\n\nEdited by Raymond Yeung",
       "imageUrl": null,
       "publishedAt": "2026-12-10T07:29:14.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881023-20261210.htm"
     },
     {
@@ -1083,17 +1105,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_190352_613.html"
-    },
-    {
-      "id": "76ed0551decaedd6",
-      "title": "Rosanna Law mourns Jean M. Wong",
-      "excerpt": "Secretary for Culture, Sports & Tourism Rosanna Law today expressed condolences on the passing of Jean M. Wong, founder of…",
-      "fullText": "Secretary for Culture, Sports & Tourism Rosanna Law today expressed condolences on the passing of Jean M. Wong, founder of the Jean M. Wong School of Ballet, and extended her deepest sympathies to Ms Wong’s family.\nMiss Law said Ms Wong had dedicated herself to ballet education. Since founding her school in 1960, she nurtured generations of students over more than six decades, cultivating a wealth of distinguished local and international dancers.\n\nShe was also the first Chinese person to serve as an examiner for the Royal Academy of Dance, bringing Hong Kong dance onto the international stage.\n\nIn 2007, she was awarded the Bronze Bauhinia Star by the Government in recognition of her outstanding contributions to the development of the arts, particularly ballet.\n\nMiss Law added that beyond teaching, Ms Wong was committed to nurturing the values and character of the younger generation through the arts.\n\n“She also set up scholarships to support promising students in realising their dreams, demonstrating the most touching power of cultural inheritance,” Miss Law said.\n\nMiss Law said she believed that Ms Wong’s rigour and passion will continue to resonate deeply with all the dancers and audiences she inspired.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_183917_820/images/20261210201226325.jpg",
-      "publishedAt": "2026-12-09T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_183917_820.html"
     },
     {
       "id": "dc1145bb9b919533",
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/11/24/north-korea-naval-buildup-threat/"
-    },
-    {
-      "id": "b8fbaa9ee59e3bc7",
-      "title": "Bougainville independence from PNG could change geopolitical landscape: experts",
-      "excerpt": "Papua New Guinea faces a crucial vote in parliament that would create another sovereign state in the Pacific.",
-      "fullText": "Updated on Nov. 25, 2026 at 10:30 a.m. ET\nPORT MORESBY, Papua New Guinea – As Papua New Guinea’s Parliament prepares to deliberate on granting independence to the autonomous region of Bougainville, experts told Radio Free Asia that the decision could alter the geopolitical landscape, where China and Western powers compete for diplomatic influence.\nBougainville gained autonomous status in 2005, giving it its own constitution, elected president and parliament, as well as broad powers over local governance, natural resources and public services.\nIn a landmark referendum held in 2019, voters in the autonomous region overwhelmingly backed independence from Papua New Guinea, or PNG. The vote was part of a peace agreement that ended a decade-long separatist conflict, but its outcome was nonbinding and requires a final decision by PNG’s Parliament.\nPNG’s Parliament is expected to resume deliberations during its November budget session on whether to ratify the referendum result, a decision that could pave the way for Bougainville to become one of the world’s newest sovereign states, but Wally Hiambhon, a journalist-turned-media consultant in PNG, told RFA that the emergence of more small Pacific states could create new vulnerabilities amid growing competition between major powers.\nA map showing the location of Bougainville within Papua New Guinea.\n(RFA) “A fragmented Pacific with too many small states presents the potential for instability and conflict in an environment where there exists super-power rivalry and influence,” said Hiambhon. “We should tread with caution and responsibility on this one.”\nPort Moresby’s recent warming relationship with Beijing is concerning, James Tanis, a former Bougainville president who participated in the peace negotiations, told RFA.\nHe took particular issue with the shutdown of Taiwan’s representative office in Port Moresby in November, and said that under its current status, Bougainville has no control over its own foreign relations.\n“Only independence will help Bougainville to choose its own international friends,” he said.\nAn independent Bougainville would be able to pursue its own diplomatic relationships, although international recognition and admission to the United Nations would present additional challenges.\nThe people have spoken\nFor Margaret Edoni, a self-employed mother in PNG, the question of whether Bougainville should become an independent country has a straightforward answer: the people have already made their choice.\n“Yes, I think PNG should give independence to Bougainville,” she told RFA. “In the 2019 referendum, 97.7% of Bougainvilleans voted for independence. And as a democratic state, PNG must respect the Bougainville people’s choice.”\nOthers in PNG have also voiced support for independence, arguing that the overwhelming vote leaves the national government with little justification for rejecting it. Some have criticized Port Moresby’s handling of the process, accusing it of poor planning and indecisiveness.\nBougainville Referendum Commission staff count votes prior to the referendum announcement in Bougainville on Dec. 11, 2019. Voters backing Bougainville's independence from Papua New Guinea have won a landslide referendum victory, according to results released on Dec. 11.\n(Llane Munau/AFP) The current debate began in October after the government formally presented the referendum result and two supporting documents to Parliament in August. Prime Minister James Marape said lawmakers would return to the matter in November before a vote.\nUnder a parliamentary procedure adopted in June, ratification requires an absolute three-quarters majority, or 89 votes in the 118-member Parliament.\nA troubled history\nBougainville, an island region east of mainland PNG and geographically close to the Solomon Islands, has a long history of separatist aspirations.\nThe dispute intensified in the late 1980s over the Panguna copper and gold mine, once among the world’s largest, as grievances over environmental destruction and the distribution of mining revenues fueled an armed rebellion.\nThe conflict between separatists and PNG security forces, compounded by internal fighting, killed thousands of people and devastated infrastructure before a peace process brought the fighting to an end.\nThe 2001 Bougainville Peace Agreement provided for regional autonomy, weapons disposal and an eventual referendum on independence.\nA voter from Selau is seen at Buka market, Bougainville, Papua New Guinea, Nov. 30, 2019.\n(Bougainville Referendum Commission/Jeremy Miller/Handout via Reuters) Nearly 25 years later, the region is approaching a decisive stage in implementing that agreement.\nBougainville President Ishmael Toroama said on Nov. 13 that his government had fulfilled its obligations under the peace process and expected PNG to demonstrate the same commitment.\nBougainville’s leadership has proposed a transition to self-government by September 2027, followed by full independence in 2030.\nBoth sides have agreed that the start date of self-government would be Sept. 1, 2027 if the parliament approves, but that approval remains uncertain.\nMarape has emphasized that Parliament must consider both Bougainville’s aspirations and the implications for PNG’s national unity. His government has proposed a negotiated transition of up to 15 years if lawmakers endorse independence, potentially subject to economic and security conditions.\nWhat if Parliament says no?\nTanis warned that rejecting independence could jeopardize decades of efforts to establish lasting peace.\n“It is better to simply endorse and complete the process rather than not endorse and throw the process into the unknown,” he told RFA.\nTanis argued that the responsibility for securing the necessary parliamentary majority rested with Marape’s ruling Pangu Party and its coalition partners.\nHe also questioned what would follow a rejection, saying the agreements governing the peace process did not establish a clear pathway for implementing a negative vote.\nBougainville's President Ishmael Toroama speaks during the Papua New Guinea Investment Week conference in Sydney on Dec. 11, 2024.\n(David Gray/AFP) Under the parliamentary procedure, a failed ratification vote would leave Bougainville’s existing autonomy arrangements in place, although the two governments could continue consultations.\nMarape has suggested that a negative vote need not permanently settle the issue, leaving open the possibility of further negotiations.\nBut for supporters of independence, another delay could deepen frustration after years of waiting.\nMary Soondrawu, chairperson of PNG Trust Inc., an educational and advocacy organization, said the national government should respect the referendum outcome.\n“The people have spoken and let their voice be heard,” she told RFA.\nCan Bougainville survive alone?\nEven if Parliament endorses independence, the region faces substantial economic challenges.\nBougainville relies heavily on financial transfers from PNG’s national government, raising questions about its ability to fund public services and maintain essential infrastructure as a sovereign country.\nAccording to the Autonomous Bougainville Government, Bougainville’s internal annual revenue is 46.74 million kina (US$10.2 million), or just 5.5% of its budget for 2026 .\nDelegations led by Chinese President Xi Jinping and Papua New Guinea’s Prime Minister James Marape attend a bilateral meeting on the sidelines of the Asia-Pacific Economic Cooperation (APEC) Economic Leaders' Meeting in Shenzhen, Guangdong province, China Nov. 17, 2026.\n(Maxim Shemetov/Reuters) Marape has proposed that Bougainville demonstrate sufficient internal revenue to support at least 70% of its budget as part of a negotiated transition.\nMining could provide a potential source of revenue, although the legacy of Panguna remains contentious.\nOn Nov. 16, global mining group Rio Tinto announced a commitment of US$250 million over several years to a fund addressing environmental and human rights impacts associated with the former mine.\nPNG Trust Inc.’s Soondrawu said independence should allow Bougainville to pursue accountability for environmental damage and make its own economic decisions.\nHiambhon warned that the economic realities of independence could prove more difficult than its supporters anticipate.\n“My view is that whilst the majority of Bougainvilleans want independence, the reality of self-rule might be tougher than they reckon, particularly economic wellbeing,” he told RFA.\nEdited by Taejun Kang and Eugene Whong.\nUpdate adds that the start date of self-government would be Sept. 1, 2027 if parliament approves.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/M6VACPIOZZHT5IYOZA3CWD32TU.jpg?auth=7a983b4553aa87cf8d31846329301d4c24c12d42364980328ac0607ac22bfc0b&smart=true&width=1500",
-      "publishedAt": "2026-11-23T20:00:08.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/pacific/2026/11/23/png-bougainville-independence-vote/"
     }
   ]
 }
