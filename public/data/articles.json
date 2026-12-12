@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T04:30:25.272Z",
-  "checkedAt": "2026-12-12T04:30:25.272Z",
+  "generatedAt": "2026-12-12T04:45:26.114Z",
+  "checkedAt": "2026-12-12T04:45:26.114Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "0fb7bcb97770c77a",
+      "title": "US senate averts government shutdown just in time",
+      "excerpt": "The US senate has passed stopgap legislation to keep the government open, averting a shutdown just hours before a midnight…",
+      "fullText": "The US senate has passed stopgap legislation to keep the government open, averting a shutdown just hours before a midnight deadline.\n\nThe bill, which passed 82-14 and funds most agencies through March 19, will now go to US President Donald Trump's desk. He has indicated he will sign it, saying in a post on Friday afternoon that he wanted the senate to “keep focus” on making sure the government stays open.\n\nSenators voted on the narrower House legislation to keep the government open after trying to assemble a much broader package that included multiple year-end priorities before Democrats take over both chambers in January. But House Republicans moved ahead with their own bill instead, and senate Democrats blocked the broader package, forcing Senate majority leader John Thune to turn to the House legislation in an effort to avert a shutdown.\n\nThe legislation sets up another debate over spending ahead of the March deadline, when Democrats will be in charge of both chambers. The legislation passed on Friday would provide a full year of money for the Department of Veterans Affairs, military construction projects and the legislative branch, but funding for the rest of government would expire on March 19.\n\n“Next year we start a new era where a lot of these things are going to have to be negotiated by President Trump and the Democrats in the House and the senate,” Thune said. “So that will be a different dynamic, obviously, which we clearly will be involved with.”\n\nSenate Republicans had been hoping to include an annual defence bill in their larger package, but the measure ran into roadblocks in both chambers as Democrats demanded restrictions on money for offensive operations in the Iran war.\n\nDemocrats were negotiating with the White House on the measure, but the two sides were not able to come to agreement. Some Democrats voted against the final bill because it doesn't include restrictions on war spending.\n\nVirginia senator Tim Kaine, who has been part of the talks, said Democrats were still hoping to negotiate a compromise with the Trump administration.\n\n“I could not vote for a funding bill that does not limit the illegal and devastating Iran war,” Kaine said after the vote. He said he is still making progress in the negotiations and “will do all I can to see it passed” before the end of the year.\n\nEarlier in the day, Democratic senator Tammy Duckworth tried to force a vote on the war spending restrictions. The Iran war is “as pointless as it is endless” and has made the US less safe, said Duckworth, an Iraq war veteran who lost both legs in combat.\n\nAverting a shutdown was just one piece of the puzzle for Republicans who have been scrambling to pass a number of bills at the last minute, just a week before they are scheduled to recess for the end of the year. Democrats will take the majorities when the new Congress is sworn in on January 3.\n\nThe House passed a bipartisan farm bill earlier on Friday that Thune said senators would consider next week. Republicans also want to confirm about a dozen judicial nominees before Democrats take control. (AP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T04:23:39.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881258-20261212.htm"
+    },
     {
       "id": "05c1f7118a5c281a",
       "title": "Joshua beats Fury as 'Battle of Britain' falls flat",
@@ -962,17 +973,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880946-20261210.htm"
-    },
-    {
-      "id": "679e2df68fe88e9f",
-      "title": "US House votes to avert shutdown",
-      "excerpt": "The US House of Representatives overwhelmingly approved a spending bill on Wednesday to avert a weekend government shutdown, but the…",
-      "fullText": "The US House of Representatives overwhelmingly approved a spending bill on Wednesday to avert a weekend government shutdown, but the Senate postponed its own vote as lawmakers struggled to assemble a competing package that would wrap in other items.\n\nThe different approaches in the two chambers, both controlled by Republicans, raised questions about whether Congress would be able to keep the government running past a midnight Friday deadline, or stumble into the fourth shutdown since President Donald Trump returned to office in January 2025.\n\nThe House voted 344-74 to extend funding through March 19, 2027, drawing support from Republicans and Democrats alike.\n\nSuch broad support could be hard to ignore in the Senate, where lawmakers are trying to put together a broader package that could limit funding for the Iran war and tackle other items from Congress' year-end to-do list.\n\n\"It probably makes getting the bigger deal over here more challenging, I would say. But we'll see,\" Senate Majority Leader John Thune told reporters after the House vote.\n\nSenate Republicans were forced to postpone a procedural vote for a second time on Wednesday, when it became clear that they lacked the votes to move forward. Democrats said they would not back the effort until the actual text of the package had been released.\n\nThune, a South Dakota Republican, held out hope that Democrats wanted to make a broader deal. But he added: \"Our goal, as I've said all along, is to make sure that we fund the government.\"\n\nSenate negotiations appear to have hit a hurdle over Democratic demands to limit funding for the Iran war. The unpopular conflict has spiked energy costs and helped Democrats to win control of Congress in last month's midterm elections. Democrats will take over the House and Senate in January.\n\nSenator Tim Kaine, Democrat of Virginia, said Senate negotiators were nearing a potential deal. “The other side was not interested in this months ago. They’re very interested in it now,” he told reporters.\n\nAside from the broader issues that the Senate is trying to incorporate, both the House and Senate would largely continue funding at current levels, with additional money for Navy shipbuilding and military cyber and AI programmes.\n\nThe Senate bill adds US$12.5 billion for the Federal Aviation Administration, which sought additional funds after a national ground stop last month. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T23:43:33.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880974-20261210.htm"
     },
     {
       "id": "818a9810ee3aaad1",
