@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T05:00:34.181Z",
-  "checkedAt": "2026-12-12T07:00:30.363Z",
+  "generatedAt": "2026-12-12T07:15:25.573Z",
+  "checkedAt": "2026-12-12T07:15:25.573Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "rthk-world",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 16
     },
     {
       "id": "rthk-finance",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "51e048f5e53cfda6",
+      "title": "OpenAI sets up first Chinese unit in electronics push",
+      "excerpt": "ChatGPT maker OpenAI has established its first subsidiary on the Chinese mainland as it expands into consumer electronics, an industry…",
+      "fullText": "ChatGPT maker OpenAI has established its first subsidiary on the Chinese mainland as it expands into consumer electronics, an industry with supply chains heavily concentrated in the world's second-biggest economy.\n\nOpenAI acquired a hardware startup founded by former Apple design chief Jony Ive in a US$6.5 billion deal last year.\n\nIt has also enlisted Chinese electronics manufacturer Luxshare to assemble a pocket AI device and approached Goertek, another Chinese supplier to Apple, for components, according to tech-focused publication The Information, which cited people familiar with the matter.\n\nAn OpenAI spokesperson said the unit, Aolian (Shanghai) Supply Chain Management, was established to support supply-chain operations.\n\nThe spokesperson said OpenAI needed to source some specialised components from Chinese suppliers, as did other US technology companies developing consumer hardware, including Apple, Google, Meta and Amazon.\n\n\"We already have some manufacturing operations underway in the US and our goal is to expand domestic production over time, creating American jobs and strengthening American innovation,\" the spokesperson said.\n\nIn January this year, OpenAI issued a public call for US manufacturers to submit proposals for everything from components to final assembly.\n\nRegistered in Shanghai's free trade zone on October 12, its listed business activities include software development, industrial design and the sale of electronic products and machinery. (Reuters)\n\nEdited by Azam Khan",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T07:06:31.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881265-20261212.htm"
+    },
+    {
+      "id": "74a4a9769337a987",
+      "title": "Mable Chan says bus fare hikes 'difficult but needed'",
+      "excerpt": "Secretary for Transport and Logistics Mable Chan described the upcoming bus fare increases as a difficult but necessary step to…",
+      "fullText": "Secretary for Transport and Logistics Mable Chan described the upcoming bus fare increases as a difficult but necessary step to keep operators financially viable and services stable.\n\nKowloon Motor Bus, Citybus and New Lantao Bus will raise fares by 7.3 percent to nine percent starting January 3.\n\nSpeaking on a television programme on Saturday, Chan said passenger numbers had not shown clear growth and that two years of wage increases and higher fuel costs had left bus companies under financial pressures.\n\n\"If fares are not reasonably adjusted at an appropriate time, you will see them facing in the coming year or two a situation where they cannot make ends meet,\" she said.\n\n\"This will also greatly affect bus companies’ investment in maintaining stable, reliable and efficient service performance in the future as well as affect the public’s riding experience.\"\n\nChan said handling fare increase applications has always made for relatively difficult decisions.\n\n\"When we consider them, especially looking ahead, we very much hope to have some changes and optimisation in a broader direction,\" she said.\n\nRegarding suggestions that a fuel fund be set up for bus companies, or that a fuel surcharge adjustable up or down be levied, Chan pointed out that the government had already implemented a Franchised Bus Toll Exemption Fund - a financial account maintained by each franchised bus operator to hold money saved from government tunnel and road toll waivers.\n\n\"If bus companies’ routes pass through some tolled tunnels or trunk roads, the tunnel fees we collect are placed with their respective bus companies,\" she said.\n\n\"In fact, in the past, when handling bus companies’ fare increase applications, when we approved an increase, we would first use this toll-exemption fund to provide relief and reduction, as well as play a role in stabilising fare increases.\"\n\nShe also urged the companies to expand non-fare revenue, such as developing more sightseeing routes and subletting depot charging facilities to other commercial vehicles for daytime charging.\n\nEdited by Azam Khan",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T06:58:15.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881271-20261212.htm"
+    },
     {
       "id": "0a8c87236658c2ce",
       "title": "Two die in 'targeted' gun attack at Milwaukee mosque",
@@ -904,8 +926,8 @@
       "fullText": "Chief Executive John Lee said Hong Kong aims to help build an international innovation and technology centre in the Greater Bay Area that serves the entire country while remaining connected to the world.\n\nThis came in his opening speech on Thursday at the 2027 WAIC Hong Kong Global AI Conference, a flagship event for the global AI community.\n\nLee said hosting the event in Hong Kong not only highlights the rising global significance of artificial intelligence but also the international community's confidence in the city as a hub for innovation, collaboration and growth.\n\nLee pointed to Hong Kong's five-year plan, saying the blueprint supports its transformation into an international I&T centre and a hub for high-calibre talent.\n\n\"We are investing at scale, advancing the development of three major I&T parks: the Science Park, where we are now; Cyberport on Hong Kong Island; as well as the Loop Hong Kong Park in the Hetao Shenzhen-Hong Kong Science and Technology Innovation Co-operation Zone and its neighbouring San Tin Technopole, both in our burgeoning Northern Metropolis,\" he said.\n\nLee also emphasised Hong Kong's goal of accelerating AI development and promoting its safe and orderly application across industries so business can build and prosper responsibly.\n\nEdited by Raymond Yeung",
       "imageUrl": null,
       "publishedAt": "2026-12-10T06:18:10.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881021-20261210.htm"
     },
     {
@@ -951,17 +973,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880975-20261210.htm"
-    },
-    {
-      "id": "26c60810251cfde9",
-      "title": "Andrew Tate charged with lewd acts with underage girl",
-      "excerpt": "Self-described misogynist influencer Andrew Tate has been charged by UK prosecutors with four counts of committing sexual acts with a…",
-      "fullText": "Self-described misogynist influencer Andrew Tate has been charged by UK prosecutors with four counts of committing sexual acts with a 15-year-old girl, the Crown Prosecution Service (CPS) said on Wednesday.\n\nThe charges dating back to 2012 are in addition to dozens of counts of rape, trafficking and other offences against multiple women that Tate, 40, and his brother Tristan, 38, face in Britain.\n\nOne of the figureheads of the so-called manosphere – online communities that promote masculinity and oppose equality between men and women – Andrew Tate has amassed millions of followers on social media.\n\nThe brothers are currently in custody in the United States, and face an extradition hearing in Florida on January 14, 2027, the CPS said.\n\n\"These are serious charges and we will continue to closely liaise with the (US) Department of Justice as we seek to extradite Andrew and Tristan Tate,\" the CPS's Malcolm McHaffie said.\n\nThe charges result from an investigation by Bedfordshire Police, which covers Andrew Tate's hometown of Luton, north of London.\n\nHe was previously charged in the UK with 42 counts, including 10 of rape and two of human trafficking, as well as 19 offences related to indecent images of a child and extreme pornography.\n\nHis brother Tristan Tate also faces multiple counts of rape, sexual assault and other offences.\n\nPrevious charges against the two men related to offences against at least seven women, dating between 2010 and 2017, according to the CPS.\n\nThe British-US dual citizens were detained by US authorities in Miami earlier this year in a move their lawyer called \"politically motivated.\" They are challenging their extradition to the UK.\n\nUS President Donald Trump, who the siblings have previously supported, has indicated he would not block the extradition.\n\nThey also face legal troubles in Romania, where they have been based in recent years, including allegations of trafficking minors, sexual intercourse with a minor and money laundering. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T23:48:58.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880948-20261210.htm"
     },
     {
       "id": "b782108856261d42",
@@ -1468,17 +1479,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880447-20261205.htm"
-    },
-    {
-      "id": "329444cb44105aa0",
-      "title": "Marchand and Douglass shatter world records in Beijing",
-      "excerpt": "French superstar Léon Marchand and US sensation Kate Douglass both set world records at the short-course world swimming championships in…",
-      "fullText": "French superstar Léon Marchand and US sensation Kate Douglass both set world records at the short-course world swimming championships in Beijing on Saturday.\n\nFour-time Olympic champion Marchand destroyed the men's 400m medley world record by more than two seconds to win in a stunning 3min 52.23sec to clinch gold.\n\nThe 24-year-old comfortably held off Russia's Ilia Borodin, who finished 4.38sec behind for second, and Italy's Alberto Razzetti in third.\n\nMarchand's dazzling victory, his third of the week, ended Ryan Lochte's longstanding championship record of 3min 55.5sec set in Dubai in 2010.\n\nIn the women's 400m medley, Australia's Jenna Forrester held off a challenge by China's 14-year-old star Yu Zidi to win in 4min 22.36sec.\n\nThe 23-year-old pulled ahead in the backstroke to finish 00.29 seconds faster than Yu, who set an Asian record and beat third-placed Agostina Hein of Argentina by just one-hundredth of a second.\n\nDouglass, 25, smashed the women's 50m freestyle world record - twice.\n\nShe delivered a blistering 22.65sec in the semi-finals, shaving 0.04 seconds from her time in the qualifying heats hours earlier, which had been an all-time best.\n\nThe Olympic champion later powered the United States to gold in the mixed 4x100m medley relay, anchoring the team to a 3min 24.88sec finish and a world record, lowering the mark by more than five seconds.\n\nHer team-mate Gretchen Walsh crushed the 100m butterfly with a dominant 53.20sec, edging the next best by more than a second.\n\nThe whole podium had reason to celebrate. Second-placed Roos Vanotterdijk of Belgium claimed a European record with 54.46sec and China's Zhang Yufei notched an Asian record of 54.72sec in third.\n\nFrance's Maxime Grousset won the men's 100m fly in 47.80sec, with Hungary's Hubert Kos 0.03sec behind to take silver and Switzerland's Noe Ponti grabbing bronze.\n\nAustralia's Samuel Short won gold in the men's 800m freestyle with a championship record 7min 23.18sec, edging out Ireland's Daniel Wiffen in second and Germany's Sven Schwarz in third. (AFP)\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T14:12:46.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880446-20261205.htm"
     },
     {
       "id": "c4ae693d18439a9c",
