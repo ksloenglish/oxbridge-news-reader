@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T10:00:29.302Z",
-  "checkedAt": "2026-12-12T11:15:20.765Z",
+  "generatedAt": "2026-12-12T11:27:08.252Z",
+  "checkedAt": "2026-12-12T11:27:08.252Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "8e40dbc9be1a58f2",
+      "title": "Pricerite and AXA hit in latest data-breach attacks",
+      "excerpt": "A fresh wave of data-breach cases has hit Hong Kong, with the city’s largest home-furnishing and homeware retailer reporting two…",
+      "fullText": "A fresh wave of data-breach cases has hit Hong Kong, with the city’s largest home-furnishing and homeware retailer reporting two breaches and insurer AXA disclosing another.\n\nThe Office of the Privacy Commissioner for Personal Data (PCPD) said it received a data-breach notification from retailer Pricerite Group on November 18.\n\nThe company said it had discovered on November 9 a suspected hacking incident in which member-account data had been changed without authorisation.\n\nPreliminary information indicates the incident may affect nearly 1.4 million members.\n\nThe names, email addresses and membership numbers of about 1,339,650 members may have been affected, while another 18 members may also have had their phone numbers and addresses exposed.\n\nPricerite Group said it had suspended all application programming interface services and shut down the relevant platform as a remedial measure, and had notified all affected individuals.\n\nMeanwhile, the PCPD said it had also received a data-breach notification from Pricerite Group's subsidiary, Pricerite Home, on November 9.\n\nIn that incident, the number of affected individuals has not yet been determined, but preliminary information indicates the compromised data may include names, phone numbers, addresses, shopping dates, details of goods purchased and purchase amounts.\n\nThe privacy commissioner's office said it had commenced investigations into both incidents in accordance with established mechanisms.\n\nSeparately, AXA said it discovered on December 8 an information-security incident involving non-customers directly using its system, which led to unauthorised access to personal data belonging to some customers in Hong Kong and Macao and related financial advisers.\n\nThe company apologised to affected individuals and said the incident had not affected its customer services, with all services operating normally.\n\nAXA said it has taken measures to control the situation, suspended the operation of affected functions, strengthened system security and monitoring, and reported the incident to the relevant regulators.\n\nIt is notifying affected individuals and providing the necessary assistance.\n\nEdited by Azam Khan",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T11:15:41.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881283-20261212.htm"
+    },
     {
       "id": "3d4ab16fa6d25aab",
       "title": "Man found dead in sports ground toilet days after jog",
@@ -951,17 +962,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881045-20261210.htm"
-    },
-    {
-      "id": "3533f423565a3098",
-      "title": "Eight held over alleged HK$18m card-laundering ring",
-      "excerpt": "Police said eight people have been arrested after officers dismantled a money-laundering syndicate suspected of processing over HK$18 million in…",
-      "fullText": "Police said eight people have been arrested after officers dismantled a money-laundering syndicate suspected of processing over HK$18 million in crime proceeds obtained through stolen credit card information.\n\nThe six men and two women are suspected of conspiracy to defraud and money laundering.\n\nThey are made up of two alleged syndicate masterminds, four holders of fake merchant accounts and two people responsible for recruitment, officers said.\n\nSenior Inspector Choi Ho-yin, of the Hong Kong Island regional intelligence unit, said the police had received reports from multiple victims whose credit cards had not been lost but were suspected of being misused, involving more than HK$2 million.\n\nInvestigators found that scammers posing as customer service or bank staff persuaded victims to download unknown mobile apps and enable the near-field communication function on their phones, then got them to place their credit cards near the scammers’ phones to enable malware to read the card data.\n\n\"This data was then transmitted remotely to the scammers over the network,\" Choi said.\n\n\"At the other end, in the money-laundering centre, the scammers used simulation devices to perform transaction verification on point-of-sale terminals. The whole method was like remote card swiping.\"\n\nThe syndicate also recruited \"mule\" account holders and rented shop premises and made them look operational, deceiving financial institutions into issuing payment terminals for purported business use.\n\nThe stolen card data was then used to conduct remote transactions, police said.\n\nMichael Chan, security and risk director at electronic payment platform AsiaPay, called on the industry to ensure terminals are issued only to contracted merchants and handed over to appropriate personnel.\n\nHe said banks should watch out for inconsistencies in merchants’ operating patterns, transaction amounts and business hours.\n\nChan also urged the public not to disclose personal information or respond to unknown text messages or emails.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T08:48:37.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881027-20261210.htm"
     },
     {
       "id": "e2775997d473e94b",
