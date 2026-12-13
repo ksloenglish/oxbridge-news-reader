@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T07:30:30.000Z",
-  "checkedAt": "2026-12-13T07:45:18.739Z",
+  "generatedAt": "2026-12-13T08:00:33.123Z",
+  "checkedAt": "2026-12-13T08:00:33.123Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "3772e3997d2a8739",
+      "title": "FS vows financial support for blueprint policies",
+      "excerpt": "Financial Secretary Paul Chan on Sunday said the public consultation for the 2027-28 Budget has started. Writing in his weekly…",
+      "fullText": "Financial Secretary Paul Chan on Sunday said the public consultation for the 2027-28 Budget has started.\n\nWriting in his weekly blog, Chan said the government would make sure that policies set out in the city's first five-year plan and the Policy Address are matched with corresponding financial resources.\n\nThe Budget, to be delivered on February 24, would invest in infrastructure and industries to boost long-term competitiveness, while also addressing livelihood needs such as healthcare, education and social services, he said.\n\nChan said technological change was driving industrial transformation, changing every aspect of life.\n\nThe government would think about how to use public resources precisely and promote technological innovation to facilitate people’s daily lives and create better job opportunities, he said.\n\nThe finance chief said the national 15th Five-Year Plan and the city’s five-year blueprint had offered important guidance to the preparation of the Budget.\n\nThe Central Economic Work Conference held in Beijing earlier had also provided the city with the latest national-level development direction of boosting domestic demand and employment, which is of great significance to the SAR’s high-quality development, he added.\n\nChan noted that Hong Kong’s economy had expanded by 5.1 percent year-on-year in the first three quarters, and growth for the year as a whole is expected to be the fastest in five years.\n\nHowever, he said the pace and extent of growth vary across sectors, with some industries facing rising costs and keener competition.\n\nHe added that the rapid growth of AI had also brought new opportunities as well as challenges to the job market.\n\nAgainst this backdrop, authorities should consider how to assist various sectors in transforming and seizing business opportunities, enabling more small and medium-sized enterprises to make good use of AI and digital tools, and strengthening support for the working population, Chan said.\n\nHe went on to say that Hong Kong must manage its finances prudently given a complex and volatile external environment.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T07:32:17.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881349-20261213.htm"
+    },
     {
       "id": "7e6de279649598da",
       "title": "One dead, one rescued after construction accident",
@@ -698,17 +709,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881133-20261211.htm"
-    },
-    {
-      "id": "bbb4f6d1d2fca8cc",
-      "title": "Two injured in Mei Foo gas explosion",
-      "excerpt": "Two people were injured in what police say was a suspected liquefied petroleum gas explosion at a flat in Mei…",
-      "fullText": "Two people were injured in what police say was a suspected liquefied petroleum gas explosion at a flat in Mei Foo Sun Chuen on Friday morning, prompting the evacuation of dozens of residents.\n\nThe blast happened at around 6am in a unit in phase two of the estate. By the time firefighters arrived, a brief fire that broke out had already dissipated.\n\nA female resident suffered extensive burns while a man had burn injuries to his left hand and thigh. Both were taken to Princess Margaret Hospital.\n\nAbout 50 residents were evacuated during the incident.\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T02:54:01.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881137-20261211.htm"
     },
     {
       "id": "19e0c4a9306c0672",
