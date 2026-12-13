@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T06:00:40.281Z",
-  "checkedAt": "2026-12-13T06:30:23.418Z",
+  "generatedAt": "2026-12-13T06:45:21.320Z",
+  "checkedAt": "2026-12-13T06:45:21.320Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "7e6de279649598da",
+      "title": "One dead, one rescued after construction accident",
+      "excerpt": "A worker was found dead after falling into a pit along with his co-worker at a construction site in Cheung…",
+      "fullText": "A worker was found dead after falling into a pit along with his co-worker at a construction site in Cheung Sha Wan on Sunday.\n\nThe other worker who fell was rescued and was conscious when sent to hospital.\n\nPolice were alerted to the accident at around 8am, with firefighters at the scene saying they fell into a metres-deep pit at the construction site on 280 Cheung Sha Wan Road.\n\nFay Siu, chief executive of the Association for the Rights of Industrial Accident Victims, said the conditions at the construction site were poor, with no fencing to protect the workers.\n\nShe said the construction work at the site had to be suspended for the authorities to investigate the cause of the accident.\n\n“We need to investigate why construction work was carried out on a Sunday – whether it was a matter of rushing the work or some other issue, it is something that should be addressed,” she said.\n\n“Could it be an attempt to avoid inspection or supervision? On Sundays with no supervisory staff, construction work should not be going on. But if such work must proceed, there must be sufficient supervisory staff on site.”\n\nSiu called on the authorities and the industry to conduct a thorough review to prevent accidents.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T06:25:19.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881343-20261213.htm"
+    },
     {
       "id": "1c566a09151ddb99",
       "title": "Officials pay tribute to Nanjing Massacre victims",
@@ -962,17 +973,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/why-phone-number-key-financial-security"
-    },
-    {
-      "id": "55e07cfe29d60503",
-      "title": "Wang Fuk residents warned of false messaging account",
-      "excerpt": "The Social Welfare Department (SWD) on Thursday issued a warning about a fraudulent messaging application account targeting Wang Fuk Court…",
-      "fullText": "The Social Welfare Department (SWD) on Thursday issued a warning about a fraudulent messaging application account targeting Wang Fuk Court residents.\n\n\"The fraudulent account, bearing the departmental logo of the SWD, falsely claimed to be representing a member of the SWD staff, luring Wang Fuk Court residents to respond to its messages or click on unknown hyperlinks embedded for stealing their personal and bank account information,\" the department said in a statement.\n\n\"The SWD emphasises that the account has no connection with the department.\"\n\nThe department has referred the case to the police for follow-up.\n\nWang Fuk Court residents were told not to respond to any messages from the account or provide any personal information.\n\nAnd anyone who has offered personal information to the account should contact the police.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T14:00:32.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881072-20261210.htm"
     },
     {
       "id": "1b1c5f2b1901ae6e",
