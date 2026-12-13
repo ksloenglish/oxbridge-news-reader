@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T23:15:18.001Z",
-  "checkedAt": "2026-12-13T23:15:18.001Z",
+  "generatedAt": "2026-12-13T23:30:35.328Z",
+  "checkedAt": "2026-12-13T23:30:35.328Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "9f9906e64c11854f",
+      "title": "Former Canadian PM Paul Martin dies at 88",
+      "excerpt": "Former Canadian Prime Minister Paul Martin, who eliminated the country’s federal deficit as finance minister and helped create the Group…",
+      "fullText": "Former Canadian Prime Minister Paul Martin, who eliminated the country’s federal deficit as finance minister and helped create the Group of 20, has died. He was 88.\n\nMartin died of natural causes at 2.30 pm ET on Sunday, surrounded by his family, said Lucie Santoro, a spokesperson for the Martin Family Initiative, a non-profit organisation founded by the former prime minister.\n\n\"With deep sadness, we wish to confirm the passing of our father, Canada's twenty-first prime minister,\" a statement from his family said.\n\n\"Together, we said our goodbyes as a family alongside our mother Sheila, his loved and loving wife of 61 years,\" it said.\n\nA private ceremony will be held for the family and public arrangements will be shared in due course, the statement said.\n\nMartin succeeded fellow Liberal Jean Chrétien in December 2003 after a feud that divided their party. He served just over two years as prime minister, and his government legalised same-sex marriage nationwide in 2005.\n\nAs finance minister, Martin took on a federal deficit that stood at nearly 6 percent of Canada’s economy in 1993. The country posted its first surplus in nearly three decades in 1997-98.\n\n“Much of the fiscal strength Canada relies on today rests on foundations Paul Martin helped lay,” Prime Minister Mark Carney said in a statement.\n\nChrétien defeated Martin for the Liberal leadership in 1990 and later made him finance minister. Their feud divided the party before Martin succeeded Chrétien.\n\nMartin ordered a public inquiry into a scandal over federal spending to promote Canadian unity in Quebec. The Liberals lost their parliamentary majority in 2004 and were defeated by Stephen Harper’s Conservatives in 2006.\n\nMartin helped launch the G20 in 1999 as a forum for finance ministers and central bankers from industrialised and emerging economies and served as its first chair. The group began meeting at the leaders’ level during the 2008 global financial crisis.\n\nMartin ran Canada Steamship Lines before entering Parliament in 1988.\n\nHe is survived by his wife, Sheila, and their three sons. (Agencies)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T23:17:55.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881395-20261214.htm"
+    },
     {
       "id": "2af87b37ab93457d",
       "title": "New Israel FM acknowledges 'human tragedy' in Gaza",
@@ -654,17 +665,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881217-20261211.htm"
-    },
-    {
-      "id": "c5a30d45bf750002",
-      "title": "Farm minister Amran chosen as Indonesia vice president",
-      "excerpt": "Indonesia's parliament selected a businessman-turned-minister to serve as vice president to Prabowo Subianto on Friday, at a time of plummeting…",
-      "fullText": "Indonesia's parliament selected a businessman-turned-minister to serve as vice president to Prabowo Subianto on Friday, at a time of plummeting public support for the government and investigations into an alleged treason plot.\n\nLawmakers chose Agriculture Minister Andi Amran Sulaiman between two candidates nominated by the president himself, whose term since 2024 has been marked by societal grumbling and widespread protests over the economy, graft and deadly wildfires.\n\nThe former vice president, Gibran Rakabuming Raka, was forced to resign last month following a scandal over his high school diploma.\n\nLower house speaker Ahmad Muzani announced to the chamber that \"Andi Amran Sulaiman has been appointed by consensus as vice president of Indonesia for the remainder of the 2026-2029 term.\"\n\nAmran promised in a speech to the legislature \"to be of service to others, to do my work to the best of my ability and to live up to every responsibility entrusted to me\".\n\nThe 58-year-old, who is not a member of any political party, pipped longtime Prabowo loyalist Sugiono, a former foreign minister who was moved in October to the human development and culture portfolio.\n\nGibran, the former vice president, is the son of former president Joko Widodo, popularly known as Jokowi – a former political rival whose support was seen as crucial to Prabowo's 2024 election victory.\n\nThe vice president's departure came days after the arrest of Prabowo's chief of staff Listyo Sigit Prabowo – a former national police chief seen as close to Jokowi – on treason and illegal wiretapping charges, adding to the president's mounting woes.\n\nPrabowo claimed Listyo \"wanted to kill me\".\n\nGibran's resignation sparked speculation of a possible rift between Prabowo and Jokowi, the two strongmen of Indonesian politics.\n\nArya Fernandes of the Centre for Strategic and International Studies think tank said Amran's appointment could help bring some stability.\n\n\"The vice president is crucial to prevent a power vacuum and assist the president in running the government,\" he said.\n\nAmran was an agribusiness entrepreneur before serving as agriculture minister under Jokowi between 2014 and 2019.\n\nHe returned to the post following a corruption scandal involving his successor, and kept his job when Prabowo came to power in 2024.\n\nWith a doctorate in agricultural science and several patents to his name, Amran headed the Tiran Group mining, energy and trading conglomerate before becoming the \"wealthiest minister\" in cabinet, according to a government resume of his career.\n\n\"With his professional background and service as agriculture minister, he can help Prabowo achieve the food self-sufficiency programme and manage national strategic programmes,\" Arya said.\n\n\"He can take policy initiatives without relying heavily on Prabowo's decisions.\" (AFP)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T13:23:42.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881196-20261211.htm"
     },
     {
       "id": "672f56565cd4523c",
