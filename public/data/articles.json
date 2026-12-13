@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T03:45:25.020Z",
-  "checkedAt": "2026-12-13T04:15:19.020Z",
+  "generatedAt": "2026-12-13T04:30:23.820Z",
+  "checkedAt": "2026-12-13T04:30:23.820Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 17
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "9231653a9668f898",
+      "title": "HKIRC to launch real-time cyber threat alerts",
+      "excerpt": "Secretary for Innovation, Technology and Industry Sun Dong on Sunday said the Hong Kong Internet Registration Corporation (HKIRC) would launch…",
+      "fullText": "Secretary for Innovation, Technology and Industry Sun Dong on Sunday said the Hong Kong Internet Registration Corporation (HKIRC) would launch a new initiative in the coming weeks to spot hackers in real time and warn targeted businesses early.\n\nSun's comments came as a number of organisations and companies based in Hong Kong have revealed that they have been the target of hack attacks in recent weeks.\n\nSpeaking on a Commercial Radio programme, Sun said the government had responded to the recent hack attacks promptly and rolled out more than 10 measures in response, with the Community AI Security Scanning Programme fully launched and already receiving applications from around 600 companies as of Saturday.\n\nHe said that government systems currently remain safe and controllable, but artificial intelligence is developing rapidly and had breached many defensive thresholds over the past period, so authorities cannot let their guard down.\n\nHe pointed out that the HKIRC manages Hong Kong regional domain names, and would launch a new initiative in the next one to two weeks.\n\n“As the organisation responsible for managing all traffic directed to Hong Kong domain names, it can detect hackers in real time; once a hacker locks onto a target, certain data will be displayed,” he said.\n\n“This enables our corporation to identify the intended targets early and promptly alert the relevant enterprises. This initiative is set to be launched within the next week or two.”\n\nAs for the latest development at the Hong Kong-Shenzhen Innovation and Technology Park in the Loop, Sun said a new round of market sounding would be launched this month for commercial plots, covering office buildings, hotels and serviced apartments.\n\nSun added the government aimed for the park to take basic shape within five years, noting that next year would be a critical period for land allocation.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T04:18:37.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881334-20261213.htm"
+    },
     {
       "id": "c425a5819ba35d34",
       "title": "Vance declares 'era of globalisation is over'",
@@ -981,8 +992,8 @@
       "fullText": "Hong Kong exports are forecast to climb by about 10 percent in value terms in 2027, with artificial intelligence remaining a key driver, according to the Trade Development Council.\n\nIts director of research, Bruce Pang, said, however, that growth would moderate following the exceptionally strong performance seen so far this year.\n\nTotal exports rose 47.4 percent year on year in the first 10 months of the year, marking the fastest growth pace in more than 70 years.\n\n\"Demand for AI-related products will further expand from those electronic components to other consumer electronic devices rather than just AI data centre infrastructure-related devices, so we think it will be a gradual but sustainable progress shown in demand for AI-related products,\" Pang said.\n\nFollowing the US Federal Reserve’s latest decision to raise interest rates by a quarter of a percentage point and its signalling that more increases are in the offing, he noted the rate hike cycle will put pressure on the market but that the scale of the impact is likely to vary.\n\n\"From this year, the Fed has already started its rate-hike cycle, right? But you still see very strong demand from the US market as well as very strong export figures from Hong Kong to the US,\" he said.\n\n\"The higher interest rate will definitely have some obstacles for future demand but it really depends, and it's not [the] only decisive factor... We still expect that with the gradual and sustainable growth of AI cycles, the expenditures, we think that related exports will be sustainable.\"\n\nPang also warned of possible headwinds brought by geopolitical uncertainties, such as the end of a US-China trade truce in January and a possible latest round of tariffs imposed by Washington on 14 trading partners, including China.\n\nBut as leaders of the world's two largest economies are set to meet at the G20 summit in Miami next week, Pang believes there could be a positive outcome for the trade truce.\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-10T10:13:31.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881042-20261210.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/11/25/chen-jining-china-investigation-/"
-    },
-    {
-      "id": "bdd0545747e46ce8",
-      "title": "China pushes sovereignty claims through patriotic cruises to disputed Paracel Islands",
-      "excerpt": "Soft power play in South China Sea comes as rival claimant Vietnam seeks closer ties with China.",
-      "fullText": "Read a version of this story in Vietnamese .\nChina’s “patriotic” tourist cruises to the disputed Paracel Islands in the South China Sea are a calculated move by Beijing to normalize its de facto control over the islands through soft power and collective memory, an expert from Vietnam – a country which also claims the Paracels – told Radio Free Asia.\nThe latest assertion of Chinese sovereignty comes at a time when Hanoi seeks to maintain stable ties with Beijing, without ceding ground on its own claims.\nThe revamped cruise program, launched in early October, features a theatrical production depicting generations of Chinese fishermen defending what Beijing considers its maritime territory, alongside other activities promoting national identity and territorial sovereignty.\nChina has controlled the entire Paracel archipelago since 1974 – at the tail end of the Vietnam War – when it seized the remaining islands held by South Vietnam following a naval clash. Vietnam and Taiwan also claim the islands, which lie between the Vietnamese coast and China’s southern island province of Hainan.\nThe Paracel Islands in the disputed South China Sea. Credit: RFA\nHanoi’s current pursuit of maritime cooperation with Beijing makes it difficult for Vietnam to protest China’s soft power moves, but doing nothing only helps Beijing, an expert from Vietnam told RFA Vietnamese on condition of anonymity for security reasons.\n“If Hanoi simply maintains a calm posture to preserve diplomatic momentum without taking timely legal action in response to each incremental infringement, Beijing could easily exploit that silence to gradually lower the threshold for resistance across the region,” the expert said.\nFrom sightseeing to sovereignty\nChina has operated tourist cruises to the Paracels since 2013, but the latest initiative places a greater emphasis on patriotic education, incorporating political messages into entertainment and recreational activities throughout the voyage.\nHainan Port and Shipping Holding Co., in cooperation with the Hainan Performing Arts Group, launched an upgraded service aboard the cruise ship Xianglong Dao on Oct. 3, according to a Xinhua Finance report republished by Sina Finance.\nThe four-day cruise departs from Sanya in Hainan province and travels to Tree Island, known in China as Zhaoshu Island, in the northern part of the Paracel archipelago.\nMarketed under the slogan “ One trip to Xisha, a lifetime of love for the motherland ,” the program features three consecutive evenings of performances, including an original theatrical production titled “Defending the Ancestral Sea.”\nThe play depicts generations of fishermen from Tanmen, a fishing community in Hainan, making a living at sea and “protecting the blue frontier.” Other activities include performances of revolutionary songs and live dubbing of patriotic films – a type of performance art in China during which old films are played without their audio tracks and live actors voice all the spoken lines.\nUpon arriving at Tree Island, passengers participate in Chinese flag-raising ceremonies, patriotic education sessions and beach cleanups.\nSoldiers of China's People's Liberation Army Navy patrol at Woody Island, in the disputed Paracel Archipelago, January 29, 2016.\n(Reuters) Xianglong Dao completed eight voyages in the first month of the revamped service, recording 2,516 attendances at its performances, according to figures released by the operator and published by Chinese news portal Sohu on Nov. 5.\nThe tourism program complements Beijing’s broader efforts to consolidate its administrative and civilian presence in disputed waters. In 2012, China established Sansha, a city headquartered on Woody Island in the Paracels, to administer vast areas of the South China Sea it claims as its territory.\nMaritime negotiations stall\nDuring the ASEAN summit in Manila last week, Southeast Asian countries again failed to reach an agreement with China on rules governing conduct in the South China Sea, a strategically important waterway through which trillions of dollars in global trade pass annually.\nChina claims most of the sea, overlapping with maritime and territorial claims by Vietnam, the Philippines, Malaysia, Brunei and Taiwan.\nIn 2016, an international arbitral tribunal in The Hague ruled that China’s claims to historic rights over resources within its so-called nine-dash line had no legal basis. Beijing has rejected the ruling.\nASEAN and China have been working toward a code of conduct for years following the signing of a nonbinding declaration in 2002, and leading up to this year’s summit, the regional bloc had a goal of finalizing the code in 2026, but differences over the proposed agreement’s scope and enforceability have hampered progress.\nAnti-China protester Le Hoang (R) joins fellow protesters as they hold a banner and chant anti-China slogans during a gathering to mark the 40th anniversary of the Chinese occupation of the disputed Paracels islands in the South China Sea, in Hanoi, January 19, 2014.\n(Reuters) ASEAN Secretary-General Kao Kim Hourn said on Nov. 18 that more than 80% of the text of the code of conduct had been completed, with the remaining provisions expected to be negotiated in 2027.\nKey issues, including whether the agreement would be legally binding and which geographical areas it would cover, remain unresolved.\nHanoi walks a diplomatic tightrope\nVietnam, which has long sought to balance its economic and political ties with China against its territorial disputes with Beijing, has continued to emphasize bilateral cooperation.\nChina is Vietnam’s largest trading partner, and the two countries maintain close ties between their ruling communist parties despite longstanding tensions over the South China Sea.\nA review of public statements issued by Vietnam’s Foreign Ministry in October and November found no specific condemnation of the revamped cruise program.\nHanoi’s most recently identified statement on the Paracels was issued on Aug. 28, when it denounced Chinese construction activities at two maritime features in the archipelago as illegal.\nAhead of this month’s Asia-Pacific Economic Cooperation summit in Shenzhen, Vietnamese Communist Party General Secretary and President To Lam published an article titled “One ocean, one future” in the state-run China Daily, highlighting the importance of regional maritime cooperation.\nChina's President Xi Jinping, right, shakes hands with Vietnam's President To Lam before leaders take a group photo during the Asia-Pacific Economic Cooperation (APEC) Summit in Shenzhen, China, Nov. 19, 2026.\n(Greg Baker/AFP) On Nov. 22, two Vietnamese coast guard vessels departed the northern port city of Hai Phong for a joint patrol with their Chinese counterparts along the maritime boundary in the Gulf of Tonkin, Vietnamese newspaper Tuoi Tre reported .\nThe patrol, the second this year, covers 262 nautical miles (485 kilometers). Unlike the disputed waters surrounding the Paracels, the Gulf of Tonkin is subject to a maritime boundary agreement signed by Vietnam and China in 2000.\nThe Vietnamese expert warned, however, that cooperation in areas where maritime boundaries had been settled should not overshadow Beijing’s efforts to consolidate its control elsewhere.\n“In the long run, stability at diplomatic receptions or in demarcated waters such as the Gulf of Tonkin cannot obscure the reality that sovereignty over the Paracel Islands is being eroded day by day through civilian means,” the expert said.\nEdited by Taejun Kang and Eugene Whong.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/4JGV35ZQHZB3VBRBBYE5WXAIAU.JPG?auth=59df2c46505b79ca021f1ddba1a59ccf9624f3f258e4de166916b28363eaaf1d&smart=true&width=1500",
-      "publishedAt": "2026-11-25T08:07:22.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/vietnam/2026/11/25/vietnam-china-paracels-south-china-sea/"
     }
   ]
 }
