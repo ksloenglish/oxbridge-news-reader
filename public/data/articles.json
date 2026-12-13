@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T12:45:20.420Z",
-  "checkedAt": "2026-12-13T13:00:36.025Z",
+  "generatedAt": "2026-12-13T13:15:20.536Z",
+  "checkedAt": "2026-12-13T13:15:20.536Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "8d7deb91ecf3521e",
+      "title": "Elusive tiger caught in India after frustrating search",
+      "excerpt": "A tiger that escaped from a wildlife centre and eluded rescuers for eight days was finally caught on Sunday in…",
+      "fullText": "A tiger that escaped from a wildlife centre and eluded rescuers for eight days was finally caught on Sunday in the capital of India’s southern Tamil Nadu state.\n\nRescuers tranquilised the ageing and injured tiger with a dart gun and caught it while taking precautions to protect both the animal and nearby residents, the Tamil Nadu Forest Department said in a statement. The 12-year-old male tiger is now under veterinary observation, it said.\n\nThe tiger, known by its tag as T37, escaped from a wildlife rescue centre at the Arignar Anna Zoological Park in Chennai on December 5. The animal changed direction repeatedly and disappeared into the forest as search teams struggled to track it down. On Friday, officials struck it with a tranquiliser dart, but it again evaded rescuers.\n\n“The tiger is in good health,” RV Ranjithkumar, the state’s forest minister, said in a social media post, He said a detailed investigation would examine how the tiger managed to escape, while security at the rescue centre will be strengthened.\n\nThe tiger was first captured in September with an injured leg and weakened hunting abilities in the Nilgiri Hills in an operation that lasted 29 days, after the animal was blamed for killing two people. The tiger was later transferred to the Chennai rescue centre.\n\nHundreds of rescuers, trackers, police officers and commandos joined the search, with teams deploying thermal-imaging drones and specially trained kumki elephants to help locate it. Kumki elephants are specially trained to help rescuers navigate forests and assist in capturing wild animals.\n\nThe search operation also became the subject of a legal debate after a court in Tamil Nadu ordered forest officials to capture it alive rather than kill it. Officials said the court intervened after the forest department’s order to hunt the animal was misinterpreted as a kill order.\n\nRestaurants, brands and even the state police department had turned to social media to post AI-generated images of the elusive tiger. Although some criticised making light of the search operation, others hoped the sudden burst of interest would lead to broader conversations about wildlife conservation in the country.\n\nIndia, home to more than 70 percent of the world’s wild tigers, protects the animals through strict wildlife laws and 58 dedicated reserves. Some 3,682 tigers were estimated to be in the country, according to India’s tiger census in 2022.\n\nExperts say conservation efforts have helped their numbers to recover, but growing encounters with humans pose fresh challenges. (AP)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T12:42:36.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881369-20261213.htm"
+    },
     {
       "id": "644773692207fd71",
       "title": "Evening News on TV32 - Dec 13",
@@ -698,17 +709,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881163-20261211.htm"
-    },
-    {
-      "id": "889786e801684b0d",
-      "title": "'AI to vastly outstrip most capable humans by 2028'",
-      "excerpt": "Further development of advanced artificial intelligence models, increasingly carried out autonomously, could make the technology \"vastly\" more capable than humans…",
-      "fullText": "Further development of advanced artificial intelligence models, increasingly carried out autonomously, could make the technology \"vastly\" more capable than humans by the end of 2028, according to economists at Anthropic.\n\n\"Absent further efforts to pace AI progress, there is a better than even chance that by the end of 2028 – roughly two years from now – AI will be vastly more capable than the best humans at most cognitive tasks,\" the authors of the study, published on Thursday, said.\n\nFive Anthropic economists and a Stanford researcher collaborated on the report.\n\nThey project that AI could surpass humans in fields such as programming, mathematics, biology, medicine, physics, materials science, chip design, robotics, chemistry and economics.\n\nThe tech sector often uses the term superintelligence to describe a point beyond which AI would surpass humans in all areas, including interpersonal relations and creativity.\n\nAI could become superior at creative endeavours, financial management, mental health support and school tutoring by the end of 2028, as well, the researchers said.\n\nThe two-year trajectory assumes the growing use of a technique known as recursive self-improvement (RSI), which tasks AI models with designing their own successors, a job previously reserved exclusively for human developers.\n\nAnthropic is already testing several new models, the report said, one of which has capabilities significantly superior to the most advanced AI the company currently offers commercially, Mythos 5.2, access to which is limited to a handful of clients who are vetted for cybersecurity reasons.\n\n\"All our numbers are uncertain... Our model could be wrong in various ways. But after studying a wide range of potential scenarios, we find suggestive evidence that humanity could indeed be in the foothills of a dramatic acceleration in AI capabilities,\" the report said.\n\nAnthropic announced in late November that it had deliberately slowed the pace of development of a new model to allow more time to verify safety and compliance with safeguards.\n\nCalifornia lawmakers are considering a proposal that would limit the amount of computing power allocated to RSI, as a way of forcing major AI companies to slow down. (AFP)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T03:33:42.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881141-20261211.htm"
     },
     {
       "id": "fd5ae6e67aa80438",
