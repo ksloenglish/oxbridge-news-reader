@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T04:00:30.124Z",
-  "checkedAt": "2026-12-14T04:00:30.124Z",
+  "generatedAt": "2026-12-14T04:15:21.162Z",
+  "checkedAt": "2026-12-14T04:15:21.162Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "20e5064cc83bfd9d",
+      "title": "Death spurs call for stricter checks at LCSD venues",
+      "excerpt": "Lawmaker Vincent Cheng called on Monday for a thorough review of how Leisure and Cultural Services Department (LCSD) venues are…",
+      "fullText": "Lawmaker Vincent Cheng called on Monday for a thorough review of how Leisure and Cultural Services Department (LCSD) venues are checked before they are closed to the public every day after a man was found dead in a locked toilet cubicle at Sham Shui Po Sports Ground, apparently only after about three days.\n\nHe said the handling of the case was \"not satisfactory\".\n\nThe LCSD said the cleaner who found the body, and was responsible for taking care of the toilet, may not have reported the case to the venue manager, hence the delay in reporting the case to authorities.\n\nHowever, Cheng said the public might worry that the issue wasn't just about the frontline worker, but also about whether the venue needed better overall management.\n\n\"Shouldn't there actually be an overall procedure, where the LCSD venue managers also carry out checks, a procedure to make sure that when the venue closes, there's no one left inside,\" he said.\n\nThe fact that personal belongings had been found inside the sports ground days before the body was found, Cheng said, should have raised reasonable suspicion that someone might still be on the premises.\n\nThe whole process should be reviewed, he said, including whether outsourcing contracts clearly state that contractors must check all areas and confirm no one has been left behind, as well as whether staff should double-check before locking up.\n\nIn a statement issued on Sunday, the LCSD said it would introduce immediate enhancement measures, including requiring venue staff to conduct second checks before they close up for the day and to verify immediately if items such as wallets or phones have been left behind.\n\nIt has also concurrently commenced a broader review of venue management guidelines, including a thorough examination of the reporting mechanism for ensuring effective communication between the LCSD's venue staff and contract security and cleansing staff.\n\nCheng said these were short-term fixes but should be basic practices, adding that what he wanted to know was whether these steps were being adhered to before.\n\nVenue managers who are responsible for the whole site should shoulder some of the responsibility, he added, and that it should not be left to frontline workers alone.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T03:55:42.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881432-20261214.htm"
+    },
     {
       "id": "f1e82be9b50a2825",
       "title": "Xi calls for dialogue in solving China-EU trade issues",
@@ -821,17 +832,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881154-20261211.htm"
     },
     {
-      "id": "2113db0963bcdb3f",
-      "title": "Chip pilot lines 'can help make mass production jump'",
-      "excerpt": "Chief Executive John Lee said on Friday that third-generation semiconductor pilot lines at Hong Kong Microelectronics Research and Development Institute…",
-      "fullText": "Chief Executive John Lee said on Friday that third-generation semiconductor pilot lines at Hong Kong Microelectronics Research and Development Institute will help bridge the gulf that lies between research and mass production.\n\nHe said this in a speech marking the launch and plaque-unveiling ceremony of the institute's two pilot lines at the Microelectronics Centre in Yuen Long InnoPark.\n\nSince its establishment in 2024, the institute has been leading cooperative efforts in the research and development of third-generation semiconductor chips in such places as universities, enterprises and research institutions.\n\nLee emphasised the utmost importance that pilot lines hold in helping innovative research projects make the jump to mass production.\n\n\"With the launch of these two pilot lines today, the Microelectronics R&D Institute will offer strong support to the industry, providing key facilities for the process R&D equipment and materials validation that the sector needs,\" he said.\n\nLee also thanked the central government for its support in developing the National Manufacturing Innovation Centre in Hong Kong, saying it facilitates the integration of the city into overall national development.\n\nHe also laid out four expectations for the institute: helping assemble a public, neutral R&D platform for enterprises and universities; encouraging increased cooperation with corporates within the supply chain; promoting the development of talent in the high-tech industry; and expanding all-round connectivity, especially in the Greater Bay Area and with markets in the Belt and Road Initiative.\n\nCompetition in the semiconductor industry is, Lee said, never a sprint but a marathon, and the launch of the pilot lines will help Hong Kong's determination to develop microelectronics take root.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T06:06:28.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881163-20261211.htm"
-    },
-    {
       "id": "fd5ae6e67aa80438",
       "title": "Tech fears see HK and regional market losses scale up",
       "excerpt": "Asian stocks slumped on Friday as renewed financing concerns hit the AI sector, triggering a rout in technology shares and…",
@@ -1338,17 +1338,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880922-20261209.htm"
     },
     {
-      "id": "21d33050cc1434e4",
-      "title": "HK, regional stocks lose ground on rate, Nvidia fears",
-      "excerpt": "Most Asian stocks fell on Wednesday as investors jockeyed for position ahead of the US Federal Reserve's policy meeting, with…",
-      "fullText": "Most Asian stocks fell on Wednesday as investors jockeyed for position ahead of the US Federal Reserve's policy meeting, with a close eye also on the Nvidia crisis as the chip titan faces a deadline to file its latest earnings.\n\nIn Hong Kong, the Hang Seng Index closed 109 points or 0.49 percent lower at 22,443.\n\nMainland stocks finished in the red too, with the benchmark Shanghai Composite Index down 0.12 percent to 3,635 and the Shenzhen Component Index losing 0.94 percent at 10,667.\n\nJapan’s benchmark Nikkei 225 shed 1.1 percent to 59,354. Shares of semiconductor maker Kioxia plunged 5.7 percent and computer chip equipment maker Tokyo Electron slumped 8 percent.\n\nSouth Korea’s Kospi slipped 1.3 percent to 5,260.\n\nDealers said while concerns about the AI buildout continue to fuel volatility on global markets, the main focus is the US central bank's interest rate announcement and comments on its outlook.\n\nThe Fed is widely expected to hike borrowing costs 25 basis points to bring down stubbornly high inflation.\n\nInvestors are also on edge ahead of Nvidia's delayed quarterly filing, due by Wednesday, and chip firm Broadcom's third-quarter results, also due that day.\n\nDoubts about the circular financing behind AI investment and the durability of demand for Asian chipmakers have grown, as tighter US curbs on chip exports and fears that AI advances could break encryption long deemed secure add to the uncertainty. (Agencies)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T08:50:49.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880897-20261209.htm"
-    },
-    {
       "id": "35a39c3c636c9a8f",
       "title": "China CPI up 0.6pc last month",
       "excerpt": "China's consumer price index, a main gauge of inflation, rose 0.6 percent year on year in November, the National Bureau…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/11/28/taiwan-elections-hongkongers-vote/"
+    },
+    {
+      "id": "6ef5f87cb1c1df9f",
+      "title": "China investigates Shanghai party chief, raising questions over Xi’s succession plans",
+      "excerpt": "Chen Jining is the fourth member of the Communist Party’s current Politburo to come under investigation.",
+      "fullText": "Read a version of this story in Mandarin .\nChina has launched an investigation into Shanghai Communist Party chief Chen Jining, and experts told Radio Free Asia that the timing indicates competition has intensified ahead of an anticipated leadership reshuffle at next year’s party congress.\nChen, a member of the ruling Communist Party’s Politburo, is suspected of “serious violations of discipline and law,” authorities announced late on Nov. 24. He is the fourth member of the 20th Politburo to come under investigation, following He Weidong, Zhang Youxia and Ma Xingrui.\nAuthorities have yet to disclose details of the allegations, announce Chen’s removal from office or name a successor.\nChen’s downfall ahead of the 21st National Congress of the Chinese Communist Party, or CCP, has renewed scrutiny of how Xi intends to shape the next generation of Chinese leaders and whether he will identify a potential successor. Chen was once seen as a potential candidate for the country’s top leadership body.\nHe had been regarded as a low-profile technocrat with close ties to Xi, Akio Yaita, executive director of the Taipei-based Indo-Pacific Strategy Think Tank, told RFA Mandarin.\nShanghai has historically had a contentious relationship with the central leadership while serving as an important launching pad for local officials seeking positions in Beijing, Yaita said.\nA key question, he added, was whether the investigation would remain confined to Chen or extend to other Shanghai officials who had worked with him.\nTightening control over local officials\nHours after the investigation was announced, Shanghai’s Communist Party Standing Committee convened an expanded meeting, expressing its “firm support for the decision of the Party Central Committee” and calling for political discipline to be prioritized and central government directives to be implemented.\nChen, 62, is the first serving Shanghai party chief to come under investigation since Chen Liangyu in 2006. As a result of that investigation, Chen Liangyu was found to have misused funds, was expelled from the CCP, and spent 18 years in prison.\nA former president of Tsinghua University, environmental protection minister and Beijing mayor, Chen Jining joined the Politburo in 2022 and succeeded Li Qiang, currently China’s premier, as Shanghai’s party secretary that year.\nThe post has long been regarded as a stepping stone to China’s highest leadership positions. Xi and Li both previously held the position, as did former President Jiang Zemin and former Premier Zhu Rongji.\nChen Jining, Secretary of the Chinese Communist Party Shanghai Municipal Committee, speaks during the Lujiazui Forum 2025 in Shanghai, China June 18, 2025.\n(Brenda Goh/Reuters) Tzeng Wei-feng, an associate research fellow at National Chengchi University’s Institute of International Relations in Taiwan, told RFA Mandarin that the Shanghai leadership’s swift declaration of support for the investigation suggested local officials would increasingly align themselves with Beijing’s policies.\nHe said the investigations into four Politburo members should be viewed in the context of the party’s Fifth Plenum late last month, which called for strengthened oversight and continued pressure in its anti-corruption campaign.\nThe expanding powers of party disciplinary authorities, he added, have given Beijing greater leverage over local governments and senior officials.\nYaita suggested that Chen’s extensive exposure to the West may also have worked against him.\nChen spent a decade in Britain and was among the Chinese leadership figures most familiar with Western values, languages and cultures, with the ability to communicate fluently in English with foreign leaders, he said.\nAt a time when, in Yaita’s view, Xi is increasingly turning China inward and seeking to distance it from the West, a senior official perceived as being overly close to Western countries could arouse Xi’s suspicions.\nSuccession questions resurface\nChen’s investigation has also renewed attention to the politically sensitive question of Xi’s eventual succession.\nVeteran journalist Fang Fei told RFA Mandarin on the sidelines of a press conference in Taiwan that there had been few public indications that Chen was under scrutiny.\nShe said the successive investigations into senior officials could reflect internal power struggles within the CCP.\nWhile a clear succession plan would help the party ensure a stable transfer of power, Fang said, identifying a successor could also undermine Xi’s authority by creating an alternative center of power.\nShe cautioned, however, that the opacity of the party’s decision-making made it difficult to determine who else might be implicated in Chen’s case or whether factional rivalries were involved.\nTzeng said Xi’s personal trust in individual officials could carry more weight than their professional expertise or performance in local government when senior leadership appointments are made at the next party congress.\nChinese Politburo Standing Committee member Cai Qi and Chinese President Xi Jinping look on during a bilateral meeting with Vietnam's President To Lam on the sidelines of the Asia-Pacific Economic Cooperation Economic Leaders' Meeting in Shenzhen, China Nov. 17, 2026.\n(Maxim Shemetov/Reuters) “From this perspective, we can assess that those who remain in office are likely to be members of Xi’s inner circle, such as Cai Qi, as well as those holding lower-risk positions, such as Wang Huning,” he said.\nCai, the former mayor of Beijing, is currently director of the CCP’s General Office, while Wang is the chairman of the National Committee of the Chinese People’s Political Consultative Conference.\nU.S.-based economist Cheng Xiaonong, speaking in a previous interview with RFA Mandarin, said the concentration of power in a single leader, rather than the CCP’s previous model of collective leadership, had complicated succession arrangements.\nThe more concentrated power becomes, Cheng said, the more a leader may fear political retribution after leaving office, while appointing a successor risks allowing that person to establish an independent power base before the transfer of power.\nThat, he said, was a fundamental dilemma of the CCP’s authoritarian system.\nEdited by Taejun Kang and Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/DYEFHPHEKNDMZJS2DMZWT5IO74.JPG?auth=fe164c2c02a85bc91134e74c9935e4557d456a5c7ddac4beefc1d34d728745b8&smart=true&width=1500",
+      "publishedAt": "2026-11-25T17:13:29.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/china/2026/11/25/chen-jining-china-investigation-/"
     }
   ]
 }
