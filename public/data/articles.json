@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T12:45:20.820Z",
-  "checkedAt": "2026-12-14T13:00:40.174Z",
+  "generatedAt": "2026-12-14T13:15:35.893Z",
+  "checkedAt": "2026-12-14T13:15:35.893Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "b2a401c8a2d099c8",
+      "title": "EU sanctions Iran Guards over fridge hacks",
+      "excerpt": "The EU on Monday imposed sanctions on a cyber unit run by Iran's Revolutionary Guards and three commanders, after hacks…",
+      "fullText": "The EU on Monday imposed sanctions on a cyber unit run by Iran's Revolutionary Guards and three commanders, after hacks of supermarket fridges that hit Europe.\n\nThe EU said the Shahid Kaveh unit had conducted \"large-scale campaigns against industrial control systems for sabotage purposes against France and other countries\".\n\n\"In France, its malicious cyber activities included the recent disruption of refrigeration systems at 700 supermarkets and attacks against small hydroelectric installations, resulting in substantial stock losses, financial damage and at least 15 fires,\" the EU said.\n\nIn addition, the 27-nation bloc also imposed asset freezes and visa bans on the head of the Guards' Electronic and Cyber Centre Hamid Reza Lashgarian, and two other officers.\n\nHundreds of French supermarkets were hit in the October 11 and 12 cyberattacks, which raised the temperatures in their refrigerators and freezers, leading to millions of euros worth of food being thrown away.\n\nParis pointed the finger at Iran's Islamic Revolutionary Guard Corps, accusing it of being responsible for what was the first such large-scale cyber sabotage on French territory.\n\nTehran has dismissed the accusation as \"baseless\".\n\nSimilar incidents were reported in at least 11 other European countries in early November. Among them was Belgium, which later also suggested Iran might have been to blame. (AFP/Reuters)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T12:52:55.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881497-20261214.htm"
+    },
     {
       "id": "eaad84b555701c03",
       "title": "Evening News on TV32 - Dec 14",
@@ -654,17 +665,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881280-20261212.htm"
-    },
-    {
-      "id": "1318a8af14420085",
-      "title": "Death toll rises, injuries top 1700 after Serbia blast",
-      "excerpt": "A series of blasts ripped through an explosives manufacturer in a suburb of Serbia's capital Belgrade early on Saturday, killing…",
-      "fullText": "A series of blasts ripped through an explosives manufacturer in a suburb of Serbia's capital Belgrade early on Saturday, killing at least 11 people and injuring more than 1,700 as nearby residential areas sustained widespread damage.\n\nThe initial explosion occurred at around 3am local time (10am Hong Kong time) and was followed by several secondary blasts.\n\nMore than 20 Chinese nationals were in hospital, Xinhua news agency reported, citing the Chinese embassy in Serbia.\n\nImages shared on social media showed a ball of flame and a mushroom cloud reaching high into the night sky. The blasts shattered windows and ripped the roofs off houses, according to witnesses.\n\nLocal officials ordered evacuations of areas near the facility run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defence and chemical manufacturing company, located in Baric, roughly 20 kilometres southwest of central Belgrade.\n\nA firefighter was among the seven people killed, Ivan Cvijovic, the deputy head of the Belgrade police department, told Serbia's parliamentary committees for defence and health.\n\n\"There was a small explosion... A couple of minutes later, my wife and I went to the window to see what was going on and saw a red glow,\" said injured survivor Dusan Vasic.\n\n\"Within about 10 seconds, a massive detonation hit and threw us across the room like ragdolls, completely wrecking the windows, doors, and everything else,\" he said.\n\nSerbian authorities said an investigation would establish whether the cause of the initial blast was an accident or sabotage.\n\nEstablished in 1938, the facility produces high explosives and defence materials for military and civilian use.\n\n\"There are fatalities,\" Luka Causic, the head of the department for emergency situations at the interior ministry, told reporters, though he did not give a precise death toll.\n\nThe blasts come at a complicated time for Serbia.\n\nA student-backed movement won a historic election to oust long-standing ruler Aleksandar Vucic in October, but it is yet to form a government.\n\n\"We are not ruling out any possibility, including the possibility of sabotage,\" Bratislav Gasic, the outgoing defence minister, told Tanjug news agency. \"The competent state authorities will thoroughly investigate all circumstances that led to this catastrophe.\"\n\nThere has been an outpouring of condolences globally.\n\nMoscow expressed condolences to Serbia and said it stands ready to provide assistance.\n\nBritish Foreign Minister Ed Miliband said he was shocked and saddened by the development. (Reuters/Xinhua)\n\n_____________________________\nLast updated: 2026-12-12 HKT 23:26\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T13:14:22.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881301-20261212.htm"
     },
     {
       "id": "01a5365d4717444d",
