@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T08:45:28.079Z",
-  "checkedAt": "2026-12-14T08:45:28.079Z",
+  "generatedAt": "2026-12-14T09:00:34.942Z",
+  "checkedAt": "2026-12-14T09:00:34.942Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "43157202cd91716b",
+      "title": "UK accuses Russia of cyberattack on energy sector",
+      "excerpt": "Britain on Monday accused Russia of being behind a cyberattack on Britain's energy sector in June, as it announced sanctions…",
+      "fullText": "Britain on Monday accused Russia of being behind a cyberattack on Britain's energy sector in June, as it announced sanctions against Moscow's FSB security services.\n\nBritish Prime Minister Andy Burnham's office said in a statement the FSB \"almost certainly carried out an offensive cyber-attack against a target in Britain's energy sector\".\n\nThe attack was \"the first known of its kind by the Russian state against the UK\", the statement said.\n\nThe impact was \"limited\", it said, and at no point threatened the country's energy supply.\n\nLondon attributed the targeting of its energy sector to the the FSB's Centre 16.\n\nThe same Russian unit was behind an offensive cyber operation against Poland's energy grid in December 2025, it added.\n\n\"The UK has sanctioned FSB Centre 16 in response. The government also took immediate action following the attack, to brief energy sector CEOs on what they need to do to protect their systems,\" the statement said.\n\nAccording to the UK government Russia is continuing to target the UK, European partners and Nato allies who support Ukraine through \"hybrid activity including cyber, sabotage, arson, information manipulation and targeted lethal operations\".\n\n\"Russian aggression doesn't stop at Ukraine's borders. This cyber-attack on our energy sector shows the lengths the Kremlin is willing to go to,\" Burnham said in the statement.\n\n\"We will not tolerate state-backed attacks on our critical infrastructure or on our allies,\" he added.\n\nMoscow's embassy in London said Russia had \"no plans, reasons or intentions to attack the UK\".\n\nThe allegations comes as warnings also grow worldwide about cybersecurity risks as advances in AI reveal vulnerabilities in online systems. (Agencies)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T08:49:34.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881472-20261214.htm"
+    },
+    {
+      "id": "8dc1cded7c911385",
+      "title": "Three injured in Tsuen Wan food facility blast",
+      "excerpt": "Police said at least three people were taken to hospital after a suspected explosion at a food production facility in…",
+      "fullText": "Police said at least three people were taken to hospital after a suspected explosion at a food production facility in Tsuen Wan on Monday afternoon.\n\nAt around 3pm, officers received reports of an explosion at 88 Kwok Shui Road.\n\nThe building, Sun Fung Centre, is an industrial building that supports food production, processing and wholesale operations.\n\nPreliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze.\n\nThree women working in the building were injured.\n\nTwo were unconscious when taken to hospital for emergency treatment, while the third remained conscious during transport.\n\nFirefighters arrived at the scene and largely extinguished the blaze, though smoke could still be seen emerging from the building.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T08:44:54.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881470-20261214.htm"
+    },
     {
       "id": "7389ef0431e4768a",
       "title": "National academy vows full support for HK's I&T push",
@@ -634,17 +656,6 @@
       "link": "https://www.foxnews.com/tech/how-ai-could-affect-holiday-return-refunds"
     },
     {
-      "id": "795a521e24ff8557",
-      "title": "Israel strikes in Gaza kill pregnant woman, 3 others",
-      "excerpt": "Israeli strikes in Gaza on Saturday killed four people including a man and his pregnant wife, the territory's civil defence…",
-      "fullText": "Israeli strikes in Gaza on Saturday killed four people including a man and his pregnant wife, the territory's civil defence agency said.\n\nWhen asked by AFP, the Israeli military confirmed \"strikes targeting military operatives\" in both areas, without immediately providing further details.\n\nThe strikes came on Gadi Eisenkot's second full day as Israel's new prime minister, with the former military chief promising changes from predecessor Benjamin Netanyahu, but vowing to keep up strikes on Gaza to destroy Hamas's capabilities.\n\nIsraeli strikes on Friday killed 11 people including a young girl in the war-shattered Palestinian territory, according to the civil defence agency, which provides rescue services.\n\nIn the early hours of Saturday, the civil defence said a man and his pregnant wife were killed and three people were injured in Israeli bombardment on a tent for displaced people west of Khan Yunis in southern Gaza.\n\nNearby Nasser Hospital confirmed receiving the bodies of a man and his pregnant wife, both in their 30s. It said the deceased woman underwent surgery, after which her baby was placed in an incubator.\n\nAnother Israeli airstrike near an intersection in central Gaza City killed two people and injured several others, the civil defence said.\n\nCivil defence spokesman Mahmoud Bassal said at least 15 people had been killed since dawn on Friday.\n\n\"The escalation of Israeli aggression continues, despite expectations that it might subside particularly following the departure of Netanyahu and the formation of a new government,\" he said.\n\nMore than 1,720 Palestinians have been killed in Gaza since the ceasefire, according to an AFP tally based on Gaza's health ministry, whose figures are considered reliable by the United Nations.\n\nThe Israeli military said it had killed on Friday an Islamic Jihad commander \"who was presented as a basketball player in the national Palestinian team\".\n\nMusa's death brought the number of people killed from Palestinian sporting, youth and scouting movements in Gaza since the war began over three years ago to 1,023, the Palestine Olympic Committee said. (AFP/Reuters)\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T11:42:13.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881294-20261212.htm"
-    },
-    {
       "id": "8e40dbc9be1a58f2",
       "title": "Pricerite and AXA hit in latest data-breach attacks",
       "excerpt": "A fresh wave of data-breach cases has hit Hong Kong, with the city’s largest home-furnishing and homeware retailer reporting two…",
@@ -720,17 +731,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881271-20261212.htm"
-    },
-    {
-      "id": "3047d3195daa6c29",
-      "title": "New drug-approval system 'brings faster, cheaper care'",
-      "excerpt": "The first approval under Hong Kong's primary evaluation system for drugs and medical products could come within the next couple…",
-      "fullText": "The first approval under Hong Kong's primary evaluation system for drugs and medical products could come within the next couple of months, Secretary for Health Lo Chung-mau said on Saturday.\n\nThe approval system, run by the newly opened Centre for Medical Products Regulation, is being introduced in phases.\n\nIt currently covers new uses and forms of chemical drugs already registered in Hong Kong and aims to cover all drugs, including new chemical drugs and therapies, by 2030.\n\nSpeaking on Commercial Radio, Lo said faster approvals would mean earlier access to new treatments, more choices, and eventually lower costs.\n\nLo said he is confident that as Hong Kong builds up its drug development ecosystem, both international and mainland drugmakers will find the city an attractive place to register and seek approval for their products.\n\n\"I'm quite confident that... the international pharma industry will find Hong Kong a very attractive place for its drug registration and approval,\" he said, adding that the system will also make Hong Kong a launchpad for the many innovative drugs, especially for cancer treatments, that the booming mainland is coming up with.\n\nLo noted that Hong Kong's approval process for drugs and medical devices used to be passive, relying broadly on secondary evaluations based on overseas approvals.\n\nThrough primary evaluations, the city aims to not only raise medical standards but also bring in more innovative treatments, especially new cancer therapies, Lo said.\n\nHistorically, Hong Kong's secondary evaluation system required prior clearance from at least two overseas regulatory authorities before medicines could be used locally.\n\nIn 2023, the city introduced the \"1+\" mechanism, which allows registrations to be made with approval from just one reference authority alongside local clinical data.\n\nNow, the primary evaluation process will allow local regulators to assess clinical data directly from scratch.\n\n\"Now, it's not just earlier and better treatment for the patients. With more drug and device registration, there are more choices for our patients, and at the same time for our healthcare professionals,\" Lo said.\n\nEdited by Robert Kemp",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T04:31:53.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881264-20261212.htm"
     },
     {
       "id": "05c1f7118a5c281a",
