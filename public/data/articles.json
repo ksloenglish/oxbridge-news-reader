@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T06:00:37.100Z",
-  "checkedAt": "2026-12-14T07:00:38.923Z",
+  "generatedAt": "2026-12-14T07:15:19.168Z",
+  "checkedAt": "2026-12-14T07:15:19.168Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "1acc4c98226cd54c",
+      "title": "Meta hit by outage for WhatsApp, Facebook, Instagram",
+      "excerpt": "Some global users of Instagram, WhatsApp and other platforms run by US tech giant Meta reported service outages on Monday…",
+      "fullText": "Some global users of Instagram, WhatsApp and other platforms run by US tech giant Meta reported service outages on Monday.\n\nThe DownDetector website, which tracks reports of outages, showed a surge in users unable to access Instagram from around noon Hong Kong time on Monday.\n\nMore than 32,900 users had reported problems with Instagram as of 11.36pm Eastern time on Sunday, according to Downdetector, which tracks outages by collecting status reports from several sources, including user-submitted errors.\n\nDownDetector logs for WhatsApp, Facebook and AI agent tool Muse showed a similar pattern, although outage reports for those networks appeared to have peaked.\n\nThe company's site that displays the status of Meta business products said three tools – WhatsApp Business Platform, Facebook Ads Manager and Marketing application programming interface – were experiencing \"high disruptions\" but all others had \"no known issues\".\n\n\"We're working to get things back to normal as quickly as possible and we apologise for any inconvenience,\" a Meta spokesperson told BBC. (Agencies)\n\nEdited by Altis Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T06:56:28.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881460-20261214.htm"
+    },
     {
       "id": "3d5343096045ee7b",
       "title": "Two killed, 48 trapped in Indian coal mine blast",
@@ -656,17 +667,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881268-20261212.htm"
     },
     {
-      "id": "65c62053dcd31cdf",
-      "title": "At least 700 injured in blasts at Serbian factory",
-      "excerpt": "Overnight blasts at a Serbian military explosives factory near the country's capital injured at least 700 people, a Belgrade hospital…",
-      "fullText": "Overnight blasts at a Serbian military explosives factory near the country's capital injured at least 700 people, a Belgrade hospital doctor told state television RTS on Saturday, with an official saying some deaths were feared.\n\n\"I can confirm that there are fatalities,\" said Luka Causic, the head of the national emergency services. \"A member of the firefighting unit died a hero. So far, around 700 people have been injured.\"\n\nThe blasts at the explosives factory, less than 30 kilometres from Belgrade, forced the evacuation of residents.\n\nThe blast occurred around 3.30am at a Prva Iskra factory warehouse in the town of Baric. Several smaller explosions followed the first. Local media published photos of a huge fire at the scene.\n\nN1 television reported that the local seismology institute registered a tremor from the blast.\n\nEmergency services sent teams as the blast shattered houses in the vicinity.\n\nEmergency official Luka Causic said, “there is hardly a house that wasn’t damaged.” (Agencies)\n\nEdited by Azam Khan\n\n_____________________________\nLast updated: 2026-12-12 HKT 16:40",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T07:19:58.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881273-20261212.htm"
-    },
-    {
       "id": "51e048f5e53cfda6",
       "title": "OpenAI sets up first Chinese unit in electronics push",
       "excerpt": "ChatGPT maker OpenAI has established its first subsidiary on the Chinese mainland as it expands into consumer electronics, an industry…",
@@ -808,17 +808,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881217-20261211.htm"
-    },
-    {
-      "id": "672f56565cd4523c",
-      "title": "Evening News on TV32 - Dec 11",
-      "excerpt": "Top stories for Friday, Dec 11, 2026 - 14 people are arrested in connection with construction defects at Tung Chung…",
-      "fullText": "Top stories for Friday, Dec 11, 2026\n\n- 14 people are arrested in connection with construction defects at Tung Chung West MTR station.\n\n- China confirms President Xi Jinping's attendance at the G20 summit in Miami next week.\n\n- Gadi Eisenkot has been sworn in as Israel's new prime minister.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T12:34:32.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881213-20261211.htm"
     },
     {
       "id": "c8f966f2507fd9d0",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/11/25/chen-jining-china-investigation-/"
+    },
+    {
+      "id": "bdd0545747e46ce8",
+      "title": "China pushes sovereignty claims through patriotic cruises to disputed Paracel Islands",
+      "excerpt": "Soft power play in South China Sea comes as rival claimant Vietnam seeks closer ties with China.",
+      "fullText": "Read a version of this story in Vietnamese .\nChina’s “patriotic” tourist cruises to the disputed Paracel Islands in the South China Sea are a calculated move by Beijing to normalize its de facto control over the islands through soft power and collective memory, an expert from Vietnam – a country which also claims the Paracels – told Radio Free Asia.\nThe latest assertion of Chinese sovereignty comes at a time when Hanoi seeks to maintain stable ties with Beijing, without ceding ground on its own claims.\nThe revamped cruise program, launched in early October, features a theatrical production depicting generations of Chinese fishermen defending what Beijing considers its maritime territory, alongside other activities promoting national identity and territorial sovereignty.\nChina has controlled the entire Paracel archipelago since 1974 – at the tail end of the Vietnam War – when it seized the remaining islands held by South Vietnam following a naval clash. Vietnam and Taiwan also claim the islands, which lie between the Vietnamese coast and China’s southern island province of Hainan.\nThe Paracel Islands in the disputed South China Sea. Credit: RFA\nHanoi’s current pursuit of maritime cooperation with Beijing makes it difficult for Vietnam to protest China’s soft power moves, but doing nothing only helps Beijing, an expert from Vietnam told RFA Vietnamese on condition of anonymity for security reasons.\n“If Hanoi simply maintains a calm posture to preserve diplomatic momentum without taking timely legal action in response to each incremental infringement, Beijing could easily exploit that silence to gradually lower the threshold for resistance across the region,” the expert said.\nFrom sightseeing to sovereignty\nChina has operated tourist cruises to the Paracels since 2013, but the latest initiative places a greater emphasis on patriotic education, incorporating political messages into entertainment and recreational activities throughout the voyage.\nHainan Port and Shipping Holding Co., in cooperation with the Hainan Performing Arts Group, launched an upgraded service aboard the cruise ship Xianglong Dao on Oct. 3, according to a Xinhua Finance report republished by Sina Finance.\nThe four-day cruise departs from Sanya in Hainan province and travels to Tree Island, known in China as Zhaoshu Island, in the northern part of the Paracel archipelago.\nMarketed under the slogan “ One trip to Xisha, a lifetime of love for the motherland ,” the program features three consecutive evenings of performances, including an original theatrical production titled “Defending the Ancestral Sea.”\nThe play depicts generations of fishermen from Tanmen, a fishing community in Hainan, making a living at sea and “protecting the blue frontier.” Other activities include performances of revolutionary songs and live dubbing of patriotic films – a type of performance art in China during which old films are played without their audio tracks and live actors voice all the spoken lines.\nUpon arriving at Tree Island, passengers participate in Chinese flag-raising ceremonies, patriotic education sessions and beach cleanups.\nSoldiers of China's People's Liberation Army Navy patrol at Woody Island, in the disputed Paracel Archipelago, January 29, 2016.\n(Reuters) Xianglong Dao completed eight voyages in the first month of the revamped service, recording 2,516 attendances at its performances, according to figures released by the operator and published by Chinese news portal Sohu on Nov. 5.\nThe tourism program complements Beijing’s broader efforts to consolidate its administrative and civilian presence in disputed waters. In 2012, China established Sansha, a city headquartered on Woody Island in the Paracels, to administer vast areas of the South China Sea it claims as its territory.\nMaritime negotiations stall\nDuring the ASEAN summit in Manila last week, Southeast Asian countries again failed to reach an agreement with China on rules governing conduct in the South China Sea, a strategically important waterway through which trillions of dollars in global trade pass annually.\nChina claims most of the sea, overlapping with maritime and territorial claims by Vietnam, the Philippines, Malaysia, Brunei and Taiwan.\nIn 2016, an international arbitral tribunal in The Hague ruled that China’s claims to historic rights over resources within its so-called nine-dash line had no legal basis. Beijing has rejected the ruling.\nASEAN and China have been working toward a code of conduct for years following the signing of a nonbinding declaration in 2002, and leading up to this year’s summit, the regional bloc had a goal of finalizing the code in 2026, but differences over the proposed agreement’s scope and enforceability have hampered progress.\nAnti-China protester Le Hoang (R) joins fellow protesters as they hold a banner and chant anti-China slogans during a gathering to mark the 40th anniversary of the Chinese occupation of the disputed Paracels islands in the South China Sea, in Hanoi, January 19, 2014.\n(Reuters) ASEAN Secretary-General Kao Kim Hourn said on Nov. 18 that more than 80% of the text of the code of conduct had been completed, with the remaining provisions expected to be negotiated in 2027.\nKey issues, including whether the agreement would be legally binding and which geographical areas it would cover, remain unresolved.\nHanoi walks a diplomatic tightrope\nVietnam, which has long sought to balance its economic and political ties with China against its territorial disputes with Beijing, has continued to emphasize bilateral cooperation.\nChina is Vietnam’s largest trading partner, and the two countries maintain close ties between their ruling communist parties despite longstanding tensions over the South China Sea.\nA review of public statements issued by Vietnam’s Foreign Ministry in October and November found no specific condemnation of the revamped cruise program.\nHanoi’s most recently identified statement on the Paracels was issued on Aug. 28, when it denounced Chinese construction activities at two maritime features in the archipelago as illegal.\nAhead of this month’s Asia-Pacific Economic Cooperation summit in Shenzhen, Vietnamese Communist Party General Secretary and President To Lam published an article titled “One ocean, one future” in the state-run China Daily, highlighting the importance of regional maritime cooperation.\nChina's President Xi Jinping, right, shakes hands with Vietnam's President To Lam before leaders take a group photo during the Asia-Pacific Economic Cooperation (APEC) Summit in Shenzhen, China, Nov. 19, 2026.\n(Greg Baker/AFP) On Nov. 22, two Vietnamese coast guard vessels departed the northern port city of Hai Phong for a joint patrol with their Chinese counterparts along the maritime boundary in the Gulf of Tonkin, Vietnamese newspaper Tuoi Tre reported .\nThe patrol, the second this year, covers 262 nautical miles (485 kilometers). Unlike the disputed waters surrounding the Paracels, the Gulf of Tonkin is subject to a maritime boundary agreement signed by Vietnam and China in 2000.\nThe Vietnamese expert warned, however, that cooperation in areas where maritime boundaries had been settled should not overshadow Beijing’s efforts to consolidate its control elsewhere.\n“In the long run, stability at diplomatic receptions or in demarcated waters such as the Gulf of Tonkin cannot obscure the reality that sovereignty over the Paracel Islands is being eroded day by day through civilian means,” the expert said.\nEdited by Taejun Kang and Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/4JGV35ZQHZB3VBRBBYE5WXAIAU.JPG?auth=59df2c46505b79ca021f1ddba1a59ccf9624f3f258e4de166916b28363eaaf1d&smart=true&width=1500",
+      "publishedAt": "2026-11-25T08:07:22.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/vietnam/2026/11/25/vietnam-china-paracels-south-china-sea/"
     }
   ]
 }
