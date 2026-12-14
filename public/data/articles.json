@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:46:19.361Z",
-  "checkedAt": "2026-12-14T08:12:43.647Z",
+  "generatedAt": "2026-12-14T08:15:19.515Z",
+  "checkedAt": "2026-12-14T08:15:19.515Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 16
     },
     {
       "id": "rthk-world",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "7389ef0431e4768a",
+      "title": "National academy vows full support for HK's I&T push",
+      "excerpt": "The head of the Chinese Academy of Engineering, Zhang Yuzhuo, on Monday said the institution would fully support the SAR…",
+      "fullText": "The head of the Chinese Academy of Engineering, Zhang Yuzhuo, on Monday said the institution would fully support the SAR in developing into an international innovation and technology centre.\n\nZhang is one of two members of the central government's publicity delegation who visited Hong Kong to speak at a seminar on the spirit of the fifth plenary session of the 20th Central Committee of the Communist Party of China.\n\nSpeaking at the seminar held by the Hong Kong government, he said Hong Kong is a major hub for technological innovation and gathering of talent.\n\n\"The national 15th Five-Year Plan explicitly supports Hong Kong and Macao in establishing a hub for high-end international talent – the one included in the ‘four centres and one hub’ proposed by Hong Kong,\" Zhang said.\n\n\"So far, seven academics of the Chinese Academy of Engineering are based in Hong Kong, while another seven foreign members also work here.\n\n\"The Chinese Academy of Engineering maintains close exchanges and cooperation with Hong Kong.\"\n\nHe expressed the institution's full support for Hong Kong to develop into an international innovation and technology centre, which could further contribute to the SAR’s integration into national development.\n\nZhang said the Party's leadership in state-owned enterprises ensured that these companies better served the overall work of the Party and the nation, as well as the high-quality development of the economy and society.\n\nHe said by the end of 2025, 90 state-owned companies had set up more than 3,000 operating units in Hong Kong.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T08:03:00.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881449-20261214.htm"
+    },
     {
       "id": "083e8a0d7e0f6155",
       "title": "Officials urged to think out of box to deliver for HK",
@@ -722,17 +733,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881260-20261212.htm"
     },
     {
-      "id": "b0d2baedef0a7c04",
-      "title": "HK to adopt London bullion market standards",
-      "excerpt": "Hong Kong will anchor its gold market development in internationally recognised delivery standards, Secretary for Financial Services and the Treasury…",
-      "fullText": "Hong Kong will anchor its gold market development in internationally recognised delivery standards, Secretary for Financial Services and the Treasury Christopher Hui said on Saturday.\n\nHe was speaking a day after the signing of a licensing agreement between Hong Kong Precious Metals Central Clearing Company and the London Bullion Market Association (LBMA).\n\nSpeaking after appearing on RTHK, Hui said the partnership would embed the London association's standards into the city’s gold-market infrastructure.\n\n\"The gold that goes into our system will make reference to the delivery list that is provided by the LBMA with a view to ensuring that our market as a whole is going to comply with the global standard,\" he said.\n\n\"The overall mission of us developing a gold market in Hong Kong is to connect both international standards with the Asian liquidity and one of the underlying principles or items regarding these international standards will be the delivery list in the London Bullion Market Association.\"\n\nThe list Hui referred to is the Good Delivery List, which is an official roster of gold and silver refineries accredited by the association.\n\nThe Hong Kong clearing company said it would refer to the list to create and maintain its own roster of accredited refiners for the system.\n\nIt will also check and verify that refiners of any bullion products accepted or deposited into the system meet the standards set out in the Good Delivery List.\n\nOn Hong Kong’s new central clearing and settlement system for gold, expected to launch in the first quarter of 2027, Hui said the system has operated smoothly since its trial launch in July.\n\n\"Before that is doable, we have to do several tests to ensure that the system is ready and also at the same time connect the current fiscal settlement system with the money settlement system in a way that we can do the DVP, delivery versus payment, in one go,\" he said.\n\nBryan Chan, the clearing company’s chief executive, said on an RTHK radio programme that 11 banks are participating in the trial phase, including the three local note-issuing banks, major mainland lenders and various international financial institutions.\n\nEdited by Robert Kemp",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T03:55:50.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881255-20261212.htm"
-    },
-    {
       "id": "53fd5f8b90eb5a89",
       "title": "Maresca tight-lipped ahead of return to Chelsea",
       "excerpt": "Manchester City boss Enzo Maresca said that he could not give details about his acrimonious Chelsea exit as he prepares…",
@@ -1338,17 +1338,6 @@
       "link": "https://www.foxnews.com/tech/fake-microsoft-store-apps-hide-dangerous-malware"
     },
     {
-      "id": "b932fbc69d8a2aa3",
-      "title": "Seminar to promote spirit of Fifth Plenary Session",
-      "excerpt": "A seminar hosted by two members of the central government's publicity delegation will take place next Monday to promote the…",
-      "fullText": "A seminar hosted by two members of the central government's publicity delegation will take place next Monday to promote the spirit of the Fifth Plenary Session of the 20th Communist Party of China (CPC) Central Committee.\n\nXie Chuntao, the executive vice president of the Party School of the CPC Central Committee (National Academy of Governance), and Zhang Yuzhuo, president of the Chinese Academy of Engineering, will lead the seminar.\n\nSenior SAR officials, as well as people from various sectors of the community, will attend the seminar either at government headquarters or a satellite venue at Sheung Wan Civic Centre.\n\n\"The Resolution of the Central Committee of the Communist Party of China on Certain Major Issues concerning Persevering with Full and Rigorous Party Self-Governance adopted at the Fifth Plenary Session of the 20th CPC Central Committee is of great positive impact to the implementation of 'one country, two systems' and Hong Kong's development,\" a government spokesman said.\n\n\"Members of the public should actively seek to understand the spirit of the Fifth Plenary Session.\"\n\nRTHK will broadcast the seminar live from 9:30am on its TV 31 and website. Alternatively, people can tune in by going onto the Facebook page of the Constitutional and Mainland Affairs Bureau.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T11:26:41.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880922-20261209.htm"
-    },
-    {
       "id": "316081c19d55dd16",
       "title": "Alisson willing to extend Liverpool stay",
       "excerpt": "Alisson Becker insisted he is willing to extend his stay with Liverpool as speculation whirls about the Brazilian's future. Alisson…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/vietnam/2026/11/25/vietnam-china-paracels-south-china-sea/"
+    },
+    {
+      "id": "fea90840f1373ce6",
+      "title": "North Korea’s naval buildup poses new security challenges for US, South Korea: expert",
+      "excerpt": "Questions remain over Pyongyang’s ability to sustain its warships amid vulnerabilities and rising costs.",
+      "fullText": "Read a version of this story in Korean .\nNorth Korea’s push to build increasingly large warships could pose new security challenges for South Korea and the United States, but questions remain over whether Pyongyang has the military capabilities and financial resources to operate the ships effectively, security experts told Radio Free Asia.\nNorth Korea’s leader Kim Jong Un has made naval modernization a priority, commissioning two 5,000-ton destroyers this year while pursuing even larger surface combatants.\nThe first destroyer, the Choe Hyon, entered service in June, followed by the Kang Kon in September. During a Nov. 2 visit to the Nampo shipyard, southwest of the capital Pyongyang, Kim inspected what state media described as an enormous new warship, with photographs revealing part of its lower hull.\nThe destroyers mark a significant departure from North Korea’s traditionally coastal-focused navy, which has relied heavily on smaller vessels. The new larger ships are designed to carry a wider range of weapons, including missiles capable of striking targets at greater distances.\nNorth Korea also conducted tests of new torpedoes in October and November, underscoring Pyongyang’s efforts to expand its naval capabilities.\nThis picture taken on July 3, 2026 and released by North Korea's official Korean Central News Agency (KCNA) via KNS on July 5, 2026 shows North Korea's leader Kim Jong Un (C) observing performance tests of the main weapons systems of the destroyer Kang Kon at an undisclosed location in North Korea.\n(STR/KCNA via KNS/AFP) Unlike land-based missile launchers, warships can move across large maritime areas, potentially giving North Korea more options for launching strikes and complicating efforts to track nuclear weapons within the isolated country.\nBruce Bennett, a former senior researcher at the California-based RAND Corporation, told RFA Korean that the destroyers could add another dimension to North Korea’s nuclear threat.\n“North Korea is diversifying its means for delivering nuclear weapons. … Its destroyers are designed to carry nuclear weapons, and they will likely do so as part of this diversification process,” said Bennett. “By doing so, it hopes to make it very difficult for the United States to carry out a disarming attack on its nuclear forces. It will have too many targets of too many different types.”\nA senior officer in Japan’s Maritime Self-Defense Force, who spoke to RFA Korean on condition of anonymity, also said the destroyers could carry tactical nuclear weapons, increasing the threat posed by Pyongyang’s expanding fleet.\nThe officer noted that North Korea had likely relied on Chinese and Russian technology to build the destroyers, which appear to be beyond its existing capabilities.\nThe destroyers’ hulls resemble China’s Type 052D Luyang III-class destroyers, while their radar systems resemble those of Russia’s Admiral Gorshkov-class frigates, suggesting Pyongyang may have drawn on Chinese shipbuilding expertise and Russian weapons technology, according to the officer.\nDespite their potential threat, however, the vessels face significant operational limitations, particularly against aircraft and submarines, the officer said.\n“Large surface vessels are exposed to threats from the air and underwater. Surface warships cannot operate independently,” the officer said.\nModern naval operations require multiple layers of protection, including onboard air defense systems, early warning aircraft and fighter jets capable of intercepting incoming threats.\nNorth Korea tested an airborne early warning aircraft in March 2025, but South Korea’s Joint Chiefs of Staff said at the time that its operational threat remained limited despite potential improvements in surveillance capabilities.\nPyongyang’s fighter fleet also faces disadvantages. In December 2024, U.S. Indo-Pacific Command chief Adm. Samuel Paparo raised the possibility that North Korea could acquire MiG-29 and Su-27 fighter jets.\nHowever, both are fourth-generation aircraft that would face significant challenges against the more advanced fifth-generation F-35 fighters operated by South Korea and the United States, potentially limiting Pyongyang’s ability to protect its warships.\nThe Japanese officer also questioned the destroyers’ ability to counter submarines, particularly in the complex waters east of the Korean Peninsula.\n“The Sea of Japan is an extremely difficult area in which to detect submarines because of its complex currents and salinity distribution,” said the officer, referring to the body of water east of the Korean Peninsula, also known as the East Sea.\n“Without combining patrol aircraft such as the P-3C or P-8, it is impossible to locate submarines. North Korean destroyers would not be able to defend themselves against submarine attacks.”\nThe officer added that even stealth-designed warships could be quickly detected by satellites or high-altitude reconnaissance drones.\nThis picture taken on Sept. 6, 2026 and released by North Korea's official Korean Central News Agency (KCNA) on Sept. 7, 2026 shows North Korean leader Kim Jong Un (C on platform) seeing off the destroyer \"Kang Kon\" duing a commissioning ceremony was held at Wonsan Port in Kangwon Province.\n(KCNA via KNS/AFP) Political ambitions and mounting costs\nDespite those challenges, Kim appears determined to build vessels even larger than Choe Hyon and Kang Kon, reflecting a longstanding North Korean ambition to develop a powerful navy.\nThat ambition dates back to the reign of Kim’s late grandfather, national founder Kim Il Sung. Pyongyang has long viewed its naval inferiority as a strategic disadvantage, believing it left the country unable to challenge the Northern Limit Line, a disputed maritime boundary established by the U.N. Command after the 1953 Korean War armistice, that places several islands near North Korea’s shore under South Korean control.\nBut a Japanese government official, who spoke to RFA Korean on condition of anonymity, suggested the younger Kim’s pursuit of increasingly large vessels may reflect personal ambition rather than purely military requirements.\n“This may reflect Chairman Kim’s personal desire to possess enormous warships,” the official said.\nThe official argued that North Korea’s centralized political system could encourage military planners to prioritize the leader’s preferences over operational considerations.\n“I believe Kim – who aspires to match countries such as South Korea and the United States – has become fixated on building impressive-looking large warships, so he has issued orders that disregard military rationality,” the official said.\nThe official added that North Korean military officers and engineers faced pressure to satisfy the leadership, with those opposing Kim’s views risking punishment.\nLee Hyun-ju, who was once Seoul’s consul general in Osaka and who previously headed the South Korean office of the Korean Peninsula Energy Development Organization, or KEDO, told RFA that military officers in North Korea know that the wisest course of action is to demonstrate loyalty and respect toward Kim Jong Un.\n“They also know that displaying intense hatred and aggression toward anyone who insults the supreme leader is the safest approach,” he added.\nBeyond their operational limitations, the warships could impose substantial financial costs on North Korea’s economy.\nThe expense comes as North Korea continues to face international sanctions imposed over its nuclear and missile programs, restricting its access to foreign markets and technology.\nAccording to Japan Self-Defense Forces officials, building a 5,000-ton destroyer would cost at least 50 billion yen (US$314.2 million), even after accounting for the country’s relatively low labor costs.\nThat would be roughly equivalent to North Korea’s total exports in 2024, according to the officials’ estimate.\n“Building a destroyer also requires spending on maintenance, repairs and other operating costs,” a Self-Defense Forces official told RFA Korean. “This would represent a considerable burden for North Korea.”\nEdited by Taejun Kang and Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/MMEXBYLKIBFKLP27FNLMQP375Y.jpg?auth=56574f4f1a7cdd55ad18f94b2d88a5510b92b79fd7c38862f857cc64abf7d63d&smart=true&width=1500",
+      "publishedAt": "2026-11-24T16:54:58.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/korea/2026/11/24/north-korea-naval-buildup-threat/"
     }
   ]
 }
