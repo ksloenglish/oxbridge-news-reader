@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T09:00:34.942Z",
-  "checkedAt": "2026-12-14T09:00:34.942Z",
+  "generatedAt": "2026-12-14T09:15:22.940Z",
+  "checkedAt": "2026-12-14T09:15:22.940Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "7b27350d44f57670",
+      "title": "November surge helps visitor numbers surge past 2025",
+      "excerpt": "The Hong Kong Tourism Board on Monday that visitor arrivals hit 4.65 million in November – an 11 percent increase…",
+      "fullText": "The Hong Kong Tourism Board on Monday that visitor arrivals hit 4.65 million in November – an 11 percent increase year on year.\n\nThis brought cumulative arrivals for the first 11 months of the year up 12 percent to nearly 50.5 million, which surpassed the total for all of last year, it said.\n\nSecretary for Culture, Sports and Tourism Rosanna Law has said Hong Kong hosted 49.9 million visitor arrivals last year.\n\nThe board said last month's growth in arrivals was mainly driven by mainland and long-haul markets.\n\nDespite overall challenges faced in short-haul markets, individual markets still recorded growth, it said, adding that the SAR saw rising arrivals from Singapore, Malaysia and India thanks to both school and public holidays there.\n\n“A series of major concerts, sporting events and international meetings, incentives, conventions and exhibitions (Mice) events held throughout the month, together with a strong festive winter atmosphere across the city and an exciting line-up of activities, further enhanced Hong Kong’s appeal as a travel destination,” it said.\n\nThe board said it would continue to attract more visitors to the city through mega events, Mice tourism and festive celebrations.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T09:06:35.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881469-20261214.htm"
+    },
     {
       "id": "43157202cd91716b",
       "title": "UK accuses Russia of cyberattack on energy sector",
@@ -720,17 +731,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881265-20261212.htm"
-    },
-    {
-      "id": "74a4a9769337a987",
-      "title": "Mable Chan says bus fare hikes 'difficult but needed'",
-      "excerpt": "Secretary for Transport and Logistics Mable Chan described the upcoming bus fare increases as a difficult but necessary step to…",
-      "fullText": "Secretary for Transport and Logistics Mable Chan described the upcoming bus fare increases as a difficult but necessary step to keep operators financially viable and services stable.\n\nKowloon Motor Bus, Citybus and New Lantao Bus will raise fares by 7.3 percent to nine percent starting January 3.\n\nSpeaking on a television programme on Saturday, Chan said passenger numbers had not shown clear growth and that two years of wage increases and higher fuel costs had left bus companies under financial pressures.\n\n\"If fares are not reasonably adjusted at an appropriate time, you will see them facing in the coming year or two a situation where they cannot make ends meet,\" she said.\n\n\"This will also greatly affect bus companies’ investment in maintaining stable, reliable and efficient service performance in the future as well as affect the public’s riding experience.\"\n\nChan said handling fare increase applications has always made for relatively difficult decisions.\n\n\"When we consider them, especially looking ahead, we very much hope to have some changes and optimisation in a broader direction,\" she said.\n\nRegarding suggestions that a fuel fund be set up for bus companies, or that a fuel surcharge adjustable up or down be levied, Chan pointed out that the government had already implemented a Franchised Bus Toll Exemption Fund - a financial account maintained by each franchised bus operator to hold money saved from government tunnel and road toll waivers.\n\n\"If bus companies’ routes pass through some tolled tunnels or trunk roads, the tunnel fees we collect are placed with their respective bus companies,\" she said.\n\n\"In fact, in the past, when handling bus companies’ fare increase applications, when we approved an increase, we would first use this toll-exemption fund to provide relief and reduction, as well as play a role in stabilising fare increases.\"\n\nShe also urged the companies to expand non-fare revenue, such as developing more sightseeing routes and subletting depot charging facilities to other commercial vehicles for daytime charging.\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T06:58:15.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881271-20261212.htm"
     },
     {
       "id": "05c1f7118a5c281a",
