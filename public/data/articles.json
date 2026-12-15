@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T14:45:22.431Z",
-  "checkedAt": "2026-12-15T15:15:21.860Z",
+  "generatedAt": "2026-12-15T15:30:33.389Z",
+  "checkedAt": "2026-12-15T15:30:33.389Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 6
     },
     {
       "id": "rfa-english",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "ae75d731243b09e0",
+      "title": "Bribery allegations emerge after Laos arrests more than 2,000 suspected scammers",
+      "excerpt": "Sources say efforts to bribe police are underway to free detainees, some fearing execution if returned to China.",
+      "fullText": "Authorities in Laos have detained more than 2,000 suspected scammers in the country’s largest-ever mass arrest, with some now potentially facing the death penalty if deported to their home countries. Sources with ties to the scam industry told Radio Free Asia that efforts were underway to bribe police into releasing some of those detained.\nThe suspects were detained during raids from Dec. 7 to 10 on an online gambling and scam operation in the Chinese-run Golden Triangle Special Economic Zone (SEZ) in Laos’ Bokeo province, near the point where the borders of Laos, Myanmar and Thailand meet.\nThe zone is a gambling and tourism hub catering primarily to Chinese visitors and has become a haven for illicit activities, including online fraud, human trafficking, prostitution and drug trafficking.\nScamming operations run by Chinese nationals who try to trick people into fake investments are rife in the zone and typically employ Laotians and other Asians trafficked to the area to work in the call centers. Many of the workers are mistreated and prevented from leaving the premises.\nChina’s Ministry of Public Security confirmed that Beijing had shared leads about the scam operation with Lao authorities prior to the raid, China’s state-run Xinhua News Agency reported.\nBut efforts to bribe police into releasing some of the detainees began immediately after the raids, a driver familiar with scam operations who has transported prospective scammers from southern Laos to the SEZ told RFA Lao.\n“Someone is trying to negotiate with the police to secure the release of the scammers for 500 million to 600 million kip (about US$25,000 to 30,000) per person,” said the driver, who requested anonymity for security reasons.\n“Chinese police have also come to monitor the arrests and detentions so it is hard to pay the police to release them. If Chinese police do not monitor, Lao police will release them for sure.”\nCorruption and weak law enforcement have long hampered efforts to combat organized crime in the Golden Triangle SEZ. The U.S. State Department’s 2026 Trafficking in Persons Report identified widespread corruption and official complicity as factors enabling human trafficking in the zone, where Lao police have struggled to maintain effective oversight.\nMany of the scammers came to the Golden Triangle from China, and they fear that they will face severe punishment, including execution if they are repatriated, the driver said.\nIn January 2026, Chinese authorities executed 11 gang members who ran a telecom fraud ring in northern Myanmar, according to Xinhua. Other ringleaders returned to China have faced punishments including life imprisonment or lengthy prison terms and fines.\nVehicles stop at the the entrance to the Kings Romans casino, part of the Golden Triangle Special Economic Zone run by Chinese company Jin Mu Mian, in Laos along the Mekong river opposite Sop Ruak in the Golden Triangle region bordering Thailand, Laos and Myanmar Jan. 14, 2012.\n(Sukree Sukplang/Reuters) ‘Lucrative business’\nGrowing demand for scam workers has created an unexpected source of income for local drivers, the driver added.\n“In early 2026, scammers flowed from Cambodia to southern Laos,” he said. “The business of driving scammers to Laos boomed at that time.”\nDrivers not only take the prospective scammers to their destinations, they sneak them across international borders and help them navigate police checkpoints once inside Laos, a police officer in Bokeo province told RFA Lao.\n“The scammers pay the drivers and police a lot of money to get them across borders,” the officer said on condition of anonymity for safety reasons, adding that sometimes drivers will take prospective scammers across the border into Laos without passing an international checkpoint.\nAnother police officer told RFA Lao that the problem was unlikely to be resolved anytime soon due to widespread corruption.\n“The problem is that the scammer issue cannot be handled completely because local people and police cooperate and accommodate them,” the second police officer said.\nAmong the people arrested in the crackdown was a Lao influencer known as Afeuy on the social media platform TikTok for his posts about his lavish lifestyle. In one of his earlier posts he traveled to the Golden Triangle SEZ with very little money.\nOver time his posts started showing his seemingly increased wealth and commenters suspected that he had become involved in scamming. Police said he was among a group of 53 when he was arrested.\nAccording to the Lao public security ministry, around 13,000 scammers from 31 countries have been arrested in Laos this year, with the majority coming from China.\nEdited by Eugene Whong and Taejun Kang.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/J6M4ZJ7VIFFIZFCEGFJ5P2BGIA.png?auth=03bba0f809370f91c6f693879d554a456c8a805bf5bb45ad04b536f92ad54d2d&smart=true&width=1500",
+      "publishedAt": "2026-12-15T15:22:21.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/laos/2026/12/15/laos-largest-ever-mass-scammer-arrest/"
+    },
     {
       "id": "96bd5a2b51269f5c",
       "title": "'China will ensure safety of panda cubs born in ROK'",
@@ -511,6 +522,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/apple-removes-19-fake-apps-targeting-facebook-accounts"
+    },
+    {
+      "id": "0b3662561a2e1bf9",
+      "title": "Delegates visit Sham Shui Po facility",
+      "excerpt": "Two members of the central authorities’ publicity delegation visited the Sham Shui Po East Community Living Room (CLR) today. CPC…",
+      "fullText": "Two members of the central authorities’ publicity delegation visited the Sham Shui Po East Community Living Room (CLR) today.\n\nCPC Central Committee Party School (National Academy of Governance) Executive Vice-President Xie Chuntao and Chinese Academy of Engineering President Zhang Yuzhuo are in Hong Kong this week. Yesterday, they spoke at a seminar in the city on the spirit of the Fifth Plenary Session of the 20th CPC Central Committee.\n\nThey were accompanied on their visit to the CLR by Secretary for Labour & Welfare Chris Sun and Acting Secretary for Constitutional & Mainland Affairs Clement Woo. Director of the Liaison Office of the Central People’s Government in the Hong Kong SAR Zhang Yong was also present.\n\nUpon arrival, the two members were briefed by Mr Sun on the policy intention of establishing CLRs.\n\nLaunched in 2023, the “Pilot Programme on Community Living Room” is one of the current-term Government’s key targeted poverty alleviation initiatives. Since its implementation, it has garnered positive feedback from users and received strong support from various sectors of the community.\n\nThe number of CLRs now stands at 19, with these serving about 10,000 subdivided-unit (SDU) households and recording over 2.6 million individual attendances to date. A further CLR will open before the end of this year.\n\nFollowing Mr Sun’s introduction, the operator of the Sham Shui Po East CLR, operated by Pok Oi Hospital, led the members of the publicity delegation on a tour of the facilities, including the shared living room, kitchen, and study room for students, as well as the self-service laundry room and shower rooms.\n\nThe Sham Shui Po East CLR was officially opened in June 2025 and was expected to serve not fewer than 500 SDU households and record about 80,000 attendances per year.\n\nAs of the end of August this year, the CLR had served over 650 SDU households and recorded 207,000 attendances.\n\nIn addition to the facilities, the CLR also arranges Pok Oi Chinese medicine, dental and elderly support services. Pok Oi volunteer teams provide various services.\n\nDuring their visit the publicity delegation members conducted in-depth exchanges with the CLR operator and members.\n\nMr Sun expressed his gratitude to Mr Xie and Mr Zhang for their care and concern for livelihood matters in Hong Kong.\n\nHe added that the Hong Kong SAR Government will in the coming year continue to establish CLRs in districts in need through tripartite collaboration involving the Government, the business sector and the community.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_212040_487/images/20261215222856296.jpg",
+      "publishedAt": "2026-12-14T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_212040_487.html"
     },
     {
       "id": "2a173f29f6b006bc",
@@ -1118,17 +1140,6 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261212/20261212_141752_634.html"
     },
     {
-      "id": "b8499b92d023826b",
-      "title": "Gold clearing and settlement tested",
-      "excerpt": "Secretary for Financial Services & the Treasury Christopher Hui said today that tests are underway to ensure Hong Kong's central…",
-      "fullText": "Secretary for Financial Services & the Treasury Christopher Hui said today that tests are underway to ensure Hong Kong's central clearing and settlement system for gold is ready before its target launch in the first quarter of 2027.\n\nAt a media session after appearing on a radio programme this morning, Mr Hui said tests are being conducted to connect the existing physical gold settlement system with the Real Time Gross Settlement system, allowing Delivery versus Payment to be completed in one go at the system’s launch.\n\nThe London Bullion Market Association signed an agreement with the Hong Kong Precious Metals Central Clearing Company yesterday, licensing its delivery list to Hong Kong.\n\nMr Hui said Hong Kong will make reference to the list to ensure the local market as a whole complies with global standards. He added that Hong Kong’s overall mission is to connect international standards with Asian liquidity.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261212/20261212_123526_140/images/20261213135705521.jpg",
-      "publishedAt": "2026-12-11T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261212/20261212_123526_140.html"
-    },
-    {
       "id": "a003dfa2f6d7c371",
       "title": "Direct Moscow-Pyongyang flights remain limited as Russian tourists prefer Europe",
       "excerpt": "Reopening the route after a 30-year hiatus signaled improved ties, but North Korea isn’t a popular destination.",
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/"
-    },
-    {
-      "id": "634d692227e5e02c",
-      "title": "SED, students watch landing",
-      "excerpt": "Secretary for Education Choi Yuk-lin today watched footage of the landing of the Shenzhou-23 manned spacecraft return capsule together with…",
-      "fullText": "Secretary for Education Choi Yuk-lin today watched footage of the landing of the Shenzhou-23 manned spacecraft return capsule together with teachers and students.\n\nJointly, they witnessed the capsule’s safe return and the withdrawal from it of payload expert Lai Ka-ying, the first astronaut from Hong Kong to take part in a national manned space mission, and her crewmates.\n\nAt a function held at the Chinese Foundation Secondary School, Ms Choi shared the moment with students and teachers from the school. Together they celebrated the achievements of China’s manned space programme and Ms Lai’s triumphant return.\n\nMs Choi said: “The complete success of this mission is not only a major milestone in the development of the nation’s aerospace industry, but also a historic moment that fills all Hong Kong citizens with pride.”\n\nShe remarked that Ms Lai’s example of successfully striving for excellence demonstrates that Hong Kong’s young people can play a vital role in China’s national development blueprint.\n\nMs Choi said that after being selected as a payload expert for the China manned space programme thanks to her passion for aerospace technology and her perseverance, Ms Lai’s experience proves that personal dreams intertwine closely with the development of the nation and Hong Kong.\n\nMs Choi urged students to follow Ms Lai’s example by cultivating affection for the country, having the courage to pursue their dreams and study hard, in order to contribute to the nation’s future development.\n\nThe education chief also expressed her gratitude for the central authorities’ strong support for and trust in Hong Kong’s participation in the nation’s space missions.\n\nShe highlighted that China’s manned spaceflight missions have sparked a wave of enthusiasm for aerospace in Hong Kong, presenting an opportune moment for schools to strengthen science and aerospace education.\n\nShe expressed her hope that schools will ride on this momentum, transform students’ interest in aerospace into sustained learning and exploration, and sow the seeds of a passion for innovation and technology in students’ hearts, inspiring them to follow their interests and aspirations in the field.\n\nUnder the themed publicity campaign “A Shared Cosmic Vision for National Rejuvenation”, the Government will stage a variety of popular science education and publicity events to ignite young people’s passion for aerospace technology and exploration.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_123551_158/images/20261130142901230.jpg",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_123551_158.html"
     }
   ]
 }
