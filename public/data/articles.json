@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:15:21.419Z",
-  "checkedAt": "2026-12-15T08:15:21.419Z",
+  "generatedAt": "2026-12-15T08:30:24.576Z",
+  "checkedAt": "2026-12-15T08:30:24.576Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 16
     },
     {
       "id": "rthk-world",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 9
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "d8bde707b3b0f5e4",
+      "title": "HK to welcome 2027 with largest-ever fireworks display",
+      "excerpt": "The Hong Kong Tourism Board will usher in 2027 with its largest-ever New Year’s Eve fireworks display over Victoria Harbour…",
+      "fullText": "The Hong Kong Tourism Board will usher in 2027 with its largest-ever New Year’s Eve fireworks display over Victoria Harbour.\n\nThe 15-minute show will feature more than 50,000 fireworks across 1.3 kilometres of the harbour, along with a debut robot dance performance and multi-platform live broadcasts.\n\nAccording to the board, the expanded display will be fired from 23 vessels – including additional firing barges and multiple pontoons – arranged in a front-and-rear, double-layer layout.\n\nLarge high-altitude shells, mid-altitude patterned fireworks, low-altitude fan-shaped bursts and water-surface fireworks will bloom tier by tier over the harbour, set to a newly arranged soundtrack by music producer Chiu Tsang-hei.\n\nThe display will also highlight “Only in Hong Kong” elements, including Bauhinia fireworks symbolising prosperity and vitality and a debut “Peacock in Full Glory” effect, in which blue and green fireworks unfold in a fan shape.\n\nButterfly-patterned fireworks representing renewal and hope, jellyfish-patterned fireworks and multicoloured bursts will also light up the sky.\n\nIn addition to the harbour show, countdown light displays will be held at Statue Square in Central and on the façade of the Hong Kong Cultural Centre, while a giant countdown clock will appear on the façade of the Hong Kong Convention and Exhibition Centre.\n\nThe countdown will be broadcast live on RTHK TV 31 and other channels, and livestreamed on the HKTB’s website, Facebook page and YouTube channel.\n\nBoard chairman Peter Lam said the countdown is the end-of-year event that locals and visitors most look forward to.\n\n“By combining fireworks, music, lighting and technology, we hope to showcase Hong Kong as a place where East meets West and creativity flourishes,” he said.\n\nThe board has eight recommended viewing locations on both sides of Victoria Harbour: West Kowloon Cultural District, Hong Kong Cultural Centre piazza, Avenue of Stars, Tsim Sha Tsui promenade, Central Harbourfront, Golden Bauhinia Square, Wan Chai Temporary Promenade and the East Coast Park Precinct.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T08:11:43.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881611-20261215.htm"
+    },
     {
       "id": "0805a77c9c8bc078",
       "title": "Hundreds of flights axed as winter bites in China",
@@ -816,8 +827,8 @@
       "fullText": "Technology minister Sun Dong on Sunday said more astronauts from the two SARs could have the opportunity to join the nation's space missions, as the aerospace industry advances and strengthens international cooperation.\n\nSun's comments came after Hong Kong astronaut Lai Ka-ying completed her mission on the nation's Tiangong space station in late November.\n\nSpeaking on a television programme, Sun said that Lai is currently undergoing quarantine medical checks and health recovery.\n\nHe noted that authorities are maintaining close contact with the mainland, and did not rule out the possibility of Lai returning to Hong Kong next year.\n\n\"I believe that in the future, as our nation's space programme continues to advance – especially as it becomes more open and places greater emphasis on international cooperation – there will definitely be opportunities for the nation to select astronauts from the Hong Kong and Macau regions again,\" he said.\n\n\"I also hope that many of our young people in Hong Kong will get ready to join our nation's space industry in the future.\"\n\nMeanwhile, Sun pointed out on his online blog that two pilot production lines had successfully launched at the Hong Kong Microelectronics Research and Development Institute over the past week.\n\nHe said the institute's pilot lines are expected to handle over 50 project trial production requests annually, covering research and development, small-scale trials, pilot runs, and low-volume production.\n\nSun also said that prior to the launch of the pilot lines, the institute had already secured industry cooperation agreements worth tens of millions of dollars, demonstrating market demand for pilot services.\n\nHe said that the launch of the pilot lines will enable a new collaborative model that leverages Hong Kong’s alignment with international markets and standards alongside the Greater Bay Area's comprehensive supply chain.\n\nThe minister said this would allow the two regions to achieve coordinated development in the semiconductor sector.\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-13T08:33:23.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881352-20261213.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/vietnam/2026/11/25/vietnam-china-paracels-south-china-sea/"
-    },
-    {
-      "id": "f67b63b802bd4b77",
-      "title": "CE meets WorldSkills HK team",
-      "excerpt": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception…",
-      "fullText": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception co-organised by the Government and the Vocational Training Council (VTC). He congratulated all contestants on their dedication and tireless efforts in preparing for and competing in the event.\n\nHeld in Shanghai from September 22 to 27, the 48th WorldSkills Competition saw the Hong Kong, China delegation send 41 competitors across 37 trades – setting new records for both team size and trade participation.\n\nThe delegation secured 15 awards in total, comprising a silver medal in Rail Vehicle Technology and 14 medallions for excellence across other trades.\n\nIn his remarks, Mr Lee noted that the event is hailed as the “Skills Olympics”, where Hong Kong’s representatives faced fierce competition from more than 1,400 contestants representing nearly 70 countries and regions.\n\nHe applauded the team for their superb craftsmanship and fighting spirit in achieving Hong Kong’s best-ever results, showcasing the outstanding talent of the city’s younger generation to the world and telling Hong Kong’s story through their actions.\n\nThe Chief Executive also pointed out that Hong Kong’s First Five-Year Plan explicitly calls for promoting the high-quality development of vocational and professional education and training, calling it a vital pillar of the local education system.\n\nHe added that the Government is implementing the strategy of “fostering industry-institution collaboration and diversified development” to offer young people of varying aspirations and abilities flexible, high-quality pathways for learning and career advancement.\n\nThe Government will continue working closely with the VTC and all sectors of society to expand career opportunities for young people, enabling them to apply their skills and realise their potential, Mr Lee said.\n\nDuring the reception, the award-winning competitors shared their competition experiences and insights.\n\nAmong them was Tang Kwong-tai, who won silver in Rail Vehicle Technology and was named Team Hong Kong’s top scorer. He said he felt deeply proud to stand on the podium and bring honour to Hong Kong, adding that the training and competition had been immensely beneficial to his railway engineering career.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452/images/20261123182327812.jpg",
-      "publishedAt": "2026-11-22T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452.html"
     }
   ]
 }
