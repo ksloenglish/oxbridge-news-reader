@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T11:00:31.308Z",
-  "checkedAt": "2026-12-15T11:00:31.308Z",
+  "generatedAt": "2026-12-15T11:15:21.353Z",
+  "checkedAt": "2026-12-15T11:15:21.353Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -478,6 +478,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/apple-removes-19-fake-apps-targeting-facebook-accounts"
+    },
+    {
+      "id": "4f0267ed4a9d4439",
+      "title": "DH updates screen use guidelines",
+      "excerpt": "The Department of Health (DH) today released a report from the Advisory Group on the Health Effects of Screen and…",
+      "fullText": "The Department of Health (DH) today released a report from the Advisory Group on the Health Effects of Screen and Social Media Use for Children and Adolescents, along with updated health recommendations, covering screen and social media use, eye care, correct posture, and warning signs.\n\nThe advisory group is formed by representatives from the DH, the Education Bureau, the Social Welfare Department, the Digital Policy Office, the Primary Healthcare Commission, the Hong Kong Academy of Medicine and non-governmental organisations.\n\nIt iterated that while screen and social media use can expand opportunities for learning and social connection among children and adolescents, it can also expose children and adolescents to potential harms related to privacy, safety, crime and health.\n\nWith regard to health, prolonged screen use is linked to myopia, obesity, metabolic syndrome and musculoskeletal problems. It is also associated with negative impacts on young children’s cognitive and linguistic development and attention, as well as socioemotional problems and a higher risk of depressive symptoms.\n\nThe group also highlighted that in the adolescent brain, the reward system and amygdala – the region responsible for processing emotions – are highly active, while the prefrontal cortex – which governs impulse control – is not yet fully mature, resulting in limited self-regulation capabilities.\n\nWith a view to encouraging healthy and balanced screen and social media use among children and adolescents, the group formulated a set of health recommendations covering four main aspects.\n\nFirstly, screen time should be age-appropriate. Children aged under two should avoid all screen devices. For those aged two to five, screen time should be limited to a maximum of one hour per day, with parents and caregivers encouraged to view the content with their children and discuss it. For children and adolescents aged six to 18, recreational screen time should be limited to less than two hours per day. If prolonged screen time for study purposes is unavoidable, regular breaks should be taken.\n\nSecondly, pre-school and primary school children are generally advised against using social media. Children should only begin using these platforms when they are mentally mature and equipped with the knowledge, attitudes and skills for positive and safe use. Parents and caregivers are advised to enable appropriate parental control on social media platforms, and to discuss and monitor their children’s online activity.\n\nThirdly, eye care practices should be adopted during screen use. These include taking regular breaks, ensuring appropriate lighting, and getting at least two hours of outdoor time during the day to prevent the onset and slow the progression of myopia. An appropriate screen viewing distance and correct posture should also be maintained.\n\nFourthly, children, adolescents, parents and caregivers are advised to watch out for warning signs of health impacts from screen and social media use, and to seek professional help as appropriate.\n\nThe DH will launch a series of public awareness and educational initiatives to help parents and caregivers understand the specific health recommendations for children and adolescents of different age groups.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_162207_418/images/20261215180601110.jpg",
+      "publishedAt": "2026-12-14T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_162207_418.html"
     },
     {
       "id": "6e121b4c09c4ea49",
@@ -1292,17 +1303,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_104817_540.html"
-    },
-    {
-      "id": "753017cb82e86009",
-      "title": "Mainland recognises 5 building fields",
-      "excerpt": "All five major construction and engineering sectors in Hong Kong – architecture, surveying, planning, landscape architecture and engineering – have…",
-      "fullText": "All five major construction and engineering sectors in Hong Kong – architecture, surveying, planning, landscape architecture and engineering – have now been included in the Mainland’s Professional Title evaluation mechanism.\n\nAcross these five sectors, the number of covered disciplines has expanded from 10 to 14 with the addition of heating, ventilation and air-conditioning; plumbing and drainage; urban and rural planning; and landscape architecture.\n\nThis year, 403 Hong Kong construction and engineering professionals from the public sector, consultancies and contractors passed the assessment to obtain their corresponding Mainland Professional Title qualifications. This brings the cumulative number of successful applicants to 981 since the mechanism's launch.\n\nA ceremony celebrating the recipients of Guangdong–Hong Kong–Macao Greater Bay Area (GBA) Professional Titles took place today. The event was jointly organised by the Hong Kong Institute of Architects, the Hong Kong Institution of Engineers, the Hong Kong Institute of Landscape Architects, the Hong Kong Institute of Planners and the Hong Kong Institute of Surveyors.\n\nSpeaking at the ceremony, Secretary for Development Bernadette Linn said the bureau has been aligning its work with the National 15th Five-Year Plan Outline. It has also been encouraging Hong Kong’s construction and engineering sectors to seize opportunities in the GBA, better integrate into national development and serve the country.\n\nShe noted that as the GBA enters a new stage of high-quality growth – alongside the advancement of the Northern Metropolis and the Hetao Shenzhen–Hong Kong Science and Technology Innovation Co-operation Zone – Hong Kong’s construction and engineering sectors have an unprecedentedly broad stage for development. She expressed hope that the newly titled professionals will actively participate in major GBA infrastructure projects and deepen technical exchanges.\n\nThe Professional Title system is the Mainland’s unique framework for assessing professional and technical qualifications. Serving as a core indicator of technical proficiency and seniority, it provides a key reference for construction enterprises when recruiting and promoting talent. Through the joint efforts of the Hong Kong and Guangdong governments and professional institutes, the assessment mechanism tailored for Hong Kong professionals was established in 2023, with the first batch of pilot evaluations completed in 2024.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_210047_515/images/20261211230625648.jpg",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_210047_515.html"
     },
     {
       "id": "e8949d691a534234",
