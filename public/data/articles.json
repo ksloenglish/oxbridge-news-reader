@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T13:30:22.470Z",
-  "checkedAt": "2026-12-15T14:30:24.241Z",
+  "generatedAt": "2026-12-15T14:45:22.431Z",
+  "checkedAt": "2026-12-15T14:45:22.431Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 16
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 8
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "96bd5a2b51269f5c",
+      "title": "'China will ensure safety of panda cubs born in ROK'",
+      "excerpt": "China is ready to receive two giant panda cubs born in the Republic of Korea (ROK) and provide proper care…",
+      "fullText": "China is ready to receive two giant panda cubs born in the Republic of Korea (ROK) and provide proper care to ensure their safety and health, Foreign Ministry Spokesperson Guo Jiakun told a daily press briefing on Tuesday.\n\nThe ROK's Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao, who were born there. Many of their fans came to the event and wished the two bears good health.\n\nNoting that the giant panda cubs' scheduled return is a standard arrangement between China and the ROK under a cooperation agreement, Guo said preparations have been made for the twins' return.\n\nTheir parents, Le Bao and Ai Bao, have lived at Everland since 2016, where the twins' younger sibling, born on June 3, will also remain. (Xinhua)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T14:30:17.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881666-20261215.htm"
+    },
     {
       "id": "6deb9df7b0cf9cd5",
       "title": "Evening News on TV32 - Dec 15",
@@ -1333,8 +1344,8 @@
       "fullText": "US President Donald Trump said on Thursday that the US will extend the trade truce with China, ahead of a meeting with President Xi Jinping next week.\n\nThe leaders are due to meet for a fourth time this year at the Group of 20 summit in Florida.\n\nThey were expected to discuss extending their trade truce, which expires on January 10.\n\n\"We'll extend it, yeah,\" Trump said, when asked about the truce.\n\n\"They’re going to buy a lot more soybeans and other things. They’ve already promised.\"\n\nFriction between the world's two biggest economies has been building up over US restrictions on exports of advanced AI chips made by Nvidia and other suppliers, as well as what Washington describes as Chinese industrial overcapacity which Beijing denies.\n\nTrump's proposed tariff hikes earlier this month are within the bounds of the trade truce, but the US left room for more, raising the stakes for the Miami meeting, as well as risks for China's economic performance next year. (Reuters, additional reporting by AP)\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-10T14:51:02.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881086-20261210.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_123551_158.html"
-    },
-    {
-      "id": "a6f6123df2e048ee",
-      "title": "Tuen Mun site fire probe launched",
-      "excerpt": "The Labour Department has launched an on-site investigation to identify the cause of a November 28 fire at a Tuen…",
-      "fullText": "The Labour Department has launched an on-site investigation to identify the cause of a November 28 fire at a Tuen Mun industrial building maintenance site, suspending all work on the external wall scaffolding.\n\nIn a statement, the department said it is deeply concerned about the incident and is targeting high-fire-risk sites to protect workers.\n\nIt has issued suspension notices to the contractors involved, barring them from resuming work until adequate safety measures are in place to reduce the hazards.\n\nThe department also plans to prosecute the contractors for failing to take all reasonable steps to enforce the site’s smoking ban.\n\nToday, the department began a special enforcement operation at high-fire-risk sites, inspecting fire prevention, smoking ban enforcement and emergency arrangements at building maintenance projects with large-scale scaffolding. It stressed that strict enforcement action will follow if fire risk controls are not properly implemented.\n\nThe department noted that the Construction Sites (Safety) Regulations and other related anti-smoking laws prohibit anyone from smoking on construction sites, with offenders facing a $3,000 fixed penalty. Principal contractors and subcontractors must take all reasonable measures to enforce the ban, or face a maximum fine of $400,000 for any breaches.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_200601_388/images/20261130220822042.jpg",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_200601_388.html"
     }
   ]
 }
