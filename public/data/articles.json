@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T13:15:15.341Z",
-  "checkedAt": "2026-12-15T13:15:15.341Z",
+  "generatedAt": "2026-12-15T13:30:22.470Z",
+  "checkedAt": "2026-12-15T13:30:22.470Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "rthk-world",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "6deb9df7b0cf9cd5",
+      "title": "Evening News on TV32 - Dec 15",
+      "excerpt": "Top stories for Tuesday, Dec 15, 2026 - President Xi Jinping calls for unfettered trade at the G20 summit. -…",
+      "fullText": "Top stories for Tuesday, Dec 15, 2026\n\n- President Xi Jinping calls for unfettered trade at the G20 summit.\n\n- The number of companies with parent corporations outside of Hong Kong reaches a record high.\n\n- The SAR has been hit by at least two more system breaches.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T13:13:02.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881656-20261215.htm"
+    },
     {
       "id": "d32c3af2deda3fb5",
       "title": "US, India sign trade deal on G20 summit sidelines",
@@ -673,8 +684,8 @@
       "fullText": "Chief Executive John Lee on Monday called on Hong Kong officials to step out of their comfort zone and not shy away from difficulties.\n\nHis remarks came at the conclusion of a seminar on promoting the spirit of the fifth plenary session of the 20th Communist Party of China Central Committee.\n\nCalling the two-and-a-half-hour-long seminar highly instructive and inspiring, Lee said SAR officials must not take words for deeds or accomplishments and plans for implementation.\n\nThe SAR government, he added, must closely apply that spirit to the SAR’s actual circumstances to constantly innovate itself and better meet residents’ demands.\n\nEnhancing the level and effectiveness of governance to improve livelihoods is part of the spirit of the plenary session, Lee noted, pointing out that the SAR had been carrying out reforms to tackle long-standing, complex and difficult issues in recent years, including passing laws on ride-hailing services as well as basic housing units.\n\nHe said these laws embodied executive-led governance, making use of policy formulation and legislative proposals to ensure enhanced governance effectiveness.\n\nHe noted that reform is a continuous process with no end point.\n\n“For the first time, we have formulated Hong Kong’s first five-year plan that aligns with the nation’s 15th Five-Year Plan – shifting from the past mindset of positive non-interventionism to a better combination of effective market and capable government,” Lee said.\n\n“This itself is a self-innovation, showcasing Hong Kong’s determination to proactively knowing how to change, responding to change and pursuing change.”\n\nThe governance team, Lee stressed, will transform the spirit into execution ability for continuous self-improvement, knowing how to change, responding to change as well as pursuing change to resolve deeply-rooted conflicts and issues in society and the economy.\n\nIt will also think outside the box and deliver tangible outcomes across various fields through more proactive ownership to allow the public to enjoy development dividends, he added.\n\nMore than 1,000 people attended the seminar, with some 600 SAR officials, Executive Council members and lawmakers present at the main venue at the central government offices in Tamar, while more than 400 senior civil servants joined via a satellite venue at Sheung Wan Civic Centre.\n\nStaff across departments also watched the broadcast live at their respective offices.\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-14T07:16:06.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881451-20261214.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/11/20261130/20261130_200601_388.html"
-    },
-    {
-      "id": "9870bda4343b9cd5",
-      "title": "Taiwan’s elections offer Hong Kong and Chinese migrants freedoms denied at home",
-      "excerpt": "From casting their first ballots to joining campaign rallies, new immigrants embrace democracy in Taiwan.",
-      "fullText": "On the final Sunday before Taiwan’s Nov. 28 local elections, Hong Kong exile Tong Wai-hung and his wife, To Yee-lan, took to the streets of Taipei, listening to campaign speeches, watching performances and exchanging election souvenirs with Taiwanese voters.\nFor the couple, who fled Hong Kong after taking part in its pro-democracy movement, what might seem like an ordinary day of campaigning in Taiwan was a reminder of what they had lost back home.\n“Isn’t this what elections are supposed to be like?” Tong wrote on social media.\nAs Taiwanese voters head to the polls to elect local leaders in a vote widely seen as a bellwether for the 2028 presidential election, immigrants from Hong Kong and mainland China are embracing an opportunity to experience competitive democratic elections – a political freedom denied to them in their homelands.\nSome are eligible to cast their first ballots as Taiwanese citizens, while others have taken part in campaign rallies, signed up as election monitors and encouraged Taiwanese friends to exercise a right many have come to take for granted.\nThe day before the Taipei campaign events, Tong watched a livestream of a mayoral candidate’s motorcade in Taichung, where a group of people held up signs identifying themselves as “Hongkongers with voting rights.”\n“Hongkongers now speak up more for Taiwan’s democracy and freedom than for Hong Kong’s democracy and freedom, because fighting for democracy and freedom in Hong Kong can get you arrested,” he said.\nHong Kong immigrants in Taiwan hold up signs reading “Hongkongers with voting rights” as they take part in election campaign activities.\n(Screenshot from Puma Shen’s YouTube livestream) A vote for the first time\nAmong those eligible to vote for the first time is Choi Chi-ho, a former Hong Kong protester who arrived in Taiwan bearing scars from beanbag rounds used by police to suppress street demonstrations during the 2019 protests against a proposed extradition bill.\n“It has now been seven years and four months since I came to Taiwan in exile. I received my identity card on June 16 last year,” Choi said, recalling the dates precisely.\nSix months ago, he completed his military service, becoming the first Hong Kong protester to serve in Taiwan’s armed forces.\nA political science student, Choi said he had previously felt somewhat like an outsider without the right to vote. Being able to defend Taiwan’s democracy through the ballot box has given him a greater sense of belonging.\nSeveral campaign ribbons hang from his backpack, including a rainbow-colored one given to him by a Hong Kong friend who visited Taiwan for its LGBTQ pride parade.\n“He felt it might be dangerous to take it back,” Choi said. “For Hongkongers living in Hong Kong now, even expressing where they stand involves considerable risk.”\nFor Choi, relations with Beijing remain an important consideration at the ballot box, even though cross-strait issues have not featured prominently in the local election campaigns.\n“As a Hong Kong protester, when we consider whom to vote for, we will absolutely not vote for anyone who is pro-Communist,” he said.\nChoi Chi-ho, the first Hong Kong protester to serve in Taiwan’s military, received his certificate of completion after finishing his military service in March 2026.\n(Choi Chi-ho) Fan Gong, a native of Wenzhou in China’s eastern Zhejiang province, is also experiencing democratic election campaigning for the first time.\nMarried to a Taiwanese woman for four years, Fan moved to her hometown in Miaoli two years ago amid concerns about their children’s education and food safety. The couple now runs a small noodle restaurant, decorated inside and out with campaign posters and ribbons from various candidates.\nFan said he supported all political parties opposed to the Chinese Communist Party and had signed up to volunteer as an election observer outside a polling station.\n“Taiwan represents the pinnacle of the Chinese-speaking world,” Fan said.\n“I’m very excited, because in China there is no such process in which the entire population participates in elections.”\nFrom ‘Be Water’ to a wave of democracy\nOne distinctive feature of this year’s election has been the proliferation of colorful campaign ribbons, part of a grassroots phenomenon known as “ocean currents.”\nThe trend began with supporters of Democratic Progressive Party Taipei mayoral candidate Puma Shen, who independently designed ribbons and campaign souvenirs. The campaign of his Kuomintang rival, Chiang Wan-an, and candidates elsewhere subsequently introduced their own versions.\nTied around wrists, backpacks and motorcycles, the ribbons have become a means of expressing political preferences and connecting with like-minded voters.\nFor former Hong Kong protesters, the spontaneous mobilization is reminiscent of the “Be Water” philosophy of the 2019 pro-democracy movement.\n“The spontaneous mobilization of citizens is very similar,” Tong said. “People come out naturally, and those who share common values gather together and gradually form a force.”\nChoi acknowledged that a protest movement and an election were fundamentally different, but said both demonstrated how individual actions could collectively shape society.\nTong’s Muay Thai studio in Taipei has effectively become an informal election gathering point. What began with a single origami boat placed in a locker has grown into a collection of campaign ribbons, stickers and badges brought in by students to exchange.\n“There are more and more campaign souvenirs here, just like cells gradually dividing on their own,” he said.\nTong, who expects to obtain his Taiwanese identity card and voting rights next year, has attended campaign events across party lines to learn about the island’s electoral system.\n“I wonder, if one day we really can return to Hong Kong, can we bring Taiwan’s system back to Hong Kong? What can we take back?” he said.\n“I want to study Taiwan’s democratic system and electoral system properly while I’m here.”\nThe “ocean currents” campaign ribbon movement has sparked a wave of civic engagement across Taiwan, drawing international attention to the island’s vibrant democracy.\n(Chiang Ying-ying/AP) Democracy under pressure\nThe election comes amid concerns about Chinese interference, including online influence operations and financial assistance for Taiwanese businesspeople and their families to return home to vote.\nTaiwan’s government has reported nearly 2,700 social media accounts suspected of involvement in Chinese information operations to social media giant Meta.\nFan said his wife had previously received money to cover travel expenses to Taiwan to vote.\n“Whatever amount you say the round-trip airfare costs, they will give you more, including accommodation,” he said, adding that efforts were made beforehand to influence voters to support particular political camps and candidates.\nFor some Hong Kong exiles, pressure from Beijing has followed them to Taiwan.\nTong and his wife, both arrested during the 2019 Hong Kong protests, have continued advocating for democracy in their former home. Their Muay Thai studio was splashed with red paint in separate incidents late last year and early this year.\n“The more they suppress us, the more we have to stand up and speak out,” To said. “What they do will not make us increasingly afraid. Instead, it will further strengthen our voices in opposing them.”\nThe couple purchased the vandalized door from their landlord and put it on display at a human rights exhibition.\nTong Wai-hung had custom-made “ocean currents” pet collars to exchange campaign souvenirs and share his belief in democracy with others.\n(Tong Wai-hung) The power of a ballot\nFor these immigrants, participating in Taiwan’s democracy also means persuading others not to underestimate the value of their political freedoms.\n“Seeing the freedom and democracy Taiwan enjoys today, I’m actually very envious, and I’m also very worried for you,” Fan said. “Once some things are lost, they can never be recovered.”\n“I hope that through my own efforts I can influence others to exercise their civic rights and vote for the kind of life they want.”\nAt Tong’s boxing studio, a young student once told him that he had never voted and had no intention of doing so in this election.\nTong told him about Hong Kong.\nWhen he asked the student again a few days ago whether he planned to vote, the answer had changed: he would.\n“I don’t know whom he will vote for, because I believe he has the right to choose freely. He can vote for anyone, but he must cast his ballot,” Tong said with a smile.\n“Your votes really are your power. You really do have the power to change this society.”\nEdited by Taejun Kang .",
-      "imageUrl": "https://www.rfa.org/resizer/v2/LSIZPTYU75D4PFHOUIMGBJFTTM.png?auth=a0ca1d8892529512ca56c5e2a87ac7daa8ff1ea1500a86601190b62a777d3855&smart=true&width=1500",
-      "publishedAt": "2026-11-28T01:29:07.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/china/2026/11/28/taiwan-elections-hongkongers-vote/"
     }
   ]
 }
