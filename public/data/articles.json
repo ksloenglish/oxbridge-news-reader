@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T05:45:19.392Z",
-  "checkedAt": "2026-12-15T05:45:19.392Z",
+  "generatedAt": "2026-12-15T06:00:33.542Z",
+  "checkedAt": "2026-12-15T06:00:33.542Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -95,6 +95,17 @@
   ],
   "articles": [
     {
+      "id": "bb1c60ee1af2b8ba",
+      "title": "eClass system goes offline after 'malicious attack'",
+      "excerpt": "An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some…",
+      "fullText": "An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some campuses issuing notices to say the system is having issues on Tuesday.\n\nSome parents who tried to log in on Tuesday morning were unable to do so, getting instead screen messages stating that the server could not be connected and to try again later.\n\nOne school posted a notice on its website saying the eClass system had a security problem.\n\nThe notice said a malicious attack was found on Monday and that, after further investigation and a risk assessment, more time was needed for security checks and related work in order to safeguard school systems and data.\n\nThe school said it would switch to paper-based roll calls instead of using the system.\n\nOther schools also told parents that the system was down and would be suspended for the whole of Tuesday.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T05:47:03.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881586-20261215.htm"
+    },
+    {
       "id": "66c25daf6d28b843",
       "title": "Xi meets leaders of UK, France on G20 sidelines",
       "excerpt": "President Xi Jinping on Monday held talks with the leaders of Britain and France on the sidelines of the G20…",
@@ -142,7 +153,7 @@
       "id": "cb4cc5417d536115",
       "title": "Local appliances donation system hacked: EPD",
       "excerpt": "The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application…",
-      "fullText": "The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application system operated by its recycling facility contractor, with the personal data of about 5,400 applicants and the contact details of around 1,300 social workers or NGO staff potentially affected.\n\nThe department said the WEEE·PARK contractor reported the incident on Monday.\n\nOn discovering the breach, the contractor immediately suspended the operation of its systems and disconnected the relevant computer servers from external connections to prevent further intrusion, and reported the matter to the police and the Office of the Privacy Commissioner for Personal Data.\n\nThe donation application system is primarily used to collect and process donation applications, under which collected old electrical appliances that remain functional are refurbished and donated to people or families in need.\n\nThe department said the system had been developed and was owned by the contractor at its own cost, which is currently under internal testing and not yet available for use.\n\nPreliminary findings suggest the incident involved the personal data of about 5,400 applicants, including names, phone numbers, addresses and partial identity document numbers, as well as the contact details of around 1,300 social workers or staff members of non-governmental organisations who assisted with the applications.\n\nThe department said it was highly concerned about the incident and promptly required the contractor to conduct a detailed investigation and submit a report within seven days.\n\nThe contractor was making arrangements to inform the affected persons.\n\nThe department added it would also consult the Privacy Commissioner for Personal Data in conducting a comprehensive review of the incident with the contractor, aiming to further strengthen protection measures for the contractor's computer system and prevent similar incidents from recurring.\n\nEdited by Tony Sabine",
+      "fullText": "The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application system operated by its recycling facility contractor, with the personal data of about 5,400 applicants and the contact details of around 1,300 social workers or NGO staff potentially affected.\n\nThe department said the WEEE·PARK contractor reported the incident on Monday.\n\nOn discovering the breach, the contractor immediately suspended the operation of its systems and disconnected the relevant computer servers from external connections to prevent further intrusion, and reported the matter to the police and the Office of the Privacy Commissioner for Personal Data.\n\nThe donation application system is primarily used to collect and process donation applications, under which collected old electrical appliances that remain functional are refurbished and donated to people or families in need.\n\nThe department said the system had been developed and was owned by the contractor at its own cost. It's currently under internal testing and not yet available for use.\n\nPreliminary findings suggest the incident involved the personal data of about 5,400 applicants, including names, phone numbers, addresses and partial identity document numbers, as well as the contact details of around 1,300 social workers or staff members of non-governmental organisations who assisted with the applications.\n\nThe department said it was highly concerned about the incident and promptly required the contractor to conduct a detailed investigation and submit a report within seven days.\n\nThe contractor was making arrangements to inform the affected persons.\n\nThe department added it would also consult the Privacy Commissioner for Personal Data in conducting a comprehensive review of the incident with the contractor, aiming to further strengthen protection measures for the contractor's computer system and prevent similar incidents from recurring.\n\nEdited by Tony Sabine",
       "imageUrl": null,
       "publishedAt": "2026-12-15T04:25:35.000Z",
       "source": "RTHK English — Local",
@@ -808,17 +819,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881349-20261213.htm"
-    },
-    {
-      "id": "7e6de279649598da",
-      "title": "One dead, one rescued after construction accident",
-      "excerpt": "The Labour Department on Sunday said it was highly concerned about a fatal work accident at a construction site in…",
-      "fullText": "The Labour Department on Sunday said it was highly concerned about a fatal work accident at a construction site in Sham Shui Po which left one person dead and another injured.\n\nIn a statement, it said a male worker became unconscious while working inside a water tank, and was certified dead at the scene later.\n\nThe other worker who was injured at the 280 Cheung Sha Wan Road site was rescued by emergency personnel and was conscious when he was sent to hospital.\n\n\"We commenced an immediate on-site investigation as soon as we were notified of the accident and issued suspension notices to the contractors concerned, suspending the works inside water tanks at the construction site,\" the department said.\n\n\"The contractors cannot resume the work process until the department is satisfied that measures to abate the relevant risks have been taken,\" it added.\n\nThe department also expressed its deepest sympathy to the victim's family and the injured worker.\n\nFay Siu, chief executive of the Association for the Rights of Industrial Accident Victims, questioned why construction was taking place on a Sunday.\n\n“We need to investigate why construction work was carried out on a Sunday – whether it was a matter of rushing the work or some other issue, it is something that should be addressed,” she said.\n\n“Could it be an attempt to avoid inspection or supervision? On Sundays with no supervisory staff, construction work should not be going on. But if such work must proceed, there must be sufficient supervisory staff on site.”\n\nSiu called on the authorities and the industry to conduct a thorough review to prevent accidents.\n\nThe Labour Department has said it will complete the investigation as soon as possible to identify the cause of the accident, ascertain the liability of the duty holders and recommend improvement measures.\n_____________________________\nLast updated: 2026-12-13 HKT 21:59\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T06:25:19.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881343-20261213.htm"
     },
     {
       "id": "1c566a09151ddb99",
