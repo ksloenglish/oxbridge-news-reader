@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T09:00:32.850Z",
-  "checkedAt": "2026-12-15T09:00:32.850Z",
+  "generatedAt": "2026-12-15T09:15:20.490Z",
+  "checkedAt": "2026-12-15T09:15:20.490Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 17
     },
     {
       "id": "rthk-world",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 9
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "2485e36d164475cc",
+      "title": "'Employees should receive a four-percent raise'",
+      "excerpt": "A survey by one of the largest trade unions in Hong Kong on Tuesday recommended an average pay rise of…",
+      "fullText": "A survey by one of the largest trade unions in Hong Kong on Tuesday recommended an average pay rise of at least four percent for workers, slightly higher than last year's 3.5 percent.\n\nThe survey, conducted by the Federation of Hong Kong & Kowloon Labour Unions between June and September this year, collected data from 1,080 workers.\n\nThe federation’s chairman Lam Chun-sing said the recommendation was made in view of a rising consumer price index and economic growth after weighing a basket of factors.\n\nHe said that the consumer price index has continued to rise steadily, with electricity, gas and water up by 12.7 percent year on year, miscellaneous services up by five percent, and transport increasing by 4.5 percent in October.\n\n\"As you can see in the price index, some of the items, for example, the transportation costs is much higher than four percent or five percent,\" Lam said.\n\n\"We hope that a salary increase by four percent that not only to catch up the inflation rate, but can improve the living standards of the employees.\"\n\nHe also noted wide variations across sectors, with transport recording the strongest average pay rise of 3.05 percent, while services saw an increase of 1.28 percent and catering was up only 0.43 percent.\n\nWith Hong Kong's economy growing by 5.1 percent in the first three quarters of this year and full-year growth forecast at 4.8 percent, Lam said he expects pay conditions in the private sector to improve further so workers can share the “fruits of economic success”.\n\nThe union also urged the government and business sector to step up targeted AI training and productivity support to foster a virtuous cycle of economic transformation and better pay.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T08:58:46.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881618-20261215.htm"
+    },
     {
       "id": "7f8726c1186a7b16",
       "title": "Kwong Kau appeals against murder conviction",
@@ -640,8 +651,8 @@
       "fullText": "A member of the central government’s publicity delegation on Monday said the key to maintaining the long-term prosperity and stability of Hong Kong and Macao lies with the Communist Party of China.\n\nXie Chuntao, the executive vice president of the Party School of the CPC Central Committee (National Academy of Governance), made the remarks at a seminar held by the SAR government on promoting the spirit of the Fifth Plenary Session of 20th CPC Central Committee.\n\n“The Communist Party of China is the founder, leader, practitioner and defender of the cause of ‘One Country, Two Systems’,” he said.\n\n“The stronger, more progressive and purer the Party becomes, the steadier and further ‘One Country, Two Systems’ will go, and the more secure the prosperity and stability of Hong Kong and Macao will become.\n\n“Next year, the Party will convene its 21st National Congress, which is a major event for the Party and the nation. We believe that with the strong backing of the motherland, compatriots in Hong Kong and Macao, through joint efforts with people of the motherland, will create greater success, and the path of developing and prospering with the nation will grow broader.”\n\nXie noted that the Fifth Plenary Session was a highly significant meeting held during a critical period for basically realising socialist modernisation.\n\nHe said the most significant outcome of the session was the adoption of a resolution on persevering with full and rigorous Party self-governance.\n\nThe resolution, he said, reviewed the Party’s major achievements since the 18th National Congress in 2012, while analysing the new conditions and tasks of the Party’s self-governance.\n\nXie said the implementation of the resolution would have a long-term positive impact on the Party’s self-building and its mission to lead the great rejuvenation of the Chinese nation.\n\nThe official went on to say that the Party faced a number of problems in 2012, such as the weakening of its leadership, a political faith crisis among some Party members, and corruption issues, which would damage the Party’s image.\n\nHe said President Xi Jinping pointed out these problems after he was elected general secretary of the CPC Central Committee and pledged efforts to address these issues.\n\nThe Party had since adopted effective measures and improved the situation, he said.\n\nXie also highlighted the importance and urgency of full and rigorous Party self-governance.\n\nDespite the achievements that had been made, the Party should still enhance its awareness of potential risks, he said.\n\nXie noted that the world was seeing continuous geopolitical conflicts, while the boost of artificial intelligence was reshaping economic and social development, bringing challenges to employment.\n\nHe said such a situation had placed higher demands on the Party to coordinate development and security, as well as economic development and social governance.\n\nEdited by Tony Sabine",
       "imageUrl": null,
       "publishedAt": "2026-12-14T04:35:34.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881438-20261214.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/vietnam/2026/11/25/vietnam-china-paracels-south-china-sea/"
-    },
-    {
-      "id": "f67b63b802bd4b77",
-      "title": "CE meets WorldSkills HK team",
-      "excerpt": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception…",
-      "fullText": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception co-organised by the Government and the Vocational Training Council (VTC). He congratulated all contestants on their dedication and tireless efforts in preparing for and competing in the event.\n\nHeld in Shanghai from September 22 to 27, the 48th WorldSkills Competition saw the Hong Kong, China delegation send 41 competitors across 37 trades – setting new records for both team size and trade participation.\n\nThe delegation secured 15 awards in total, comprising a silver medal in Rail Vehicle Technology and 14 medallions for excellence across other trades.\n\nIn his remarks, Mr Lee noted that the event is hailed as the “Skills Olympics”, where Hong Kong’s representatives faced fierce competition from more than 1,400 contestants representing nearly 70 countries and regions.\n\nHe applauded the team for their superb craftsmanship and fighting spirit in achieving Hong Kong’s best-ever results, showcasing the outstanding talent of the city’s younger generation to the world and telling Hong Kong’s story through their actions.\n\nThe Chief Executive also pointed out that Hong Kong’s First Five-Year Plan explicitly calls for promoting the high-quality development of vocational and professional education and training, calling it a vital pillar of the local education system.\n\nHe added that the Government is implementing the strategy of “fostering industry-institution collaboration and diversified development” to offer young people of varying aspirations and abilities flexible, high-quality pathways for learning and career advancement.\n\nThe Government will continue working closely with the VTC and all sectors of society to expand career opportunities for young people, enabling them to apply their skills and realise their potential, Mr Lee said.\n\nDuring the reception, the award-winning competitors shared their competition experiences and insights.\n\nAmong them was Tang Kwong-tai, who won silver in Rail Vehicle Technology and was named Team Hong Kong’s top scorer. He said he felt deeply proud to stand on the podium and bring honour to Hong Kong, adding that the training and competition had been immensely beneficial to his railway engineering career.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452/images/20261123182327812.jpg",
-      "publishedAt": "2026-11-22T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452.html"
     }
   ]
 }
