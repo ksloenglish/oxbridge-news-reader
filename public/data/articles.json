@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T04:30:26.176Z",
-  "checkedAt": "2026-12-15T04:30:26.176Z",
+  "generatedAt": "2026-12-15T04:45:18.369Z",
+  "checkedAt": "2026-12-15T04:45:18.369Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "6dfcbc3a5d06603b",
+      "title": "Trump hosts G20, tech leaders at Mar-a-Lago dinner",
+      "excerpt": "US President Donald Trump hosted world leaders and a slew of US tech bosses for the G20 summit's black-tie dinner…",
+      "fullText": "US President Donald Trump hosted world leaders and a slew of US tech bosses for the G20 summit's black-tie dinner at his Mar-a-Lago resort in Florida on Monday.\n\n\"You are the most powerful people in the world and I want to salute you,\" Trump told guests, including Russian Foreign Minister Sergei Lavrov, who was invited despite Russia's conflict with Ukraine.\n\nTrump stood on the doorstep to welcome both Lavrov and President Xi Jinping, with whom he will hold a private dinner on the second night of the G20 on Tuesday.\n\nSpaceX's Elon Musk, Anthropic's Dario Amodei, OpenAI's Sam Altman, Apple's Tim Cook and Palantir's Alex Karp were also at the dinner.\n\nThere was no sign of Jensen Huang, the scandal-hit head of AI chip giant Nvidia, whom Trump helped get reinstated as chief executive after he was ousted over affairs.\n\nTrump made his counterparts drive more than an hour up the Florida coast from the summit venue at his Doral golf club in Miami for dinner at his residence in Palm Beach.\n\nFlorida authorities shut down one of the southern US state's busiest highways to allow the dignitaries to attend the supper at the billionaire leader's seaside mansion.\n\nTrump said legendary singer Andrea Bocelli would be performing for the world leaders.\n\nThe dinner came after a day in which European leaders at the G20 summit lashed out at Russian President Vladimir Putin, who was invited to speak by video-link even as Trump refused to invite Ukraine's leader.\n\nTrump pushed back against the critiques of Putin, but made joking references in his speech at the start of the dinner.\n\n\"Germany was more strong than any other speech...You really went after somebody today, didn't you?\" Trump told German Chancellor Friedrich Merz.\n\nMerz had earlier lashed out at Lavrov at the G20 summit, asking him \"how many more Russian soldiers are you willing to sacrifice for this war?\"\n\nOn the second day of the summit, G20 leaders are set Tuesday to wrestle with the potential dangers of fast-accelerating AI development ahead of Trump's dinner with Xi. (AFP)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T04:31:18.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881585-20261215.htm"
+    },
+    {
+      "id": "cb4cc5417d536115",
+      "title": "Local appliances donation system hacked: EPD",
+      "excerpt": "The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application…",
+      "fullText": "The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application system operated by its recycling facility contractor, with the personal data of about 5,400 applicants and the contact details of around 1,300 social workers or NGO staff potentially affected.\n\nThe department said the WEEE·PARK contractor reported the incident on Monday.\n\nOn discovering the breach, the contractor immediately suspended the operation of its systems and disconnected the relevant computer servers from external connections to prevent further intrusion, and reported the matter to the police and the Office of the Privacy Commissioner for Personal Data.\n\nThe donation application system is primarily used to collect and process donation applications, under which collected old electrical appliances that remain functional are refurbished and donated to people or families in need.\n\nThe department said the system had been developed and was owned by the contractor at its own cost, which is currently under internal testing and not yet available for use.\n\nPreliminary findings suggest the incident involved the personal data of about 5,400 applicants, including names, phone numbers, addresses and partial identity document numbers, as well as the contact details of around 1,300 social workers or staff members of non-governmental organisations who assisted with the applications.\n\nThe department said it was highly concerned about the incident and promptly required the contractor to conduct a detailed investigation and submit a report within seven days.\n\nThe contractor was making arrangements to inform the affected persons.\n\nThe department added it would also consult the Privacy Commissioner for Personal Data in conducting a comprehensive review of the incident with the contractor, aiming to further strengthen protection measures for the contractor's computer system and prevent similar incidents from recurring.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T04:25:35.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881580-20261215.htm"
+    },
+    {
+      "id": "713717fd56576c03",
+      "title": "Psych help 'key to cutting inmates' reoffending rates'",
+      "excerpt": "Psychological services of the Correctional Services Department have played an \"instrumental role\" in reducing reoffending, Secretary of Security Chris Tang…",
+      "fullText": "Psychological services of the Correctional Services Department have played an \"instrumental role\" in reducing reoffending, Secretary of Security Chris Tang said on Tuesday.\n\nHis remarks came at the opening ceremony in Tsuen Wan of the department's 50th anniversary conference of psychological services section, the theme of which was \"Science of transforming life, 50 years of correctional psychology\".\n\nBuilding a safer and more inclusive society is a shared aspiration in the field of correctional services, Tang said, and the establishment of the psychological services section in the department 50 years ago had proven to be \"transformative\".\n\nOver the years, he added, the department had developed a range of specialised treatment programmes to address the diverse needs of people in custody, including counselling and therapy sessions, with the arts, sports and virtual reality technology also being utilised.\n\nThe psychological services improved institutional adjustment and general mental health, as well as brought down re-offending rates, he pointed out.\n\n\"The recidivism rates of local rehabilitated persons have dropped significantly from 37 percent for those discharged in 2003 to 22 percent in 2023,\" Tang said.\n\nThe conference brings together over 300 correctional experts, scholars and stakeholders from the mainland, Hong Kong, Macao, the Asia-Pacific region, and Belt and Road countries or regions, to explore pioneering research findings on rehabilitation.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T04:22:21.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881575-20261215.htm"
+    },
+    {
+      "id": "27d602d0273e7330",
+      "title": "China's industrial output maintains growth for 2026",
+      "excerpt": "China's industrial output increased by 5.2 percent year-on-year in the first 11 months of 2026, official data showed on Tuesday…",
+      "fullText": "China's industrial output increased by 5.2 percent year-on-year in the first 11 months of 2026, official data showed on Tuesday.\n\nIndustrial output expanded 4.6 percent in November year on year, or 0.31 percent month on month, National Bureau of Statistics (NBS) data showed.\n\nThe NBS also said the country's total retail sales of goods and services increased by 2.5 percent year-on-year in the first 11 months of 2026.\n\nOn a monthly basis, retail sales grew 0.5 percent year-on-year in November, missing analysts' forecasts of 0.8 percent.\n\nDeclines in fixed-asset investments – a key gauge of capital spending on projects including property development, factory construction and state-funded infrastructure – deepened.\n\nThe NBS report showed an 8.9 percent year-on-year drop in the January-November period, following an 8.1 percent fall in the year to October.\n\nStill, the NBS said the economy \"remained stable\" in November.\n\n\"However, it should be noted that the international environment remains complex and severe, and the country's economic transformation and development still face significant challenges,\" it added.\n\nThe bureau said \"it is essential to prioritise the strategy of expanding domestic demand\" and called for \"proactive and effective macroeconomic policies\".\n\nDespite headwinds from geopolitical complexities and trade tensions, the country's economy is expected to grow \"around 4.6 percent\" this year, according to officials, meeting Beijing's target of a range between 4.5 and five percent growth for the whole of 2026. (Xinhua/AFP)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T04:21:32.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881583-20261215.htm"
+    },
     {
       "id": "e522e3d5840098cd",
       "title": "John Lee hails record number of non-local firms in HK",
@@ -601,17 +645,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881394-20261214.htm"
     },
     {
-      "id": "2905b4cd30021dbe",
-      "title": "Serbia tightens security as blast toll rises to 14",
-      "excerpt": "Serbian authorities said on Sunday that they had tightened security at key defence facilities after a series of blasts at…",
-      "fullText": "Serbian authorities said on Sunday that they had tightened security at key defence facilities after a series of blasts at an explosives factory killed 14 people, injured more than 1,700 and severely damaged hundreds of homes in a Belgrade suburb.\n\nThe cause of the disaster at a facility run by a state-owned munitions and chemical manufacturing company was unclear, and authorities did not rule out sabotage, turning the investigation over to prosecutors for organised crime.\n\nSecurity agencies have warned in recent months about threats to European defence companies supplying arms and munitions to Ukraine for its war with Russia, though Serbia denies sending weapons directly to Ukraine.\n\n\"There is concern regarding the safety of other defence industry facilities and the power system,\" Acting President Aleksandar Cupic said after a meeting of the National Security Council with senior government, army, security and intelligence figures.\n\n\"I ordered that security levels be raised.\"\n\nThe centre of the blast, at the Prva Iskra-Namenska Proizvodnja factory in the suburb of Baric, about 20 km southwest of Belgrade, was a smouldering debris-field on Sunday. For miles around, hundreds of homes were severely damaged by the blast, which was heard across the city in the early hours of Saturday.\n\nEmergency workers on Sunday found three more bodies, adding to a previous death toll of 11, as the search of houses and nearby factories continued, the emergencies authority said. A firefighter and a policewoman were among the deceased.\n\nSome 240 people remained in hospital, according to Zlatibor Loncar, the outgoing health minister.\n\nBuildings and homes stood with windows blown out and roof tiles torn off, streets and yards filled with debris.\n\nSome people ignored advice to stay away and checked on their properties, where furniture and appliances had been turned upside down by the ferocity of the blast.\n\nZarko Banda, a 75-year-old retired painter-decorator, recalled as he was fixing his roof how he had initially feared an earthquake. \"This room I built for my grandchildren,\" he said, looking at a floor of shattered glass with tears in his eyes.\n\nPeople again lined up to donate blood on Sunday, after blood banks had stayed open late the day before.\n\nThe halls of Belgrade's fairgrounds were being prepared for evacuees, according to city officials. More than 300 were staying at elementary schools in the nearby town of Obrenovac.\n\nBranislava Pavlovic, a woman in her 50s, said Belgrade was in shock: \"It will take some time for us to come to terms with our emotions.\"\n\nImages shared on social media showed a ball of flame and a mushroom cloud swelling high into the night sky.\n\nThree days of mourning were declared from Sunday.\n\nThe Public Prosecutor's Office for Organised Crime (TOK) took over the investigation on the basis of preliminary findings.\n\nLegal experts say that TOK prosecutors have the institutional capacity to coordinate directly with military and civilian intelligence agencies and to scrutinise potential oversight failures at the highest levels, including within the Ministry of Defence.\n\nAnalysts say the Baric blasts knocked out one of Europe's few remaining facilities that produce TNT, often used in weapons, affecting regional supply chains already strained by surging defence demand.\n\nThe loss of the plant leaves Poland's state-owned Nitro-Chem and Turkey's MKE factory as the continent's major TNT producers outside Russia.\n\nIt is also a major blow for Serbia's defence industry. Last year, Serbia's seven core state-controlled arms manufacturers generated over €925 million in revenue, more than 90 percent of it from exports. Overall, Serbia's defence sector had sales of €1.5 billion to €1.8 billion.\n\nThe blasts come at a complicated political juncture for Serbia. A student-backed movement won a vote in October to oust long-standing leader Aleksandar Vucic, but it is still forming a government. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T22:54:36.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881393-20261214.htm"
-    },
-    {
       "id": "ad6311cfa82009f5",
       "title": "President Xi arrives in Miami for G20 summit",
       "excerpt": "President Xi Jinping on Sunday arrived in Florida for the G20 summit hosted by Donald Trump. This marks President Xi's…",
@@ -755,17 +788,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881335-20261213.htm"
     },
     {
-      "id": "9231653a9668f898",
-      "title": "HKIRC to launch real-time cyber threat alerts",
-      "excerpt": "Secretary for Innovation, Technology and Industry Sun Dong on Sunday said the Hong Kong Internet Registration Corporation (HKIRC) would launch…",
-      "fullText": "Secretary for Innovation, Technology and Industry Sun Dong on Sunday said the Hong Kong Internet Registration Corporation (HKIRC) would launch a new initiative in the coming weeks to spot hackers in real time and warn targeted businesses early.\n\nSun's comments came as a number of organisations and companies based in Hong Kong have revealed that they have been the target of hack attacks in recent weeks.\n\nSpeaking on a Commercial Radio programme, Sun said the government had responded to the recent hack attacks promptly and rolled out more than 10 measures in response, with the Community AI Security Scanning Programme fully launched and already receiving applications from around 600 companies as of Saturday.\n\nHe said that government systems currently remain safe and controllable, but artificial intelligence is developing rapidly and had breached many defensive thresholds over the past period, so authorities cannot let their guard down.\n\nHe pointed out that the HKIRC manages Hong Kong regional domain names, and would launch a new initiative in the next one to two weeks.\n\n“As the organisation responsible for managing all traffic directed to Hong Kong domain names, it can detect hackers in real time; once a hacker locks onto a target, certain data will be displayed,” he said.\n\n“This enables our corporation to identify the intended targets early and promptly alert the relevant enterprises. This initiative is set to be launched within the next week or two.”\n\nAs for the latest development at the Hong Kong-Shenzhen Innovation and Technology Park in the Loop, Sun said a new round of market sounding would be launched this month for commercial plots, covering office buildings, hotels and serviced apartments.\n\nSun added the government aimed for the park to take basic shape within five years, noting that next year would be a critical period for land allocation.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T04:18:37.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881334-20261213.htm"
-    },
-    {
       "id": "93f199a1d1008040",
       "title": "Canada, India agree to slash or eliminate most tariffs",
       "excerpt": "India has agreed to buy Canadian crops like lentils and yellow peas up to a certain volume without imposing tariffs…",
@@ -841,17 +863,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881280-20261212.htm"
-    },
-    {
-      "id": "01a5365d4717444d",
-      "title": "Evening News on TV32 - Dec 12",
-      "excerpt": "Top stories for Saturday, Dec 12, 2026 - Powerful explosions rip through an industrial area in Serbia, injuring over 700…",
-      "fullText": "Top stories for Saturday, Dec 12, 2026\n\n- Powerful explosions rip through an industrial area in Serbia, injuring over 700 people.\n\n- Authorities launch a probe after a man was found dead inside a toilet cubicle three days after he went for a jog.\n\n- Shoppers flock to Victoria Park as the annual Hong Kong Brands and Products Expo opens.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T12:45:45.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881299-20261212.htm"
     },
     {
       "id": "f6fc957f3f658d46",
@@ -1283,17 +1294,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881007-20261210.htm"
     },
     {
-      "id": "bebb89586c3aee22",
-      "title": "China denounces US bill banning auto imports",
-      "excerpt": "China slammed as \"protectionist\" on Thursday legislation approved by the US House of Representatives to ban imports of Chinese automobiles…",
-      "fullText": "China slammed as \"protectionist\" on Thursday legislation approved by the US House of Representatives to ban imports of Chinese automobiles.\n\n\"Such protectionist measures harm the interests of American consumers,\" Foreign Ministry spokeswoman Mao Ning told a regular briefing a day after the \"Connected Vehicle Security Act of 2026\" passed.\n\n\"Politicising and securitising economic and trade issues does nothing to foster the development of US industries; instead, it only serves to undermine the stability of global industrial chains,\" Mao said.\n\nThe bill would ban Chinese cars until at least 2042 in America, but would allow the US Commerce Department to extend the ban indefinitely on national security grounds.\n\nIt now requires Senate approval.\n\nSeparately, data from an industry group showed China exported a record of more than 10 million vehicles in the first 11 months of this year, including nearly 9 million passenger cars.\n\nThe China Association of Automobile Manufacturers said passenger vehicle exports jumped 66.5 percent year-on-year in January-November.\n\nIn November, China exported 891,000 passenger vehicles, up 42.8 percent from the same month last year. (Agencies)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T09:36:52.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881055-20261210.htm"
-    },
-    {
       "id": "d069ed1a8f7f0200",
       "title": "Leading local banks raise interest rates",
       "excerpt": "Leading local banks HSBC, Bank of China (Hong Kong) and Standard Chartered on Thursday announced higher interest rates following a…",
@@ -1369,17 +1369,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1880975-20261210.htm"
-    },
-    {
-      "id": "b782108856261d42",
-      "title": "ECB's Lagarde urges ramping up of security over AI",
-      "excerpt": "The European Central Bank must make its encryption systems \"as threat-proof as possible,\" the ECB's outgoing head Christine Lagarde said…",
-      "fullText": "The European Central Bank must make its encryption systems \"as threat-proof as possible,\" the ECB's outgoing head Christine Lagarde said on Wednesday.\n\nRapid advancements in artificial intelligence and the anticipated arrival of ultra-powerful quantum computers are fuelling concerns that the protocols used to protect communications, payments and banking data could be compromised.\n\n\"We need to anticipate, we need to prepare,\" Lagarde, who leaves her role as ECB president in February, told a London conference.\n\n\"That means that we have to review our own systems,\" she added.\n\nLagarde reiterated that the ECB has an obligation to ensure that its 65 key vendors with access to its systems – as well as the banks it supervises – \"are also equipped and... on alert.\"\n\nAn ECB spokesperson said on Wednesday that the central bank is \"closely monitoring the implications of advanced AI and quantum-related technologies for the banking sector.\"\n\nThe institution's banking supervisor plans to send a letter – no earlier than 2027 – to the approximately 110 banking groups in the eurozone under its direct supervision, requesting they report on risks related to quantum computing and what action they are taking.\n\nThe computing power required to break banking encryptions \"is so massive that at least for the moment... it can only be engineered by state actors, not by the rogue guy who wants to break down the system and bring about chaos,\" added Lagarde, set to be replaced in the new year by Spanish former central bank chief Pablo Hernandez de Cos.\n\nSeparately on Wednesday, the Bank of England said the first meeting of its Systemic Resilience Council last week agreed action for \"enhancing cryptographic agility in preparation for post-quantum cryptography and developments in AI capability.\"\n\nChaired by the BoE, \"the Council brings together senior leaders from industry and the public sector to strengthen the cyber and operational resilience of the UK financial system,\" it added in a statement. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T23:44:55.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880946-20261210.htm"
     },
     {
       "id": "1086f11ad31dc4fd",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/11/25/chen-jining-china-investigation-/"
+    },
+    {
+      "id": "bdd0545747e46ce8",
+      "title": "China pushes sovereignty claims through patriotic cruises to disputed Paracel Islands",
+      "excerpt": "Soft power play in South China Sea comes as rival claimant Vietnam seeks closer ties with China.",
+      "fullText": "Read a version of this story in Vietnamese .\nChina’s “patriotic” tourist cruises to the disputed Paracel Islands in the South China Sea are a calculated move by Beijing to normalize its de facto control over the islands through soft power and collective memory, an expert from Vietnam – a country which also claims the Paracels – told Radio Free Asia.\nThe latest assertion of Chinese sovereignty comes at a time when Hanoi seeks to maintain stable ties with Beijing, without ceding ground on its own claims.\nThe revamped cruise program, launched in early October, features a theatrical production depicting generations of Chinese fishermen defending what Beijing considers its maritime territory, alongside other activities promoting national identity and territorial sovereignty.\nChina has controlled the entire Paracel archipelago since 1974 – at the tail end of the Vietnam War – when it seized the remaining islands held by South Vietnam following a naval clash. Vietnam and Taiwan also claim the islands, which lie between the Vietnamese coast and China’s southern island province of Hainan.\nThe Paracel Islands in the disputed South China Sea. Credit: RFA\nHanoi’s current pursuit of maritime cooperation with Beijing makes it difficult for Vietnam to protest China’s soft power moves, but doing nothing only helps Beijing, an expert from Vietnam told RFA Vietnamese on condition of anonymity for security reasons.\n“If Hanoi simply maintains a calm posture to preserve diplomatic momentum without taking timely legal action in response to each incremental infringement, Beijing could easily exploit that silence to gradually lower the threshold for resistance across the region,” the expert said.\nFrom sightseeing to sovereignty\nChina has operated tourist cruises to the Paracels since 2013, but the latest initiative places a greater emphasis on patriotic education, incorporating political messages into entertainment and recreational activities throughout the voyage.\nHainan Port and Shipping Holding Co., in cooperation with the Hainan Performing Arts Group, launched an upgraded service aboard the cruise ship Xianglong Dao on Oct. 3, according to a Xinhua Finance report republished by Sina Finance.\nThe four-day cruise departs from Sanya in Hainan province and travels to Tree Island, known in China as Zhaoshu Island, in the northern part of the Paracel archipelago.\nMarketed under the slogan “ One trip to Xisha, a lifetime of love for the motherland ,” the program features three consecutive evenings of performances, including an original theatrical production titled “Defending the Ancestral Sea.”\nThe play depicts generations of fishermen from Tanmen, a fishing community in Hainan, making a living at sea and “protecting the blue frontier.” Other activities include performances of revolutionary songs and live dubbing of patriotic films – a type of performance art in China during which old films are played without their audio tracks and live actors voice all the spoken lines.\nUpon arriving at Tree Island, passengers participate in Chinese flag-raising ceremonies, patriotic education sessions and beach cleanups.\nSoldiers of China's People's Liberation Army Navy patrol at Woody Island, in the disputed Paracel Archipelago, January 29, 2016.\n(Reuters) Xianglong Dao completed eight voyages in the first month of the revamped service, recording 2,516 attendances at its performances, according to figures released by the operator and published by Chinese news portal Sohu on Nov. 5.\nThe tourism program complements Beijing’s broader efforts to consolidate its administrative and civilian presence in disputed waters. In 2012, China established Sansha, a city headquartered on Woody Island in the Paracels, to administer vast areas of the South China Sea it claims as its territory.\nMaritime negotiations stall\nDuring the ASEAN summit in Manila last week, Southeast Asian countries again failed to reach an agreement with China on rules governing conduct in the South China Sea, a strategically important waterway through which trillions of dollars in global trade pass annually.\nChina claims most of the sea, overlapping with maritime and territorial claims by Vietnam, the Philippines, Malaysia, Brunei and Taiwan.\nIn 2016, an international arbitral tribunal in The Hague ruled that China’s claims to historic rights over resources within its so-called nine-dash line had no legal basis. Beijing has rejected the ruling.\nASEAN and China have been working toward a code of conduct for years following the signing of a nonbinding declaration in 2002, and leading up to this year’s summit, the regional bloc had a goal of finalizing the code in 2026, but differences over the proposed agreement’s scope and enforceability have hampered progress.\nAnti-China protester Le Hoang (R) joins fellow protesters as they hold a banner and chant anti-China slogans during a gathering to mark the 40th anniversary of the Chinese occupation of the disputed Paracels islands in the South China Sea, in Hanoi, January 19, 2014.\n(Reuters) ASEAN Secretary-General Kao Kim Hourn said on Nov. 18 that more than 80% of the text of the code of conduct had been completed, with the remaining provisions expected to be negotiated in 2027.\nKey issues, including whether the agreement would be legally binding and which geographical areas it would cover, remain unresolved.\nHanoi walks a diplomatic tightrope\nVietnam, which has long sought to balance its economic and political ties with China against its territorial disputes with Beijing, has continued to emphasize bilateral cooperation.\nChina is Vietnam’s largest trading partner, and the two countries maintain close ties between their ruling communist parties despite longstanding tensions over the South China Sea.\nA review of public statements issued by Vietnam’s Foreign Ministry in October and November found no specific condemnation of the revamped cruise program.\nHanoi’s most recently identified statement on the Paracels was issued on Aug. 28, when it denounced Chinese construction activities at two maritime features in the archipelago as illegal.\nAhead of this month’s Asia-Pacific Economic Cooperation summit in Shenzhen, Vietnamese Communist Party General Secretary and President To Lam published an article titled “One ocean, one future” in the state-run China Daily, highlighting the importance of regional maritime cooperation.\nChina's President Xi Jinping, right, shakes hands with Vietnam's President To Lam before leaders take a group photo during the Asia-Pacific Economic Cooperation (APEC) Summit in Shenzhen, China, Nov. 19, 2026.\n(Greg Baker/AFP) On Nov. 22, two Vietnamese coast guard vessels departed the northern port city of Hai Phong for a joint patrol with their Chinese counterparts along the maritime boundary in the Gulf of Tonkin, Vietnamese newspaper Tuoi Tre reported .\nThe patrol, the second this year, covers 262 nautical miles (485 kilometers). Unlike the disputed waters surrounding the Paracels, the Gulf of Tonkin is subject to a maritime boundary agreement signed by Vietnam and China in 2000.\nThe Vietnamese expert warned, however, that cooperation in areas where maritime boundaries had been settled should not overshadow Beijing’s efforts to consolidate its control elsewhere.\n“In the long run, stability at diplomatic receptions or in demarcated waters such as the Gulf of Tonkin cannot obscure the reality that sovereignty over the Paracel Islands is being eroded day by day through civilian means,” the expert said.\nEdited by Taejun Kang and Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/4JGV35ZQHZB3VBRBBYE5WXAIAU.JPG?auth=59df2c46505b79ca021f1ddba1a59ccf9624f3f258e4de166916b28363eaaf1d&smart=true&width=1500",
+      "publishedAt": "2026-11-25T08:07:22.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/vietnam/2026/11/25/vietnam-china-paracels-south-china-sea/"
     }
   ]
 }
