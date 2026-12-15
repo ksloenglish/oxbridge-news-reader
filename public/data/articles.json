@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T07:00:30.151Z",
-  "checkedAt": "2026-12-15T07:30:27.133Z",
+  "generatedAt": "2026-12-15T07:45:20.608Z",
+  "checkedAt": "2026-12-15T07:45:20.608Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "rthk-finance",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 16
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 8
+      "articleCount": 9
     },
     {
       "id": "rfa-english",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "fox-news-tech",
@@ -95,10 +95,21 @@
   ],
   "articles": [
     {
+      "id": "4d679b46c7848bac",
+      "title": "'Strait of Hormuz remains perilous for shipping'",
+      "excerpt": "The number of incidents affecting ships along the Strait of Hormuz has increased despite the recent ease of overall tensions…",
+      "fullText": "The number of incidents affecting ships along the Strait of Hormuz has increased despite the recent ease of overall tensions in the Middle East, according to the International Chamber of Shipping (ICS).\n\nICS chairman John Denholm on Tuesday said the situation for traffic through the Bab el-Mandeb – the strait at the mouth of the Red Rea – had improved, even though the Hormuz strait had become more dangerous than it had been during the summer.\n\n\"Against that, Bab el-Mandeb has really opened up. I think unless you’re one of the nationalities that the Houthis are targeting, it’s pretty safe for you to go through Bab el-Mandeb, and we are seeing a huge amount of increased traffic going through the Suez Canal again, which is effectively that artery returning to normality,” he said.\n\n“I think Hormuz hasn’t become easier, but actually Bab el-Mandeb has become easier. That has a huge impact on reducing the amount of tonne miles [that ships need to sail] and increasing the efficiency of shipping.”\n\nHe expressed hope there would be a peaceful resolution to the war that broke out in February, when US and Israeli forces attacked Iran, adding that the conflict has put sea farers and the marine environment at risk.\n\nSeparately, Denholm expects Hong Kong to take on a new role in leading the green revolution and decarbonisation within the shipping sector due to its ability to supply green fuel to vessels.\n\nIt comes as the government is working to turn the city into a high-quality green maritime fuel bunkering and trading centre.\n\nIt aims to establish five green shipping and energy corridors by 2030 as unveiled in its inaugural five-year plan.\n\n“Availability of fuels is one of the big impediments to decarbonisation,” Denholm said.\n\n“Through China’s development of hydrogen, in bulk and in volume, Hong Kong is going to be one of the few places, one of the leaders in producing modern green fuels, and that is therefore going to be central to the revolution in decarbonisation.”\n\nHe described the SAR as \"strategically, ideally placed on the mouth of a great river with a great seaport on the main trade route\", which will go from strength to strength under the government's support for the shipping sector.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T07:24:31.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881599-20261215.htm"
+    },
+    {
       "id": "bb1c60ee1af2b8ba",
       "title": "eClass system goes offline after 'malicious attack'",
       "excerpt": "An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some…",
-      "fullText": "An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some campuses issuing notices to say the system is having issues on Tuesday.\n\nSome parents who tried to log in on Tuesday morning were unable to do so, getting instead screen messages stating that the server could not be connected and to try again later.\n\nOne school posted a notice on its website saying the eClass system had a security problem.\n\nThe notice said a malicious attack was found on Monday and that, after further investigation and a risk assessment, more time was needed for security checks and related work in order to safeguard school systems and data.\n\nThe school said it would switch to paper-based roll calls instead of using the system.\n\nOther schools also told parents that the system was down and would be suspended for the whole of Tuesday.\n\nEdited by Edmond Fong",
+      "fullText": "An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some campuses issuing notices to say the system is having issues on Tuesday.\n\nSome parents who tried to log in on Tuesday morning were unable to do so, getting instead screen messages stating that the server could not be connected and to try again later.\n\nOne school posted a notice on its website saying the eClass system had a security problem.\n\nThe notice said a malicious attack was found on Monday and that, after further investigation and a risk assessment, more time was needed for security checks and related work in order to safeguard school systems and data.\n\nThe school said it would switch to paper-based roll calls instead of using the system.\n\nOther schools also told parents that the system was down and would be suspended for the whole of Tuesday.\n\nIn response, the Education Bureau said it was highly concerned about the outage, saying it had immediately reached out to the software developer to find out the latest progress.\n\nIt also urged the supplier to carry out a thorough and full investigation of the security loopholes and to report to as well as seek help from government departments immediately when necessary.\n\nThe platform is a commercial service provided by a private organisation that is procured and used by schools according to their own needs, it said.\n\nThe bureau said it is maintaining close communication with schools, reminding them to take urgent measures to plug security loopholes and to activate school-based contingency mechanisms, flexibly using other channels to keep in touch with parents and handle daily school affairs, and to make flexible arrangements where necessary.\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-15T05:47:03.000Z",
       "source": "RTHK English — Local",
@@ -678,17 +689,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881402-20261214.htm"
     },
     {
-      "id": "650637154dc4abad",
-      "title": "Australians mark one year since Bondi Beach shooting",
-      "excerpt": "Flags flew at half-mast as rescuers gathered to pay tribute at the world-famous Bondi Beach on Monday, one year since…",
-      "fullText": "Flags flew at half-mast as rescuers gathered to pay tribute at the world-famous Bondi Beach on Monday, one year since gunmen opened fire at a Hanukkah festival in Australia's worst mass shooting in decades.\n\nLast year's attack, allegedly by a father and son, was one of the worst on Jews worldwide since the October 7, 2023, killings by Hamas in Israel.\n\nFifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens were wounded.\n\nAn elderly woman became the 16th victim last month, dying from complications linked to her wounds.\n\nOne year on and the shooting still stirs widespread anger over the failure to shield Jewish Australians from harm.\n\n\"There's still an element of disbelief,\" Alex Ryvchin of the Executive Council of Australian Jewry said. \"In our hearts you still can't quite believe it happened.\"\n\nOn Friday, a high-powered royal commission tasked with investigating the shooting will lay down its final report – likely reigniting debate over antisemitism, tolerance and what the security services could have done to prevent the attack.\n\nFlags flew at half-mast at dawn Monday on Bondi Beach, where hundreds of surf lifesavers – whose members are credited with rescuing dozens of people in the immediate aftermath of the shooting – gathered in a moment of unity.\n\nLifesavers embraced and stood arm in arm before taking to the sea, oars raised in tribute to those who lost their lives a year ago.\n\nLater in the day, \"A Moment for Bondi\" will see communities hold a minute of silence at 6.42 pm local time – the moment the first shots rang out.\n\nThe minute of silence is expected to be observed nationally.\n\nOne year since the shootings, the country's spy agency warned there is a persistent threat to Jewish people in Australia and a risk of \"copycat\" attacks.\n\nOne of the alleged gunmen, Sajid Akram, was shot and killed by police during the assault.\n\nHis son Naveed, an Australian-born citizen who remains in prison, has been charged with terrorism and multiple counts of murder and attempted murder. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T23:32:03.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881399-20261214.htm"
-    },
-    {
       "id": "34e88c7e4ee72284",
       "title": "Man U misery continues as Arsenal end winless run",
       "excerpt": "Manchester United's miserable season hit a new low in a 2-1 defeat against relegation rivals Crystal Palace, while Premier League…",
@@ -819,17 +819,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881354-20261213.htm"
-    },
-    {
-      "id": "3772e3997d2a8739",
-      "title": "FS vows financial support for blueprint policies",
-      "excerpt": "Financial Secretary Paul Chan on Sunday said the public consultation for the 2027-28 Budget has started. Writing in his weekly…",
-      "fullText": "Financial Secretary Paul Chan on Sunday said the public consultation for the 2027-28 Budget has started.\n\nWriting in his weekly blog, Chan said the government would make sure that policies set out in the city's first five-year plan and the Policy Address are matched with corresponding financial resources.\n\nThe Budget, to be delivered on February 24, would invest in infrastructure and industries to boost long-term competitiveness, while also addressing livelihood needs such as healthcare, education and social services, he said.\n\nChan said technological change was driving industrial transformation, changing every aspect of life.\n\nThe government would think about how to use public resources precisely and promote technological innovation to facilitate people’s daily lives and create better job opportunities, he said.\n\nThe finance chief said the national 15th Five-Year Plan and the city’s five-year blueprint had offered important guidance to the preparation of the Budget.\n\nThe Central Economic Work Conference held in Beijing earlier had also provided the city with the latest national-level development direction of boosting domestic demand and employment, which is of great significance to the SAR’s high-quality development, he added.\n\nChan noted that Hong Kong’s economy had expanded by 5.1 percent year-on-year in the first three quarters, and growth for the year as a whole is expected to be the fastest in five years.\n\nHowever, he said the pace and extent of growth vary across sectors, with some industries facing rising costs and keener competition.\n\nHe added that the rapid growth of AI had also brought new opportunities as well as challenges to the job market.\n\nAgainst this backdrop, authorities should consider how to assist various sectors in transforming and seizing business opportunities, enabling more small and medium-sized enterprises to make good use of AI and digital tools, and strengthening support for the working population, Chan said.\n\nHe went on to say that Hong Kong must manage its finances prudently given a complex and volatile external environment.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T07:32:17.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881349-20261213.htm"
     },
     {
       "id": "1c566a09151ddb99",
@@ -1349,17 +1338,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881002-20261210.htm"
     },
     {
-      "id": "a359095708f2728f",
-      "title": "Hang Seng Index falls as Fed boss eases market jitters",
-      "excerpt": "Stocks gained at the start of Asian trading on Thursday after the US Federal Reserve hiked interest rates as expected…",
-      "fullText": "Stocks gained at the start of Asian trading on Thursday after the US Federal Reserve hiked interest rates as expected and Nvidia released a delayed quarterly report, with bullish forecasts from AI chip designer Broadcom lifting investor confidence.\n\nIn Hong Kong, the benchmark Hang Seng Index opened down 94 points, or 0.42 percent, at 22,348.\n\nThe tech index slipped six points, or 0.19 percent, to 3,516 while the China enterprises index fell 22 points, or 0.3 percent, to 7,496.\n\nUp north, the Shanghai Composite Index opened up 11 points, or 0.32 percent, at 3,646.\n\nThe Shenzhen Component Index was 59 points, or 0.55 percent, higher at 10,726 while the ChiNext Index rose 21 points, or 0.95 percent, to 2,326.\n\nIn Tokyo, the Nikkei opened 367 points, or 0.62 percent, at 59,722 and lost ground to be 188 points up at one stage before noon.\n\nIn Seoul, the Kospi opened 163 points, or 3.1 percent, higher at 5,424 and paralleled the Nikkei's downward trajectory to be 79 points lower at one stage before lunch.\n\nOvernight, the US central bank lifted its policy rate by 25 basis points to a four percent to 4.25 percent range in a unanimous decision and signalled more increases next year, brushing off calls from President Donald Trump for a rate cut.\n\n\"The relatively contained market reaction suggests that investors were already positioned for a hawkish Fed,\" said James Ooi, chief market strategist at Tiger Brokers in Singapore. \"Resilient US demand could help cushion the impact of tighter monetary policy on Asia’s export-oriented economies.\"\n\nLindsey Bell, chief investment strategist at 248 Ventures, in North Carolina said of Fed chairman Kevin Warsh's press conference: \"The market's initial reaction was that the statement was more hawkish than was expected... But after Warsh started talking, which is kind of surprising, he was able to calm markets.\n\n\"Warsh did a really good job of easing concerns about inflation. Clearly his focus is inflation, but he made it very clear that he doesn't think inflation is getting out of hand,\" she said. \"His stance is that inflation, while it remains elevated, it's not getting worse. Markets and investors gave a little sigh of relief when he said that.\"\n\nNvidia's shares rose 2.7 percent in after-hours trading after the AI chip designer released its delayed 10-Q report on Wednesday. The filing laid bare how far the scandal around chief executive Jensen Huang has spread, from federal and state investigations and a grand jury subpoena to shareholder lawsuits and possible export-control penalties.\n\nBroadcom shares rose 3.8 percent in after-hours trading after the company forecast first-quarter revenue above Wall Street estimates, a sign that custom chip demand from Alphabet's Google and other cloud firms is still holding up.\n\nThe US dollar index, which measures the greenback's strength against a basket of six currencies, rose 0.1 percent to 104.70 as US lawmakers rushed to avert a federal government shutdown.\n\nWith funding for federal agencies due to expire after midnight on Friday, the House of Representatives overwhelmingly approved a spending bill to avert a weekend shutdown, while the Senate failed to advance its own competing package. (Agencies)\n\nEdited by Wendy Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T02:49:51.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880999-20261210.htm"
-    },
-    {
       "id": "de24c6fc5b80168e",
       "title": "Fury, Joshua trade insults ahead of heavyweight clash",
       "excerpt": "Tyson Fury and Anthony Joshua traded insults on Wednesday as the British heavyweight rivals lit the fuse on their long-awaited…",
@@ -1743,6 +1721,28 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/11/25/chen-jining-china-investigation-/"
+    },
+    {
+      "id": "bdd0545747e46ce8",
+      "title": "China pushes sovereignty claims through patriotic cruises to disputed Paracel Islands",
+      "excerpt": "Soft power play in South China Sea comes as rival claimant Vietnam seeks closer ties with China.",
+      "fullText": "Read a version of this story in Vietnamese .\nChina’s “patriotic” tourist cruises to the disputed Paracel Islands in the South China Sea are a calculated move by Beijing to normalize its de facto control over the islands through soft power and collective memory, an expert from Vietnam – a country which also claims the Paracels – told Radio Free Asia.\nThe latest assertion of Chinese sovereignty comes at a time when Hanoi seeks to maintain stable ties with Beijing, without ceding ground on its own claims.\nThe revamped cruise program, launched in early October, features a theatrical production depicting generations of Chinese fishermen defending what Beijing considers its maritime territory, alongside other activities promoting national identity and territorial sovereignty.\nChina has controlled the entire Paracel archipelago since 1974 – at the tail end of the Vietnam War – when it seized the remaining islands held by South Vietnam following a naval clash. Vietnam and Taiwan also claim the islands, which lie between the Vietnamese coast and China’s southern island province of Hainan.\nThe Paracel Islands in the disputed South China Sea. Credit: RFA\nHanoi’s current pursuit of maritime cooperation with Beijing makes it difficult for Vietnam to protest China’s soft power moves, but doing nothing only helps Beijing, an expert from Vietnam told RFA Vietnamese on condition of anonymity for security reasons.\n“If Hanoi simply maintains a calm posture to preserve diplomatic momentum without taking timely legal action in response to each incremental infringement, Beijing could easily exploit that silence to gradually lower the threshold for resistance across the region,” the expert said.\nFrom sightseeing to sovereignty\nChina has operated tourist cruises to the Paracels since 2013, but the latest initiative places a greater emphasis on patriotic education, incorporating political messages into entertainment and recreational activities throughout the voyage.\nHainan Port and Shipping Holding Co., in cooperation with the Hainan Performing Arts Group, launched an upgraded service aboard the cruise ship Xianglong Dao on Oct. 3, according to a Xinhua Finance report republished by Sina Finance.\nThe four-day cruise departs from Sanya in Hainan province and travels to Tree Island, known in China as Zhaoshu Island, in the northern part of the Paracel archipelago.\nMarketed under the slogan “ One trip to Xisha, a lifetime of love for the motherland ,” the program features three consecutive evenings of performances, including an original theatrical production titled “Defending the Ancestral Sea.”\nThe play depicts generations of fishermen from Tanmen, a fishing community in Hainan, making a living at sea and “protecting the blue frontier.” Other activities include performances of revolutionary songs and live dubbing of patriotic films – a type of performance art in China during which old films are played without their audio tracks and live actors voice all the spoken lines.\nUpon arriving at Tree Island, passengers participate in Chinese flag-raising ceremonies, patriotic education sessions and beach cleanups.\nSoldiers of China's People's Liberation Army Navy patrol at Woody Island, in the disputed Paracel Archipelago, January 29, 2016.\n(Reuters) Xianglong Dao completed eight voyages in the first month of the revamped service, recording 2,516 attendances at its performances, according to figures released by the operator and published by Chinese news portal Sohu on Nov. 5.\nThe tourism program complements Beijing’s broader efforts to consolidate its administrative and civilian presence in disputed waters. In 2012, China established Sansha, a city headquartered on Woody Island in the Paracels, to administer vast areas of the South China Sea it claims as its territory.\nMaritime negotiations stall\nDuring the ASEAN summit in Manila last week, Southeast Asian countries again failed to reach an agreement with China on rules governing conduct in the South China Sea, a strategically important waterway through which trillions of dollars in global trade pass annually.\nChina claims most of the sea, overlapping with maritime and territorial claims by Vietnam, the Philippines, Malaysia, Brunei and Taiwan.\nIn 2016, an international arbitral tribunal in The Hague ruled that China’s claims to historic rights over resources within its so-called nine-dash line had no legal basis. Beijing has rejected the ruling.\nASEAN and China have been working toward a code of conduct for years following the signing of a nonbinding declaration in 2002, and leading up to this year’s summit, the regional bloc had a goal of finalizing the code in 2026, but differences over the proposed agreement’s scope and enforceability have hampered progress.\nAnti-China protester Le Hoang (R) joins fellow protesters as they hold a banner and chant anti-China slogans during a gathering to mark the 40th anniversary of the Chinese occupation of the disputed Paracels islands in the South China Sea, in Hanoi, January 19, 2014.\n(Reuters) ASEAN Secretary-General Kao Kim Hourn said on Nov. 18 that more than 80% of the text of the code of conduct had been completed, with the remaining provisions expected to be negotiated in 2027.\nKey issues, including whether the agreement would be legally binding and which geographical areas it would cover, remain unresolved.\nHanoi walks a diplomatic tightrope\nVietnam, which has long sought to balance its economic and political ties with China against its territorial disputes with Beijing, has continued to emphasize bilateral cooperation.\nChina is Vietnam’s largest trading partner, and the two countries maintain close ties between their ruling communist parties despite longstanding tensions over the South China Sea.\nA review of public statements issued by Vietnam’s Foreign Ministry in October and November found no specific condemnation of the revamped cruise program.\nHanoi’s most recently identified statement on the Paracels was issued on Aug. 28, when it denounced Chinese construction activities at two maritime features in the archipelago as illegal.\nAhead of this month’s Asia-Pacific Economic Cooperation summit in Shenzhen, Vietnamese Communist Party General Secretary and President To Lam published an article titled “One ocean, one future” in the state-run China Daily, highlighting the importance of regional maritime cooperation.\nChina's President Xi Jinping, right, shakes hands with Vietnam's President To Lam before leaders take a group photo during the Asia-Pacific Economic Cooperation (APEC) Summit in Shenzhen, China, Nov. 19, 2026.\n(Greg Baker/AFP) On Nov. 22, two Vietnamese coast guard vessels departed the northern port city of Hai Phong for a joint patrol with their Chinese counterparts along the maritime boundary in the Gulf of Tonkin, Vietnamese newspaper Tuoi Tre reported .\nThe patrol, the second this year, covers 262 nautical miles (485 kilometers). Unlike the disputed waters surrounding the Paracels, the Gulf of Tonkin is subject to a maritime boundary agreement signed by Vietnam and China in 2000.\nThe Vietnamese expert warned, however, that cooperation in areas where maritime boundaries had been settled should not overshadow Beijing’s efforts to consolidate its control elsewhere.\n“In the long run, stability at diplomatic receptions or in demarcated waters such as the Gulf of Tonkin cannot obscure the reality that sovereignty over the Paracel Islands is being eroded day by day through civilian means,” the expert said.\nEdited by Taejun Kang and Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/4JGV35ZQHZB3VBRBBYE5WXAIAU.JPG?auth=59df2c46505b79ca021f1ddba1a59ccf9624f3f258e4de166916b28363eaaf1d&smart=true&width=1500",
+      "publishedAt": "2026-11-25T08:07:22.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/vietnam/2026/11/25/vietnam-china-paracels-south-china-sea/"
+    },
+    {
+      "id": "f67b63b802bd4b77",
+      "title": "CE meets WorldSkills HK team",
+      "excerpt": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception…",
+      "fullText": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception co-organised by the Government and the Vocational Training Council (VTC). He congratulated all contestants on their dedication and tireless efforts in preparing for and competing in the event.\n\nHeld in Shanghai from September 22 to 27, the 48th WorldSkills Competition saw the Hong Kong, China delegation send 41 competitors across 37 trades – setting new records for both team size and trade participation.\n\nThe delegation secured 15 awards in total, comprising a silver medal in Rail Vehicle Technology and 14 medallions for excellence across other trades.\n\nIn his remarks, Mr Lee noted that the event is hailed as the “Skills Olympics”, where Hong Kong’s representatives faced fierce competition from more than 1,400 contestants representing nearly 70 countries and regions.\n\nHe applauded the team for their superb craftsmanship and fighting spirit in achieving Hong Kong’s best-ever results, showcasing the outstanding talent of the city’s younger generation to the world and telling Hong Kong’s story through their actions.\n\nThe Chief Executive also pointed out that Hong Kong’s First Five-Year Plan explicitly calls for promoting the high-quality development of vocational and professional education and training, calling it a vital pillar of the local education system.\n\nHe added that the Government is implementing the strategy of “fostering industry-institution collaboration and diversified development” to offer young people of varying aspirations and abilities flexible, high-quality pathways for learning and career advancement.\n\nThe Government will continue working closely with the VTC and all sectors of society to expand career opportunities for young people, enabling them to apply their skills and realise their potential, Mr Lee said.\n\nDuring the reception, the award-winning competitors shared their competition experiences and insights.\n\nAmong them was Tang Kwong-tai, who won silver in Rail Vehicle Technology and was named Team Hong Kong’s top scorer. He said he felt deeply proud to stand on the podium and bring honour to Hong Kong, adding that the training and competition had been immensely beneficial to his railway engineering career.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452/images/20261123182327812.jpg",
+      "publishedAt": "2026-11-22T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452.html"
     }
   ]
 }
