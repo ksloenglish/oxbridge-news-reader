@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T03:30:25.103Z",
-  "checkedAt": "2026-12-15T03:30:25.103Z",
+  "generatedAt": "2026-12-15T03:45:20.932Z",
+  "checkedAt": "2026-12-15T03:45:20.932Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "e522e3d5840098cd",
+      "title": "John Lee hails record number of non-local firms in HK",
+      "excerpt": "Chief Executive John Lee on Tuesday announced that the number of companies with parent corporations outside of Hong Kong had…",
+      "fullText": "Chief Executive John Lee on Tuesday announced that the number of companies with parent corporations outside of Hong Kong had reached a record 11,810 this year, up 740, or seven percent, from last year.\n\nIt marked the third consecutive year of record highs and above the four to five percent annual growth target set in the SAR's first five-year plan.\n\nLee said companies from both advanced and emerging economies increased, with firms from the Middle East up 19 percent, Singapore up more than 14 percent, Australia up nearly 10 percent, Switzerland up nine percent, the United States up six percent and Chinese mainland enterprises up 14 percent.\n\nAmong the top five sectors, information technology services, plus finance and banking saw the biggest rises, up 23 percent and 13 percent respectively, Lee said.\n\nHe added this provided strong momentum for Hong Kong's work to consolidate its status as an international financial centre and speed up its development as a global innovation and technology hub.\n\nHe said the number of Hong Kong start-ups also reached a record of more than 5,654, up 433, or eight percent, year on year.\n\n\"The government's impressive track record in attracting investment shows global investors are continuing to expand their footprint in Hong Kong, with confidence in the city only growing stronger,\" he said.\n\nHe added that Hong Kong, under \"One Country, Two Systems,\" enjoyed the advantages of being closely connected to the mainland while open to the world, and served as a safe haven for global capital.\n\nLee said the government published the SAR's first five-year plan in September this year, aligning proactively with the national 15th Five-Year Plan and setting out a blueprint for the region's economic and social development.\n\nUnder the plan, he said, the government would encourage small and medium enterprises to upgrade and transform, digitalise and adopt emerging technologies through flexible funding, capability building, training and promotion support, strengthening their capabilities in e-commerce operations and brand development.\n\nHe added the government was working with the Ministry of Commerce and relevant mainland authorities to promote a comprehensive upgrade of Cepa, deepening co-operation in the services sector so that Hong Kong enterprises and professional services could tap the mainland market with more preferential treatment.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T03:24:13.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881574-20261215.htm"
+    },
     {
       "id": "4961f881c5e30477",
       "title": "HK and regional markets see red in Oracle reading",
@@ -852,17 +863,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/how-ai-could-affect-holiday-return-refunds"
-    },
-    {
-      "id": "8e40dbc9be1a58f2",
-      "title": "Pricerite and AXA hit in latest data-breach attacks",
-      "excerpt": "A fresh wave of data-breach cases has hit Hong Kong, with the city’s largest home-furnishing and homeware retailer reporting two…",
-      "fullText": "A fresh wave of data-breach cases has hit Hong Kong, with the city’s largest home-furnishing and homeware retailer reporting two breaches and insurer AXA disclosing another.\n\nThe Office of the Privacy Commissioner for Personal Data (PCPD) said it received a data-breach notification from retailer Pricerite Group on November 18.\n\nThe company said it had discovered on November 9 a suspected hacking incident in which member-account data had been changed without authorisation.\n\nPreliminary information indicates the incident may affect nearly 1.4 million members.\n\nThe names, email addresses and membership numbers of about 1,339,650 members may have been affected, while another 18 members may also have had their phone numbers and addresses exposed.\n\nPricerite Group said it had suspended all application programming interface services and shut down the relevant platform as a remedial measure, and had notified all affected individuals.\n\nMeanwhile, the PCPD said it had also received a data-breach notification from Pricerite Group's subsidiary, Pricerite Home, on November 9.\n\nIn that incident, the number of affected individuals has not yet been determined, but preliminary information indicates the compromised data may include names, phone numbers, addresses, shopping dates, details of goods purchased and purchase amounts.\n\nThe privacy commissioner's office said it had commenced investigations into both incidents in accordance with established mechanisms.\n\nSeparately, AXA said it discovered on December 8 an information-security incident involving non-customers directly using its system, which led to unauthorised access to personal data belonging to some customers in Hong Kong and Macao and related financial advisers.\n\nThe company apologised to affected individuals and said the incident had not affected its customer services, with all services operating normally.\n\nAXA said it has taken measures to control the situation, suspended the operation of affected functions, strengthened system security and monitoring, and reported the incident to the relevant regulators.\n\nIt is notifying affected individuals and providing the necessary assistance.\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T11:15:41.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881283-20261212.htm"
     },
     {
       "id": "fd865eae5781b398",
