@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:45:24.448Z",
-  "checkedAt": "2026-12-15T08:45:24.448Z",
+  "generatedAt": "2026-12-15T09:00:32.850Z",
+  "checkedAt": "2026-12-15T09:00:32.850Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 8
+      "articleCount": 9
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "7f8726c1186a7b16",
+      "title": "Kwong Kau appeals against murder conviction",
+      "excerpt": "Abby Choi’s former father-in-law has appealed against his murder conviction. Kwong Kau, along with Choi’s ex-husband Alex and former brother-in-law…",
+      "fullText": "Abby Choi’s former father-in-law has appealed against his murder conviction.\n\nKwong Kau, along with Choi’s ex-husband Alex and former brother-in-law Anthony, were sentenced to life imprisonment after they were found guilty of murdering the social influencer in 2023 by an eight-member jury at the High Court earlier this month.\n\nHis two sons have not filed an appeal.\n\nThe trio were also jailed for preventing the lawful burial of Choi's body, served concurrently with the life sentences.\n\nMeanwhile, in handing down the reasons for granting legal aid for the three defendants ahead of the trial, judge Judianna Barnes noted the proceedings – which were scheduled to last 45 days – would have taken much longer if they were unrepresented.\n\n“The three defendants are clearly laymen who can hardly be expected to embark on their defence properly,” the judge wrote.\n\n“There are procedural matters which are complicated and beyond the grasp of these defendants.”\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T08:45:19.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881617-20261215.htm"
+    },
     {
       "id": "71409ae6c1ece495",
       "title": "International commerce chamber set on HK finance hub",
@@ -632,17 +643,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881438-20261214.htm"
-    },
-    {
-      "id": "d5d2758f5fd35489",
-      "title": "Nancy Ip reappointed as HKUST president",
-      "excerpt": "The Hong Kong University of Science and Technology (HKUST) Council announced on Monday that Nancy Ip has been reappointed to…",
-      "fullText": "The Hong Kong University of Science and Technology (HKUST) Council announced on Monday that Nancy Ip has been reappointed to lead the institution for a further five-year term, effective from October 19, 2027, to October 18, 2032.\n\nIn announcing the decision, council chairman Harry Shum highlighted Ip's exceptional leadership and forward-looking strategic vision, noting the significant progress the university had made during her tenure.\n\n\"Since becoming HKUST's fifth president in 2022, professor Nancy Ip has led the university through a period of significant strategic growth, reinforcing HKUST's position as a world-leading research university and strengthening its standing across teaching, research, and innovation,\" Shum said.\n\nUnder her leadership the university had achieved a major milestone by securing the government's approval to set up a school of medicine, turning an ambitious vision into reality, he said, adding that she had also advanced key priorities, including faculty recruitment, interdisciplinary education and research, campus expansion, global partnerships and philanthropic support.\n\nIp said she was \"deeply humbled by the trust and support of the council and the entire university community\", as well as honoured to continue serving the institution.\n\n\"Since joining HKUST in 1993, I have had the privilege of witnessing the university's extraordinary rise from a young institution in its formative years to a globally respected university.\n\n\"HKUST is not just my academic home, but also the place where I have pursued my lifelong passion for education, research and innovation,\" she said.\n\nThe world is entering a period of profound change, opportunity and challenge, Ip said, adding that the Northern Metropolis development, the new medical school and rapid advances in frontier technologies such as artificial intelligence are opening up fresh horizons for the university.\n\nThe university said Ip's second term will begin at a pivotal moment, when she will not only bring the school of medicine into full operation but also spearhead HKUST's contributions to the Northern Metropolis, helping realise the vision of integrated university towns connecting education, technology and industry.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T04:20:02.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881431-20261214.htm"
     },
     {
       "id": "f1e82be9b50a2825",
@@ -1338,17 +1338,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881023-20261210.htm"
     },
     {
-      "id": "fea5981092a87df9",
-      "title": "HKMA raises base rate by 0.25pc, in line with US Fed",
-      "excerpt": "The Hong Kong Monetary Authority raised its base rate by 25 basis points to 4.5 percent with immediate effect on…",
-      "fullText": "The Hong Kong Monetary Authority raised its base rate by 25 basis points to 4.5 percent with immediate effect on Thursday, tracking a hike by the US Federal Reserve.\n\nHKMA Chief Executive Eddie Yue said Hong Kong's monetary and financial markets continue to operate in an orderly manner.\n\nHe told reporters that if the interest rate differential between the Hong Kong dollar and the US dollar widens, carry trade activity may gradually push the local currency towards the weak side of the band.\n\nHe added that the near-term direction of the Hong Kong dollar and interbank rates can vary because of local factors.\n\n\"On Hong Kong dollar deposits and lending rates, banks will normally take into account factors such as the funding supply and demand, the level of interest rates, and their own funding cost structure to assess the merit and extent of adjustment,\" Yue said.\n\n\"US interest rate adjustments are subject to considerable uncertainty and may influence the interest rate environment in Hong Kong. The public should carefully manage interest rate risk when making financial decisions.\"\n\nEdited by Raymond Yeung",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T03:19:47.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881002-20261210.htm"
-    },
-    {
       "id": "de24c6fc5b80168e",
       "title": "Fury, Joshua trade insults ahead of heavyweight clash",
       "excerpt": "Tyson Fury and Anthony Joshua traded insults on Wednesday as the British heavyweight rivals lit the fuse on their long-awaited…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/vietnam/2026/11/25/vietnam-china-paracels-south-china-sea/"
+    },
+    {
+      "id": "f67b63b802bd4b77",
+      "title": "CE meets WorldSkills HK team",
+      "excerpt": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception…",
+      "fullText": "Chief Executive John Lee today officiated at a reception for Team Hong Kong from the 2026 Shanghai WorldSkills Competition, reception co-organised by the Government and the Vocational Training Council (VTC). He congratulated all contestants on their dedication and tireless efforts in preparing for and competing in the event.\n\nHeld in Shanghai from September 22 to 27, the 48th WorldSkills Competition saw the Hong Kong, China delegation send 41 competitors across 37 trades – setting new records for both team size and trade participation.\n\nThe delegation secured 15 awards in total, comprising a silver medal in Rail Vehicle Technology and 14 medallions for excellence across other trades.\n\nIn his remarks, Mr Lee noted that the event is hailed as the “Skills Olympics”, where Hong Kong’s representatives faced fierce competition from more than 1,400 contestants representing nearly 70 countries and regions.\n\nHe applauded the team for their superb craftsmanship and fighting spirit in achieving Hong Kong’s best-ever results, showcasing the outstanding talent of the city’s younger generation to the world and telling Hong Kong’s story through their actions.\n\nThe Chief Executive also pointed out that Hong Kong’s First Five-Year Plan explicitly calls for promoting the high-quality development of vocational and professional education and training, calling it a vital pillar of the local education system.\n\nHe added that the Government is implementing the strategy of “fostering industry-institution collaboration and diversified development” to offer young people of varying aspirations and abilities flexible, high-quality pathways for learning and career advancement.\n\nThe Government will continue working closely with the VTC and all sectors of society to expand career opportunities for young people, enabling them to apply their skills and realise their potential, Mr Lee said.\n\nDuring the reception, the award-winning competitors shared their competition experiences and insights.\n\nAmong them was Tang Kwong-tai, who won silver in Rail Vehicle Technology and was named Team Hong Kong’s top scorer. He said he felt deeply proud to stand on the podium and bring honour to Hong Kong, adding that the training and competition had been immensely beneficial to his railway engineering career.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452/images/20261123182327812.jpg",
+      "publishedAt": "2026-11-22T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/11/20261123/20261123_173716_452.html"
     }
   ]
 }
