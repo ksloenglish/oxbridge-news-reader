@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T09:45:18.923Z",
-  "checkedAt": "2026-12-15T09:45:18.923Z",
+  "generatedAt": "2026-12-15T10:00:22.733Z",
+  "checkedAt": "2026-12-15T10:00:22.733Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -456,6 +456,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/apple-removes-19-fake-apps-targeting-facebook-accounts"
+    },
+    {
+      "id": "6e121b4c09c4ea49",
+      "title": "Media delegation visits HK",
+      "excerpt": "Director of Information Services John Tse today met with media representatives from member organisations of the Asia-Pacific Broadcasting Union (ABU)…",
+      "fullText": "Director of Information Services John Tse today met with media representatives from member organisations of the Asia-Pacific Broadcasting Union (ABU) to brief them on the Information Services Department’s (ISD) role in telling the good stories of Hong Kong.\n\nThe delegation is visiting Hong Kong from December 14 to 19 at the ISD’s invitation.\n\nAt the meeting, Mr Tse noted that next year marks the 30th anniversary of the establishment of the Hong Kong Special Administrative Region – a significant milestone. The Government will organise a series of celebratory events to showcase to the world the Hong Kong SAR’s remarkable development and achievements under the “one country, two systems” principle.\n\n“Hong Kong brings together diverse cultures while maintaining international horizons,” Mr Tse said. “Through this visit, we hope to provide media organisations across the Asia-Pacific region with a platform for direct dialogue and exchanges, strengthen regional industry co-operation, and enable them to gain first-hand insights into Hong Kong’s latest developments in areas such as the economy, trade, innovation and technology, and culture.”\n\n“This will allow them to share Hong Kong’s true and good stories with a global audience,” he added.\n\nA total of 27 representatives from the ABU Secretariat and member organisations across 14 countries – covering regions such as Central, South and Southeast Asia as well as the Pacific – participated in the visit.\n\nThemed “Hong Kong as super connector for media collaboration in Asia-Pacific”, the visit aims to strengthen communication and collaboration among ABU member organisations, local Hong Kong media, and the ISD.\n\nIt also serves to promote professional insights and knowledge sharing between ABU member organisations and their Hong Kong counterparts, while enhancing the understanding of Hong Kong, its latest developments, strengths and opportunities.\n\nDuring the visit, the delegation will attend various briefings covering topics such as Hong Kong’s commercial and trade development, its First Five-Year Plan, the Belt & Road Initiative as well as broadcasting and telecommunications services.\n\nTheir itinerary includes visits to key infrastructures and landmarks, including the Kai Tak Sports Park, the West Kowloon Cultural District, and the Hong Kong-Shenzhen Innovation & Technology Park in the Northern Metropolis.\n\nThe representatives will also visit fellow member organisations in Hong Kong.\n\nFollowing the visit, the ISD will support the ABU in organising two meetings in the city on January 27 and 28 – the 2027 Asiavision Coordinators’ Meeting and the 33rd ABU Intellectual Property & Legal Committee Meeting – to further promote exchanges within the news industry.\n\nThe department will also make good use of the ABU’s international network and platforms to share information with global audiences on Hong Kong’s celebratory activities and achievements over the past three decades.\n\nIt will also help the international community keep abreast of the city’s latest developments and the emerging opportunities it offers.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_163244_343/images/20261215172015241.jpg",
+      "publishedAt": "2026-12-14T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_163244_343.html"
     },
     {
       "id": "8938cc19f5908efb",
@@ -1270,17 +1281,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_210047_515.html"
-    },
-    {
-      "id": "9ac61095907f80ae",
-      "title": "HK rolls out SME tech grants",
-      "excerpt": "The Government today announced the early launch of the Enhanced Digital Transformation Support Pilot Programme (Pilot Programme 2.0), citing urgent…",
-      "fullText": "The Government today announced the early launch of the Enhanced Digital Transformation Support Pilot Programme (Pilot Programme 2.0), citing urgent industry demand for stronger cyber protection.\n\nPilot Programme 2.0 encourages small and medium-sized enterprises (SMEs) to adopt ready-to-use basic artificial intelligence (AI) and cybersecurity digital solutions to enhance competitiveness and strengthen information security.\n\nThe new programme expands its funding scope to eligible SMEs across all industries and is expected to benefit at least 10,000 enterprises, offering a maximum grant of $25,000 per enterprise.\n\nStarting today, Cyberport will accept submissions from solution providers and prioritize assessing and approving cybersecurity solutions suitable for SMEs.\n\nTo comprehensively enhance Hong Kong's overall cybersecurity defence capabilities, the Government earlier announced 18 enhancement measures. These include the Community AI Security Scanning Programme launched on December 1, which provides eligible SMEs and non-governmental organisations with a free, one-off AI-powered security scan for high-risk systems, along with a follow-up scan after remediation.\n\nAs of yesterday, more than 500 applications had been received, and AI-powered security scans are being arranged progressively for approved applicants.\n\nStarting next month, SMEs that have completed the AI-powered security scan will be given priority to submit funding applications, helping them adopt ready-to-use security solutions as soon as possible to improve their cyber defence capabilities.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_210230_918/images/20261211213756548.jpg",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_210230_918.html"
     },
     {
       "id": "e8949d691a534234",
