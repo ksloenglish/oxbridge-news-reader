@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T05:15:15.451Z",
-  "checkedAt": "2026-12-16T06:00:25.329Z",
+  "generatedAt": "2026-12-16T06:15:20.269Z",
+  "checkedAt": "2026-12-16T06:15:20.269Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 6
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "b787ea7605c8d346",
+      "title": "Lai Chi Chong emergency alert test on Jan 6",
+      "excerpt": "The government will conduct a one-off emergency alert system (EAS) test in the vicinity of Lai Chi Chong in Sai…",
+      "fullText": "The government will conduct a one-off emergency alert system (EAS) test in the vicinity of Lai Chi Chong in Sai Kung at 1pm on January 6.\n\nDuring the test, people in Lai Chi Chong, Sham Chung, Nam Shan Tung, Tai Mei Tuk and surrounding areas will receive a text message on their mobile phones, accompanied by a 10-second alarm and vibration.\n\nThe EAS, launched in 2020, allows government departments to disseminate important real-time messages to mobile phone users during emergencies such as extreme weather events, major public safety incidents or large-scale public health emergencies.\n\nNoel Tai, assistant secretary of the Security Bureau, said the system was enhanced in February to support alerts on either a territory-wide or regional basis, covering one or more of Hong Kong’s 18 districts.\n\nShe added that the administrative processing time needed to issue an alert had been shortened from an hour to about 15 minutes.\n\nAuthorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness.\n\nAccording to Tai, members of the Civil Aid Service, care teams and other relevant personnel have already begun contacting residents and villagers in the area to explain the test in advance, and notices have been posted nearby for potential hikers.\n\n“Many countries or places will conduct this type of test for the emergency alert system, or [an] equivalent type of system, and under these circumstances they will conduct it whether on an annual basis or on an irregular basis based on [necessity],\" she said.\n\n\"They will also clearly mention that it is for testing purposes only. So Hong Kong’s practice [for] the coming test is consistent with the practice [seen] worldwide.”\n\nAsked whether the test would be regularised, Tai said the government had been conducting ongoing internal tests on a regular basis and would review the results of the upcoming test.\n\n\"If it is required and we consider there is a necessity, we will definitely consider holding this type of test at another location,\" she said.\n\n\"The running of this test for this time is concerned many collaboration in between different departments and also it will cause some effect to the citizens as well.\"\n\nShe added that feedback and materials collected from the test, including public response, would be used for future publicity.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T05:55:11.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881746-20261216.htm"
+    },
     {
       "id": "d04f56b71b8c9639",
       "title": "Maintain strategic stability in US-China ties: Xi",
@@ -280,6 +291,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/ai-detects-all-13-kidney-cancers-screening-trial"
+    },
+    {
+      "id": "bab7eb40841fc1dc",
+      "title": "Sai Kung alert test set for Jan 6",
+      "excerpt": "The Security Bureau (SB), jointly with the Office of the Communications Authority, the Home Affairs Department (HAD), the Hong Kong…",
+      "fullText": "The Security Bureau (SB), jointly with the Office of the Communications Authority, the Home Affairs Department (HAD), the Hong Kong Police Force (HKPF) and the Civil Aid Service (CAS), will hold a test of the emergency alert system (EAS) in Lai Chi Chong, Sai Kung, on January 6 next year.\n\nThe trial aims to enhance public safety awareness, deepen community understanding of the EAS, and echo the call in Hong Kong’s First Five-Year Plan and the Policy Address to strengthen disaster prevention, mitigation and response capabilities.\n\nThe exercise will be conducted in Lai Chi Chong, Sai Kung, at 1pm on the scheduled day. Due to the propagation characteristics of mobile network signals, people in adjacent areas – including Tai Mei Tuk Tsuen in Tai Po, Sham Chung and Nam Shan Tung Village of Sai Kung, as well as nearby hiking trails and waters – may also receive the notification.\n\nDuring the test, mobile users within the signal coverage areas will receive an EAS message accompanied by an alarm and vibration lasting about 10 seconds. The alert will clearly state that it is for testing purposes only and no action is required. Uniformed police officers and CAS members will be deployed to Lai Chi Chong and nearby locations to remind and assist members of the public and hikers.\n\nAssistant Secretary for Security Noel Tai said that to minimise the impact on residents, the vicinity of Lai Chi Chong, Sai Kung, was chosen for the test as it is a relatively less populated rural area with no foot traffic. A one-off prior special arrangement will be made with mobile network operators to narrow the signal coverage to a smaller zone near Lai Chi Chong.\n\nTo inform affected residents in advance, the SB, joined by the HAD, the CAS and the HKPF, has started conducting home visits in areas where the test message may be received. The respective District Offices will mobilise Care Teams to assist with these visits, and inform local District Council members, Area Committees, Rural Committees, village representatives and fishermen’s representatives to help disseminate information about the trial to the community.\n\nPosters will also be displayed on the notice boards of affected villages to strengthen communication with local residents. In addition, the Police and the CAS will put up advisories at the entrances of major trails prior to the test.\n\nThe EAS was established to enable government bureaus and departments to send emergency alerts to mobile service users in Hong Kong via cellular networks during serious and urgent crises. The system was upgraded in February this year to allow the dissemination of district-specific warnings to individual or multiple parts among the 18 districts, in addition to territory-wide notifications. The time required to process the issuance of an EAS message has also been reduced from one hour to about 15 minutes.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261216/20261216_114829_675/images/20261216133436230.jpg",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261216/20261216_114829_675.html"
     },
     {
       "id": "d40388cba24930aa",
@@ -843,17 +865,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881469-20261214.htm"
     },
     {
-      "id": "8dc1cded7c911385",
-      "title": "Three injured in Tsuen Wan food facility blast",
-      "excerpt": "Police said at least three people were taken to hospital after a suspected explosion at a food production facility in…",
-      "fullText": "Police said at least three people were taken to hospital after a suspected explosion at a food production facility in Tsuen Wan on Monday afternoon.\n\nAt around 3pm, officers received reports of an explosion at 88 Kwok Shui Road.\n\nThe building, Sun Fung Centre, is an industrial building that supports food production, processing and wholesale operations.\n\nPreliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze.\n\nThree women working in the building were injured.\n\nOfficers said a 42-year-old woman suffered severe burns all over her body, while a 52-year-old woman suffered burns to her leg.\n\nBoth were unconscious when sent to Princess Margaret Hospital and were later transferred to Queen Mary Hospital.\n\nMeanwhile, a 63-year-old woman sprained her ankle and was conscious when she was sent to Yan Chai Hospital.\n\nFirefighters arrived at the scene and largely extinguished the blaze, though smoke could still be seen emerging from the building.\n\nA woman surnamed Cheng, who works in another unit on the same floor, said the explosion was very powerful.\n\n“Our door was completely destroyed. They are fire doors that fully comply with safety standards, yet even the door frames were wrecked,” she said.\n\n“Most of the doors on the eighth floor, where we are, were broken. The blast was so strong that even the windows and air conditioners were sent flying.”\n\nAnother staff member from a different unit on the same floor, surnamed Ng, said he saw smoke billowing out. He added that one of the walls collapsed and that he saw people who had been injured.\n_____________________________\nLast updated: 2026-12-14 HKT 22:12\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T08:44:54.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881470-20261214.htm"
-    },
-    {
       "id": "7389ef0431e4768a",
       "title": "National academy vows full support for HK's I&T push",
       "excerpt": "The head of the Chinese Academy of Engineering, Zhang Yuzhuo, on Monday said the institution would fully support the SAR…",
@@ -1146,8 +1157,8 @@
       "fullText": "A local medical technology startup is using artificial intelligence (AI) to transform home rehabilitation, allowing patients with joint and muscle pain to do their physiotherapy anytime, anywhere. Its tele-rehabilitation solution, powered by AI, uses a standard camera to track skeletal alignment and movement.\n\nCo-founder Oscar Wong said the technology captures information on how users move as they exercise, and provides instant feedback.\n\n“At the same time, we also collect critical information and bring it back to the therapist. This allows the therapist to remotely manage how the patients rehab at home.”\n\nFounded in 2023, the firm is backed by government funding and incubated by Hong Kong Science & Technology Parks Corporation, or HKSTP.\n\nIts research and development (R&D) projects are already delivering real-world impact, with North District Hospital and several social welfare organisations adopting the platform to save time and boost rehabilitation outcomes.\n\n“Patients can have a professionally managed rehabilitation journey, while they are taking their exercise prescription at home, in their comfort zone, anytime, anywhere they want,” Mr Wong explained. “We save patients the inconvenience at the same time. We also help save them the cost of transportation.”\n\nHe added that the tele-rehabilitation platform allows therapists to service more patients with fewer resources.\n\nUnlocking value\nAs Hong Kong’s population ages, “silver-tech” has become a top priority for innovation and technology development.\n\nHKSTP is now home to around 80 silvertech companies. Employing more than 600 professionals, they form the city’s largest silver-tech ecosystem.\n\nTo unlock the true value of silvertech products, however, the technology needs to move out of the laboratory and into seniors’ daily lives.\n\nScaling up\nHKSTP Head of Life & Health Technology Vicky Tse said the park’s role is to provide startups with end-to-end support across the full value chain, from R&D and validation to implementation and scale-up.\n\n“Hong Kong has very distinctive advantages of enjoying strong support of the motherland and being closely connected to the world. Many outstanding Mainland and overseas companies hope to use the Science Park as their platform of choice to validate and refine their solutions in Hong Kong before going global.”\n\nThe annual Gerontech & Innovation Expo and Summit will run from December 17 to 20 at the Hong Kong Convention & Exhibition Centre in Wan Chai.\n\nTogether with around 50 park companies, HKSTP will use it to showcase innovative “gerontechnology” solutions that address the challenges of an aging society.",
       "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_114229_518/images/20261210170248007.JPG",
       "publishedAt": "2026-12-12T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_114229_518.html"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/11/30/north-korea-songdowon-childrens-camp-sanctions/"
-    },
-    {
-      "id": "8ad665a1d0cb1424",
-      "title": "Taiwan’s local elections send mixed signals on China",
-      "excerpt": "The ruling DPP party makes gains in opposition strongholds, but the KMT retains control of the populous north.",
-      "fullText": "Taiwan’s local elections on Saturday delivered setbacks for its China-friendly opposition party in a result that signaled growing resistance to Beijing’s political influence, observers told Radio Free Asia. But the elections fell short of delivering a decisive shift in the island’s political landscape.\nThe ruling Democratic Progressive Party, or DPP, reclaimed several traditional opposition strongholds, including the central city of Taichung, and significantly narrowed the winning margins of the Kuomintang, or KMT, which retained parts of northern Taiwan.\nThe opposition party’s setbacks reflect growing anxiety among younger voters over the party’s direction under Chairwoman Cheng Li-wun, Chinese democracy activist Wang Dan, who previously lived in Taiwan, told RFA Mandarin. He characterized Cheng’s approach as favoring accelerated unification with China, saying it had generated unease that helped mobilize voters.\nHe said that pressure from Beijing on the KMT to move closer to China could ultimately prove counterproductive, with the political energy generated by such concerns potentially carrying over into the 2028 presidential election, when Taiwan’s relationship with China is expected to again be a central issue.\nTaipei Mayor Chiang Wan-an of the opposition Kuomintang stands onstage at his campaign headquarters after winning the mayoral race in local elections, in Taipei, Taiwan Nov. 28, 2026.\n(Yu Chih Wei/Reuters) Despite the KMT’s setbacks, the opposition party retained control of Taipei, New Taipei, Keelung and Taoyuan, four northern cities that combined are home to about 9.16 million people, or nearly 40% of Taiwan’s population\nKMT loses ground but retains control of populous north\nTaiwan’s two major political parties differ significantly in their approach to Beijing. The DPP emphasizes Taiwan’s sovereignty and distinct identity, while the KMT traditionally favors closer economic ties and dialogue with China.\nSaturday’s results marked a reversal of fortunes for the DPP, which suffered a heavy defeat in the 2022 local elections, and exposed vulnerabilities in areas long considered KMT strongholds.\nIn New Taipei, governed by the KMT for more than two decades, the gap between the two parties narrowed to about three percentage points from nearly 25 points four years ago.\nThe biggest upset came in Taichung, Taiwan’s second-most-populous city, where DPP candidate Ho Hsin-chun defeated Deputy Legislative Speaker Johnny Chiang of the KMT, reversing a substantial opposition victory in 2022.\nTaiwan's President Lai Ching-te embraces Democratic Progressive Party Taipei mayoral candidate Puma Shen on stage after Shen lost the Taipei mayoral election in Taipei, Taiwan, Nov. 28, 2026.\n(Ann Wang/Reuters) The DPP also reclaimed several counties previously controlled by the KMT, including Yilan and Hsinchu in the north and Changhua in the west.\nBut the outcome in Taipei – arguably the most politically symbolic contest of the elections, where DPP candidate Puma Shen failed to unseat Mayor Chiang Wan-an – was a reminder of the KMT’s enduring electoral strength.\nChiang secured re-election with more than half the vote, defeating Shen, a prominent researcher of Chinese influence operations and disinformation who had attracted considerable attention through his unconventional campaign.\nGrassroots activism reshapes political participation\nDespite his defeat, Shen’s campaign emerged as one of the defining features of the election, offering a potential model for political mobilization ahead of 2028.\nShen secured nearly 46% of the vote in a city traditionally dominated by the KMT, drawing support through a grassroots movement that emphasized direct citizen participation in policymaking.\nSupporters of Taipei Mayor Chiang Wan-an of the opposition Kuomintang cheer as they wait for the results of local elections at his campaign headquarters in Taipei, Taiwan Nov. 28, 2026.\n(Yu Chih Wei/Reuters) His campaign used public forums, online platforms and interactive policy discussions to gather voters’ ideas and concerns, moving beyond conventional party-led campaigning.\nChen Fang-yu, an associate professor of political science at Soochow University in Taiwan, told RFA Mandarin that the approach represented a new form of political participation by giving ordinary citizens greater opportunities to shape public policy discussions.\nHsiao Yi-ching, director of the Election Study Center at Taipei’s National Chengchi University, also told RFA Mandarin that the momentum generated by Shen’s campaign had helped narrow the electoral divide in Taipei and its surrounding city of New Taipei, even if it fell short of overturning KMT rule.\nMeanwhile, Wang said the movement also carried significance beyond Taiwan, offering encouragement to Chinese democracy advocates overseas by demonstrating that democracy thrives in Taiwan, countering Beijing’s assertions that democratic ideals are incompatible with Chinese culture.\nBeijing signals no change in its Taiwan strategy\nChina’s Taiwan Affairs Office said on Sunday that changes in the island’s political landscape would not alter the “historical inevitability” of unification.\nBeijing pledged to deepen cross-strait economic and social exchanges while opposing Taiwanese independence and external interference.\nChina claims Taiwan as part of its territory and has never renounced the use of force to bring the island under its control. Taiwan’s government rejects Beijing’s sovereignty claims.\nSupporters of Democratic Progressive Party Taipei mayoral candidate Puma Shen chant slogans after polls closed in local elections in Taipei, Taiwan, Nov. 28, 2026.\n(Ann Wang/Reuters) Chinese political commentator Gongzi Shen, who was in Taiwan observing the elections, said Beijing’s long-term objectives would remain unchanged regardless of which party prevailed.\n“No matter who wins or loses, their overall strategy toward Taiwan will not change,” he told RFA Mandarin.\nVeteran journalist Li Su said Beijing could seek to strengthen economic engagement with Taiwanese municipalities, particularly Taipei, while warning that expanded exchanges could also create opportunities for political influence.\nAn inconclusive bellwether for 2028\nThough the DPP made major gains, the KMT still held onto the northern population centers, a result that stopped short of delivering an unequivocal political rebuke to those advocating closer ties with Beijing.\nStill, the elections highlighted two competing political developments: the DPP’s ability to make inroads into traditional opposition territory and the KMT’s resilience in some of Taiwan’s most populous and economically important cities.\nThe results also demonstrated the emergence of new forms of political participation that could influence how both parties approach the next presidential campaign.\nElection workers count ballots after voting closed in local elections in Taipei, Taiwan, Nov. 28, 2026.\n(Ann Wang/Reuters) Despite the fiercely contested race in Taipei, both mayoral candidates used their election-night speeches to emphasize respect for democratic institutions and the outcome of the vote.\nThe DPP’s Shen urged supporters to accept the results and refrain from spreading misinformation.\n“We can lose an election, but we must not lose Taiwan’s democracy,” he said.\nThe KMT’s Chiang, meanwhile, paid tribute to his opponent and his supporters, acknowledging their contribution to public debate.\n“Together, we have completed a great celebration of democracy,” Chiang said.\nEdited by Taejun Kang and Eugene Whong.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/F7PTXKAFDRFTVD3MKK3JM4BQDQ.JPG?auth=75e1a149ce9781c6931392224a69ce48e2f7227688c8b4fbf3e90c6ed6d6b317&smart=true&width=1500",
-      "publishedAt": "2026-11-30T18:45:56.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/china/2026/11/30/taiwan-local-election-mixed-signals-china/"
     }
   ]
 }
