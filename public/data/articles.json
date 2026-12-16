@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T12:15:18.617Z",
-  "checkedAt": "2026-12-16T12:19:26.272Z",
+  "generatedAt": "2026-12-16T12:30:24.352Z",
+  "checkedAt": "2026-12-16T12:30:24.352Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -423,6 +423,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261216/20261216_114829_675.html"
+    },
+    {
+      "id": "cbe36d60c618e272",
+      "title": "e-Channel services enhanced",
+      "excerpt": "From December 17, use of e-Channel services will be extended to eligible holders of a Hong Kong Special Administrative Region…",
+      "fullText": "From December 17, use of e-Channel services will be extended to eligible holders of a Hong Kong Special Administrative Region Document of Identity for Visa Purposes (Document of Identity), and the eligible age for Hong Kong residents to use “Flight Token e-Channel” and “Face Easy e‑Channel” services will be adjusted to age seven or above.\n\nAnnouncing the move today, the Immigration Department outlined that currently, eligible Hong Kong permanent residents aged seven or above, and eligible Hong Kong residents aged 11 or above can use the e-Channel services, provided they hold a smart identity card.\n\nEligible Hong Kong residents aged 11 or above can use “ Flight Token e-Channel ” and “ Face Easy e-Channel ” services at Hong Kong International Airport (HKIA).\n\nFrom December 17, e-Channel services will be extended to Hong Kong residents aged seven to ten years old who are at least 1.1m tall and hold a valid Document of Identity.\n\nThey will be able to use e-Channel services without prior enrolment for self-service immigration clearance via face recognition technology at all control points, except for the “collaborative inspection” automated channels at Huanggang Port.\n\nFrom the same date, Hong Kong residents aged seven or above who are at least 1.1m tall, travel on a valid Hong Kong Special Administrative Region Passport or a Hong Kong SAR Document of Identity, and choose to use HKIA’s “Flight Token” upon departure, can use the “Flight Token e-Channel” for automated departure clearance.\n\nUpon returning to HKIA with the same travel document, they can also use the “Face Easy e-Channel” service.\n\nEnquiries can be made by calling the hotline at 2824 6111, by faxing 2877 7711, or via email .",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261216/20261216_181623_198/images/20261216195345059.jpg",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261216/20261216_181623_198.html"
     },
     {
       "id": "d0e42230b81b3a15",
@@ -1083,17 +1094,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261214/20261214_235059_683.html"
-    },
-    {
-      "id": "64d15515f8f52f76",
-      "title": "12 building plans approved in Oct",
-      "excerpt": "The Buildings Department approved 12 building plans in October – two on Hong Kong Island, two in Kowloon and eight…",
-      "fullText": "The Buildings Department approved 12 building plans in October – two on Hong Kong Island, two in Kowloon and eight in the New Territories.\n\nOf the approved plans, nine were for apartment or apartment/commercial developments, one was for a factory and industrial development, and two were for community services developments.\n\nConsent was given for works on six building projects. Upon completion, they will provide 52,965 sq m of gross floor area for domestic purposes, equating to 1,085 units, and 12,776 sq m of gross floor area for non-domestic use.\n\nAdditionally, the department received notification of the commencement of superstructure works for three building projects.\n\nIt also issued 12 occupation permits, comprising three on Hong Kong Island, one in Kowloon and eight in the New Territories.\n\nThe buildings certified for occupation comprise 7,084 sq m of gross floor area for domestic purposes, equating to 136 units, and 17,290 sq m for non-domestic use.\n\nMeanwhile, the department also issued six demolition consents and 565 removal orders, and received 3,209 reports of unauthorised building works in October.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261214/20261214_150257_303/images/20261214160510775.jpg",
-      "publishedAt": "2026-12-13T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261214/20261214_150257_303.html"
     },
     {
       "id": "8d24d6b588c4ceb1",
