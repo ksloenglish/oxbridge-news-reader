@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T11:15:21.167Z",
-  "checkedAt": "2026-12-16T11:30:27.518Z",
+  "generatedAt": "2026-12-16T11:45:16.718Z",
+  "checkedAt": "2026-12-16T11:45:16.718Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "b56befe3a6ce561f",
+      "title": "HK$3.3b Kai Tak transit system tender awarded",
+      "excerpt": "A joint venture between Sun Hung Kai Properties and Transport International Holdings, the parent company of Kowloon Motor Bus, has…",
+      "fullText": "A joint venture between Sun Hung Kai Properties and Transport International Holdings, the parent company of Kowloon Motor Bus, has been awarded a HK$3.3 billion tender for the Kai Tak Smart and Green Mass Transit System.\n\nSpanning about 3.5 kilometres, the transit system will feature six elevated stations linking Kai Tak Cruise Terminal and Kai Tak MTR Station.\n\nIt's expected to begin operations in 2031.\n\nThe joint venture, Smart & Green Transit Holdings Limited, will be responsible for the financing, design, construction, operation and maintenance of the system.\n\nA ride from the cruise terminal to Kai Tak MTR Station will cost about HK$6, it said.\n\nThe government signed a provisional agreement with the joint venture on Wednesday.\n\nAuthorities will grant property development rights for three sites – one residential and two commercial plots – along the route to provide financial support for the project.\n\nTransport International Holdings managing director Roger Lee, who also serves as chief executive of the joint venture, said trains could run every two to five minutes during peak hours.\n\n\"At the beginning, we will run with three-compartment trains. Each compartment can carry about 60 to 70 people, so each train can carry about 180 to 200 people. Service frequency can reach two to five minutes during peak hours and five to 10 minutes during non-peak hours,\" he said.\n\nThe transit system will run from 6am to 1am daily.\n\nLee also stressed the need to boost non-ticket revenue and attract more passengers early on.\n\nSecretary for Transport and Logistics Mable Chan said the government has three expectations for the winning consortium: to meticulously refine the project design to ensure maximum convenience for passengers; to maintain safe, high-quality and efficient construction progress; and to create synergy with other public transport services in the district.\n\nThe minister added that the government will play a supervisory role and closely monitor both construction and operations.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T11:22:21.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881780-20261216.htm"
+    },
     {
       "id": "428c2a684439a2e5",
       "title": "Choi 'very concerned' over eClass cyberattack",
@@ -621,17 +632,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881585-20261215.htm"
-    },
-    {
-      "id": "cb4cc5417d536115",
-      "title": "Local appliances donation system hacked: EPD",
-      "excerpt": "The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application…",
-      "fullText": "The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application system operated by its recycling facility contractor, with the personal data of about 5,400 applicants and the contact details of around 1,300 social workers or NGO staff potentially affected.\n\nThe department said the WEEE·PARK contractor reported the incident on Monday.\n\nOn discovering the breach, the contractor immediately suspended the operation of its systems and disconnected the relevant computer servers from external connections to prevent further intrusion, and reported the matter to the police and the Office of the Privacy Commissioner for Personal Data.\n\nThe donation application system is primarily used to collect and process donation applications, under which collected old electrical appliances that remain functional are refurbished and donated to people or families in need.\n\nThe department said the system had been developed and was owned by the contractor at its own cost. It's currently under internal testing and not yet available for use.\n\nPreliminary findings suggest the incident involved the personal data of about 5,400 applicants, including names, phone numbers, addresses and partial identity document numbers, as well as the contact details of around 1,300 social workers or staff members of non-governmental organisations who assisted with the applications.\n\nThe department said it was highly concerned about the incident and promptly required the contractor to conduct a detailed investigation and submit a report within seven days.\n\nThe contractor was making arrangements to inform the affected persons.\n\nThe department added it would also consult the Privacy Commissioner for Personal Data in conducting a comprehensive review of the incident with the contractor, aiming to further strengthen protection measures for the contractor's computer system and prevent similar incidents from recurring.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T04:25:35.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881580-20261215.htm"
     },
     {
       "id": "27d602d0273e7330",
