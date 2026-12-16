@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T10:45:17.644Z",
-  "checkedAt": "2026-12-16T11:00:41.281Z",
+  "generatedAt": "2026-12-16T11:15:21.167Z",
+  "checkedAt": "2026-12-16T11:15:21.167Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -379,6 +379,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/ai-detects-all-13-kidney-cancers-screening-trial"
+    },
+    {
+      "id": "4334d60f4af04436",
+      "title": "ICH \"bearers\" announced",
+      "excerpt": "The Leisure & Cultural Services Department’s Intangible Cultural Heritage (ICH) Office today announced its first cohort of “bearers” recognised for…",
+      "fullText": "The Leisure & Cultural Services Department’s Intangible Cultural Heritage (ICH) Office today announced its first cohort of “bearers” recognised for keeping the city’s flagship traditions alive.\n\nCovering 18 specific traditions itemised on the Representative List of the Intangible Cultural Heritage of Hong Kong, the cohort comprises 21 individuals and 15 groups.\n\nThe 18 traditions are as follows: Cantonese Opera; the Hakka Unicorn Dance in Hang Hau, Sai Kung; the Taoist Ritual Music of the Quanzhen Temples; the Tai O Dragon Boat Water Parade; the Hong Kong Chiu Chow Community’s Yu Lan Festival; the Cheung Chau Jiao Festival; the Mid-Autumn Festival Tai Hang Fire Dragon Dance; Wong Tai Sin Belief and Customs; the Mid-Autumn Festival Pok Fu Lam Fire Dragon Dance; the Taoist Ritual Tradition of the Zhengyi School; the Tai Po Night Dragon Boat Parade; the Yu Lan Festival; the Craft of Qin Making; Techniques for Making Hong Kong Cheongsam and Kwan Kwa Wedding Costumes; Hong Kong-style Milk Tea-Making Techniques; Paper Crafting Techniques; Bamboo Theatre-Building Techniques; and Guangcai (“Canton Famille Rose”) Porcelain-Making Techniques. Further details are available here and here .\n\nThe Chief Executive announced plans in the 2024 Policy Address to develop a mechanism and criteria for recognising bearers of traditions in order to safeguard and pass on the city’s ICH.\n\nThe ICH Office established such a mechanism with reference to the national ICH bearer recognition and management system, and that of Guangdong Province, while also considering the specific characteristics of ICH inheritance in Hong Kong. The ICH Advisory Committee assessed and made recommendations on applications for the first cohort of bearers.\n\nIts assessment criteria looked for the following credentials: mastery of techniques; possession of deep knowledge and a thorough grasp of core techniques, including having more than 20 years of practical experience; being “representative” in the relevant field of endeavour; considerable influence and wide regional recognition; evidence of playing a crucial role in passing on the tradition concerned; active engagement in inheritance activities and the nurturing of successors; readiness to promote traditions to the public; and evidence of being patriotic, dedicated and law-abiding, while demonstrating excellence both in moral integrity and the practice of traditions.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261216/20261216_165540_625/images/20261216181529594.jpg",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261216/20261216_165540_625.html"
     },
     {
       "id": "bab7eb40841fc1dc",
@@ -1149,17 +1160,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/what-scammers-can-learn-about-retirees-minutes"
-    },
-    {
-      "id": "4f1bb43c048e59b8",
-      "title": "Govt launches Budget consultation",
-      "excerpt": "Financial Secretary Paul Chan said today that he looks forward to receiving views from all sectors of the community as…",
-      "fullText": "Financial Secretary Paul Chan said today that he looks forward to receiving views from all sectors of the community as the Government began a public consultation for the 2027-28 Budget.\n\nMr Chan emphasised that the Budget concerns the use of public resources, is closely related to people's daily lives and has a direct bearing on Hong Kong's future development. He added that technological advancement is driving industrial transformation and bringing rapid changes to every aspect of the economy, society and daily life.\n\n\"In preparing the new Budget, we invite the community to reflect with us on the theme 'Innovation makes life better'. The question is how public resources may be deployed in a measured and targeted manner to promote technological innovation and empower economic development. This will bring greater convenience to daily life and create quality employment opportunities, so that the community may better share the fruits of development.\"\n\nMr Chan added that while the macro environment and markets, as well as business and operating models, are all changing, Hong Kong must assist various sectors of the economy in terms of upgrading and transformation and in seizing business opportunities.\n\n\"We must also consider how to enable more small and medium-sized enterprises to gain access to, and make good use of, AI and digital tools, and how to strengthen skills support for the working population and young people,\" he said.\n\nIn preparing the Budget, Mr Chan said the Government will ensure that the policy measures in Hong Kong's First Five-Year Plan and the 2026 Policy Address are supported with corresponding financial resources.\n\n\"We will invest in infrastructure and industries to enhance long-term competitiveness, and cater for livelihood needs such as healthcare, education and social services, while retaining sufficient strength to cope with changes in external risks, with a view to putting resources to their best use,\" he added.\n\nMembers of the public can give their views via the dedicated Budget website or social media page , by email , by telephone on 2810 3768, by fax on 2147 5770, or by post to Budget Consultation Support Team, 24/F, Central Government Offices, 2 Tim Mei Avenue, Tamar, Hong Kong.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261213/20261213_120755_057/images/20261213135030652.jpg",
-      "publishedAt": "2026-12-12T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261213/20261213_120755_057.html"
     },
     {
       "id": "61e5e7f4be885bcc",
