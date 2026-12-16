@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T22:45:16.800Z",
-  "checkedAt": "2026-12-16T23:00:31.841Z",
+  "generatedAt": "2026-12-16T23:15:16.842Z",
+  "checkedAt": "2026-12-16T23:15:16.842Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 14
+      "articleCount": 13
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "87f78ef336eba993",
+      "title": "'G20 lays solid foundation for China-US ties'",
+      "excerpt": "Foreign Minister Wang Yi on Wednesday said the G20 Summit in Miami has laid a solid foundation for the development…",
+      "fullText": "Foreign Minister Wang Yi on Wednesday said the G20 Summit in Miami has laid a solid foundation for the development of China-US relations in the coming year, as he briefed reporters on the conclusion of President Xi Jinping’s second visit to the United States this year.\n\nA Xinhua News Agency report cited Wang as saying that the leaders’ gathering had sent a positive signal that Sino-US ties would maintain overall stability, and had brought greater confidence and hope to a turbulent world.\n\nDuring his stay in Miami, Xi held his fourth meeting of the year with his US counterpart Donald Trump.\n\nThis year marked a historic and landmark year in China-US relations, Wang said, noting that the two leaders agreed on a new vision of building a constructive relationship of strategic stability.\n\nTrump hosted the only bilateral dinner during the summit for Xi, where the two heads of state had in-depth exchanges of views on issues of common concern and reached new consensus on cooperation, Wang said.\n\nNoting that Xi urged China and the United States to remain committed to their constructive relationship of strategic stability, Wang said both sides agreed to maintain economic and trade consultations and expand the list of areas for mutually beneficial cooperation, including in the chip sector.\n\nWang also summed up the series of new initiatives and proposals Xi had put forward in response to the concerns of the international community.\n\nOn promoting global growth, Xi stressed the need to build a robust and resilient foundation, foster an open and inclusive environment, and expand cooperative and win-win pathways for global growth, Wang said.\n\nXi noted that protectionism cannot protect or nurture new industries or new jobs, and that the development blueprints of different countries can be aligned and compatible with each other, Wang said.\n\nStressing that energy is the lifeblood of economic development, Wang highlighted the four proposals put forward by Xi at the summit on enhancing energy accessibility, safeguarding energy security, advancing energy transition and promoting minerals cooperation.\n\nThese proposals are of great significance to restoring stability in energy markets and ensuring global energy security, Wang said. Xi noted that China is ready to work with all parties to keep strengthening global energy cooperation and build a clean and beautiful world, Wang added.\n\nOver the past decade, innovation has become a major driver of global economic growth, Wang said. However, the rapid development of emerging technologies such as artificial intelligence has also brought challenges, including digital and AI divides and security risks, he said.\n\nXi pointed out that it is a responsibility of all parties to steer innovation in a direction that benefits all humanity, Wang said. (Reporting by Xinhua)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T23:02:19.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881834-20261217.htm"
+    },
     {
       "id": "f74585eca1a048fd",
       "title": "Israeli strike kills four UN peacekeepers in Syria",
@@ -799,17 +810,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881548-20261215.htm"
     },
     {
-      "id": "eb79403061d9ce2d",
-      "title": "Belgian police hunt partner of clothes-swap escapee",
-      "excerpt": "Belgian police on Monday issued a wanted notice with photographs for the partner of a woman who escaped prison by…",
-      "fullText": "Belgian police on Monday issued a wanted notice with photographs for the partner of a woman who escaped prison by swapping clothes with her teenage daughter.\n\nJessica Lancini, serving a 30-year sentence for killing her ex-husband, made her dramatic getaway from Haren prison in Brussels on December 6.\n\nSeveral dozen tips have been received since an initial international wanted notice was issued on December 7 for the 44-year-old.\n\nPolice have now named her partner whom she is suspected of fleeing with as 37-year-old Bilel El Arrass, described as having \"short greying hair, a slightly receding hairline and a beard.\"\n\nInvestigators also released photos of him wearing trainers, khaki trousers and a black jacket.\n\nLancini escaped during an unsupervised family visit, swapping clothes with her eldest daughter before leaving the prison as if she were a visitor.\n\nHer partner, who was taking part in the visit, fled with her in an SUV, a Dacia Duster, found later that day in Couvin, southern Belgium. Police suspect the couple fled abroad.\n\nIn March, Lancini was sentenced by a Belgian court to 30 years in prison for the 2019 murder of her ex-husband, whom she was in the process of divorcing.\n\nThe conviction became final on December 2 when her appeal to the Court of Cassation was rejected. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T00:06:07.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881521-20261215.htm"
-    },
-    {
       "id": "7a40d850548b825b",
       "title": "Manchester City lawyer 'confident' in financial appeal",
       "excerpt": "Manchester City lawyer David Pannick said Monday he was \"confident\" at the start of the club's appeal against the verdict…",
@@ -1248,17 +1248,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_114229_518.html"
-    },
-    {
-      "id": "fb05d11c7d70c462",
-      "title": "Malaysian railway rolls in new link for Belt and Road",
-      "excerpt": "After a decade in the making, Malaysia's China-backed, US$18 billion railway began operations on Saturday, in a milestone for Beijing's…",
-      "fullText": "After a decade in the making, Malaysia's China-backed, US$18 billion railway began operations on Saturday, in a milestone for Beijing's Belt and Road Initiative.\n\nThe 665-kilometre East Coast Rail Link (ECRL) project, connecting northeastern Malaysia to the Strait of Malacca, was scrapped in 2018 by then-prime minister Mahathir Mohamad but was revived a year later.\n\nMalaysia estimates total costs of around 75 billion ringgit, including about 50 billion ringgit for construction.\n\nPrime Minister Anwar Ibrahim said on Saturday that the rail link is a significant project, not only for Malaysia but also for the Asean region and Asia.\n\n\"We are not merely talking about a single project, the ECRL. We are talking about maintaining and further strengthening bilateral relations, particularly as we face an uncertain political environment and increasingly heated geopolitical tensions,\" he said.\n\nNational People's Congress Standing Committee vice chairman Xiao Jie said the rail link would create economic opportunities and improve the lives of residents.\n\nBuilt by China Communications Construction, the link connects Port Klang on the west coast with Kota Bharu in the northeastern state of Kelantan.\n\nInitial services will run between Gombak, near Kuala Lumpur, and Kota Bharu, cutting travel time between the cities to about four hours, compared to seven by road. The link is expected to carry 1.4 million passengers annually from 2027, according to project owner Malaysia Rail Link.\n\nIn October, Anwar said Malaysia and China had agreed to extend the railway to the Thai border, potentially connecting it to other China-backed rail projects in the region.\n\nPremier Li Qiang said in 2024 the move could help realise a proposed pan-Asia railway from Kunming to Singapore. (Reuters)\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T15:20:31.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881280-20261212.htm"
     },
     {
       "id": "f6fc957f3f658d46",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_173828_522.html"
+    },
+    {
+      "id": "2903e76b2f67296e",
+      "title": "North Korea unveils AI chatbot, but puts ideological control before innovation",
+      "excerpt": "Pyongyang’s answer to ChatGPT limits questions to science and technology, barring political and social topics.",
+      "fullText": "A recently unveiled North Korean AI chatbot, appears to reflect Pyongyang’s ambitions not only to demonstrate technological prowess but also to satisfy its citizens’ growing appetite for information without compromising the government’s tight grip on knowledge, a South Korean expert told Radio Free Asia.\nNorth Korea’s answer to ChatGPT offers its citizens a glimpse of generative artificial intelligence but with a distinctly North Korean caveat: asking questions about politics or society is prohibited, and users are warned they will bear responsibility for violating the rules.\nThe chatbot, called “Fountain of Wisdom,” was featured for the first time this month on Ryongnamsan TV, a North Korean educational television channel, drawing attention to the isolated country’s progress in developing AI technology despite international sanctions and limited computing infrastructure.\nWhile North Korea reportedly developed the chatbot domestically, little is known about the technology underpinning it, the data used to train it or the accuracy of its responses.\n“There is also an intention to meet residents’ demand for knowledge to a certain extent while satisfying their curiosity about outside information within the boundaries permitted by the regime,” Minjung Kim, head of the Center for Advanced Technology Strategy at South Korea’s Institute for National Security Strategy, told RFA Korean.\n“The calculation is to channel residents’ curiosity into a government-controlled outlet before it spills over into external media.”\nA screenshot of North Korea’s artificial intelligence AI chatbot, Spring of Wisdom. A notice at the bottom of the screen instructs users to ask only questions related to science and technology and refrain from asking social, political or inappropriate questions.\n(Ryongnamsan TV) Overcoming technological barriers\nDespite international restrictions on North Korea’s access to advanced semiconductors, developing a generative AI chatbot does not necessarily require sophisticated domestic computing infrastructure, Kim said.\nTraining a large language model from scratch typically requires tens of thousands of high-performance chips, substantial financial resources and specialist personnel. But the growing availability of freely accessible AI models has significantly lowered barriers to entry.\nSince 2023, companies including Meta, Google and China’s Alibaba have made models such as Llama, Gemma and Qwen publicly available, allowing developers to adapt existing technology without undertaking the costly initial training process.\nKnown as open-weight models, they contain billions of numerical parameters representing knowledge acquired during training and can operate without an internet connection once downloaded.\n“Those who obtain these files only need to conduct additional training using their own language and data, and this stage can be handled with just a few older-generation chips,” Kim said. “Although export controls on North Korea prevent high-performance semiconductors from crossing its borders, these publicly available models can carry the results achieved using tens of thousands of chips across borders in a single file.”\nNorth Korean researchers have been studying and adapting foreign AI technologies for years, according to Kim’s analysis of academic papers published in international journals.\nIn June, researchers at North Korea’s State Academy of Sciences published a paper detailing how they had developed a scaled-down version of OpenAI’s GPT-2 architecture, trained it on Korean-language data and incorporated it into a handwriting recognition system.\nWhile such research does not establish that North Korea downloaded and used OpenAI’s model weights or developed its chatbot using foreign technology, it offers clues about the possible technological foundations of Fountain of Wisdom, Kim said.\nArtificial intelligence behind a firewall\nWhat distinguishes North Korea’s chatbot from its international counterparts is the extent to which its use is restricted.\nInstructions displayed on its interface require users to submit only questions related to science and technology. Political, social and what North Korea describes as “uncultured” questions are prohibited.\nThe latter term is consistent with language used in North Korea’s draconian law against reactionary thought and culture, which targets behavior and cultural influences deemed contrary to socialist values.\nThe chatbot also incorporates a screening mechanism that determines whether a question seeks prohibited knowledge before generating a response, Kim said.\nThe introduction of the chatbot follows the growing popularity of domestically developed mobile applications and digital services in Pyongyang, where residents increasingly use smartphones and other portable devices.\nExpanding access to such services under strict government supervision could help ease public dissatisfaction while reinforcing loyalty to the regime, Kim said.\nBut she questioned whether the chatbot’s technological capabilities matched Pyongyang’s apparent desire to showcase its achievements.\nIts developers, Kim Il Sung University’s Artificial Intelligence Technology Research Institute and Pyongyang-based information technology company Pureun Haneul Trading Company, were recognized among the country’s 10 leading IT enterprises at a national technology exhibition this year.\nThe chatbot itself, however, was absent from the exhibition’s list of the 10 best IT products.\nNorth Korea also faces constraints ranging from outdated computing equipment to unreliable electricity supplies, limiting its ability to operate large language models continuously.\n“At this stage, Fountain of Wisdom appears to be more of a propaganda tool intended to demonstrate to the outside world that North Korea has not fallen behind in the AI era than tangible evidence of its technological capabilities,” Kim said.\nStudents listen to a presentation on North Korea’s artificial intelligence chatbot, Spring of Wisdom, at the 2026 National Informatization Achievements Exhibition in Pyongyang, North Korea.\n(Ryongnamsan TV) Education and ideological risks\nThe chatbot’s appearance on an educational television channel also suggests North Korea could be exploring ways to incorporate generative AI into classrooms.\nPyongyang has invested in digital education infrastructure, including a national education network and educational tablet computers, while researchers have studied AI-powered personalized learning systems that monitor individual students’ progress.\nIntroducing generative AI into schools, however, could present challenges for a government that has long maintained a monopoly over what its citizens are taught.\nBeyond the tendency of AI systems to generate false information, a phenomenon known as hallucination, Kim said a greater concern for Pyongyang would be the possibility of students encountering answers that contradict official teaching materials.\n“The moment students encounter answers that contradict their textbooks, the authority over knowledge that the Workers’ Party has monopolized could be undermined,” she said.\nKim expects any classroom adoption to be largely confined to subjects such as mathematics and science.\n“The fact that North Korean authorities put a warning prohibiting social and political questions at the very top of the user interface is evidence that they established mechanisms for ideological control before making artificial intelligence available to residents,” she said.\nMilitary ambitions\nBeyond civilian applications, North Korea’s AI development could have implications for regional security.\nA five-year defense development plan adopted at the ruling Workers’ Party’s ninth congress in February identified the development of AI-equipped unmanned attack weapons as one of its objectives.\nKim said research conducted at North Korean state institutions and universities could eventually be transferred to the defense sector.\nIn June, researchers from Pyongyang’s Kim Chaek University of Technology presented a study at an academic conference in Russia on the real-time detection of small objects in aerial imagery, a technology with potential military applications.\nSuch research could support drone reconnaissance, target identification and the analysis of imagery from military reconnaissance satellites, Kim said.\n“Personally, I believe the potential application of AI in North Korea’s military sector is what we should be watching most closely,” she said.\nEdited by Yi Yongin in Korean, Eugene Whong and Taejun Kang in English.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/FBPSPVWLENEIXLPECTMTJZX4CM.jpg?auth=40b2c674fdc1e5d5f9185b9fd338c5cc30ec9c8ca4210441054fb7c0579ae986&smart=true&width=1500",
+      "publishedAt": "2026-12-01T06:33:39.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/korea/2026/12/01/north-korea-chat-bot-ai/"
     }
   ]
 }
