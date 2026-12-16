@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T23:45:16.547Z",
-  "checkedAt": "2026-12-16T02:15:15.732Z",
+  "generatedAt": "2026-12-16T02:30:18.269Z",
+  "checkedAt": "2026-12-16T02:30:18.269Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 14
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "9b8d5c39deb9f52a",
+      "title": "Xi willing to deepen ties with Brazil on AI, minerals",
+      "excerpt": "President Xi Jinping said on Tuesday that China is willing to deepen cooperation with Brazil in artificial intelligence (AI), critical…",
+      "fullText": "President Xi Jinping said on Tuesday that China is willing to deepen cooperation with Brazil in artificial intelligence (AI), critical minerals, satellite communications and finance.\n\nXi made the remarks while meeting with Brazilian President Luiz Inacio Lula da Silva on the sidelines of the 21st G20 Summit held in Miami, the United States. He congratulated Lula again on his re-election as Brazilian president.\n\nChina-Brazil relations have made leapfrog progress in recent years, evolving from a comprehensive strategic partnership to a community with a shared future, Xi said.\n\nPolitical mutual trust between the two countries has grown stronger, mutually beneficial cooperation has yielded more fruitful results, and the two sides have worked closely together on major issues concerning world peace and stability, he said.\n\nConsolidating and developing China-Brazil relations is the aspiration of the two peoples, a necessity for their respective development, and a shared expectation of the Global South, Xi said.\n\nThe two sides should promote the building of a China-Brazil community with a shared future to new heights and open up broader prospects for all-round strategic cooperation between the two countries, he added.\n\nChina stands ready to work with Brazil to continue leveraging the roles of the China-Brazil high-level coordination and cooperation commission and the synergy mechanism between the two countries' development strategies, jointly advance the implementation of a batch of long-term and directional institutional arrangements, and deepen cooperation in key areas such as AI, critical minerals, satellite communications and finance, Xi said.\n\nNoting that China-Brazil ties carry global, strategic and long-term significance, he urged both sides to continue standing firmly on the right side of history, jointly practice true multilateralism, play a greater role in safeguarding the common interests of all developing countries, and promote the development of a more just and equitable global governance system.\n\nFor his part, Lula said that Brazil-China relations have made significant progress through the joint efforts of both sides.\n\nLula said that during his new term, he is committed to further consolidating bilateral relations, strengthening cooperation in trade, finance, science and technology, AI and health, deepening people-to-people exchanges, and giving full play to the role of the Brazil-China high-level coordination and cooperation commission.\n\nLula congratulated Xi on successfully chairing the China-Russia-US summit in Shenzhen, during which important consensus was reached on promoting sound interactions between major countries.\n\nThe Brazilian side supports China in hosting the BRICS \"China Year\" next year and stands ready to strengthen coordination and cooperation with China at the United Nations and the World Artificial Intelligence Cooperation Organization, Lula said. (Xinhua)\n\nEdited by Altis Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T02:13:24.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881722-20261216.htm"
+    },
     {
       "id": "544e4936f2c80ce2",
       "title": "City thrash Bradford to reach English League Cup semis",
@@ -733,17 +744,6 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_112438_838.html"
     },
     {
-      "id": "612a51ed35a88771",
-      "title": "Rescuers race to reach 57 trapped in India mine",
-      "excerpt": "Rescuers in India navigated a maze of tunnels filled with toxic methane gas on Monday as they tried to reach…",
-      "fullText": "Rescuers in India navigated a maze of tunnels filled with toxic methane gas on Monday as they tried to reach 57 workers feared trapped after a deadly coal mine explosion.\n\nTwo workers were killed, officials said, after the blast at the Chinakuri coal mine in West Bengal state on Sunday.\n\nHundreds of people gathered at the mine on Monday, demanding news of their loved ones as disaster response teams tried to reach the workers.\n\n\"We are waiting for information about those trapped inside, but authorities are avoiding us,\" said Simran Das, 27, whose husband was among the missing.\n\n\"They are offering us food, drink and shelter. But I want to know if my husband is alive or not,\" she said while clutching her two-year-old son.\n\nNearby, Sunita Devi, 60, fainted repeatedly as she waited for news of her son, Montu Tanti.\n\nThe mine near the industrial city of Asansol, about 230 kilometres from the state capital Kolkata, is owned by the state-run Eastern Coalfields Limited but operated by a private company.\n\nChief Minister Suvendu Adhikari said two employees of the private company that ran the mine had been arrested.\n\nAngry protesters ransacked the mine office, smashing furniture and throwing stones, prompting police to use batons to disperse the crowd.\n\nPolice appealed over loudspeakers for calm, urging demonstrators to allow rescue teams to continue their search.\n\n\"Out of the five rescued, two have died,\" state minister Ajay Poddar had said, although Adhikari confirmed only one.\n\nAgnimitra Paul, another state minister, said \"57 people are still inside\".\n\nGirish Kumar, a member of the Coal India Limited safety board, said their \"chances of survival are believed to be extremely slim\".\n\n\"The explosion generated an intense pressure wave within the confined underground space. The force was reportedly so powerful that it damaged the drifter [drill] above, including the reinforced cement concrete structure,\" he said. (AFP)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T14:42:33.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881505-20261214.htm"
-    },
-    {
       "id": "ca8c203527907bbb",
       "title": "When the grid goes down: How solar generators help households produce their own power",
       "excerpt": "Explore how Jackery solar generators pair solar panels with battery storage to help households keep essentials running when the grid…",
@@ -1261,17 +1261,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881179-20261211.htm"
     },
     {
-      "id": "15a0542865d4ecac",
-      "title": "Xi to attend G20 summit and give important speech",
-      "excerpt": "President Xi Jinping will travel to Miami from December 13 to 16 to attend the G20 summit at the invitation…",
-      "fullText": "President Xi Jinping will travel to Miami from December 13 to 16 to attend the G20 summit at the invitation of his US counterpart, Donald Trump, the Ministry of Foreign Affairs said on Friday.\n\nXi will give an important speech in Miami, it said.\n\n\"President Xi Jinping will attend the summit and deliver an important speech, in which he will articulate China's positions and proposals on promoting economic growth and prosperity,\" spokeswoman Mao Ning said.\n\n\"China stands ready to work with all parties to jointly address challenges, shape global governance, deliberate on global development,\" she said.\n\nMao added that the international community expects the G20 to fulfil its role as the primary forum for international economic cooperation.\n\nMiami will see the two leaders meet for a fourth time this year, during which they are expected to discuss extending their trade truce, which expires on January 10. (Agencies)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T07:50:35.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881174-20261211.htm"
-    },
-    {
       "id": "fd5ae6e67aa80438",
       "title": "Tech fears see HK and regional market losses scale up",
       "excerpt": "Asian stocks slumped on Friday as renewed financing concerns hit the AI sector, triggering a rout in technology shares and…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/11/30/taiwan-local-election-mixed-signals-china/"
+    },
+    {
+      "id": "20f53a87ba9ef74e",
+      "title": "North Korea’s Kim is heading to China again. What does he hope to gain?",
+      "excerpt": "Pyongyang seeks Beijing’s backing for its nuclear agenda and leverage in potential talks with Washington.",
+      "fullText": "Updated on Nov. 30, 2026 at 3:17 p.m. ET\nNorth Korean leader Kim Jong Un is heading to China for the second time in just over a month, state media reported, and analysts told Radio Free Asia that the visit could lay the groundwork for renewed talks with U.S. President Donald Trump while advancing Pyongyang’s push for international acceptance as a nuclear weapons state.\nNorth Korea’s state-run Korean Central News Agency and China’s official Xinhua news agency reported on Monday that Kim would visit China at the invitation of President Xi Jinping. According to South Korea’s Korea Joongang Daily, Kim was expected to have departed Pyongyang by train on Monday afternoon and will likely arrive in Beijing on Tuesday afternoon.\nThe trip will be the first state visit to China by a North Korean leader since 1982, though Kim Jong Un and his predecessors have traveled there on smaller scale visits. Kim’s most recent trip to China was a surprise one-day affair in the Chinese border city of Dandong in late October, when he crossed the recently opened New Yalu River Bridge.\nKim and Xi last met during their summit in Pyongyang in June.\nA North Korean government photo shows Chinese President Xi Jinping and North Korean leader Kim Jong Un attending the military parade marking the 80th anniversary of the end of World War II, in Beijing, Sept. 3, 2025.\n(KCNA via Reuters) Experts see the visit as part of a broader diplomatic strategy to strengthen Pyongyang’s hand in potential negotiations with Washington. To that end, China may be serving as an intermediary between North Korea and the United States, Lee Sang-sook, a professor at the Korea National Diplomatic Academy, told RFA Korean.\n“I believe China has been playing the role of messenger in dialogue or negotiations between North Korea and the United States since President Xi Jinping visited Pyongyang,” Lee said. “Chairman Kim Jong Un appears to be making use of this. China is playing an important role in talks between North Korea and the United States.”\nKim also hopes to secure Beijing’s economic support as a hedge against uncertainty in North Korea’s relationship with Russia, the experts said.\nLaying the groundwork for talks with Trump\nKim’s history of consulting Xi ahead of negotiations with Washington has fueled speculation that his latest trip could be a precursor to another summit with Trump.\nKim made his first visit to China as North Korean leader in March 2018 and met Xi again in May that year, ahead of his landmark summit with Trump in Singapore. He returned to China in early 2019, about a month before his second summit with Trump in Hanoi.\nUS President Trump walk together with President of China Xi Jinping, and Russian President Vladimir Putin as they participate in a trilateral meeting, at the Kylin Villa in Shenzhen, China, Thursday, Nov. 19, 2026.\n(Doug Mills/Reuters) Trump has repeatedly expressed interest in meeting Kim, while the Asia-Pacific Economic Cooperation, or APEC, summit in the Chinese city of Shenzhen also raised the prospect of renewed dialogue between the two leaders.\nHigh on Kim’s agenda is likely to be a briefing from Xi on any discussions concerning North Korea during the U.S.-China-Russia trilateral meeting and the U.S.-China summit in Shenzhen, as well as consultations on Pyongyang’s negotiating strategy.\nTrump himself has acknowledged the importance of China’s role in facilitating a meeting with Kim around the Shenzhen APEC summit.\nNorth Korea is, however, eager to underscore the strength of its relationship with China, Evans Revere, a senior fellow at the Washington-based Brookings Institution and a former senior U.S. diplomat, told RFA Korean.\n“In that context, the United States should see this visit as a reaffirmation that North Korea is hardly isolated, enjoys good ties with both China and Russia, and can call on its PRC and Russian partners for assistance in response to U.S. pressure,” said Revere, using the abbreviation for the People’s Republic of China. “Pyongyang is playing a stronger hand these days, and U.S. pressure is likely to have less of an impact than in the past.”\nThe visit could also be seen as an indication that Kim Jong Un does not need to engage with Washington, Sydney Seiler, a senior adviser at the Washington-based Center for Strategic and International Studies’ Korea Chair, told RFA Korean.\n“The disinterest of Kim Jong Un in engaging with Donald Trump during his remaining two years when he could have regular meetings with Xi Jinping and Vladimir Putin, rather than encouraging him to believe there’s a need to engage Washington, is just a demonstration of why he does not need to,“ said Seiler.\nBut Kim still might have something to gain from talking to Trump, Seiler said.\n“These meetings kind of reinforce Kim’s position on the international stage as an irreversible nuclear power,” he said. “Therefore he doesn’t need to worry as much about some of the downsides of an engagement with Donald Trump and he can move forward with confidence.”\nKeeping denuclearization off the global agenda\nThe visit also comes just weeks before the G20 summit in Miami in mid-December, another major international gathering at which Pyongyang has an interest in keeping the issue of its nuclear weapons off the agenda.\nFor North Korea, fewer international calls for denuclearization could help advance its strategy of establishing itself as a de facto nuclear weapons state.\nThe absence of public statements on North Korea’s nuclear program following the Shenzhen APEC summit and the U.S.-China-Russia trilateral meeting is likely to have been viewed in Pyongyang as a diplomatic success.\nKim’s latest visit could be an attempt to replicate that diplomatic outcome ahead of the G20 summit, Lee Jae-young, a research fellow at the Seoul-based Korea Institute for National Unification, told RFA Korean.\n“What is important is that North Korea would want to see no agenda related to the denuclearization of the Korean Peninsula raised at official multilateral forums such as the G20, bilateral meetings or important U.S.-China talks,” Lee said. “He would also have gone to seek President Xi Jinping’s cooperation – that is, to convey that North Korea cannot give up its status as a nuclear weapons state and therefore hopes that no such messages will emerge from U.S.-China talks or the G20 summit.”\nSecuring economic support\nDomestic economic considerations may also be driving Kim’s return to China as North Korea prepares for key year-end meetings of the ruling party’s Central Committee and the Supreme People’s Assembly.\nKim has embarked on a series of high-profile construction and development projects, ranging from regional industrial facilities to tourist resorts, large-scale greenhouse farms and fish farms.\nChinese President Xi Jinping and North Korean leader Kim Jong Un view an item displayed at the Friendship Tower in Pyongyang, North Korea, June 9, 2026.\n(KCNA/Reuters) Expanded economic exchanges with China could be crucial to advancing those projects, giving Kim an opportunity to showcase domestic achievements ahead of the year-end review of government and party performance.\nGaining leverage over Russia\nKim’s return to China may also reflect growing uncertainty over Pyongyang’s relationship with Moscow, from which North Korea has benefited during Russia’s war in Ukraine.\nCloser ties with Beijing could offer Kim an alternative source of support should his relationship with Moscow weaken.\nUkrainian intelligence authorities said in a statement on Nov. 25 that North Korea had temporarily suspended military support for Russia, claiming that Kim had personally made the decision after Foreign Minister Choe Son Hui raised the issue of a temporary suspension.\nPyongyang has also reportedly put on hold a Russian request to increase the number of North Korean troops in Russia to 50,000.\nUkrainian authorities linked the developments to remarks made in October by Russian Deputy Foreign Minister Andrei Rudenko about potentially restoring deteriorated relations with South Korea.\nLee of the Korea Institute for National Unification cautioned against interpreting the developments as evidence of a rift between Pyongyang and Moscow.\n“North Korea may also intend to use its closer ties with China as leverage against Russia,” Lee said. “Through this, it could also seek additional support from Russia.”\nThe state visit is not only strategic for Kim – Xi is also making a statement by hosting him, Patrick Cronin, Asia-Pacific security chair at the Washington-based Hudson Institute, told RFA Korean.\n“Kim has carefully cultivated dual patronage with Russia and China, but Xi is seizing the opportunity to reassert diplomatic dominance, fresh from hosting Putin and Trump in Shenzhen and before traveling to Florida for the G20,” said Cronin.\n“The White House should read this as more of a slight than a helping hand, but in all probability President Trump will sell this as the dividends of his big-power statecraft.”\nXi may also want to use the meeting to send a message to both Putin and Trump, Ri Jong Ho, president of the Korea Prosperity Development Center and a former senior official at an agency under the Korean Workers’ Party’s Office 39, a secretive organization that manages the Kim family’s slush funds, told RFA Korean.\n“China worked hard to support and build up North Korea, but now Kim is going off in a different direction and leaning toward Russia. China wants to bring him back to where he belongs, so to speak,” said Ri.\n“As for the message to the United States, I see it this way: Xi Jinping still wants to demonstrate that North Korea remains within China’s sphere of influence.”\nEdited by Taejun Kang and Eugene Whong.\nUpdate adds quotes from Revere, Cronin, Seiler and Ri.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/NK42SYDRKJCYFIGNAS7W2Q7MFA.JPG?auth=3ca8ebb0759a76053687c393af3cef5b8198ab5a834b9f22ee13e5533b84d666&smart=true&width=1500",
+      "publishedAt": "2026-11-30T17:22:17.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/"
     }
   ]
 }
