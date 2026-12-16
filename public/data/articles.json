@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T12:54:33.965Z",
-  "checkedAt": "2026-12-16T13:00:30.070Z",
+  "generatedAt": "2026-12-16T13:15:18.042Z",
+  "checkedAt": "2026-12-16T13:15:18.042Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "2041db0b73b9de81",
+      "title": "All UK families to pay BBC levy, replacing licence fee",
+      "excerpt": "Britain will replace the BBC television licence fee with a £150 annual levy on every household from 2028, Culture Secretary…",
+      "fullText": "Britain will replace the BBC television licence fee with a £150 annual levy on every household from 2028, Culture Secretary Lisa Nandy said on Wednesday, in a move the government said would secure a more sustainable funding for the public broadcaster.\n\nThe levy will replace the current £180 annual licence fee, which is required of households watching live television on any channel or using the BBC iPlayer streaming service.\n\nThe new charge will apply regardless of whether households use BBC services.\n\nPrime Minister Andy Burnham described the move as a \"difficult decision\" but said it was necessary to protect a British institution vital to the national interest.\n\nHe has said the change would mean more people contributing to the cost of the BBC, allowing the current annual charge for those who pay the licence to be reduced.\n\nNandy told parliament under the new scheme, all households would be asked to contribute to the BBC, albeit at a lower cost than before. It will be collected by the existing TV licensing authority.\n\nThe government has faced criticism over the proposal, with opponents arguing that households should not be forced to pay for a broadcaster they may not use.\n\nConservative leader Kemi Badenoch has called it a \"TV poll tax on every family\", saying it breaches Labour's 2024 manifesto promise not to raise taxes on working people.\n\nThe BBC, which reaches about 94 percent of UK adults each month, has faced pressure on its funding model as audiences shift towards streaming services and social media.\n\nAbout 80 percent of households currently pay the licence fee, according to figures cited by Burnham. (Reuters)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T13:01:53.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881795-20261216.htm"
+    },
     {
       "id": "6fd5431de447b3c4",
       "title": "Evening News on TV32 - Dec 16",
@@ -775,17 +786,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881525-20261215.htm"
-    },
-    {
-      "id": "b5dd45b8e2330244",
-      "title": "DPRK to revise nuclear buildup plans amid 'threats'",
-      "excerpt": "The Democratic People's Republic of Korea plans to revise its nuclear buildup goals in response to growing military threats from…",
-      "fullText": "The Democratic People's Republic of Korea plans to revise its nuclear buildup goals in response to growing military threats from the US, South Korea and Japan, state media KCNA reported on Tuesday, citing a ruling party official who warned that Japan had made itself a target.\n\nKim Jong Sik, a senior Workers' Party official, said additional measures to strengthen nuclear forces would be proposed at a year-end party meeting, following leader Kim Jong Un's visit to a major nuclear weapons base on Monday.\n\nHe singled out Japan, saying it had made its territory an \"important target\" for the DPRK, without elaborating.\n\nThe warning follows Kim Jong Sik's statement on Saturday condemning Japan's deployment of Type-25 high-speed glide projectiles in Hokkaido, which he said would prompt Pyongyang to designate Japanese military sites as targets for its strategic weapons.\n\nThe official said on Tuesday that recent US-South Korea nuclear consultations had also accelerated Pyongyang's nuclear activities, warning that its enemies would witness \"unimaginable radical change.\"\n\nSome nuclear buildup plans would be revised in response to evolving security threats, he said, describing the country's nuclear expansion as \"irreversible and unchangeable.\"\n\nKim Jong Un's visit coincided with the completion of a year-long nuclear sector inspection, during which he reviewed nuclear combat forces, emergency combat units and nuclear arsenal management systems.\n\nThe statement cited nuclear scientist Kang Kyong Ho as dismissing assessments by International Atomic Energy Agency chief Rafael Grossi about Pyongyang's nuclear capabilities.\n\nGrossi said at a Washington security forum last week that The DPRK's nuclear arsenal was approaching 100 weapons and that it could conduct a seventh nuclear test at any time, citing a restored tunnel at its Punggye-ri test site.\n\n\"The outside world doesn't know about us,\" Kang was quoted as saying, citing insufficient information behind foreign assessments. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T23:33:58.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881544-20261215.htm"
     },
     {
       "id": "1c836cfcbafdab38",
