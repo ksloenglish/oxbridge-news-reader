@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T04:15:18.339Z",
-  "checkedAt": "2026-12-16T05:00:25.994Z",
+  "generatedAt": "2026-12-16T05:15:15.451Z",
+  "checkedAt": "2026-12-16T05:15:15.451Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 14
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "d04f56b71b8c9639",
+      "title": "Maintain strategic stability in US-China ties: Xi",
+      "excerpt": "President Xi Jinping said China and the United States should remain committed to their constructive relationship of strategic stability. \"The…",
+      "fullText": "President Xi Jinping said China and the United States should remain committed to their constructive relationship of strategic stability.\n\n\"The two should respect each others' core interests and major concerns,\" Xinhua cited Xi as saying.\n\nXi made the remarks at the dinner hosted by US President Donald Trump in Miami, which was held on Tuesday evening at the end of the G20 leaders' summit.\n\nAdditionally, China and the United States agreed to \"cooperate in the chip sector to achieve mutual benefit and win-win outcomes,\" Xinhua said after talks between Xi and Trump.\n\nTrump added that the US was willing to export more chips to China.\n\nIn his meeting with Trump, Xi also discussed Japan and the Korean peninsula.\n\nTrump also called Xi a \"great leader\" as he addressed his G20 guest, according to state media. (Xinhua/agencies)\n\nEdited by Altis Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T04:57:25.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881740-20261216.htm"
+    },
     {
       "id": "24e21ece58f8f48e",
       "title": "Thailand bids grand farewell to late queen mother",
@@ -656,17 +667,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881529-20261215.htm"
     },
     {
-      "id": "499c3db45cd830f8",
-      "title": "Western leaders slam Putin over Ukraine at G20",
-      "excerpt": "Western leaders pressed Russian President Vladimir Putin to end his war in Ukraine at Donald Trump's sprawling Florida golf club…",
-      "fullText": "Western leaders pressed Russian President Vladimir Putin to end his war in Ukraine at Donald Trump's sprawling Florida golf club on Monday, highlighting divisions with the US president over the nearly five-year-old conflict after he invited Putin to the Group of 20 summit but excluded Ukraine's leader.\n\nBritish Prime Minister Andy Burnham led the criticism at the start of the two-day gathering, placing responsibility for ending the war squarely on Putin, in contrast to Trump's frequent suggestions that Ukrainian President Volodymyr Zelensky must do more to secure peace.\n\n\"There is one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin,\" said Burnham, whose country will take over the G20's rotating presidency from the US in 2027.\n\nOthers including German Chancellor Friedrich Merz, French President Emmanuel Macron, Italian Prime Minister Giorgia Meloni and Canadian Prime Minister Mark Carney echoed Burnham's call at the summit, where trade and artificial intelligence were also on the agenda.\n\n\"How many soldiers from Russia do you intend to sacrifice for this senseless war?\" Merz asked directly of Russian Foreign Minister Sergei Lavrov, who was attending the summit in Putin's place.\n\nPutin, who did not attend in person, delivered remarks via video link, denying that the war was an illegal invasion.\n\nThe Russian leader told the summit that \"it is not about an invasion of Ukraine by Russian troops, but the need to respect the legitimate rights of people to exercise their rights of self-determination.\"\n\nSpeaking with reporters after signing a trade deal with Vietnam, Trump said he hoped a Christmas armistice could lead to a permanent ceasefire, while again saying Ukraine had as much responsibility to end the war as Russia.\n\n\"Well, it takes two to tango.... You have to get President Zelensky also. He has to work on it also,\" Trump said.\n\nTrump has said Zelensky was not invited because his country is not a member of the G20, unlike Russia. But the US invited leaders from more than a dozen countries that are not current G20 members, while excluding South Africa, the largest economy in Africa and a founding member of the grouping.\n\nBreaking with tradition, Trump also declined to invite the leaders of the International Monetary Fund and World Bank as he sought to narrow the summit's focus to pro-growth policies and deregulation.\n\nDuring Monday's opening meeting, several leaders also warned of the dangers of artificial intelligence – with most avoiding Trump's preferred term \"super intelligence\" – and called for stronger guardrails, in contrast to Trump's more laissez-faire approach.\n\nPolitically weakened after his Republicans lost their congressional majorities in last month's midterm elections, Trump is seeking a diplomatic boost through trade agreements and talks with President Xi Jinping, despite continuing tensions over US tariff policies. Trump is also due to meet Indian Prime Minister Narendra Modi and Turkish President Recep Tayyip Erdogan.\n\nTrump signed separate trade deals with Vietnam and India.\n\nTrump said the Vietnam deal would eliminate tariffs on almost all US exports to that country, remove other trade barriers and strengthen intellectual property protections. Vietnamese firms also agreed to buy more than US$2.6 billion in US agricultural goods, he said.\n\nThe trade deal with India aims to more than double the annual bilateral trade between the two countries, seeking to reach US$500 billion by 2030.\n\nTrump said on Monday that the US and Türkiye were discussing the sale of more than 100 F-35 fighter jets after Ankara agreed to get rid of its Russian-made S-400 missile defense system, whose purchase in 2019 triggered US sanctions and Türkiye’s removal from the F-35 programme. (Reuters/AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T23:09:10.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881540-20261215.htm"
-    },
-    {
       "id": "1c836cfcbafdab38",
       "title": "Xi calls for unfettered trade at G20 summit",
       "excerpt": "President Xi Jinping said on Monday the way to address trade imbalances was through greater cooperation, not new restrictions, sharply…",
@@ -1193,17 +1193,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881268-20261212.htm"
-    },
-    {
-      "id": "51e048f5e53cfda6",
-      "title": "OpenAI sets up first Chinese unit in electronics push",
-      "excerpt": "ChatGPT maker OpenAI has established its first subsidiary on the Chinese mainland as it expands into consumer electronics, an industry…",
-      "fullText": "ChatGPT maker OpenAI has established its first subsidiary on the Chinese mainland as it expands into consumer electronics, an industry with supply chains heavily concentrated in the world's second-biggest economy.\n\nOpenAI acquired a hardware startup founded by former Apple design chief Jony Ive in a US$6.5 billion deal last year.\n\nIt has also enlisted Chinese electronics manufacturer Luxshare to assemble a pocket AI device and approached Goertek, another Chinese supplier to Apple, for components, according to tech-focused publication The Information, which cited people familiar with the matter.\n\nAn OpenAI spokesperson said the unit, Aolian (Shanghai) Supply Chain Management, was established to support supply-chain operations.\n\nThe spokesperson said OpenAI needed to source some specialised components from Chinese suppliers, as did other US technology companies developing consumer hardware, including Apple, Google, Meta and Amazon.\n\n\"We already have some manufacturing operations underway in the US and our goal is to expand domestic production over time, creating American jobs and strengthening American innovation,\" the spokesperson said.\n\nIn January this year, OpenAI issued a public call for US manufacturers to submit proposals for everything from components to final assembly.\n\nRegistered in Shanghai's free trade zone on October 12, its listed business activities include software development, industrial design and the sale of electronic products and machinery. (Reuters)\n\nEdited by Azam Khan",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T07:06:31.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881265-20261212.htm"
     },
     {
       "id": "05c1f7118a5c281a",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/11/30/north-korea-songdowon-childrens-camp-sanctions/"
+    },
+    {
+      "id": "8ad665a1d0cb1424",
+      "title": "Taiwan’s local elections send mixed signals on China",
+      "excerpt": "The ruling DPP party makes gains in opposition strongholds, but the KMT retains control of the populous north.",
+      "fullText": "Taiwan’s local elections on Saturday delivered setbacks for its China-friendly opposition party in a result that signaled growing resistance to Beijing’s political influence, observers told Radio Free Asia. But the elections fell short of delivering a decisive shift in the island’s political landscape.\nThe ruling Democratic Progressive Party, or DPP, reclaimed several traditional opposition strongholds, including the central city of Taichung, and significantly narrowed the winning margins of the Kuomintang, or KMT, which retained parts of northern Taiwan.\nThe opposition party’s setbacks reflect growing anxiety among younger voters over the party’s direction under Chairwoman Cheng Li-wun, Chinese democracy activist Wang Dan, who previously lived in Taiwan, told RFA Mandarin. He characterized Cheng’s approach as favoring accelerated unification with China, saying it had generated unease that helped mobilize voters.\nHe said that pressure from Beijing on the KMT to move closer to China could ultimately prove counterproductive, with the political energy generated by such concerns potentially carrying over into the 2028 presidential election, when Taiwan’s relationship with China is expected to again be a central issue.\nTaipei Mayor Chiang Wan-an of the opposition Kuomintang stands onstage at his campaign headquarters after winning the mayoral race in local elections, in Taipei, Taiwan Nov. 28, 2026.\n(Yu Chih Wei/Reuters) Despite the KMT’s setbacks, the opposition party retained control of Taipei, New Taipei, Keelung and Taoyuan, four northern cities that combined are home to about 9.16 million people, or nearly 40% of Taiwan’s population\nKMT loses ground but retains control of populous north\nTaiwan’s two major political parties differ significantly in their approach to Beijing. The DPP emphasizes Taiwan’s sovereignty and distinct identity, while the KMT traditionally favors closer economic ties and dialogue with China.\nSaturday’s results marked a reversal of fortunes for the DPP, which suffered a heavy defeat in the 2022 local elections, and exposed vulnerabilities in areas long considered KMT strongholds.\nIn New Taipei, governed by the KMT for more than two decades, the gap between the two parties narrowed to about three percentage points from nearly 25 points four years ago.\nThe biggest upset came in Taichung, Taiwan’s second-most-populous city, where DPP candidate Ho Hsin-chun defeated Deputy Legislative Speaker Johnny Chiang of the KMT, reversing a substantial opposition victory in 2022.\nTaiwan's President Lai Ching-te embraces Democratic Progressive Party Taipei mayoral candidate Puma Shen on stage after Shen lost the Taipei mayoral election in Taipei, Taiwan, Nov. 28, 2026.\n(Ann Wang/Reuters) The DPP also reclaimed several counties previously controlled by the KMT, including Yilan and Hsinchu in the north and Changhua in the west.\nBut the outcome in Taipei – arguably the most politically symbolic contest of the elections, where DPP candidate Puma Shen failed to unseat Mayor Chiang Wan-an – was a reminder of the KMT’s enduring electoral strength.\nChiang secured re-election with more than half the vote, defeating Shen, a prominent researcher of Chinese influence operations and disinformation who had attracted considerable attention through his unconventional campaign.\nGrassroots activism reshapes political participation\nDespite his defeat, Shen’s campaign emerged as one of the defining features of the election, offering a potential model for political mobilization ahead of 2028.\nShen secured nearly 46% of the vote in a city traditionally dominated by the KMT, drawing support through a grassroots movement that emphasized direct citizen participation in policymaking.\nSupporters of Taipei Mayor Chiang Wan-an of the opposition Kuomintang cheer as they wait for the results of local elections at his campaign headquarters in Taipei, Taiwan Nov. 28, 2026.\n(Yu Chih Wei/Reuters) His campaign used public forums, online platforms and interactive policy discussions to gather voters’ ideas and concerns, moving beyond conventional party-led campaigning.\nChen Fang-yu, an associate professor of political science at Soochow University in Taiwan, told RFA Mandarin that the approach represented a new form of political participation by giving ordinary citizens greater opportunities to shape public policy discussions.\nHsiao Yi-ching, director of the Election Study Center at Taipei’s National Chengchi University, also told RFA Mandarin that the momentum generated by Shen’s campaign had helped narrow the electoral divide in Taipei and its surrounding city of New Taipei, even if it fell short of overturning KMT rule.\nMeanwhile, Wang said the movement also carried significance beyond Taiwan, offering encouragement to Chinese democracy advocates overseas by demonstrating that democracy thrives in Taiwan, countering Beijing’s assertions that democratic ideals are incompatible with Chinese culture.\nBeijing signals no change in its Taiwan strategy\nChina’s Taiwan Affairs Office said on Sunday that changes in the island’s political landscape would not alter the “historical inevitability” of unification.\nBeijing pledged to deepen cross-strait economic and social exchanges while opposing Taiwanese independence and external interference.\nChina claims Taiwan as part of its territory and has never renounced the use of force to bring the island under its control. Taiwan’s government rejects Beijing’s sovereignty claims.\nSupporters of Democratic Progressive Party Taipei mayoral candidate Puma Shen chant slogans after polls closed in local elections in Taipei, Taiwan, Nov. 28, 2026.\n(Ann Wang/Reuters) Chinese political commentator Gongzi Shen, who was in Taiwan observing the elections, said Beijing’s long-term objectives would remain unchanged regardless of which party prevailed.\n“No matter who wins or loses, their overall strategy toward Taiwan will not change,” he told RFA Mandarin.\nVeteran journalist Li Su said Beijing could seek to strengthen economic engagement with Taiwanese municipalities, particularly Taipei, while warning that expanded exchanges could also create opportunities for political influence.\nAn inconclusive bellwether for 2028\nThough the DPP made major gains, the KMT still held onto the northern population centers, a result that stopped short of delivering an unequivocal political rebuke to those advocating closer ties with Beijing.\nStill, the elections highlighted two competing political developments: the DPP’s ability to make inroads into traditional opposition territory and the KMT’s resilience in some of Taiwan’s most populous and economically important cities.\nThe results also demonstrated the emergence of new forms of political participation that could influence how both parties approach the next presidential campaign.\nElection workers count ballots after voting closed in local elections in Taipei, Taiwan, Nov. 28, 2026.\n(Ann Wang/Reuters) Despite the fiercely contested race in Taipei, both mayoral candidates used their election-night speeches to emphasize respect for democratic institutions and the outcome of the vote.\nThe DPP’s Shen urged supporters to accept the results and refrain from spreading misinformation.\n“We can lose an election, but we must not lose Taiwan’s democracy,” he said.\nThe KMT’s Chiang, meanwhile, paid tribute to his opponent and his supporters, acknowledging their contribution to public debate.\n“Together, we have completed a great celebration of democracy,” Chiang said.\nEdited by Taejun Kang and Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/F7PTXKAFDRFTVD3MKK3JM4BQDQ.JPG?auth=75e1a149ce9781c6931392224a69ce48e2f7227688c8b4fbf3e90c6ed6d6b317&smart=true&width=1500",
+      "publishedAt": "2026-11-30T18:45:56.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/china/2026/11/30/taiwan-local-election-mixed-signals-china/"
     }
   ]
 }
