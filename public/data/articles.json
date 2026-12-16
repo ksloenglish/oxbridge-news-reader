@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T13:15:18.042Z",
-  "checkedAt": "2026-12-16T13:30:22.298Z",
+  "generatedAt": "2026-12-16T13:45:18.311Z",
+  "checkedAt": "2026-12-16T13:45:18.311Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "92a7039eab33f1d6",
+      "title": "Man jailed for smuggling endangered animals",
+      "excerpt": "A Japanese man was jailed for 20 months by the District Court on Wednesday for smuggling 14 endangered tortoises and…",
+      "fullText": "A Japanese man was jailed for 20 months by the District Court on Wednesday for smuggling 14 endangered tortoises and 25 endangered lizards into Hong Kong earlier this year.\n\nThe 27-year-old man was found to have concealed the animals in two items of clothing and three plastic bottles inside his check-in baggage when he arrived at the Hong Kong International Airport from South Africa via Dubai on March 12.\n\n“Officers of the Agriculture, Fisheries and Conservation Department were summoned to the scene for inspection and found that all the animals were packed in cramped spaces, leaving them unable to move freely and subjecting them to stress and a risk of suffocation,” the AFCD said in a statement.\n\n“There was also no food or water in the baggage.”\n\nThe animals were identified as 14 parrot-beaked tortoises and 25 armadillo girdled lizards – both endangered species.\n\nThe man was charged and convicted of the illegal import of endangered species and cruelty to animals.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T13:35:15.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881798-20261216.htm"
+    },
     {
       "id": "2041db0b73b9de81",
       "title": "All UK families to pay BBC levy, replacing licence fee",
@@ -643,17 +654,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881599-20261215.htm"
-    },
-    {
-      "id": "bb1c60ee1af2b8ba",
-      "title": "eClass system goes offline after 'malicious attack'",
-      "excerpt": "An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some…",
-      "fullText": "An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some campuses issuing notices to say the system is having issues on Tuesday.\n\nSome parents who tried to log in on Tuesday morning were unable to do so, getting instead screen messages stating that the server could not be connected and to try again later.\n\nOne school posted a notice on its website saying the eClass system had a security problem.\n\nThe notice said a malicious attack was found on Monday and that, after further investigation and a risk assessment, more time was needed for security checks and related work in order to safeguard school systems and data.\n\nThe school said it would switch to paper-based roll calls instead of using the system.\n\nOther schools also told parents that the system was down and would be suspended for the whole of Tuesday.\n\nIn response, the Education Bureau said it was highly concerned about the outage, saying it had immediately reached out to the software developer to find out the latest progress.\n\nIt also urged the supplier to carry out a thorough and full investigation of the security loopholes and to report to as well as seek help from government departments immediately when necessary.\n\nThe platform is a commercial service provided by a private organisation that is procured and used by schools according to their own needs, it said.\n\nThe bureau said it is maintaining close communication with schools, reminding them to take urgent measures to plug security loopholes and to activate school-based contingency mechanisms, flexibly using other channels to keep in touch with parents and handle daily school affairs, and to make flexible arrangements where necessary.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T05:47:03.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881586-20261215.htm"
     },
     {
       "id": "66c25daf6d28b843",
