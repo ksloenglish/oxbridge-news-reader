@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T08:30:32.316Z",
-  "checkedAt": "2026-12-16T08:45:18.365Z",
+  "generatedAt": "2026-12-16T09:00:28.552Z",
+  "checkedAt": "2026-12-16T09:00:28.552Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "74d9f76047d9768d",
+      "title": "Govt proposes sweeping privacy law overhaul",
+      "excerpt": "The government has proposed a major overhaul of the Personal Data (Privacy) Ordinance, including mandatory reporting in the case of…",
+      "fullText": "The government has proposed a major overhaul of the Personal Data (Privacy) Ordinance, including mandatory reporting in the case of a breach within 48 hours, direct regulation of data processors and administrative fines of up to HK$8 million.\n\nThe Constitutional and Mainland Affairs Bureau and the Office of the Privacy Commissioner for Personal Data set out six proposed directions in a paper submitted to the Legislative Council's Panel on Constitutional Affairs.\n\nThe moves come amid a sharp rise in data breaches in Hong Kong. The privacy commissioner received 203 breach notifications in 2024, rising to 246 in 2025 and 345 in the first 11 months of 2026.\n\nIt also said some breaches were followed by customers receiving suspected scam calls, showing leaked personal data could be used for \"precision fraud\".\n\nA single breach in October triggered 55 criminal reports involving claimed losses of HK$11 million, the paper said, adding that existing penalties are disproportionate to the risks and damages and lack deterrence.\n\nReporting is currently voluntary, and some data users notified the privacy commissioner and affected parties only days – or in the worst cases, more than four months – after a breach, the paper said.\n\nThe government proposed a mandatory mechanism requiring data users to notify the commissioner and affected subjects within a specified time of becoming aware of a breach, which it suggests should be 48 hours.\n\nData processors would also have to notify data users without undue delay, to meet the 48-hour deadline.\n\nThe government also proposed requiring data users to draw up clear personal data retention policies specifying a maximum retention period or criteria for determining the length of the period, and to inform data subjects of the policy at or before collection.\n\nOfficials also proposed regulating data processors directly.\n\nCurrently, they are only regulated indirectly through contractual requirements imposed by data users.\n\nUnder the government proposal, the privacy commissioner will have the powers to issue practical guidance, conduct inspections and investigations, obtain information, issue enforcement notices and impose fines.\n\nMany large breaches in recent years have involved third-party IT or cloud service providers or outsourcing arrangements, the paper noted, and the mainland, the EU and Singapore already regulate processors directly.\n\nThe proposed overhaul also includes the introduction of administrative fines of up to HK$8 million – or 10 percent of local turnover in the preceding financial year, whichever is lower – for breaching the mandatory reporting requirement or the data protection principles.\n\nIt will be based on the local, rather than global, turnover figure as used in the EU and UK, the paper said.\n\nThe government will also review penalties for other offences, including providing false or misleading information in data access or correction requests and obstructing the commissioner, and will consider adjusting the penalty for failing to comply with an enforcement notice.\n\nAs AI becomes more widespread, the government proposed requiring data users to clearly inform data subjects before collecting their data that it will be used in automated decision-making.\n\nThe government also proposed clarifying the definition of \"personal data\" to cover data relating to an \"identifiable\" person, as well as an \"identified\" person.\n\nThe current definition, drafted before the internet became widespread, does not account for online data such as cookies, geolocation data, IP addresses or mobile device identifiers, which can be used to identify users.\n\nThe proposed raft of measures will be discussed in Legco later and the government said it will proceed with drafting work promptly, with a view to implementing the amendments as soon as possible.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T08:47:48.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881769-20261216.htm"
+    },
     {
       "id": "68d6b6f68c4a5b06",
       "title": "Claims of leaked data for sale are false: HK Electric",
@@ -841,17 +852,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/when-grid-goes-down-how-solar-generators-help-households-produce-own-power"
-    },
-    {
-      "id": "9959deccd3c1e40b",
-      "title": "LCSD vows accountability after venue death",
-      "excerpt": "The Leisure and Cultural Services Department (LCSD) on Monday said it will not outsource responsibility to others when it comes…",
-      "fullText": "The Leisure and Cultural Services Department (LCSD) on Monday said it will not outsource responsibility to others when it comes to venue management, after a 45-year-old man was found dead at one of its facilities last week.\n\nThe man's body was discovered in a toilet cubicle at Sham Shui Po Sports Ground about three days after he went for a run.\n\nSpeaking to reporters at an event, Manda Chan, the department's director, said that as a responsible department, the LCSD had an \"unshirkable responsibility\" for venue management.\n\n\"We will not outsource all responsibility to others. Regarding this incident, we will shoulder our responsibility,\" she said.\n\nChan said the department had immediately improved venue management in light of the issues exposed by the incident, particularly arrangements at closing time.\n\n\"We will not rely solely on outsourced staff to check whether anyone is still inside the toilet. Our own staff will conduct a second inspection to ensure that all users have left the venue before we close it,\" she said.\n\nShe added that if users leave behind personal belongings such as phones, identity cards or wallets, venue staff will now immediately check whether the owner is still on the premises and handle the situation appropriately.\n\nThe department is also conducting a comprehensive review of its venue management guidelines, such as assigning staff to inspect certain facilities and to supervise communication between the LCSD and outsourced workers.\n\nChan said an investigation is under way. If negligence is found among civil servants, it will be handled seriously in accordance with government procedures, and disciplinary action will be taken where necessary.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T13:30:52.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881496-20261214.htm"
     },
     {
       "id": "a77fc3198cdd392e",
