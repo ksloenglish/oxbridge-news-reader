@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T11:00:28.651Z",
-  "checkedAt": "2026-12-17T11:15:22.298Z",
+  "generatedAt": "2026-12-17T11:30:30.658Z",
+  "checkedAt": "2026-12-17T11:30:30.658Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "597e5619f898f85a",
+      "title": "New QMH clinical block to begin services on Jan 11",
+      "excerpt": "The Hospital Authority (HA) said clinical services at Queen Mary Hospital will be moved to its new clinical block starting…",
+      "fullText": "The Hospital Authority (HA) said clinical services at Queen Mary Hospital will be moved to its new clinical block starting from January 11.\n\nA new emergency room at the new facility is expected to open on January 20, while all services at the new building will come into operation by the Lunar New Year, which starts on February 6.\n\nSpeaking to reporters on Thursday, HA chief executive Libby Lee said authorities have completed inspections of the 28 lifts at the building.\n\nFaulty lifts at the new block had delayed the launch of the hospital's clinical services.\n\nLee added that the new facility would become a hub for acute and critical care services on Hong Kong Island.\n\n“Following the opening of the new clinical block, Queen Mary Hospital will become the largest public hospital on Hong Kong Island,” she said.\n\n“The new building features a rooftop helipad, which can enhance the city’s air rescue network for emergency and critically ill patients while strengthening support for patients on outlying islands.\n\n“It reinforces the role of the hospital as a trauma centre.”\n\nWhen there is a major disaster or an incident involving a large number of injured people, the helipad can be used as an emergency landing site for rescue operations, Lee said.\n\nShe also said the new facility would improve treatment for patients who suffer a stroke or chest pain. The HA hopes to cut the time required for patients to receive treatment from 100 minutes to 50 minutes.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T11:12:33.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881919-20261217.htm"
+    },
     {
       "id": "e3d5d92067c506ee",
       "title": "Revamped body to keep focus on grassroots retraining",
@@ -676,17 +687,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881731-20261216.htm"
-    },
-    {
-      "id": "4c85c824b71252b4",
-      "title": "eClass to resume services on Friday",
-      "excerpt": "Online school platform eClass said it expects to resume services on Friday after a cyber attack that it says affected…",
-      "fullText": "Online school platform eClass said it expects to resume services on Friday after a cyber attack that it says affected about 50 schools.\n\neClass said further investigation confirmed the incident involved unauthorised access to data, and that it had contacted the schools concerned directly to explain the situation.\n\nIt issued an apology, saying it fully understood the inconvenience caused by the incident and the suspension of services to schools' daily operations, learning and teaching.\n\nThe company informed schools on Monday that a system had come under a malicious cyber attack, and that it had suspended all services to protect school systems and data.\n\nThe outage has forced schools to fall back on older methods. Andy Li, principal of The Salvation Army Tin Ka Ping School, told an RTHK radio programme that teachers at his school had to revert to using pen and paper to take attendance.\n\nHe said the bigger impact was on home-school communication, with notices being issued on paper rather than over the platform which adds to administrative work.\n\nLi said the platform, which has been in operation for many years, was originally set up to run online administrative systems and now serves as a one-stop shop for school administration, including e-notices, payments, activity sign-ups and internal communications.\n\nThe school principal said the platform mainly holds students' personal data and depending on the school, may also contain learning records, parents' names and contact details and even addresses, as well as teachers' data on student attendance and reports.\n\nHe said some parents had received suspicious calls, with the caller able to name the child's school and class.\n\n\"Scammers have accurate information, which is what worries us most,\" he said, explaining that they can build a convincing story regarding specific children.\n\nLi said schools now use many different e-learning platforms from various providers, and the most important thing is risk management.\n\n\"It's very hard to put all the eggs in one basket. If the system goes down, the impact on the school is big, so schools need to do risk management and have a backup plan in place,\" he said.\n\nHe said it was still unclear whether AI was used in the attack, which could make it very different from the cyber attacks seen before, so schools should carry out risk assessments and minimise the personal data they store.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T02:57:38.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881730-20261216.htm"
     },
     {
       "id": "9b8d5c39deb9f52a",
