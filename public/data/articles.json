@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T09:15:19.743Z",
-  "checkedAt": "2026-12-17T09:30:23.877Z",
+  "generatedAt": "2026-12-17T09:39:19.356Z",
+  "checkedAt": "2026-12-17T09:39:19.356Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -390,6 +390,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/how-stream-safely-while-traveling-holidays"
+    },
+    {
+      "id": "3cae071f34487545",
+      "title": "HK seeks views on TV Codes review",
+      "excerpt": "The Communications Authority today launched a one-month public consultation on its review of the Generic Codes of Practice on Television…",
+      "fullText": "The Communications Authority today launched a one-month public consultation on its review of the Generic Codes of Practice on Television Programme & Advertising Standards (TV Codes).\n\nThe authority has conducted a detailed review of the TV Codes and proposed a package of amendments for public consultation until January 16, 2027.\n\nThe major proposals include introducing new forms of advertising subject to specific conditions, relaxing advertising regulations, and updating family viewing hours.\n\nThey also include formulating guiding principles on the adoption of AI in television broadcast material, as well as replacing prescriptive rules with a principle-based regulatory framework.\n\nThe authority will consider all views received and refine the relevant proposals, aiming to implement the revised TV Codes around mid-2027.\n\nMembers of the public may give their views in writing by email , by fax to 2507 2219, or by mail to the Office of the Communications Authority (Attn: Broadcasting Section 13), 20/F, Wu Chung House, 213 Queen's Road East, Wan Chai, Hong Kong. The authority will also organise focus group discussions to collect views.\n\nThis year’s Policy Address announced that the authority would review the TV Codes to remove barriers and ease restrictions for the broadcasting industry, ensuring that the regulatory regime keeps pace with the times.\n\nThe authority said the review also responds to feedback it received during the licence renewal exercises for domestic free and pay television programme services during 2025 and 2026.\n\nThe feedback included suggestions to relax existing regulatory requirements and refine certain standards to foster the local broadcasting industry’s healthy and sustainable development, provide more diverse and high-quality television programmes for the public, and consolidate Hong Kong's position as a broadcasting hub in the Asia-Pacific region.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261217/20261217_160551_611/images/20261217172248630.jpg",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261217/20261217_160551_611.html"
     },
     {
       "id": "80565e1fa595b4e0",
@@ -1094,17 +1105,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_124322_062.html"
-    },
-    {
-      "id": "e43e00f20cd2e0e8",
-      "title": "WEEE·PARK hit by hack",
-      "excerpt": "The Environmental Protection Department (EPD) announced today that an electrical appliance donation application system at the Waste Electrical and Electronic…",
-      "fullText": "The Environmental Protection Department (EPD) announced today that an electrical appliance donation application system at the Waste Electrical and Electronic Equipment treatment and recycling facility (WEEE·PARK) was hacked, as reported by the facility's contractor yesterday.\n\nPreliminary findings suggest that the incident involves the personal data of about 5,400 applicants – including names, telephone numbers, addresses and partial identity document numbers – as well as the contact details of around 1,300 social workers and staff members of non-governmental organisations who assisted with the applications.\n\nUpon discovering the incident, the contractor immediately suspended system operations and disconnected the relevant computer servers from external networks to prevent further intrusion. The contractor has reported the incident to the Police and the Office of the Privacy Commissioner for Personal Data (PCPD).\n\nThe system concerned is primarily used to collect and process donation applications, through which functional old electrical appliances are refurbished and donated to people or families in need. Developed and owned by the contractor at its own cost, the system is currently under internal testing and is not yet available for public use.\n\nThe EPD said it is deeply concerned about the incident and has promptly instructed the contractor to conduct a detailed investigation and submit a report within seven days. The contractor is making arrangements to inform the affected individuals.\n\nThe EPD will also consult the PCPD in conducting a comprehensive review of the incident with the contractor to further strengthen the security measures for the contractor's computer system and prevent the recurrence of similar incidents.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_112438_838/images/20261215123149955.jpg",
-      "publishedAt": "2026-12-14T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_112438_838.html"
     },
     {
       "id": "ca8c203527907bbb",
