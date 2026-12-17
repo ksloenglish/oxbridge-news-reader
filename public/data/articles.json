@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T13:15:17.692Z",
-  "checkedAt": "2026-12-17T13:30:22.609Z",
+  "generatedAt": "2026-12-17T13:34:53.484Z",
+  "checkedAt": "2026-12-17T13:34:53.484Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 14
+      "articleCount": 15
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 8
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "f0e8d78aea5188b3",
+      "title": "'New Asean HK centre will boost trade'",
+      "excerpt": "Members of the Association of Southeast Asian Nations (Asean) believe Hong Kong's accession to the Regional Comprehensive Economic Partnership (RCEP)…",
+      "fullText": "Members of the Association of Southeast Asian Nations (Asean) believe Hong Kong's accession to the Regional Comprehensive Economic Partnership (RCEP) benefit both sides, its secretary-general Kao Kim Hourn said.\n\nSpeaking at the opening ceremony of the Asean Hong Kong Economic and Trade Centre on Thursday, Kao reiterated his support for Hong Kong to join the RCEP.\n\nKao expressed his hope that the new centre would consolidate existing free trade and investment agreements, support small and medium enterprises, as well as promote trade, investment and exchanges.\n\nHe also said the new platform could draw on the SAR's strengths in finance, trade, innovation and professional services to support Asean’s digital and green transformation.\n\nKao went on to say that Hong Kong could serve as a bridge between the Chinese mainland and Asean to boost exchanges and cooperation in tourism, education and professional fields.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T13:25:38.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881939-20261217.htm"
+    },
     {
       "id": "483af7351930fdda",
       "title": "Evening News on TV32 - Dec 17",
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/myanmar/2026/12/01/myanmar-military-arson-campaign/"
-    },
-    {
-      "id": "b35cd9e05ae375a5",
-      "title": "HKUST med school gets initial nod",
-      "excerpt": "The Government said today it was pleased to note that the Medical Council of Hong Kong has granted conditional provisional…",
-      "fullText": "The Government said today it was pleased to note that the Medical Council of Hong Kong has granted conditional provisional accreditation to the proposed four-year graduate-level entry Bachelor of Medicine and Bachelor of Surgery programme at the Hong Kong University of Science and Technology (HKUST).\n\nSecretary for Health Prof Lo Chung-mau said that obtaining provisional accreditation marks a key step for HKUST in establishing Hong Kong's third medical school. He added that the Government will continue to provide full support to the university in advancing its preparatory work, including the construction of the Medical Education and Research Complex on the Clear Water Bay campus and a facility at the Ngau Tam Mei campus in the San Tin University Town.\n\nHe remarked that the accreditation recognises the outstanding achievements of the HKUST team over the past year in developing the curriculum design, building the school's teaching and research framework, actively recruiting faculty, and carrying out various foundational tasks at full speed.\n\n“I look forward to the new medical school, once established, nurturing healthcare professionals with both clinical competence and a scientific research perspective for Hong Kong, with a view to providing quality medical services for the public,\" Prof Lo said.\n\nMeanwhile, Secretary for Education Choi Yuk-lin stated that establishing the third medical school is an important milestone in the development of higher education in Hong Kong, which will expand training capacity and enhance academic quality, as well as further consolidate the city's position as an international post-secondary education hub.\n\nShe noted that HKUST's medical programme draws on its multidisciplinary strengths in clinical medicine, science, engineering, artificial intelligence, and data science. The Government believes it will complement the two existing institutions, together building a more comprehensive and diversified learning ecosystem while nurturing more outstanding doctors with a global vision, humanistic care, and innovative thinking.\n\nThe Chief Executive in Council approved the establishment of the third medical school in November last year and gave approval in principle for it to be operated by HKUST, with the target of admitting the first cohort of 50 students in the 2028/29 academic year. The Memorandum of Understanding signed between the Government and the university, which came into effect in September this year, sets out a clear framework for the preparatory work.\n\nThe Government said it will continue to closely monitor, through the Task Group on New Medical School and its three working groups, HKUST's implementation of the various preparatory arrangements for the upcoming institution.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_173828_522/images/20261202192050219.jpg",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_173828_522.html"
     }
   ]
 }
