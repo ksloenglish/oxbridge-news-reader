@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T00:00:35.999Z",
-  "checkedAt": "2026-12-17T00:30:18.707Z",
+  "generatedAt": "2026-12-17T00:45:17.053Z",
+  "checkedAt": "2026-12-17T00:45:17.053Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "467daede59427e34",
+      "title": "US Senate passes Chinese car ban through 2042",
+      "excerpt": "The US Senate on Wednesday unanimously passed legislation that would ban Chinese cars until at least 2042 in the United…",
+      "fullText": "The US Senate on Wednesday unanimously passed legislation that would ban Chinese cars until at least 2042 in the United States, the most significant auto legislation in decades.\n\nA change was made to the threshold where minority ownership by Chinese investors would trigger the law's requirements clearing passage. The US House could vote as soon as later on Wednesday on the bill and send it to US President Donald Trump for his signature.\n\nThe legislation would allow the US Commerce Department to extend the ban indefinitely on national security grounds and could effectively keep Chinese vehicles out of the US market, the world's most profitable place to sell cars, for at least a generation.\n\n\"If Chinese vehicles come into the US artificially subsidised, it will be an extinction-level event for this industry,\" said US Senator Elissa Slotkin, a Michigan Democrat.\n\nLegislation approved by the Senate Commerce Committee in July would ban companies with more than 15 percent ownership by Chinese entities from selling vehicles in the US, even if the vehicles were made elsewhere. That measure could have barred sales from Mercedes-Benz, senators said.\n\n⁠The previous version would have applied until 2029 to automakers with 20 percent or more Chinese ownership and as of 2030 would have applied to automakers with 15 percent or more, but ⁠the Commerce Department could waive that provision for specific automakers.\n\nThe revised version would apply until 2029 to automakers with 25 percent or more Chinese ownership and then drop to 20 percent, two sources told Reuters.\n\nMercedes-Benz has just under 20 percent Chinese ownership. State-owned Chinese automaker BAIC Group owns nearly 10 percent of Mercedes-Benz, as does ⁠Chinese automaker Geely's Chair Li Shufu. The automaker has endorsed the bill.\n\nChina said on Saturday it had summoned General Motors and other US automakers over proposed legislation. China said it strongly opposed the US bill and had sought details from the automakers, urging them to help safeguard global automotive supply chains.\n\nTrump said in September he would not oppose Chinese automakers building cars in the United States despite widespread opposition from US lawmakers and car companies. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T00:17:29.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881842-20261217.htm"
+    },
+    {
+      "id": "db3d3104ba7a5aec",
+      "title": "NBA to add expansion teams in Vegas and Seatte: report",
+      "excerpt": "NBA team owners are expected to award expansion teams to Las Vegas and Seattle after hearing presentations from prospective ownership…",
+      "fullText": "NBA team owners are expected to award expansion teams to Las Vegas and Seattle after hearing presentations from prospective ownership groups from those cities, ESPN reported on Wednesday.\n\nCiting unnamed sources, the report said the Las Vegas team is expected to go to Walmart heiress Nancy Walton Laurie and her husband Bill Laurie for US$13 billion – US$10.5 billion for the club plus US$2.5 billion for a new arena.\n\nThe Seattle team is expected to be awarded for US$8 billion to Samantha Holloway, owner of the NHL Seattle Kraken, and play in the same new arena the hockey team calls home.\n\nNBA owners will vote next week to approve to the Las Vegas team with the league working to finalise the Seattle deal into early next year, according to the report.\n\nNBA commissioner Adam Silver said at last Friday's NBA Cup final that \"we have made tremendous progress with both Las Vegas and Seattle... and I'm hopeful that we're ultimately going to be expanding to both of those cities.\"\n\nSilver said the Seattle arena was \"essentially NBA ready\" while he had been looking last week at potential NBA arena sites in Las Vegas for the \"multi-year project\" of site selection, arena design, legal approvals and the start of construction.\n\nThe teams would be targeted to join the NBA for the 2029-30 campaign, Silver said.\n\nThat would give the NBA a total of 32 teams and, with both new teams in the western United States, would require some measure of realignment for balance, with either Memphis or Minnesota moving to the Eastern Conference to have 16 clubs in each conference.\n\nSilver, however, did not rule out a greater shakeup of NBA divisions.\n\n\"It's an opportunity to take a step back and really think about what the best way is to present the competition,\" Silver said.\n\nThe Seattle SuperSonics were added as an NBA expansion team in 1967 and won an NBA title in 1979. They returned to the NBA Finals in 1996 but lost to the Michael Jordan-led Chicago Bulls.\n\nIn 2006, after being unable to obtain assurances of renovation for their home arena, the Sonics' owners sold the club to Oklahoma businessman Clay Bennett for US$350 million.\n\nThe same arena, with renovations, would be the club's new home after being reworked for the expansion NHL Kraken's debut in 2021.\n\nIn April 2008, club owners approved moving the team to Oklahoma City, where it was renamed the Thunder.\n\nIn 2013, a Seattle group made a pitch to relocate the Sacramento Kings to Seattle, but team owners voted against the move and Indian-born businessman Vivek Ranadive saved the club for the California capital.\n\nSilver has said the new Seattle team would take the SuperSonics name and history of the former club with the blessings of Bennett and the Thunder.\n\n\"I don't think there's any opportunity in the history of sports quite like this where you have a multi-generational fan base that already exists. We can all even picture the green and yellow, the SuperSonics name is out there,\" Silver said.\n\n\"I've talked directly to Clay Bennett and Oklahoma City, which is more than willing to return that history to the community and knows that, and strongly feels that, would be the right thing to do,\" Silver said.\n\n\"I'm looking at my basketball operations folks to understand exactly how that works. But yes, the notion is and I've said (Bennett) wants to make that contribution. I think it's important for him as well that the Sonic heritage be kept together.\"\n\nLas Vegas has been a hotbed for clubs with the NHL arriving in 2017, the NFL Raiders relocating from Oakland in 2020 and Major League Baseball's former Oakland A's awaiting the opening of a new Vegas ballpark in 2028. (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T00:07:10.000Z",
+      "source": "RTHK English — Sport",
+      "sourceFeed": "rthk-sport",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881840-20261217.htm"
+    },
     {
       "id": "9723e76da636723a",
       "title": "Liverpool's young guns fire Reds into League Cup semis",
@@ -1239,17 +1261,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881352-20261213.htm"
     },
     {
-      "id": "31b8592d5b23e860",
-      "title": "President Xi Jinping leaves for G20 summit in Miami",
-      "excerpt": "President Xi Jinping left Beijing on Sunday to attend the G20 summit in Miami and meet his US counterpart Donald…",
-      "fullText": "President Xi Jinping left Beijing on Sunday to attend the G20 summit in Miami and meet his US counterpart Donald Trump.\n\nIt would be the fourth meeting in 2026 between the leaders of the world's two biggest economies.\n\nXi's entourage includes Cai Qi, a member of the Standing Committee of the Political Bureau of the Communist Party of China Central Committee, Foreign Minister Wang Yi, and Vice Premier He Lifeng.\n\nThe two leaders will have dinner together on Tuesday night.\n\nIn an editorial published soon after Xi took off from the capital, Xinhua News Agency wrote that the upcoming Miami summit provides the leaders with a precious opportunity to reinvigorate the spirit of solidarity and cooperation.\n\nTrump, meanwhile, has said that Russian president Vladimir Putin would join the G20 summit via video link.\n\n\"President Putin will be working, will be going through Zoom,\" Trump said. (Xinhua/AFP)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T08:18:20.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881354-20261213.htm"
-    },
-    {
       "id": "93f199a1d1008040",
       "title": "Canada, India agree to slash or eliminate most tariffs",
       "excerpt": "India has agreed to buy Canadian crops like lentils and yellow peas up to a certain volume without imposing tariffs…",
@@ -1470,17 +1481,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881090-20261211.htm"
     },
     {
-      "id": "024a9de347d0b7c7",
-      "title": "Nvidia unveils AI chip supply overhaul",
-      "excerpt": "Nvidia chief Jensen Huang pledged on Thursday to overhaul how the US technology giant supplies advanced artificial intelligence systems to…",
-      "fullText": "Nvidia chief Jensen Huang pledged on Thursday to overhaul how the US technology giant supplies advanced artificial intelligence systems to cloud providers, retaining ownership of the equipment to prevent restricted chips from being diverted to China.\n\nThe pledge came in remarks prepared for a closed-door House Intelligence Committee hearing.\n\n\"Let me be clear: we comply with export control laws and we have fully cooperated with the Justice Department... But compliance alone is not enough,\" Huang said in a statement released as he arrived for the hearing.\n\n\"That is why we are making a significant change in how we do business, to stop diversion and better protect our national security.\"\n\nUnder the plan, Nvidia would supply regional cloud providers – companies offering computing power to other businesses – with complete AI computer systems while retaining ownership throughout their working lives.\n\nThe company would conduct periodic physical inspections and deploy technology to verify the identity and location of its graphics processing units, the powerful chips used to run AI applications.\n\nCloud providers would have to disclose their end users and obtain any required US government licenses before granting access. Nvidia would also share intelligence with Washington to help detect unauthorised use.\n\nHuang said the new arrangements would apply immediately to the company's latest Vera Rubin systems offered to regional cloud providers, in coordination with US authorities.\n\n\"A cloud provider cannot resell systems it does not own,\" he said, arguing that the proposed safeguards would have addressed concerns surrounding Singapore-based Megaspeed International.\n\n\"The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it,\" he said.\n\nThe hearing marked Huang's third congressional grilling in little more than a week.\n\nThe billionaire also apologised for his affair with Alice Huang, a former Megaspeed executive who is alleged to have ties to Chinese intelligence by some US officials. Beijing denies the allegations.\n\n\"My affair with Alice Huang was a serious personal mistake. It also reflected poor judgment about security. So did my handling of my devices,\" he said.\n\n\"I have seen no evidence that they were compromised, but that is not the standard.\"\n\nHuang resigned as chief executive on November 12 after the scandal erupted, only to return 11 days later following pressure from US President Donald Trump on Nvidia's board.\n\nHuang left at the end of the session without commenting. (Agencies)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T22:52:38.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881107-20261211.htm"
-    },
-    {
       "id": "821f22609f235f0a",
       "title": "Bougainville independence backers vow to push on after PNG Parliament vote fails",
       "excerpt": "Though some find the outcome disappointing, they urge other supporters to continue to work towards their goal peace",
@@ -1545,17 +1545,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/why-phone-number-key-financial-security"
-    },
-    {
-      "id": "de24c6fc5b80168e",
-      "title": "Fury, Joshua trade insults ahead of heavyweight clash",
-      "excerpt": "Tyson Fury and Anthony Joshua traded insults on Wednesday as the British heavyweight rivals lit the fuse on their long-awaited…",
-      "fullText": "Tyson Fury and Anthony Joshua traded insults on Wednesday as the British heavyweight rivals lit the fuse on their long-awaited bout this weekend.\n\nThe pair, both two-time former world heavyweight champions, will finally meet in the ring at Cardiff's Principality Stadium after more than a decade of wrangling and delays.\n\nThe bout will be staged in the early hours of Saturday morning for the benefit of a US television audience, with the fight being broadcast on Netflix.\n\nThe boxers met in Newport, near the Welsh capital of Cardiff, for a promotional event on Wednesday, where Fury won a coin toss that means he will walk into the ring second.\n\nFury said Joshua was a \"dosser\" during the chaotic event, while his rival accused him of being a \"pantomime freak\".\n\n\"We're here for a fight,\" said Joshua. \"It is all going to get answered on Saturday morning. I know he is not taking me light and I am not taking him light either.\"\n\nJoshua, 37, and Fury, 38, have both been beaten twice by Ukraine's former undisputed world champion Oleksandr Usyk, but that has not dampened interest in the showdown.\n\n\"Let this be something that goes down in history,\" Joshua said.\n\nIt was a feisty precursor to the fight, with both boxers interrupting each other and promoters Frank Warren and Eddie Hearn also involved in a more antagonistic press conference than the previous events to hype the bout.\n\n\"I'm on a roll here. I've just won the coin toss for the ring walk, I've got top billing and I'm definitely knocking him spark out,\" Fury said.\n\n\"A man like you can never beat a man like me.\"\n\nJoshua replied: \"Poor guy. This guy is a clown, trust me. Look at him. A pantomime freak. He belongs in a circus.\"\n\nHe also forecast he would knock Fury out – something that has never happened to the 'Gypsy King' in 39 fights as a professional.\n\n\"I'm going to set it up and wait for him to make his little mistakes and ice him out,\" said Joshua.\n\nFury said all his previous opponents had failed to knock him out and insisted he was the prime drawcard that had attracted Netflix, before accusing 2012 Olympic champion Joshua of lacking patriotism.\n\n\"I brought Netflix to here,\" insisted Fury.\n\n\"Welcome to the Tyson Fury show. You represent Britain? Why do you live in Dubai? Why have you moved to Dubai? The poster boy has moved out of the country. I live in the British Isles.\n\nFor all the hype, there is a feeling among many that the duo's best days are behind them.\n\nJoshua survived a pair of first-round knockdowns to beat the unheralded Kristian Prenga in his last fight in July – his first bout since being involved in a car crash in Nigeria last December which killed two of his close friends.\n\nAnd there were few definitive conclusions to be drawn from Fury's defeat of 46-year-old Mariusz Wach in Thailand in his most recent bout in July. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T23:57:32.000Z",
-      "source": "RTHK English — Sport",
-      "sourceFeed": "rthk-sport",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1880972-20261210.htm"
     },
     {
       "id": "1086f11ad31dc4fd",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/11/30/north-korea-songdowon-childrens-camp-sanctions/"
+    },
+    {
+      "id": "8ad665a1d0cb1424",
+      "title": "Taiwan’s local elections send mixed signals on China",
+      "excerpt": "The ruling DPP party makes gains in opposition strongholds, but the KMT retains control of the populous north.",
+      "fullText": "Taiwan’s local elections on Saturday delivered setbacks for its China-friendly opposition party in a result that signaled growing resistance to Beijing’s political influence, observers told Radio Free Asia. But the elections fell short of delivering a decisive shift in the island’s political landscape.\nThe ruling Democratic Progressive Party, or DPP, reclaimed several traditional opposition strongholds, including the central city of Taichung, and significantly narrowed the winning margins of the Kuomintang, or KMT, which retained parts of northern Taiwan.\nThe opposition party’s setbacks reflect growing anxiety among younger voters over the party’s direction under Chairwoman Cheng Li-wun, Chinese democracy activist Wang Dan, who previously lived in Taiwan, told RFA Mandarin. He characterized Cheng’s approach as favoring accelerated unification with China, saying it had generated unease that helped mobilize voters.\nHe said that pressure from Beijing on the KMT to move closer to China could ultimately prove counterproductive, with the political energy generated by such concerns potentially carrying over into the 2028 presidential election, when Taiwan’s relationship with China is expected to again be a central issue.\nTaipei Mayor Chiang Wan-an of the opposition Kuomintang stands onstage at his campaign headquarters after winning the mayoral race in local elections, in Taipei, Taiwan Nov. 28, 2026.\n(Yu Chih Wei/Reuters) Despite the KMT’s setbacks, the opposition party retained control of Taipei, New Taipei, Keelung and Taoyuan, four northern cities that combined are home to about 9.16 million people, or nearly 40% of Taiwan’s population\nKMT loses ground but retains control of populous north\nTaiwan’s two major political parties differ significantly in their approach to Beijing. The DPP emphasizes Taiwan’s sovereignty and distinct identity, while the KMT traditionally favors closer economic ties and dialogue with China.\nSaturday’s results marked a reversal of fortunes for the DPP, which suffered a heavy defeat in the 2022 local elections, and exposed vulnerabilities in areas long considered KMT strongholds.\nIn New Taipei, governed by the KMT for more than two decades, the gap between the two parties narrowed to about three percentage points from nearly 25 points four years ago.\nThe biggest upset came in Taichung, Taiwan’s second-most-populous city, where DPP candidate Ho Hsin-chun defeated Deputy Legislative Speaker Johnny Chiang of the KMT, reversing a substantial opposition victory in 2022.\nTaiwan's President Lai Ching-te embraces Democratic Progressive Party Taipei mayoral candidate Puma Shen on stage after Shen lost the Taipei mayoral election in Taipei, Taiwan, Nov. 28, 2026.\n(Ann Wang/Reuters) The DPP also reclaimed several counties previously controlled by the KMT, including Yilan and Hsinchu in the north and Changhua in the west.\nBut the outcome in Taipei – arguably the most politically symbolic contest of the elections, where DPP candidate Puma Shen failed to unseat Mayor Chiang Wan-an – was a reminder of the KMT’s enduring electoral strength.\nChiang secured re-election with more than half the vote, defeating Shen, a prominent researcher of Chinese influence operations and disinformation who had attracted considerable attention through his unconventional campaign.\nGrassroots activism reshapes political participation\nDespite his defeat, Shen’s campaign emerged as one of the defining features of the election, offering a potential model for political mobilization ahead of 2028.\nShen secured nearly 46% of the vote in a city traditionally dominated by the KMT, drawing support through a grassroots movement that emphasized direct citizen participation in policymaking.\nSupporters of Taipei Mayor Chiang Wan-an of the opposition Kuomintang cheer as they wait for the results of local elections at his campaign headquarters in Taipei, Taiwan Nov. 28, 2026.\n(Yu Chih Wei/Reuters) His campaign used public forums, online platforms and interactive policy discussions to gather voters’ ideas and concerns, moving beyond conventional party-led campaigning.\nChen Fang-yu, an associate professor of political science at Soochow University in Taiwan, told RFA Mandarin that the approach represented a new form of political participation by giving ordinary citizens greater opportunities to shape public policy discussions.\nHsiao Yi-ching, director of the Election Study Center at Taipei’s National Chengchi University, also told RFA Mandarin that the momentum generated by Shen’s campaign had helped narrow the electoral divide in Taipei and its surrounding city of New Taipei, even if it fell short of overturning KMT rule.\nMeanwhile, Wang said the movement also carried significance beyond Taiwan, offering encouragement to Chinese democracy advocates overseas by demonstrating that democracy thrives in Taiwan, countering Beijing’s assertions that democratic ideals are incompatible with Chinese culture.\nBeijing signals no change in its Taiwan strategy\nChina’s Taiwan Affairs Office said on Sunday that changes in the island’s political landscape would not alter the “historical inevitability” of unification.\nBeijing pledged to deepen cross-strait economic and social exchanges while opposing Taiwanese independence and external interference.\nChina claims Taiwan as part of its territory and has never renounced the use of force to bring the island under its control. Taiwan’s government rejects Beijing’s sovereignty claims.\nSupporters of Democratic Progressive Party Taipei mayoral candidate Puma Shen chant slogans after polls closed in local elections in Taipei, Taiwan, Nov. 28, 2026.\n(Ann Wang/Reuters) Chinese political commentator Gongzi Shen, who was in Taiwan observing the elections, said Beijing’s long-term objectives would remain unchanged regardless of which party prevailed.\n“No matter who wins or loses, their overall strategy toward Taiwan will not change,” he told RFA Mandarin.\nVeteran journalist Li Su said Beijing could seek to strengthen economic engagement with Taiwanese municipalities, particularly Taipei, while warning that expanded exchanges could also create opportunities for political influence.\nAn inconclusive bellwether for 2028\nThough the DPP made major gains, the KMT still held onto the northern population centers, a result that stopped short of delivering an unequivocal political rebuke to those advocating closer ties with Beijing.\nStill, the elections highlighted two competing political developments: the DPP’s ability to make inroads into traditional opposition territory and the KMT’s resilience in some of Taiwan’s most populous and economically important cities.\nThe results also demonstrated the emergence of new forms of political participation that could influence how both parties approach the next presidential campaign.\nElection workers count ballots after voting closed in local elections in Taipei, Taiwan, Nov. 28, 2026.\n(Ann Wang/Reuters) Despite the fiercely contested race in Taipei, both mayoral candidates used their election-night speeches to emphasize respect for democratic institutions and the outcome of the vote.\nThe DPP’s Shen urged supporters to accept the results and refrain from spreading misinformation.\n“We can lose an election, but we must not lose Taiwan’s democracy,” he said.\nThe KMT’s Chiang, meanwhile, paid tribute to his opponent and his supporters, acknowledging their contribution to public debate.\n“Together, we have completed a great celebration of democracy,” Chiang said.\nEdited by Taejun Kang and Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/F7PTXKAFDRFTVD3MKK3JM4BQDQ.JPG?auth=75e1a149ce9781c6931392224a69ce48e2f7227688c8b4fbf3e90c6ed6d6b317&smart=true&width=1500",
+      "publishedAt": "2026-11-30T18:45:56.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/china/2026/11/30/taiwan-local-election-mixed-signals-china/"
     }
   ]
 }
