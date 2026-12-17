@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T04:45:16.022Z",
-  "checkedAt": "2026-12-17T04:45:16.022Z",
+  "generatedAt": "2026-12-17T05:00:23.576Z",
+  "checkedAt": "2026-12-17T05:00:23.576Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -313,6 +313,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/how-stream-safely-while-traveling-holidays"
+    },
+    {
+      "id": "80565e1fa595b4e0",
+      "title": "GD care home scheme adds 7 sites",
+      "excerpt": "Seven additional residential care homes for the elderly (RCHEs) will join the Residential Care Services Scheme in Guangdong to provide…",
+      "fullText": "Seven additional residential care homes for the elderly (RCHEs) will join the Residential Care Services Scheme in Guangdong to provide subsidised residential care places for eligible seniors starting December 28.\n\nThese homes are located in Guangzhou, Foshan, Shenzhen, Zhaoqing, Huizhou and Jiangmen.\n\nWith the addition of the seven homes, the scheme will now include 36 RCHEs, offering more choices to older adults from Hong Kong who wish to retire in the Greater Bay Area.\n\nClick here for details on the Residential Care Services Scheme in Guangdong.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261217/20261217_120333_080/images/20261217123022187.jpg",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261217/20261217_120333_080.html"
     },
     {
       "id": "d003277d288be4d2",
@@ -1039,17 +1050,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_163244_343.html"
-    },
-    {
-      "id": "8938cc19f5908efb",
-      "title": "Non-local firms, startups hit record",
-      "excerpt": "The number of non-local companies in Hong Kong – those with Mainland or overseas parent firms – increased to 11,810…",
-      "fullText": "The number of non-local companies in Hong Kong – those with Mainland or overseas parent firms – increased to 11,810, while the number of local startups rose to 5,654, both reaching record highs.\n\nThe Government announced today the results of the 2026 Annual Survey of Companies in Hong Kong with Parent Companies Located outside Hong Kong and the 2026 Startup Survey.\n\nIt highlighted that the findings demonstrate how global enterprises' investment sentiment towards Hong Kong continues to grow and that they hold strong confidence in the local business outlook.\n\nHong Kong's First Five-Year Plan calls for stepped-up efforts to attract businesses and investment while advancing industry development at full steam.\n\nSecretary for Commerce & Economic Development Algernon Yau said that amid complex and volatile geopolitics and shifting economic and trade landscapes, Hong Kong has leveraged its unique advantages as a “super connector” and “super value-adder”, with the number of non-local companies recording a year-on-year increase of about 7% in the inaugural year of the Five-Year Plan.\n\nHe pointed out that this is an encouraging result, exceeding the anticipatory indicator of an average annual growth of around 4 to 5% set out in the plan.\n\nHe emphasised that having more enterprises establish a presence in Hong Kong will inject fresh impetus into economic development and further enhance the city's international competitiveness.\n\nMr Yau also noted that the Government will strengthen Hong Kong's role as a two-way investment platform to attract more overseas and Mainland enterprises to set up operations locally. Key measures include offering preferential policy packages to draw high-value-added industries, stepping up efforts to assist Mainland firms in going global via the city, accelerating investment promotion work for the Northern Metropolis, and continuing to deepen engagement in traditional markets while proactively exploring emerging ones.\n\n“These efforts will drive Hong Kong's high-quality economic development and consolidate and enhance its important status as an international trade centre and investment hub,” he said.\n\nAnalysed by the location of the parent company, the Mainland ranked first with 3,530 non-local companies in Hong Kong, followed by the US with 1,640, Japan with 1,550, the UK with 780 and Singapore with 680.\n\nThe major lines of business for these enterprises are mostly import/export trade, wholesale and retail, followed by financing and banking, and professional, business and education services.\n\nAll the non-local companies employed 522,000 people, representing a year-on-year increase of about 3%.\n\nAs for startups, the findings show that Hong Kong's entrepreneurial ecosystem continues to demonstrate strong momentum, with the total tally rising by 8% year on year to a record high of 5,654 in 2026.\n\nOver the past five years, the number of startups has grown by 42%, while their total workforce reached 20,618, up 38%. These ventures span a wide range of sectors, led by financial technology and information, computer and technology.\n\nMr Yau said the sustained growth of Hong Kong's startup community will help energise the economy and bolster its resilience, adding that the Government will continue to support the development of local ventures and strengthen the city's innovation and technology ecosystem.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_101523_055/images/20261215123233349.jpg",
-      "publishedAt": "2026-12-14T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_101523_055.html"
     },
     {
       "id": "e0197aa30321bc32",
