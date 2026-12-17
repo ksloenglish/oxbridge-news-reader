@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T02:15:44.110Z",
-  "checkedAt": "2026-12-17T02:30:21.359Z",
+  "generatedAt": "2026-12-17T02:44:33.416Z",
+  "checkedAt": "2026-12-17T02:44:33.416Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "2e93c6f7368ba3f1",
+      "title": "HK stocks slip as US gains lift rest of region",
+      "excerpt": "Stocks rose at the start of trading in Asia on Thursday as a rally in US equities overnight lifted regional…",
+      "fullText": "Stocks rose at the start of trading in Asia on Thursday as a rally in US equities overnight lifted regional shares, as traders counted down to several expected interest rate hikes from global central banks.\n\nIn Hong Kong, the benchmark Hang Seng Index started trading for the day down 114 points, or 0.52 percent, at 21,842.\n\nThe tech index slipped nine points, or 0.27 percent, to 3,547 while the China Enterprises Index fell 30 points, or 0.4 percent, to 7,457.\n\nUp north, the benchmark Shanghai Composite Index opened up five points, or 0.15 percent, at 3,627.\n\nThe Shenzhen Component Index was 47 points, or 0.44 percent, higher at 10,853 while the ChiNext Index was up 15 points, or 0.67 percent, at 2,375.\n\nIn Tokyo, the Nikkei opened 492 points, or 0.84 percent, higher at 58,525 before piling on the gains to be 1,421 points up at one stage before noon.\n\nIn Seoul, the Kospi started 152 points, or 3.02 percent, up at 5,192 before pulling back to be 94 points higher at one stage before lunch.\n\n\"The bounce on Wall Street ought to support beleaguered Asian stock markets today, which have been weighed down by the deflating AI trade,\" said Kyle Rodda, senior market analyst at Capital.com in Melbourne.\n\n\"The markets are far from out of the woods yet,\" he added. \"There’s not been the sort of circuit-breaker – a story to really flip or shift the narrative – you’d typically expect to turn the trend.\"\n\nThe opening market gains came ahead of interest rate decisions by the European Central Bank and the Bank of England later.\n\nBoth are expected to hike interest rates by 25 basis points, though the UK central bank's decision is more uncertain after Wednesday's inflation data fell below estimates, while the European decision is seen as a lock. (Agencies)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T02:35:45.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881861-20261217.htm"
+    },
     {
       "id": "cb5810ce818a3677",
       "title": "Stolen Nvidia chips seized after police freeway chase",
@@ -1479,17 +1490,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881089-20261211.htm"
-    },
-    {
-      "id": "ecf4d8a8052ae7e5",
-      "title": "US consumer inflation slows in November, as expected",
-      "excerpt": "US consumer inflation slowed slightly in November compared to the previous month, government data released on Thursday showed, in line…",
-      "fullText": "US consumer inflation slowed slightly in November compared to the previous month, government data released on Thursday showed, in line with analyst expectations.\n\nThe consumer price index (CPI) for November decreased by 0.1 percent compared to the previous month, data from the Bureau of Labour Statistics (BLS) showed, with the year-on-year figure coming in at 3.7 percent.\n\nOctober's data did not feature a year-on-year figure because there was no report a year earlier due to a government shutdown.\n\nNovember's CPI data shows a slowing in price increases but inflation remains well above the US Federal Reserve's long-term two-percent target.\n\nUS households and businesses have been battered by years of higher-than-target inflation, with consumer prices up more than 30 percent since the start of the pandemic almost seven years ago.\n\nThe new data showed a 4.6 percent drop in energy prices from the preceding month, in line with falling global oil and natural gas prices.\n\nEnergy prices remain above the levels seen before US President Donald Trump launched the war on Iran, which has plunged the Middle East into violence and sent oil and gas prices skyrocketing.\n\nYear-on-year, energy prices are up 13.9 percent, the data showed.\n\nFood prices remain a concern for households, and the data showed grocery prices were up 3.1 percent year-on-year.\n\nThe US Federal Reserve on Wednesday raised interest rates for the second time this year as it seeks to claw inflation back to its two-percent target.\n\nThe Fed's preferred inflation gauge, based on the Personal Consumption Expenditures (PCE) index, hit a three-year high of 3.8 percent in October. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T23:13:58.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881090-20261211.htm"
     },
     {
       "id": "821f22609f235f0a",
