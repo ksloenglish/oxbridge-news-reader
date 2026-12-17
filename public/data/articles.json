@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T08:00:24.722Z",
-  "checkedAt": "2026-12-17T08:00:24.722Z",
+  "generatedAt": "2026-12-17T08:15:17.886Z",
+  "checkedAt": "2026-12-17T08:15:17.886Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "rthk-world",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "3ca1c5053ca3d9b4",
+      "title": "China sets up hubs to monitor spacecrafts",
+      "excerpt": "China has recently put into operation a national space security emergency response and control centre as well as a national…",
+      "fullText": "China has recently put into operation a national space security emergency response and control centre as well as a national space object surveillance centre.\n\nThe former is primarily responsible for supervising the safety of Chinese craft's space activities and coordinating responses to space security incidents.\n\nThe latter is mainly responsible for work related to space object surveillance.\n\nIn the next phase, the two centres will remain committed to the vision of building a community with a shared future for mankind in outer space.\n\nThey will carry out space exchanges and cooperation with other countries, improve the effectiveness of crisis management and overall governance in outer space, coordinate the planning and allocation of spectrum and orbital resources for spacecraft, and strengthen the integration of space situational awareness resources, contributing to the nation's efforts in the peaceful exploration and utilisation of outer space.\n\nChina attaches great importance to outer space security governance.\n\nIt has established coordination and liaison channels with more than 20 major spacefaring countries and international space organisations and institutions for spacecraft collision avoidance.\n\nThe nation has also worked with foreign partners to successfully carry out more than 200 collision-avoidance coordination operations, making tangible contributions to the safe and stable operation of in-orbit spacecraft. (Xinhua)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T08:02:43.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881891-20261217.htm"
+    },
+    {
+      "id": "a8ce9bc8954c3ca5",
+      "title": "YouTube star IShowSpeed expected to make HK return",
+      "excerpt": "American YouTube star and streamer IShowSpeed is expected to return to Hong Kong as part of his second Asian tour…",
+      "fullText": "American YouTube star and streamer IShowSpeed is expected to return to Hong Kong as part of his second Asian tour, with the Tourism Board confirming that it is aware of the visit.\n\nDarren Watkins Jr, known online as IShowSpeed, has more than 63 million YouTube subscribers.\n\nHe released a trailer on December 4 announcing his return to Asia, following his previous tour last year.\n\nHis second Asian tour began on December 7 and takes him to 13 countries and regions, including China, Singapore, Japan and South Korea.\n\nA livestream is scheduled to begin at noon on Friday, and media reports say he is expected to visit Hong Kong that day.\n\nHis recent YouTube livestream showed that the 21-year-old is currently in Chongqing.\n\nResponding to media enquiries, the Tourism Board said it is aware that IShowSpeed will visit Hong Kong to film a programme.\n\nAt the request of the Youtuber's production team, the board helped contact the operators of the relevant filming locations to facilitate filming-permit applications and discussions on venue arrangements.\n\nIt also provided suggestions and information on how the programme could showcase the SAR’s unique features.\n\nThe board stressed, however, that the production team decides the final content of the programme.\n\nDuring his first visit in April 2025, IShowSpeed livestreamed for almost 10 hours across Hong Kong Island and Kowloon, visiting spots including Ocean Park, Temple Street Night Market and the Canal Road Flyover in Wan Chai.\n\nThe stream drew more than 11 million views.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T07:56:45.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881893-20261217.htm"
+    },
     {
       "id": "1b159e14a8a07fcf",
       "title": "AI welfare push to comply with privacy laws: Chris Sun",
@@ -865,17 +887,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881623-20261215.htm"
     },
     {
-      "id": "2485e36d164475cc",
-      "title": "'Employees should receive a four-percent raise'",
-      "excerpt": "A survey by one of the largest trade unions in Hong Kong on Tuesday recommended an average pay rise of…",
-      "fullText": "A survey by one of the largest trade unions in Hong Kong on Tuesday recommended an average pay rise of at least four percent for workers, slightly higher than 3.5 percent a year earlier.\n\nThe survey, conducted by the Federation of Hong Kong & Kowloon Labour Unions between June and September this year, collected data from 1,080 workers.\n\nThe federation’s chairman Lam Chun-sing said the recommendation was made in view of a rising consumer price index and economic growth after weighing a basket of factors.\n\nHe said that the consumer price index has continued to rise steadily, with electricity, gas and water up by 12.7 percent year on year, miscellaneous services up by five percent, and transport increasing by 4.5 percent in October.\n\n\"As you can see in the price index, some of the items, for example, the transportation costs is much higher than four percent or five percent,\" Lam said.\n\n\"We hope that a salary increase by four percent that not only to catch up the inflation rate, but can improve the living standards of the employees.\"\n\nHe also noted wide variations across sectors, with transport recording the strongest average pay rise of 3.05 percent for 2025-26, while services saw an increase of 1.28 percent and catering was up only 0.43 percent.\n\nWith Hong Kong's economy growing by 5.1 percent in the first three quarters of this year and full-year growth forecast at 4.8 percent, Lam said he expects pay conditions in the private sector to improve further so workers can share the “fruits of economic success”.\n\nThe union also urged the government and business sector to step up targeted AI training and productivity support to foster a virtuous cycle of economic transformation and better pay.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T08:58:46.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881618-20261215.htm"
-    },
-    {
       "id": "71409ae6c1ece495",
       "title": "International commerce chamber set on HK finance hub",
       "excerpt": "The world's largest business organisation, representing more than 45 million companies across over 170 countries, is set to establish a…",
@@ -1228,17 +1239,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881397-20261214.htm"
     },
     {
-      "id": "ad6311cfa82009f5",
-      "title": "President Xi arrives in Miami for G20 summit",
-      "excerpt": "President Xi Jinping on Sunday arrived in Florida for the G20 summit hosted by Donald Trump. This marks President Xi's…",
-      "fullText": "President Xi Jinping on Sunday arrived in Florida for the G20 summit hosted by Donald Trump.\n\nThis marks President Xi's second visit to the United States this year and 12th attendance at the G20 summit since 2013.\n\nDuring Xi's previous visit in September, the two leaders agreed to support each other in hosting the Apec Economic Leaders' Meeting and the G20 Summit. When China held the Apec meeting in November, Trump attended the event.\n\nTrade tensions and the intractable Ukraine conflict likely to top the agenda in Florida.\n\nWeakened at home by the Democratic rout of his Republican party in the US midterms, President Trump is seeking to show he is still a force to be reckoned with on the world stage.\n\nBut hopes for a breakthrough on Russia's war in Ukraine have receded since the US leader admitted that Russian President Vladimir Putin would not be coming to the talks at a Trump-owned golf resort in Florida.\n\nInstead, the Russian leader \"will be going through Zoom,\" Trump told reporters on the tarmac of his namesake airport in West Palm Beach on Saturday night.\n\nHundreds of supporters lined the streets near the airport with red banners to welcome Xi, whom Trump will host for a separate dinner after the summit closes.\n\nMexican President Claudia Sheinbaum arrived on a commercial flight, and was welcomed by supporters at the airport.\n\nPutin has not attended a meeting of the Group of 20 leading economies in person since 2019.\n\nUkrainian President Volodymyr Zelensky has notably not been invited, with Trump telling reporters that he \"is not a member of the G20... there's a difference.\"\n\nThe US leader said on Friday he had negotiated two holiday truces in the conflict.\n\nZelensky said on Sunday world leaders \"must not forget who the aggressor really is,\" referring to Russia.\n\n\"It is important that our partners do not forget this obvious truth when deciding whether to support Ukraine.\"\n\nTrump is hosting the G20 at his National Doral club, where visiting leaders will be able to see a supersized golden statue of the 80-year-old that was installed this year.\n\nThe choice of venue has sparked accusations of a conflict of interest between the presidency and billionaire Trump's family businesses. Several foreign delegations have opted not to stay there.\n\nUS officials have been playing down Trump's \"small bilateral dinner\" with Xi at the end of the G20 on Tuesday.\n\n\"The two leaders will continue to set the tone for a fair and reciprocal economic relationship,\" said White House Deputy Press Secretary Anna Kelly, adding that \"we are not expecting any announcements from this event.\"\n\nTheir fourth meeting of the year could pave the way for an extension of a trade truce between the world's two largest economies.\n\nBut specific issues, including the scandal engulfing AI chip giant Nvidia, are unlikely to be discussed, US officials said.\n\nTrump, who has declared a \"Golden Age of America\" despite voter anger over the cost of living, is keen to use the US-hosted summit to focus on the world economy.\n\nHowever, the turbulent global situation will loom over leaders amid the chandeliers and gold decor at Doral.\n\nTrump is expected to discuss the Ukraine war with G20 leaders.\n\n\"The president's working very hard to help get a conclusion to that war,\" a senior US official told reporters.\n\nTrump will sign a trade deal with Vietnam and there is a \"good chance\" of a US deal with India, although agreements with Mexico and Canada are not expected.\n\nThe Iran war will also cast a shadow over the summit.\n\nSaudi Arabia's Crown Prince Mohammed bin Salman, whose country is a G20 member, cancelled plans to travel to Miami as his country faces near-daily attacks by Iran-backed Houthis.\n\nTrump is set to host the traditional summit dinner on Monday night at his Mar-a-Lago seaside home-and-club in Palm Beach, which is 110 kilometres up the coast from Doral, prompting major road closures.\n\n\"There's going to be a big, long family-like table where people are going to speak,\" a US official said. (Xinhua/AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T22:26:11.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881391-20261214.htm"
-    },
-    {
       "id": "73db97dc3c1b0668",
       "title": "G20 in Miami: Beyond the Trump-Xi trade talks, what is at stake for Asia?",
       "excerpt": "Trump and Xi meet amid an expiring trade truce, regional tensions and appeals from Tibetan rights groups.",
@@ -1292,17 +1292,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/ai-photo-matching-reunites-lost-cat-8-days"
-    },
-    {
-      "id": "4d0934c0657bc375",
-      "title": "More space missions for HKers in future: tech chief",
-      "excerpt": "Technology minister Sun Dong on Sunday said more astronauts from the two SARs could have the opportunity to join the…",
-      "fullText": "Technology minister Sun Dong on Sunday said more astronauts from the two SARs could have the opportunity to join the nation's space missions, as the aerospace industry advances and strengthens international cooperation.\n\nSun's comments came after Hong Kong astronaut Lai Ka-ying completed her mission on the nation's Tiangong space station in late November.\n\nSpeaking on a television programme, Sun said that Lai is currently undergoing quarantine medical checks and health recovery.\n\nHe noted that authorities are maintaining close contact with the mainland, and did not rule out the possibility of Lai returning to Hong Kong next year.\n\n\"I believe that in the future, as our nation's space programme continues to advance – especially as it becomes more open and places greater emphasis on international cooperation – there will definitely be opportunities for the nation to select astronauts from the Hong Kong and Macau regions again,\" he said.\n\n\"I also hope that many of our young people in Hong Kong will get ready to join our nation's space industry in the future.\"\n\nMeanwhile, Sun pointed out on his online blog that two pilot production lines had successfully launched at the Hong Kong Microelectronics Research and Development Institute over the past week.\n\nHe said the institute's pilot lines are expected to handle over 50 project trial production requests annually, covering research and development, small-scale trials, pilot runs, and low-volume production.\n\nSun also said that prior to the launch of the pilot lines, the institute had already secured industry cooperation agreements worth tens of millions of dollars, demonstrating market demand for pilot services.\n\nHe said that the launch of the pilot lines will enable a new collaborative model that leverages Hong Kong’s alignment with international markets and standards alongside the Greater Bay Area's comprehensive supply chain.\n\nThe minister said this would allow the two regions to achieve coordinated development in the semiconductor sector.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T08:33:23.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881352-20261213.htm"
     },
     {
       "id": "93f199a1d1008040",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_173828_522.html"
+    },
+    {
+      "id": "2903e76b2f67296e",
+      "title": "North Korea unveils AI chatbot, but puts ideological control before innovation",
+      "excerpt": "Pyongyang’s answer to ChatGPT limits questions to science and technology, barring political and social topics.",
+      "fullText": "A recently unveiled North Korean AI chatbot, appears to reflect Pyongyang’s ambitions not only to demonstrate technological prowess but also to satisfy its citizens’ growing appetite for information without compromising the government’s tight grip on knowledge, a South Korean expert told Radio Free Asia.\nNorth Korea’s answer to ChatGPT offers its citizens a glimpse of generative artificial intelligence but with a distinctly North Korean caveat: asking questions about politics or society is prohibited, and users are warned they will bear responsibility for violating the rules.\nThe chatbot, called “Fountain of Wisdom,” was featured for the first time this month on Ryongnamsan TV, a North Korean educational television channel, drawing attention to the isolated country’s progress in developing AI technology despite international sanctions and limited computing infrastructure.\nWhile North Korea reportedly developed the chatbot domestically, little is known about the technology underpinning it, the data used to train it or the accuracy of its responses.\n“There is also an intention to meet residents’ demand for knowledge to a certain extent while satisfying their curiosity about outside information within the boundaries permitted by the regime,” Minjung Kim, head of the Center for Advanced Technology Strategy at South Korea’s Institute for National Security Strategy, told RFA Korean.\n“The calculation is to channel residents’ curiosity into a government-controlled outlet before it spills over into external media.”\nA screenshot of North Korea’s artificial intelligence AI chatbot, Spring of Wisdom. A notice at the bottom of the screen instructs users to ask only questions related to science and technology and refrain from asking social, political or inappropriate questions.\n(Ryongnamsan TV) Overcoming technological barriers\nDespite international restrictions on North Korea’s access to advanced semiconductors, developing a generative AI chatbot does not necessarily require sophisticated domestic computing infrastructure, Kim said.\nTraining a large language model from scratch typically requires tens of thousands of high-performance chips, substantial financial resources and specialist personnel. But the growing availability of freely accessible AI models has significantly lowered barriers to entry.\nSince 2023, companies including Meta, Google and China’s Alibaba have made models such as Llama, Gemma and Qwen publicly available, allowing developers to adapt existing technology without undertaking the costly initial training process.\nKnown as open-weight models, they contain billions of numerical parameters representing knowledge acquired during training and can operate without an internet connection once downloaded.\n“Those who obtain these files only need to conduct additional training using their own language and data, and this stage can be handled with just a few older-generation chips,” Kim said. “Although export controls on North Korea prevent high-performance semiconductors from crossing its borders, these publicly available models can carry the results achieved using tens of thousands of chips across borders in a single file.”\nNorth Korean researchers have been studying and adapting foreign AI technologies for years, according to Kim’s analysis of academic papers published in international journals.\nIn June, researchers at North Korea’s State Academy of Sciences published a paper detailing how they had developed a scaled-down version of OpenAI’s GPT-2 architecture, trained it on Korean-language data and incorporated it into a handwriting recognition system.\nWhile such research does not establish that North Korea downloaded and used OpenAI’s model weights or developed its chatbot using foreign technology, it offers clues about the possible technological foundations of Fountain of Wisdom, Kim said.\nArtificial intelligence behind a firewall\nWhat distinguishes North Korea’s chatbot from its international counterparts is the extent to which its use is restricted.\nInstructions displayed on its interface require users to submit only questions related to science and technology. Political, social and what North Korea describes as “uncultured” questions are prohibited.\nThe latter term is consistent with language used in North Korea’s draconian law against reactionary thought and culture, which targets behavior and cultural influences deemed contrary to socialist values.\nThe chatbot also incorporates a screening mechanism that determines whether a question seeks prohibited knowledge before generating a response, Kim said.\nThe introduction of the chatbot follows the growing popularity of domestically developed mobile applications and digital services in Pyongyang, where residents increasingly use smartphones and other portable devices.\nExpanding access to such services under strict government supervision could help ease public dissatisfaction while reinforcing loyalty to the regime, Kim said.\nBut she questioned whether the chatbot’s technological capabilities matched Pyongyang’s apparent desire to showcase its achievements.\nIts developers, Kim Il Sung University’s Artificial Intelligence Technology Research Institute and Pyongyang-based information technology company Pureun Haneul Trading Company, were recognized among the country’s 10 leading IT enterprises at a national technology exhibition this year.\nThe chatbot itself, however, was absent from the exhibition’s list of the 10 best IT products.\nNorth Korea also faces constraints ranging from outdated computing equipment to unreliable electricity supplies, limiting its ability to operate large language models continuously.\n“At this stage, Fountain of Wisdom appears to be more of a propaganda tool intended to demonstrate to the outside world that North Korea has not fallen behind in the AI era than tangible evidence of its technological capabilities,” Kim said.\nStudents listen to a presentation on North Korea’s artificial intelligence chatbot, Spring of Wisdom, at the 2026 National Informatization Achievements Exhibition in Pyongyang, North Korea.\n(Ryongnamsan TV) Education and ideological risks\nThe chatbot’s appearance on an educational television channel also suggests North Korea could be exploring ways to incorporate generative AI into classrooms.\nPyongyang has invested in digital education infrastructure, including a national education network and educational tablet computers, while researchers have studied AI-powered personalized learning systems that monitor individual students’ progress.\nIntroducing generative AI into schools, however, could present challenges for a government that has long maintained a monopoly over what its citizens are taught.\nBeyond the tendency of AI systems to generate false information, a phenomenon known as hallucination, Kim said a greater concern for Pyongyang would be the possibility of students encountering answers that contradict official teaching materials.\n“The moment students encounter answers that contradict their textbooks, the authority over knowledge that the Workers’ Party has monopolized could be undermined,” she said.\nKim expects any classroom adoption to be largely confined to subjects such as mathematics and science.\n“The fact that North Korean authorities put a warning prohibiting social and political questions at the very top of the user interface is evidence that they established mechanisms for ideological control before making artificial intelligence available to residents,” she said.\nMilitary ambitions\nBeyond civilian applications, North Korea’s AI development could have implications for regional security.\nA five-year defense development plan adopted at the ruling Workers’ Party’s ninth congress in February identified the development of AI-equipped unmanned attack weapons as one of its objectives.\nKim said research conducted at North Korean state institutions and universities could eventually be transferred to the defense sector.\nIn June, researchers from Pyongyang’s Kim Chaek University of Technology presented a study at an academic conference in Russia on the real-time detection of small objects in aerial imagery, a technology with potential military applications.\nSuch research could support drone reconnaissance, target identification and the analysis of imagery from military reconnaissance satellites, Kim said.\n“Personally, I believe the potential application of AI in North Korea’s military sector is what we should be watching most closely,” she said.\nEdited by Yi Yongin in Korean, Eugene Whong and Taejun Kang in English.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/FBPSPVWLENEIXLPECTMTJZX4CM.jpg?auth=40b2c674fdc1e5d5f9185b9fd338c5cc30ec9c8ca4210441054fb7c0579ae986&smart=true&width=1500",
+      "publishedAt": "2026-12-01T06:33:39.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/korea/2026/12/01/north-korea-chat-bot-ai/"
     }
   ]
 }
