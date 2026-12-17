@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T04:30:24.801Z",
-  "checkedAt": "2026-12-17T04:30:24.801Z",
+  "generatedAt": "2026-12-17T04:45:16.022Z",
+  "checkedAt": "2026-12-17T04:45:16.022Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "dc995c1a35b50176",
+      "title": "700 organisations sign up for free AI security scans",
+      "excerpt": "About 700 small and medium-sized enterprises (SMEs) and non-governmental organisations have signed up for free, one-off AI-powered security scans since…",
+      "fullText": "About 700 small and medium-sized enterprises (SMEs) and non-governmental organisations have signed up for free, one-off AI-powered security scans since the programme launched this month, the government said.\n\nThe programme is one of 18 government measures to strengthen cybersecurity and personal data protection in response to a wave of recent cyberattacks and data breaches that have hit hospitals, insurers, the Octopus electronic payment system and schools.\n\nSpeaking at the Cybersecurity Symposium and Summit on Thursday, Secretary for Innovation, Technology and Industry Sun Dong stressed that the government would help businesses strengthen their defences.\n\n\"To enable SMEs that complete the AI security scans to quickly strengthen their ability to respond to cyber threats, we have further optimised the Digital Transformation Support Pilot Programme to help enterprises adopt readily available cybersecurity solutions,\" he said.\n\nAuthorities, Sun added, would also arrange for organisations affected by cybersecurity incidents as well as all government IT contractors to participate in the Hong Kong Cybersecurity Attack and Defence Drill.\n\nThe contractors' performance, he pointed out, would be taken into account in the future selection process and assessment of their eligibility for government services.\n\nSun stressed cybersecurity could not be guaranteed in the long term with a single scan or system update and that a cybersecurity defence programme would be launched in the first half of next year to establish a mechanism for sharing threat intelligence.\n\nCola Lam, a general manager from the Productivity Council’s digital trust and AI transformation division, said scans had been completed for about 100 organisations so far, with follow-up support planned for those flagged as being at high risk.\n\nA second scan would be conducted for those organisations deemed to be at high risk in three months to check whether the vulnerabilities have been fixed, he added.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T04:21:12.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881868-20261217.htm"
+    },
     {
       "id": "503722167ed1d60f",
       "title": "Telcos reminded to make services more elderly-friendly",
@@ -690,7 +701,7 @@
     },
     {
       "id": "4334d60f4af04436",
-      "title": "ICH \"bearers\" announced",
+      "title": "ICH “bearers” announced",
       "excerpt": "The Leisure & Cultural Services Department’s Intangible Cultural Heritage (ICH) Office today announced its first cohort of “bearers” recognised for…",
       "fullText": "The Leisure & Cultural Services Department’s Intangible Cultural Heritage (ICH) Office today announced its first cohort of “bearers” recognised for keeping the city’s flagship traditions alive.\n\nCovering 18 specific traditions itemised on the Representative List of the Intangible Cultural Heritage of Hong Kong, the cohort comprises 21 individuals and 15 groups.\n\nThe 18 traditions are as follows: Cantonese Opera; the Hakka Unicorn Dance in Hang Hau, Sai Kung; the Taoist Ritual Music of the Quanzhen Temples; the Tai O Dragon Boat Water Parade; the Hong Kong Chiu Chow Community’s Yu Lan Festival; the Cheung Chau Jiao Festival; the Mid-Autumn Festival Tai Hang Fire Dragon Dance; Wong Tai Sin Belief and Customs; the Mid-Autumn Festival Pok Fu Lam Fire Dragon Dance; the Taoist Ritual Tradition of the Zhengyi School; the Tai Po Night Dragon Boat Parade; the Yu Lan Festival; the Craft of Qin Making; Techniques for Making Hong Kong Cheongsam and Kwan Kwa Wedding Costumes; Hong Kong-style Milk Tea-Making Techniques; Paper Crafting Techniques; Bamboo Theatre-Building Techniques; and Guangcai (“Canton Famille Rose”) Porcelain-Making Techniques. Further details are available here and here .\n\nThe Chief Executive announced plans in the 2024 Policy Address to develop a mechanism and criteria for recognising bearers of traditions in order to safeguard and pass on the city’s ICH.\n\nThe ICH Office established such a mechanism with reference to the national ICH bearer recognition and management system, and that of Guangdong Province, while also considering the specific characteristics of ICH inheritance in Hong Kong. The ICH Advisory Committee assessed and made recommendations on applications for the first cohort of bearers.\n\nIts assessment criteria looked for the following credentials: mastery of techniques; possession of deep knowledge and a thorough grasp of core techniques, including having more than 20 years of practical experience; being “representative” in the relevant field of endeavour; considerable influence and wide regional recognition; evidence of playing a crucial role in passing on the tradition concerned; active engagement in inheritance activities and the nurturing of successors; readiness to promote traditions to the public; and evidence of being patriotic, dedicated and law-abiding, while demonstrating excellence both in moral integrity and the practice of traditions.",
       "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261216/20261216_165540_625/images/20261216181529594.jpg",
@@ -852,17 +863,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881616-20261215.htm"
-    },
-    {
-      "id": "929ee7b8320e0b73",
-      "title": "Warner Cheuk calls for better cybersecurity awareness",
-      "excerpt": "Deputy Chief Secretary Warner Cheuk on Tuesday urged data users to raise awareness on safeguarding cybersecurity and enhance their systems…",
-      "fullText": "Deputy Chief Secretary Warner Cheuk on Tuesday urged data users to raise awareness on safeguarding cybersecurity and enhance their systems to prevent attacks.\n\nCheuk made the call at a joint meeting of the Legislative Council's Panel on Information Technology and Broadcasting and Panel on Security.\n\nCheuk said over the past two months, hackers had been using agentic AI technologies to conduct round-the-clock scanning to look for system vulnerabilities of enterprises and organisations, and steal their customers' data.\n\nThe city's privacy watchdog received 345 data breach notifications in the first 11 months of this year – a 53 percent increase compared with the same period in 2025, he said.\n\nCheuk said not enough is being done to protect people's personal data.\n\n\"In recent months, police found that some incidents happened because data users – which are enterprises and organisations – were not doing enough in terms of how they store personal data,\" he said.\n\n\"What we are saying is that these were not some high-tech, cutting-edge attacks. Data users basically failed to carry out some basic maintenance.\"\n\nHe also called on data users to review whether the data they collect was necessary, and how they could better protect it.\n\nCheuk said the government had rolled out 18 measures to enhance cybersecurity, including offering free one-off AI-powered scans for small and medium enterprises as well as non-governmental organisations.\n\nAs of Monday, the Hong Kong Computer Emergency Response Team Coordination Centre had received more than 650 applications for such scans, he said.\n\nCheuk added that the centre is expected to offer the AI scans for some 3,000 institutions within three months.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T08:32:08.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881615-20261215.htm"
     },
     {
       "id": "0805a77c9c8bc078",
