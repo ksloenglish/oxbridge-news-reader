@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T11:30:30.658Z",
-  "checkedAt": "2026-12-17T12:30:28.394Z",
+  "generatedAt": "2026-12-17T12:45:17.524Z",
+  "checkedAt": "2026-12-17T12:45:17.524Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "483af7351930fdda",
+      "title": "Evening News on TV32 - Dec 17",
+      "excerpt": "Top stories for Thursday, Dec 17, 2026 - Two education institutions report data breaches as hundreds of SMEs apply for…",
+      "fullText": "Top stories for Thursday, Dec 17, 2026\n\n- Two education institutions report data breaches as hundreds of SMEs apply for free AI-powered security scans.\n\n- Philippine senators find Vice President Sara Duterte guilty of holding unexplained wealth.\n\n- Experts say the majority of tropical coral reefs may suffer serious bleaching in the coming months.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T12:34:42.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881936-20261217.htm"
+    },
     {
       "id": "597e5619f898f85a",
       "title": "New QMH clinical block to begin services on Jan 11",
@@ -643,17 +654,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881756-20261216.htm"
-    },
-    {
-      "id": "b787ea7605c8d346",
-      "title": "Lai Chi Chong emergency alert test on Jan 6",
-      "excerpt": "The government will conduct a one-off emergency alert system (EAS) test in the vicinity of Lai Chi Chong in Sai…",
-      "fullText": "The government will conduct a one-off emergency alert system (EAS) test in the vicinity of Lai Chi Chong in Sai Kung at 1pm on January 6.\n\nDuring the test, people in Lai Chi Chong, Sham Chung, Nam Shan Tung, Tai Mei Tuk and surrounding areas will receive a text message on their mobile phones, accompanied by a 10-second alarm and vibration.\n\nThe EAS, launched in 2020, allows government departments to disseminate important real-time messages to mobile phone users during emergencies such as extreme weather events, major public safety incidents or large-scale public health emergencies.\n\nNoel Tai, assistant secretary of the Security Bureau, said the system was enhanced in February to support alerts on either a territory-wide or regional basis, covering one or more of Hong Kong’s 18 districts.\n\nShe added that the administrative processing time needed to issue an alert had been shortened from an hour to about 15 minutes.\n\nAuthorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness.\n\nAccording to Tai, members of the Civil Aid Service, care teams and other relevant personnel have already begun contacting residents and villagers in the area to explain the test in advance, and notices have been posted nearby for potential hikers.\n\n“Many countries or places will conduct this type of test for the emergency alert system, or [an] equivalent type of system, and under these circumstances they will conduct it whether on an annual basis or on an irregular basis based on [necessity],\" she said.\n\n\"They will also clearly mention that it is for testing purposes only. So Hong Kong’s practice [for] the coming test is consistent with the practice [seen] worldwide.”\n\nAsked whether the test would be regularised, Tai said the government had been conducting ongoing internal tests on a regular basis and would review the results of the upcoming test.\n\n\"If it is required and we consider there is a necessity, we will definitely consider holding this type of test at another location,\" she said.\n\n\"The running of this test for this time is concerned many collaboration in between different departments and also it will cause some effect to the citizens as well.\"\n\nShe added that feedback and materials collected from the test, including public response, would be used for future publicity.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T05:55:11.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881746-20261216.htm"
     },
     {
       "id": "d04f56b71b8c9639",
