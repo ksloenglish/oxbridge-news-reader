@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T13:45:20.323Z",
-  "checkedAt": "2026-12-17T13:45:20.323Z",
+  "generatedAt": "2026-12-17T14:00:28.741Z",
+  "checkedAt": "2026-12-17T14:00:28.741Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -50,7 +50,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "news-gov-hk-top",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "f5c0af2fba62f4d4",
+      "title": "Kenneth Fok elected as new SF&OC president",
+      "excerpt": "Lawmaker Kenneth Fok was elected as the new president of the Sports Federation & Olympic Committee of Hong Kong, China…",
+      "fullText": "Lawmaker Kenneth Fok was elected as the new president of the Sports Federation & Olympic Committee of Hong Kong, China (SF&OC) on Thursday.\n\nHe succeeded his father Timothy Fok, who stepped down from the position after 28 years.\n\nKenneth Fok said the organisation will serve as a bridge between sports associations, athletes, the government and the international community.\n\nIt'll also facilitate the development of athletes, he said.\n\nKenneth Fok represents the sports, performing arts, culture and publication constituency in Legco.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T13:45:35.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881946-20261217.htm"
+    },
     {
       "id": "f0e8d78aea5188b3",
       "title": "'New Asean HK centre will boost trade'",
@@ -643,17 +654,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881769-20261216.htm"
-    },
-    {
-      "id": "68d6b6f68c4a5b06",
-      "title": "Claims of leaked data for sale are false: HK Electric",
-      "excerpt": "HK Electric on Wednesday said suspected customer data being offered for sale are not authentic, after reports that someone was…",
-      "fullText": "HK Electric on Wednesday said suspected customer data being offered for sale are not authentic, after reports that someone was trying to hawk the firm's customer data through illegal means.\n\nResponding to media enquiries, the company said it had carried out a comprehensive review of its systems and the integrity of the related data, and confirmed that everything remained normal.\n\nIt also reviewed the \"customer data\" listed and verified that the information is not genuine.\n\nA spokesman said that in the face of increasingly severe cybersecurity threats, the company has adopted multi-layered protection measures, including round-the-clock monitoring and enhanced risk assessment, to keep raising its cybersecurity defences.\n\nThe company also attached great importance to the cybersecurity of its power system, and was continuously strengthening the resilience of critical infrastructure against cyber attacks, so as to ensure the power system operated safely and stably and to maintain a reliable electricity supply.\n\nIt added that it highly valued the security of customer data and was committed to protecting the personal data of more than 600,000 customers against unauthorised access or leakage.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T08:15:34.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881754-20261216.htm"
     },
     {
       "id": "52c3a57d7d3c6b25",
@@ -1503,17 +1503,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881095-20261211.htm"
     },
     {
-      "id": "10a6f95cfa89d64a",
-      "title": "Villa boss Emery signs new deal until 2031",
-      "excerpt": "Aston Villa manager Unai Emery has signed a new contract that runs until 2031, the Premier League club announced on…",
-      "fullText": "Aston Villa manager Unai Emery has signed a new contract that runs until 2031, the Premier League club announced on Thursday.\n\nThe 55-year-old Spaniard, whose previous deal was set to expire in 2029, was linked with the Manchester United job before Mauricio Pochettino succeeded Michael Carrick last month.\n\nThe former Arsenal and Paris Saint-Germain boss ended Villa's 30-year wait for a major trophy by winning the Europa League in May.\n\nThe Birmingham-based team has qualified for Europe in every season since his appointment in November 2022.\n\n\"Working closely with the club's owners, management team and staff, Unai has helped establish a clear vision for sustained success, driving continued progress both on and off the pitch,\" a club statement said.\n\n\"Everyone at Aston Villa looks forward to continuing this exciting journey with Unai as manager.\"\n\nTuesday's 1-1 draw with PSG means Villa have taken 10 points from their opening six Champions League games this season and are just one point outside the eight automatic qualification spots for the knockout stage.\n\nThe 1982 European champions are 11th in the Premier League. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T23:15:11.000Z",
-      "source": "RTHK English — Sport",
-      "sourceFeed": "rthk-sport",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881089-20261211.htm"
-    },
-    {
       "id": "821f22609f235f0a",
       "title": "Bougainville independence backers vow to push on after PNG Parliament vote fails",
       "excerpt": "Though some find the outcome disappointing, they urge other supporters to continue to work towards their goal peace",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_173828_522.html"
+    },
+    {
+      "id": "2903e76b2f67296e",
+      "title": "North Korea unveils AI chatbot, but puts ideological control before innovation",
+      "excerpt": "Pyongyang’s answer to ChatGPT limits questions to science and technology, barring political and social topics.",
+      "fullText": "A recently unveiled North Korean AI chatbot, appears to reflect Pyongyang’s ambitions not only to demonstrate technological prowess but also to satisfy its citizens’ growing appetite for information without compromising the government’s tight grip on knowledge, a South Korean expert told Radio Free Asia.\nNorth Korea’s answer to ChatGPT offers its citizens a glimpse of generative artificial intelligence but with a distinctly North Korean caveat: asking questions about politics or society is prohibited, and users are warned they will bear responsibility for violating the rules.\nThe chatbot, called “Fountain of Wisdom,” was featured for the first time this month on Ryongnamsan TV, a North Korean educational television channel, drawing attention to the isolated country’s progress in developing AI technology despite international sanctions and limited computing infrastructure.\nWhile North Korea reportedly developed the chatbot domestically, little is known about the technology underpinning it, the data used to train it or the accuracy of its responses.\n“There is also an intention to meet residents’ demand for knowledge to a certain extent while satisfying their curiosity about outside information within the boundaries permitted by the regime,” Minjung Kim, head of the Center for Advanced Technology Strategy at South Korea’s Institute for National Security Strategy, told RFA Korean.\n“The calculation is to channel residents’ curiosity into a government-controlled outlet before it spills over into external media.”\nA screenshot of North Korea’s artificial intelligence AI chatbot, Spring of Wisdom. A notice at the bottom of the screen instructs users to ask only questions related to science and technology and refrain from asking social, political or inappropriate questions.\n(Ryongnamsan TV) Overcoming technological barriers\nDespite international restrictions on North Korea’s access to advanced semiconductors, developing a generative AI chatbot does not necessarily require sophisticated domestic computing infrastructure, Kim said.\nTraining a large language model from scratch typically requires tens of thousands of high-performance chips, substantial financial resources and specialist personnel. But the growing availability of freely accessible AI models has significantly lowered barriers to entry.\nSince 2023, companies including Meta, Google and China’s Alibaba have made models such as Llama, Gemma and Qwen publicly available, allowing developers to adapt existing technology without undertaking the costly initial training process.\nKnown as open-weight models, they contain billions of numerical parameters representing knowledge acquired during training and can operate without an internet connection once downloaded.\n“Those who obtain these files only need to conduct additional training using their own language and data, and this stage can be handled with just a few older-generation chips,” Kim said. “Although export controls on North Korea prevent high-performance semiconductors from crossing its borders, these publicly available models can carry the results achieved using tens of thousands of chips across borders in a single file.”\nNorth Korean researchers have been studying and adapting foreign AI technologies for years, according to Kim’s analysis of academic papers published in international journals.\nIn June, researchers at North Korea’s State Academy of Sciences published a paper detailing how they had developed a scaled-down version of OpenAI’s GPT-2 architecture, trained it on Korean-language data and incorporated it into a handwriting recognition system.\nWhile such research does not establish that North Korea downloaded and used OpenAI’s model weights or developed its chatbot using foreign technology, it offers clues about the possible technological foundations of Fountain of Wisdom, Kim said.\nArtificial intelligence behind a firewall\nWhat distinguishes North Korea’s chatbot from its international counterparts is the extent to which its use is restricted.\nInstructions displayed on its interface require users to submit only questions related to science and technology. Political, social and what North Korea describes as “uncultured” questions are prohibited.\nThe latter term is consistent with language used in North Korea’s draconian law against reactionary thought and culture, which targets behavior and cultural influences deemed contrary to socialist values.\nThe chatbot also incorporates a screening mechanism that determines whether a question seeks prohibited knowledge before generating a response, Kim said.\nThe introduction of the chatbot follows the growing popularity of domestically developed mobile applications and digital services in Pyongyang, where residents increasingly use smartphones and other portable devices.\nExpanding access to such services under strict government supervision could help ease public dissatisfaction while reinforcing loyalty to the regime, Kim said.\nBut she questioned whether the chatbot’s technological capabilities matched Pyongyang’s apparent desire to showcase its achievements.\nIts developers, Kim Il Sung University’s Artificial Intelligence Technology Research Institute and Pyongyang-based information technology company Pureun Haneul Trading Company, were recognized among the country’s 10 leading IT enterprises at a national technology exhibition this year.\nThe chatbot itself, however, was absent from the exhibition’s list of the 10 best IT products.\nNorth Korea also faces constraints ranging from outdated computing equipment to unreliable electricity supplies, limiting its ability to operate large language models continuously.\n“At this stage, Fountain of Wisdom appears to be more of a propaganda tool intended to demonstrate to the outside world that North Korea has not fallen behind in the AI era than tangible evidence of its technological capabilities,” Kim said.\nStudents listen to a presentation on North Korea’s artificial intelligence chatbot, Spring of Wisdom, at the 2026 National Informatization Achievements Exhibition in Pyongyang, North Korea.\n(Ryongnamsan TV) Education and ideological risks\nThe chatbot’s appearance on an educational television channel also suggests North Korea could be exploring ways to incorporate generative AI into classrooms.\nPyongyang has invested in digital education infrastructure, including a national education network and educational tablet computers, while researchers have studied AI-powered personalized learning systems that monitor individual students’ progress.\nIntroducing generative AI into schools, however, could present challenges for a government that has long maintained a monopoly over what its citizens are taught.\nBeyond the tendency of AI systems to generate false information, a phenomenon known as hallucination, Kim said a greater concern for Pyongyang would be the possibility of students encountering answers that contradict official teaching materials.\n“The moment students encounter answers that contradict their textbooks, the authority over knowledge that the Workers’ Party has monopolized could be undermined,” she said.\nKim expects any classroom adoption to be largely confined to subjects such as mathematics and science.\n“The fact that North Korean authorities put a warning prohibiting social and political questions at the very top of the user interface is evidence that they established mechanisms for ideological control before making artificial intelligence available to residents,” she said.\nMilitary ambitions\nBeyond civilian applications, North Korea’s AI development could have implications for regional security.\nA five-year defense development plan adopted at the ruling Workers’ Party’s ninth congress in February identified the development of AI-equipped unmanned attack weapons as one of its objectives.\nKim said research conducted at North Korean state institutions and universities could eventually be transferred to the defense sector.\nIn June, researchers from Pyongyang’s Kim Chaek University of Technology presented a study at an academic conference in Russia on the real-time detection of small objects in aerial imagery, a technology with potential military applications.\nSuch research could support drone reconnaissance, target identification and the analysis of imagery from military reconnaissance satellites, Kim said.\n“Personally, I believe the potential application of AI in North Korea’s military sector is what we should be watching most closely,” she said.\nEdited by Yi Yongin in Korean, Eugene Whong and Taejun Kang in English.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/FBPSPVWLENEIXLPECTMTJZX4CM.jpg?auth=40b2c674fdc1e5d5f9185b9fd338c5cc30ec9c8ca4210441054fb7c0579ae986&smart=true&width=1500",
+      "publishedAt": "2026-12-01T06:33:39.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/korea/2026/12/01/north-korea-chat-bot-ai/"
     }
   ]
 }
