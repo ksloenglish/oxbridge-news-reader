@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T15:15:22.764Z",
-  "checkedAt": "2026-12-18T15:30:26.706Z",
+  "generatedAt": "2026-12-18T15:45:38.278Z",
+  "checkedAt": "2026-12-18T15:45:38.278Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -634,6 +634,17 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_122019_849.html"
     },
     {
+      "id": "c3de27ff1e5b8e74",
+      "title": "Research fund system breach reported",
+      "excerpt": "The Health Bureau today reported that a security incident occurred this month, involving the Research Fund Secretariat’s research project management…",
+      "fullText": "The Health Bureau today reported that a security incident occurred this month, involving the Research Fund Secretariat’s research project management system. The incident entailed unauthorised access being gained to personal data in around 5,000 accounts and to payment details for about 2,600 non-local reviewers.\n\nThe bureau said it took immediate actions on discovering the incident. This included engaging an external consultant to conduct comprehensive scanning, remediation and verification on the system. The system’s external services resumed on December 14 after the security threats were eliminated. No further system security incidents have been recorded since then.\n\nMaintained by an outsourced contractor, the system handles electronic documentation for projects funded by the Health & Medical Research Fund (HMRF), including grant applications, reviews and report submissions. Its users are mainly grant applicants and reviewers, most of these university researchers.\n\nThe external consultant submitted a report to the bureau yesterday, confirming that around 5,000 accounts were affected. The incident affected personal data stored in the system, mainly comprising names, office addresses, office email addresses, office telephone numbers and some personal mobile telephone numbers. It did not include identity card numbers.\n\nIn addition, payment information relating to around 2,600 non-local reviewers who reviewed HMRF grant applications/project reports was accessed without authorisation. Around 1,000 of these records contained bank account numbers.\n\nThe bureau has notified the affected individuals. As a precautionary measure, it is also making arrangements to notify all other system users, numbering around 27,000.\n\nThe bureau said that, upon detecting suspected unauthorised login activities on December 2, the secretariat immediately disconnected the system from the Internet to prevent further intrusion.\n\nIt reported the incident to the Digital Policy Office, the Security Bureau and the Hong Kong Police Force’s Cyber Security & Technology Crime Bureau (CSTCB) the same day, and notified the Office of the Privacy Commissioner for Personal Data (PCPD) the following day.\n\nAt the onset of the incident, the system's application logs indicated that only five accounts experienced unauthorised logins, and the secretariat notified the affected users the same day.\n\nOn December 4, the bureau engaged the external consultant to conduct comprehensive host scanning and log analysis, enact data clean-up and remediation procedures, verify the remediation results, and analyse the possibility of data leakage.\n\nThe bureau has implemented various security enhancement measures according to the external consultant’s recommendations. These include strengthening password management functions, enhancing security checks on user requests, and isolating administrator login access from the Internet.\n\nThe bureau reiterated that it attaches paramount importance to cybersecurity and personal data protection, and has conducted a comprehensive review of the incident to proactively strengthen monitoring and protective measures.\n\nIt said it will continue to co-operate fully with the CSTCB and the PCPD in their follow-up work.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_215102_774/images/20261218230259904.JPG",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_215102_774.html"
+    },
+    {
       "id": "e45cd2c078a99674",
       "title": "US report strongly condemned",
       "excerpt": "The Hong Kong Special Administrative Region Government said today that it resolutely refutes slanders and smears against Hong Kong that…",
@@ -962,17 +973,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261217/20261217_160551_611.html"
-    },
-    {
-      "id": "80565e1fa595b4e0",
-      "title": "GD care home scheme adds 7 sites",
-      "excerpt": "Seven additional residential care homes for the elderly (RCHEs) will join the Residential Care Services Scheme in Guangdong to provide…",
-      "fullText": "Seven additional residential care homes for the elderly (RCHEs) will join the Residential Care Services Scheme in Guangdong to provide subsidised residential care places for eligible seniors starting December 28.\n\nThese homes are located in Guangzhou, Foshan, Shenzhen, Zhaoqing, Huizhou and Jiangmen.\n\nWith the addition of the seven homes, the scheme will now include 36 RCHEs, offering more choices to older adults from Hong Kong who wish to retire in the Greater Bay Area.\n\nClick here for details on the Residential Care Services Scheme in Guangdong.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261217/20261217_120333_080/images/20261217123022187.jpg",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261217/20261217_120333_080.html"
     },
     {
       "id": "d4e8f70ec8499a72",
