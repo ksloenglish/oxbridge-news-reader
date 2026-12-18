@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T10:45:22.707Z",
-  "checkedAt": "2026-12-18T10:45:22.707Z",
+  "generatedAt": "2026-12-18T11:00:27.739Z",
+  "checkedAt": "2026-12-18T11:00:27.739Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "56387b24f33073a0",
+      "title": "HK told to brace for cold weather",
+      "excerpt": "Temperatures on high ground may approach freezing, with the minimum urban reading forecast to fall to around 10 to 11…",
+      "fullText": "Temperatures on high ground may approach freezing, with the minimum urban reading forecast to fall to around 10 to 11 degrees Celsius on Sunday and Monday as a cold front affects southern China, the Observatory said.\n\nIt said the cold front will bring stronger northerly winds and rain, with the mercury falling significantly on Saturday from 19 degrees early on to a low of 13 degrees in the urban areas, and a couple of degrees lower in many areas.\n\nTemperatures will remain low on Sunday and Monday, the Observatory said, adding that parts of the New Territories will be very cold, and high ground temperatures may approach freezing.\n\nThe minimum temperatures in the urban areas will be around 10 to 11 degrees.\n\n\"As it will be windy, wind chill effect will be significant,\" the Observatory said.\n\nIt urged members of the public, especially those taking part in outdoor activities, to pay attention to changes in the weather.\n\nIt also reminded the public to keep warm and look after the elderly and people with chronic illnesses.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T10:47:26.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882062-20261218.htm"
+    },
     {
       "id": "debcde38c591afb6",
       "title": "Amazon's drone delivery service offers relief to last-minute shoppers in select areas",
@@ -698,17 +709,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881868-20261217.htm"
-    },
-    {
-      "id": "503722167ed1d60f",
-      "title": "Telcos reminded to make services more elderly-friendly",
-      "excerpt": "The Consumer Council has called on telecommunications firms to step up the transparency of contract arrangements, particularly those for senior…",
-      "fullText": "The Consumer Council has called on telecommunications firms to step up the transparency of contract arrangements, particularly those for senior customers.\n\nComplaints about mobile-phone service contracts surpassed 2,000 annually since 2023, and was among the top five categories filed to the council over the past three years.\n\nAbout 35 percent of the cases involved consumers who are 55 or older.\n\nOne of the cases involved Tin, in his 70s, who wanted to find a cheaper alternative to his HK$226 monthly mobile plan.\n\nSpeaking to a sales representative over the phone, Tin said he was put on a HK$136 plan even though he had not agreed to renew his contract.\n\nTin said he was in a noisy environment and failed to hear the details of the new plan, so he made enquiries at a shop. There, he was told that his new 50-month contract would only see the HK$136 monthly fee applied to the first 12 months, and that it would gradually increase to HK$356.\n\nThe watchdog's chief executive Alaina Shum called on service providers to be more elderly friendly, such as being more patient on phone calls.\n\n\"We also hope that they could actually adopt larger fonts in terms of how they would like to communicate with the elderly in writing, and also try to offer plans that are more suitable to their own needs,\" she said.\n\nShum went on to say that these firms should also clearly inform customers of all relevant charges such as tunnel fees.\n\nCustomers, for their part, should also identify their needs first, or turn to their families for help to find out which plan is the most suitable one.\n\n\"In case of any aggressive sales tactics by the service operators, they should try to hold on themselves while not coming into contract arrangement, and they could also ask for a copy of the contract being sent to them after committing to a new service contract,\" Shum said.\n\n\"This would really help to allow senior customers to make more informed choices before committing to any contract arrangements.\"\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T04:16:23.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881871-20261217.htm"
     },
     {
       "id": "2e93c6f7368ba3f1",
