@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T05:57:32.301Z",
-  "checkedAt": "2026-12-18T06:00:42.745Z",
+  "generatedAt": "2026-12-18T06:15:33.434Z",
+  "checkedAt": "2026-12-18T06:15:33.434Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "41b6e343f6c48c57",
+      "title": "JPMorgan racing for AI quantum of solace by July",
+      "excerpt": "Jamie Dimon told bank chief executives recently that JPMorgan Chase is pushing hard to be quantum-computing-prepared by the middle of…",
+      "fullText": "Jamie Dimon told bank chief executives recently that JPMorgan Chase is pushing hard to be quantum-computing-prepared by the middle of next year as AI amplifies threats to the encryption protecting consumers, according to two people familiar with the matter.\n\nBanks are under increased pressure to replace the often decades-old encryption that protects online banking, messaging apps and software updates after urgent warnings from the US National Security Agency and a coalition of American tech companies in December.\n\nWhile quantum computing is still in its infancy, advances in AI models are accelerating its development and raising fears it would speed the breaking of classical encryption methods that traditional computers have so far not been able to unravel.\n\nIn a private meeting with other bank chiefs, Dimon, JPMorgan's CEO, said the company is racing to approach post-quantum encryption by July 1, the two people said.\n\nThe meeting happened this month, one of the sources said.\n\nOne of the sources said the bank does not expect all work to be finished by the deadline, but certain areas will be adopting new encryption by then.\n\nMoving to post-quantum encryption is a massive undertaking for banks, according to analysts.\n\nBanks are under pressure to ensure their own systems as well as those of vendors that provide or run services are all ready.\n\nThat requires them to identify where existing cryptography is used, coordinate with technology providers and test any potential changes before implementing new encryption.\n\nDuring the bank CEOs' meeting, Dimon said that JPMorgan is working with its vendors so they can be ready, one of the sources said.\n\nThis person added that Dimon's comments have galvanised the industry to aim for a similar deadline.\n\nIn a note published this week, Bank of America Securities analysts wrote that the National Security Agency warning had accelerated the banking industry's transition toward post-quantum cryptography, with banks reassessing timelines that had generally extended toward 2030 or beyond.\n\n\"For banks, the challenge involves replacing or upgrading the encryption used to protect information stored within their systems and transmitted between banks, customers and third-party providers,\" the BofA analysts wrote.\n\nThat's both a software and hardware undertaking, with encryption embedded throughout banking infrastructure, including servers, customer devices and employee laptops, they added. (Reuters)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T05:57:23.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882028-20261218.htm"
+    },
     {
       "id": "1846015a2e018198",
       "title": "Inquiry finds police outgunned in Bondi Beach attack",
@@ -1193,17 +1204,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881528-20261215.htm"
-    },
-    {
-      "id": "5e7e398a41231f1a",
-      "title": "Wall Street falls as AI worries persist",
-      "excerpt": "All three major US stock indexes fell more than 1 percent on Monday, led by declines in technology and other…",
-      "fullText": "All three major US stock indexes fell more than 1 percent on Monday, led by declines in technology and other AI-linked shares still under pressure after last week's selloff.\n\nNvidia and other chipmakers were among the hardest hit. An index of chipmakers dropped 3.1 percent, while technology fell 2 percent, leading declines among S&P 500 sectors.\n\nShares of Nvidia fell 3.1 percent and were the S&P 500's biggest drag, as doubts over the company's export controls persisted.\n\nLast week, Nvidia flagged AI financing risks for the first time in a delayed filing. Also, Nvidia-backed Nscale said it was pausing the construction of its West Virginia data center due to a funding crunch, feeding worries about AI spending.\n\nStocks turned lower after rising early in the session.\n\n\"This is a really nervous market, unable to create any momentum because of just the sheer importance of the AI trade and AI buildout,\" said Jake Dollarhide, chief executive officer of Longbow Asset Management in Tulsa, Oklahoma.\n\nWith issues surrounding Nvidia and its CEO, Wall Street's \"lead actor has been in effect suspended from this market,\" Dollarhide said, adding: \"I don't know if we're going to get a Santa rally this year.\"\n\nThe Dow Jones Industrial Average fell 494.33 points, or 1 percent, to 48,499.55, the S&P 500 lost 81.59 points, or 1.2 percent, to 6,984.58 and the Nasdaq Composite lost 279.21 points, or 1.2 percent, to 23,308.75.\n\nKnown as the Santa Claus rally, the combined last five trading days of December and first two days of January have delivered an average gain of 1.3 percent since 1950, according to Stock Trader's Almanac. But the Santa Claus rally in recent years has not been generous, with the seven-day period since 2010 delivering an average gain of just 0.3 percent.\n\n\"I wouldn't view this selloff as the end of the bull market, but rather a repositioning by investors for the next leg of the bull market and elimination of some concentration risk, taking some profits,\" said Oliver Pursche, senior vice president for Wealthspire Advisors in Westport, Connecticut.\n\nBucking the day's trend, Anthropic shares rose 1.3 percent after it received largely bullish ratings from Morgan Stanley and Jefferies as its post-IPO quiet period ended.\n\nAmong other decliners were shares of Bristol Myers Squibb, which dropped 8.4 percent after its experimental blood thinner failed a late-stage trial.\n\nAfter the closing bell, shares of Oracle rose 2.6 percent after it reported quarterly results and gave an upbeat revenue outlook. Investors may also be keen to see quarterly results from Micron, also due this week. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T22:31:54.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881533-20261215.htm"
     },
     {
       "id": "f7ef198c3cacb79a",
