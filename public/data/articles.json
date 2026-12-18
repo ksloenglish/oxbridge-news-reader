@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T21:16:08.576Z",
-  "checkedAt": "2026-12-18T21:30:24.242Z",
+  "generatedAt": "2026-12-18T21:45:20.037Z",
+  "checkedAt": "2026-12-18T21:45:20.037Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "3bef569644b7e86b",
+      "title": "Cuban economy comes under pressure",
+      "excerpt": "Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US…",
+      "fullText": "Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US pressure campaign which has brought the economy to the brink of collapse.\n\nThe United States began ramping up pressure on Cuba in January after overthrowing the president of nearby Venezuela.\n\nWashington cut off Cuba's fuel imports from Venezuela, its main supplier, and threatened tariffs on any countries that stepped in to fill the breach, claiming that Cuba posed an \"extraordinary threat\" to US national security.\n\nUS President Donald Trump followed up by sanctioning most dealings with the Cuban state as part of his bid to bring down the six-decade-old communist regime.\n\nThe fall in GDP forecast by Cuba this year exceeds that recorded during the Covid-19 pandemic, when the economy contracted by 10.9 percent.\n\nAnnual inflation is expected to reach over 34 percent.\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T21:36:37.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882106-20261219.htm"
+    },
     {
       "id": "c73efe8ff1f43468",
       "title": "Amazon tests delivery robots that climb your front steps",
@@ -797,17 +808,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881909-20261217.htm"
-    },
-    {
-      "id": "1fdd6c84fa5886bb",
-      "title": "Sara Duterte ousted as VP and barred from office",
-      "excerpt": "The Philippine Senate voted on Thursday to oust Vice President Sara Duterte and permanently bar her from public office, dealing…",
-      "fullText": "The Philippine Senate voted on Thursday to oust Vice President Sara Duterte and permanently bar her from public office, dealing a fatal blow to her 2028 presidential ambitions.\n\nThe Senate impeachment court reached the threshold of 14 guilty votes against her on a charge of holding unexplained wealth, capping a stunning fall from power for Duterte.\n\nDuterte, who was not present at the Senate for the verdict, said she respected the decision, her lawyer, Michael Poa, said.\n\nThe vote came months after the House of Representatives impeached the daughter of ex-president Rodrigo Duterte in May, accusing her of bribery, misuse of funds, unexplained wealth and plotting the assassination of one-time ally President Ferdinand Marcos.\n\nProsecutors at her Senate trial later dropped all but the charge of unexplained wealth, a move they said was aimed at speeding up proceedings.\n\nDuterte was alleged to have had at least 817 million pesos from investments she and her spouse were not allowed to take part in, something she denied under oath.\n\nIn casting his guilty vote, senator Francis Escudero, the trial's presiding officer, cited the \"magnitude and recurrences\" of discrepancies in Duterte's financial filings.\n\n\"For four consecutive years... the respondent repeatedly made submissions under oath that left substantial financial assets undisclosed with reckless abandon,\" he said.\n\n\"This constitutes inexcusable neglect of duty, a betrayal of public trust, and is an impeachable offence.\"\n\nBong Go, a longtime Duterte ally, insisted the punishment did not fit the alleged crime and that \"bad faith has not been established\".\n\n\"A penalty with such finality must be reserved for a [very grave] wrong,\" he said.\n\n\"Not all shortcomings or mistakes are betrayal.\"\n\nEarly in the proceedings, the likelihood of a guilty verdict came into focus when Pia Cayetano, widely viewed as a Duterte ally, cast a guilty vote despite taking issue with how the trial was conducted.\n\n\"I find myself confronted with two realities – the climate of political persecution that is ever present, and the evidence that clearly shows a culpable violation of the VP's duty,\" she said before casting her vote.\n\nIn her sole appearance at the impeachment court, Duterte denied the charge, while blasting a \"politicised\" process and saying her Senate allies had been systematically sidelined because they could not be counted on to vote against her.\n\n\"They are trying to eliminate me as a candidate for the 2028 elections, because they need an ally\" to cover up corruption in budgets passed under Marcos, she said.\n\nAt least four senators loyal to the vice president were absent from Thursday's proceedings, with two in jail, another in hiding, and a fourth facing an arrest warrant on corruption charges while on an extended medical furlough abroad.\n\nIn September, in a ruling widely seen as a blow to Duterte, the Senate adjusted the voting formula so that only senators who were present would count when establishing the required two-thirds majority.\n\nThe move lowered the number of guilty votes needed from 16 to 14.\n\nDuterte's arch-foe Marcos is now constitutionally mandated to nominate a replacement from among the sitting senators and members of the House of Representatives. (AFP & Reuters)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T10:27:23.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881913-20261217.htm"
     },
     {
       "id": "cf56df3967715889",
