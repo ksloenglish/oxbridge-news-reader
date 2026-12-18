@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T02:45:16.768Z",
-  "checkedAt": "2026-12-18T03:00:30.673Z",
+  "generatedAt": "2026-12-18T03:15:36.905Z",
+  "checkedAt": "2026-12-18T03:15:36.905Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "bbffb58547611b41",
+      "title": "HK rises amid Micron concern for potential Santa rally",
+      "excerpt": "Asian equities edged higher on Friday as disappointing earnings from US chipmaker Micron sounded a note of caution for investors…",
+      "fullText": "Asian equities edged higher on Friday as disappointing earnings from US chipmaker Micron sounded a note of caution for investors after a blistering rally in American tech stocks, while the yen loitered near a four-and-a-half-month low ahead of the Bank of Japan's policy decision.\n\nIn Hong Kong, the benchmark Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043.\n\nThe tech index rose 32 points, or 0.92 percent, to 3,586 while the China Enterprises Index was 51 points, or 0.68 percent, higher at 7,523.\n\nAcross the border, the Shanghai Composite Index opened up nine points, or 0.27 percent, at 3,625.\n\nThe Shenzhen Component Index climbed 96 points, or 0.89 percent, to 10,909, while the ChiNext Index rose 31 points, or 1.32 percent, to 2,397.\n\nThe gains came after a US rally overnight was halted by Micron Technology announcing a forecast revenue that fell short of investors' expectations.\n\nAmerica's largest memory chipmaker said that export controls and weak consumer demand in China, along with data-centre regulation, were denting demand for some of its chips.\n\nThat pushed Nasdaq futures down 0.9 percent in early Asian hours after the index closed up more than 4 percent during regular trading.\n\nGlobal stocks have been hammered in the past few weeks due to mounting worries about the AI trade, but investors have rushed back into the beaten-down stocks in the past couple of days.\n\n\"The sheer magnitude of the rally in AI and semiconductor names suggests there is far more at play than a fundamental reassessment of the AI investment cycle,\" said Chris Weston, head of research at Pepperstone.\n\n\"The real test of discretionary demand may come once Friday's mechanical flows have passed. The fundamental concerns around AI financing haven't disappeared overnight, but this was an impressive show of strength from the market.\"\n\nThe Bank of Japan is widely expected to raise rates later on Friday, and the final major central bank policy decision of the year will give investors an opportunity to assess diverging outlooks for global policy rates.\n\nIn Tokyo, the Nikkei rose 402 points, or 0.67 percent, to 60,168 and put on more gains to be 713 points higher at one stage before lunch amid wide expectations of a quarter-point rate hike and attention focused on signals of further tightening.\n\nIn Seoul, the Kospi opened eight points, or 0.16 percent, lower at 5,145 but soon climbed into the black zone to be 16 points up at one stage before noon. (Agencies)\n\nEdited by Raymond Yeung",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T02:51:18.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882003-20261218.htm"
+    },
     {
       "id": "40b1b97c4d78b87f",
       "title": "'Jewish Australians still at risk after Bondi attacks'",
@@ -1292,17 +1303,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881435-20261214.htm"
-    },
-    {
-      "id": "c8e1fac33e12de39",
-      "title": "HK, region up as AI faces new earnings, Lutnick tests",
-      "excerpt": "Asian share markets rallied on Monday after a bounce on Wall Street offered hope for a break in the recent…",
-      "fullText": "Asian share markets rallied on Monday after a bounce on Wall Street offered hope for a break in the recent cycle of AI-driven selling, while a fistful of central banks meet this week with at least three expected to raise borrowing costs.\n\nIn Hong Kong, the benchmark Hang Seng Index started trading for the day higher by 160 points, or 0.72 percent, at 22,388.\n\nThe China enterprises index rose 60 points, or 0.79 percent, to 7,593 while the tech index was up 49 points, 1.37 percent, at 3,609.\n\nUp north, the Shanghai Composite Index inched less than one point higher to 3,630.\n\nThe Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 while the ChiNext Index opened 16 points, or 0.7 percent, higher at 2,333.\n\nThe gains came as tech sentiment faces yet more tests in upcoming earnings from Oracle and Micron Technology while the Nvidia imbroglio gets another chapter as US Commerce Secretary Howard Lutnick testifies in Congress on Thursday.\n\nThe chip giant has almost halved in value since its October peak, shedding US$2.8 trillion in market capitalisation or roughly the annual gross domestic product of Italy.\n\n\"Worries grow that the AI metropolis only gets half built as the circular financing strictness and scrutiny makes for a much tougher road especially on the neoclouds,\" said Dan Ives, a senior managing director at Yorkville Ives.\n\n\"The Lutnick hearing will either help or hurt Jensen Huang and Nvidia and likely determine the path forward for Jensen staying on as CEO or departing in early 2027.\"\n\nThere are also likely to be plenty of headlines generated by leaders of the G20 who meet in Miami this week, with President Xi Jinping set to be feted by his US counterpart, Donald Trump, at dinner on Tuesday.\n\nEarly on Monday, investors seemed to be hoping for the best as the Nikkei rose 554 points, or 0.96 percent, higher at 58,118 in Tokyo after losing almost four percent last week.\n\nIt sat 1,061 points higher at one stage before noon.\n\nA closely watched survey of business by the Bank of Japan showed sentiment at major manufacturers hit its highest since 1991, despite all the angst over AI investment.\n\nIn Seoul, the Kospi opened 98 points, or 1.95 percent, higher at 5,163 and was 68 points up at one stage before lunch.\n\nThe European Central Bank, Bank of Japan and Bank of England are expected to raise rates by 25 basis points, though the latter is seen as a closer call than the first two.\n\nCentral banks in Sweden and Norway are seen on hold.\n\n\"After six years of well-above-target inflation, there is a growing urgency to finish the job, lest credibility be lost and expectations de-anchor,\" said Bruce Kasman, chief economist at JPMorgan.\n\n\"Absent further material market disruptions, central banks look committed to higher rates in the coming months.\"\n\n\"Our forecast sees [developed market] policy rates tightening 60 basis points by the end of the first quarter. If our growth and inflation outlook is right, we would see the risks to this as skewed towards even more hikes.\" (Agencies)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T03:02:21.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881422-20261214.htm"
     },
     {
       "id": "5427c9abf397397b",
