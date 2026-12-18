@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T03:15:36.905Z",
-  "checkedAt": "2026-12-18T03:15:36.905Z",
+  "generatedAt": "2026-12-18T03:30:45.563Z",
+  "checkedAt": "2026-12-18T03:30:45.563Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 16
     },
     {
       "id": "rthk-sport",
@@ -50,7 +50,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "news-gov-hk-top",
@@ -95,10 +95,21 @@
   ],
   "articles": [
     {
+      "id": "ad0ca3a9783c3e15",
+      "title": "Netflix wins US$4bn rights to 2030, 2034 World Cups",
+      "excerpt": "Netflix confirmed on Thursday it had won the US broadcasting rights for the next two Fifa World Cup tournaments in…",
+      "fullText": "Netflix confirmed on Thursday it had won the US broadcasting rights for the next two Fifa World Cup tournaments in a deal reportedly worth up to US$4 billion.\n\nThe streaming giant said the deal covered English and Spanish-language US rights to both the 2030 and 2034 World Cups, with all 104 matches from each tournament broadcast live.\n\nNews of the agreement first emerged last Friday, with US reports saying Netflix was paying between US$3.5 to US$4 billion for the rights.\n\nIt followed a bidding war with US broadcaster Fox, who held the rights for both the 2022 and 2026 World Cups.\n\nFox has expressed dismay at losing out to Netflix, saying the deal would result in the World Cup being hidden \"behind an exclusive paywall.\"\n\nNetflix, which already has the US rights to the next two editions of the Fifa Women's World Cup, said Thursday it plans to make the tournament broadcasts freely available for watch parties in \"tens of thousands of bars, restaurants, and other local venues across the United States.\"\n\n\"These initiatives will give fans even more ways to watch matches together, cheer on their favourite teams and share in the excitement,\" the company said in a statement.\n\nMatches would be available across all of the platform's different subscription tiers, the company added.\n\nThe 2030 World Cup will be co-hosted by Morocco, Portugal, and Spain, with three special matches celebrating the tournament's 100th anniversary in Argentina, Paraguay, and Uruguay. Saudi Arabia will host the 2034 tournament.\n\nConfirmation of the deal comes amid surging interest in soccer in the United States, where viewership of the 2026 World Cup on Fox jumped 116 percent compared with 2022.\n\nNearly 40 million viewers, a record, watched this year's final between Spain and Argentina in July.\n\nLike other streaming platforms, Netflix is increasingly involved in live sports broadcasting, striking deals with the National Football League (NFL) and the leading professional wrestling company WWE. (AFP)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T03:19:11.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1881982-20261218.htm"
+    },
+    {
       "id": "bbffb58547611b41",
       "title": "HK rises amid Micron concern for potential Santa rally",
       "excerpt": "Asian equities edged higher on Friday as disappointing earnings from US chipmaker Micron sounded a note of caution for investors…",
-      "fullText": "Asian equities edged higher on Friday as disappointing earnings from US chipmaker Micron sounded a note of caution for investors after a blistering rally in American tech stocks, while the yen loitered near a four-and-a-half-month low ahead of the Bank of Japan's policy decision.\n\nIn Hong Kong, the benchmark Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043.\n\nThe tech index rose 32 points, or 0.92 percent, to 3,586 while the China Enterprises Index was 51 points, or 0.68 percent, higher at 7,523.\n\nAcross the border, the Shanghai Composite Index opened up nine points, or 0.27 percent, at 3,625.\n\nThe Shenzhen Component Index climbed 96 points, or 0.89 percent, to 10,909, while the ChiNext Index rose 31 points, or 1.32 percent, to 2,397.\n\nThe gains came after a US rally overnight was halted by Micron Technology announcing a forecast revenue that fell short of investors' expectations.\n\nAmerica's largest memory chipmaker said that export controls and weak consumer demand in China, along with data-centre regulation, were denting demand for some of its chips.\n\nThat pushed Nasdaq futures down 0.9 percent in early Asian hours after the index closed up more than 4 percent during regular trading.\n\nGlobal stocks have been hammered in the past few weeks due to mounting worries about the AI trade, but investors have rushed back into the beaten-down stocks in the past couple of days.\n\n\"The sheer magnitude of the rally in AI and semiconductor names suggests there is far more at play than a fundamental reassessment of the AI investment cycle,\" said Chris Weston, head of research at Pepperstone.\n\n\"The real test of discretionary demand may come once Friday's mechanical flows have passed. The fundamental concerns around AI financing haven't disappeared overnight, but this was an impressive show of strength from the market.\"\n\nThe Bank of Japan is widely expected to raise rates later on Friday, and the final major central bank policy decision of the year will give investors an opportunity to assess diverging outlooks for global policy rates.\n\nIn Tokyo, the Nikkei rose 402 points, or 0.67 percent, to 60,168 and put on more gains to be 713 points higher at one stage before lunch amid wide expectations of a quarter-point rate hike and attention focused on signals of further tightening.\n\nIn Seoul, the Kospi opened eight points, or 0.16 percent, lower at 5,145 but soon climbed into the black zone to be 16 points up at one stage before noon. (Agencies)\n\nEdited by Raymond Yeung",
+      "fullText": "Asian equities edged higher on Friday as disappointing earnings from US chipmaker Micron sounded a note of caution for investors after a blistering rally in American tech stocks, while the yen loitered near a four-and-a-half-month low ahead of the Bank of Japan's policy decision.\n\nIn Hong Kong, the benchmark Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043.\n\nThe tech index rose 32 points, or 0.92 percent, to 3,586 while the China Enterprises Index was 51 points, or 0.68 percent, higher at 7,523.\n\nOn the mainland, the Shanghai Composite Index opened up nine points, or 0.27 percent, at 3,625.\n\nThe Shenzhen Component Index climbed 96 points, or 0.89 percent, to 10,909, while the ChiNext Index rose 31 points, or 1.32 percent, to 2,397.\n\nThe gains came after a US rally overnight was halted by Micron Technology announcing a forecast revenue that fell short of investors' expectations.\n\nAmerica's largest memory chipmaker said that export controls and weak consumer demand in China, along with data-centre regulation, were denting demand for some of its chips.\n\nThat pushed Nasdaq futures down 0.9 percent in early Asian hours after the index closed up more than 4 percent during regular trading.\n\nGlobal stocks have been hammered in the past few weeks due to mounting worries about the AI trade, but investors have rushed back into the beaten-down stocks in the past couple of days.\n\n\"The sheer magnitude of the rally in AI and semiconductor names suggests there is far more at play than a fundamental reassessment of the AI investment cycle,\" said Chris Weston, head of research at Pepperstone.\n\n\"The real test of discretionary demand may come once Friday's mechanical flows have passed. The fundamental concerns around AI financing haven't disappeared overnight, but this was an impressive show of strength from the market.\"\n\nThe Bank of Japan is widely expected to raise rates later on Friday, and the final major central bank policy decision of the year will give investors an opportunity to assess diverging outlooks for global policy rates.\n\nIn Tokyo, the Nikkei rose 402 points, or 0.67 percent, to 60,168 and put on more gains to be 713 points higher at one stage before lunch amid wide expectations of a quarter-point rate hike and attention focused on signals of further tightening.\n\nIn Seoul, the Kospi opened eight points, or 0.16 percent, lower at 5,145 but soon climbed into the black zone to be 16 points up at one stage before noon. (Agencies)\n\nEdited by Raymond Yeung",
       "imageUrl": null,
       "publishedAt": "2026-12-18T02:51:18.000Z",
       "source": "RTHK English — Finance",
@@ -1501,17 +1512,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/cyberattack-disrupts-major-financial-company"
-    },
-    {
-      "id": "19e0c4a9306c0672",
-      "title": "Uzbekistan's Sindarov wins World Chess Championship",
-      "excerpt": "Uzbek challenger Javokhir Sindarov won the World Chess Championship on Thursday, beating Indian defending champion Gukesh Dommaraju by securing a…",
-      "fullText": "Uzbek challenger Javokhir Sindarov won the World Chess Championship on Thursday, beating Indian defending champion Gukesh Dommaraju by securing a draw in game 13 out of 14.\n\nNeeding a win to have any hope of retaining his title, Gukesh conceded a draw after more than five hours of play in Thursday's game, with 21-year-old Sindarov winning the title by a score of 7.5 to 5.5.\n\nSindarov went into Thursday's game 7-5 ahead in the best-of-14 match.\n\nA win secures a point, while a drawn game is worth half a point each. The first to 7.5 points wins.\n\nWith Sindarov only needing a draw from the remaining two games to secure the title, Gukesh had to come out fighting, needing to win both just to force a tiebreak.\n\nGukesh, starting second with the black pieces, quickly got himself into a more promising setup and opened up a significant time advantage.\n\nHowever, that evaporated on move 28 when he had the longest think of the entire match, taking 39 minutes to nudge a pawn one square forward.\n\nAt the 40-move time control, both players still had their queens and six pawns each, with Gukesh retaining a bishop and Sindarov a knight.\n\nWith the tension ratcheting up, Gukesh went on the attack with his queen, unlocking an epic endgame battle.\n\nSindarov's rock-solid defence gradually turned the tide in his favour, having been on the back foot throughout the game.\n\nThe match was staged at the Fondation Martin Bodmer museum and library in the plush Geneva suburb of Cologny.\n\nThe total prize fund is US$2.5 million. The players earn US$200,000 for each game they win, with the remainder split equally. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T00:02:45.000Z",
-      "source": "RTHK English — Sport",
-      "sourceFeed": "rthk-sport",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881114-20261211.htm"
     },
     {
       "id": "821f22609f235f0a",
