@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T13:00:30.690Z",
-  "checkedAt": "2026-12-18T13:00:30.690Z",
+  "generatedAt": "2026-12-18T13:15:23.073Z",
+  "checkedAt": "2026-12-18T13:15:23.073Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "12ef7398090452be",
+      "title": "Evening News on TV32 - Dec 18",
+      "excerpt": "Top stories for Friday, Dec 18, 2026 - The Hong Kong Association of Banks pauses online services after detecting abnormal…",
+      "fullText": "Top stories for Friday, Dec 18, 2026\n\n- The Hong Kong Association of Banks pauses online services after detecting abnormal activity.\n\n- YouTube sensation IShowSpeed greets fans during a whirlwind tour of Hong Kong.\n\n- US Congress overrides Donald Trump's veto of a bill to release more Epstein files.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T12:50:53.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882076-20261218.htm"
+    },
     {
       "id": "ffce0cc41757efba",
       "title": "China speaks out against new Japan security strategy",
@@ -524,6 +535,17 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_114044_403.html"
     },
     {
+      "id": "6fd56b6a6b3354ca",
+      "title": "Cyber-terror drill held",
+      "excerpt": "More than 100 information technology and cybersecurity personnel from over 30 government departments, public and private organisations took part in…",
+      "fullText": "More than 100 information technology and cybersecurity personnel from over 30 government departments, public and private organisations took part in a cyber counter-terrorism table-top exercise at Police Headquarters today.\n\nThe exercise was jointly held by the Inter-departmental Counter-Terrorism Unit and the Police Force’s Cyber Security & Technology Crime Bureau to enhance the preparedness and response capabilities of different sectors in the face of cyber-attacks.\n\nAddressing the exercise, Under Secretary for Security Michael Cheuk said that a series of cyber attacks had affected organisations around the world in recent months, with Hong Kong being no exception. The exercise was organised in response to these real and imminent threats.\n\nHe added that it was imperative to reinforce cybersecurity defences, continuously review and enhance cybersecurity capabilities, and harness collective wisdom and efforts to strengthen Hong Kong’s overall cybersecurity resilience.\n\nPart of a large-scale interdepartmental exercise codenamed “BRAVELIGHT”, the table-top exercise simulated various types of cyber-attacks on government departments and public and private organisations.\n\nIn addition to traditional cyber-attacks, the exercise covered scenarios involving AI and attacks targeting screen and projection systems.\n\nIt sought to enhance participants' cybersecurity knowledge, technical analysis and incident response capabilities, with a view to strengthening the cyber resilience of their organisations.\n\nFollowing the first “BRAVELIGHT” exercise, held last year, a second iteration began in November. It will cover four phases over a three-month period. A large-scale interdepartmental exercise will take place early next year.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_191009_172/images/20261218201309430.jpg",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_191009_172.html"
+    },
+    {
       "id": "7dcadaad95536b8c",
       "title": "Tenders for HSK West Line invited",
       "excerpt": "The Government today launched an open tender , running through June 18 next year, for the Hung Shui Kiu West…",
@@ -753,17 +775,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881869-20261217.htm"
-    },
-    {
-      "id": "dc995c1a35b50176",
-      "title": "700 organisations sign up for free AI security scans",
-      "excerpt": "About 700 small and medium-sized enterprises (SMEs) and non-governmental organisations have signed up for free, one-off AI-powered security scans since…",
-      "fullText": "About 700 small and medium-sized enterprises (SMEs) and non-governmental organisations have signed up for free, one-off AI-powered security scans since the launch of the programme this month, the government said.\n\nThe programme is one of 18 government measures to strengthen cybersecurity and personal data protection in response to a wave of recent cyberattacks and data breaches that have hit hospitals, insurers, the Octopus electronic payment system and schools.\n\nSpeaking at the Cybersecurity Symposium and Summit on Thursday, Secretary for Innovation, Technology and Industry Sun Dong stressed that the government would help businesses strengthen their defences.\n\n\"To enable SMEs that complete the AI security scans to quickly strengthen their ability to respond to cyber threats, we have further optimised the Digital Transformation Support Pilot Programme to help enterprises adopt readily available cybersecurity solutions,\" he said.\n\nAuthorities, Sun added, would also arrange for organisations affected by cybersecurity incidents as well as all government IT contractors to participate in the Hong Kong Cybersecurity Attack and Defence Drill.\n\nThe contractors' performance, he pointed out, would be taken into account in the future selection process and assessment of their eligibility for government services.\n\nSun stressed cybersecurity could not be guaranteed in the long term with a single scan or system update and that a cybersecurity defence programme would be launched in the first half of next year to establish a mechanism for sharing threat intelligence.\n\nCola Lam, a general manager from the Productivity Council’s digital trust and AI transformation division, said scans had been completed for about 100 organisations so far, with follow-up support planned for those flagged as being at high risk.\n\nA second scan would be conducted for those organisations deemed to be at high risk in three months to check whether the vulnerabilities have been fixed, he added.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T04:21:12.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881868-20261217.htm"
     },
     {
       "id": "2e93c6f7368ba3f1",
@@ -1138,17 +1149,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261216/20261216_181623_198.html"
-    },
-    {
-      "id": "d0e42230b81b3a15",
-      "title": "$3.3b Kai Tak transit deal awarded",
-      "excerpt": "The Transport & Logistics Bureau today announced that Smart & Green Transit Holdings (SGT) has been awarded the contract for…",
-      "fullText": "The Transport & Logistics Bureau today announced that Smart & Green Transit Holdings (SGT) has been awarded the contract for the Smart and Green Mass Transit System in Kai Tak at a tender price of $3.3 billion. The project is expected to begin operations in 2031.\n\nReleasing the tender results, the bureau said SGT achieved the highest combined score for its technical and price proposals. SGT is jointly owned by Sun Hung Kai Properties and Transport International Holdings, and will adopt the Autonomous Rail Rapid Transit system supplied by the CRRC Group.\n\nSecretary for Transport & Logistics Mable Chan witnessed the Government sign a provisional agreement with SGT today. The document sets out SGT's obligations to carry out detailed design and other preparatory work for the project.\n\nWith a total length of about 3.5km and six elevated stations, the system will connect MTR Kai Tak Station to the Kai Tak Cruise Terminal via the Kai Tak Sports Park, Shing Fung Road Park, and the commercial and residential communities at the Kai Tak Runway Area. SGT will be responsible for financing, designing, constructing, operating, and maintaining the system.\n\nUpon the passage of the Land-based Mass Transit Systems Bill and the Executive Council's approval of the franchise, the Government will grant the franchise and site property development rights, and sign the project agreement with SGT.\n\nMs Chan said the project introduces a brand-new, efficient, and low-carbon mode of public transport to the community, marking a new milestone in Hong Kong's transit development.\n\n\"This is Hong Kong's first smart and green mass transit system taken forward through open tendering and the 'transit-oriented development' approach. The Government will grant property development rights for three sites along the alignment to provide financial support for the project and to create synergy between property development and the project.\n\n\"We look forward to the project bringing fresh thinking and quality services, setting a strong benchmark for similar projects in the future,\" she added.\n\nMs Chan noted that both tenders received were of very high quality and that the Government selected the best bid through a rigorous assessment.\n\nShe outlined three expectations for the successful tenderer. First, it must thoroughly refine the project's design so that every detail maximizes public convenience and benefit, such as ensuring seamless pedestrian connectivity at stations and actively exploring extensions to nearby facilities, including a direct link with Kai Tak Hospital.\n\nSecond, construction must maintain high safety and quality standards while proceeding with speed and efficiency.\n\nThird, the successful tenderer should work in tandem with other local public transport modes, including railways, franchised buses, and green minibuses, to create synergy and better serve the community.\n\nMs Chan said the Government will closely monitor SGT's work throughout the entire construction and operational cycle. This includes starting detailed design, ground investigation, and building plan submissions as early as possible, with a view to formally beginning construction next year.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261216/20261216_163628_134/images/20261216181120820.jpg",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261216/20261216_163628_134.html"
     },
     {
       "id": "ae75d731243b09e0",
