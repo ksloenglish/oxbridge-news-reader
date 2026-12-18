@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T09:00:26.007Z",
-  "checkedAt": "2026-12-18T09:00:26.007Z",
+  "generatedAt": "2026-12-18T09:15:22.604Z",
+  "checkedAt": "2026-12-18T09:15:22.604Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "418ac3278b6981bf",
+      "title": "IShowSpeed surpasses 64m subscribers in HK",
+      "excerpt": "American YouTuber IShowSpeed surpassed 64 million subscribers during his livestream in Hong Kong on Friday. Born Darren Watkins Jr, the…",
+      "fullText": "American YouTuber IShowSpeed surpassed 64 million subscribers during his livestream in Hong Kong on Friday.\n\nBorn Darren Watkins Jr, the 21-year-old online personality was in the city as part of his second Asian tour.\n\nHe began streaming around noon, exploring Hong Kong from a ride on the Aqua Luna to a visit to fortune tellers on Temple Street.\n\n\"To be honest, next time I'm going to learn Cantonese ... I'm going to learn more languages when I come come back. I promise you all,\" he said.\n\nAt around 3.15pm, he reached 64 million subscribers and celebrated with fans by doing a backflip.\n\nIn the afternoon, he visited the old Yau Ma Tei police station with his brother before taking a helicopter tour around Hong Kong Island.\n\n\"I love my Hong Kong fans...the support you all give me is unmatchable,\" he said.\n\nThroughout the livestream, IShowSpeed was greeted by local stars, including Cantopop group Grasshopper, singer Gareth.T and actor Tony Hung.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:52:25.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882055-20261218.htm"
+    },
     {
       "id": "bf5cb91b62b3efe5",
       "title": "IShowSpeed livestreams HK on second Asian tour",
@@ -874,17 +885,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881798-20261216.htm"
-    },
-    {
-      "id": "6fd5431de447b3c4",
-      "title": "Evening News on TV32 - Dec 16",
-      "excerpt": "Top stories for Wednesday, Dec 16, 2026 - President Xi Jinping hails 2026 as a \"historic and landmark year\" in…",
-      "fullText": "Top stories for Wednesday, Dec 16, 2026\n\n- President Xi Jinping hails 2026 as a \"historic and landmark year\" in China-US relations.\n\n- Online school platform eClass says it will resume services on Friday after a cyberattack that affected dozens of schools.\n\n- Russia and Ukraine have exchanged 1,000 prisoners of war.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T12:48:18.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881788-20261216.htm"
     },
     {
       "id": "11cdbcb654893ace",
