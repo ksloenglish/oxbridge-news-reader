@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T14:15:21.583Z",
-  "checkedAt": "2026-12-18T14:30:50.479Z",
+  "generatedAt": "2026-12-18T14:45:22.748Z",
+  "checkedAt": "2026-12-18T14:45:22.748Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "d4e2e8d457caf2fd",
+      "title": "'No go for amusement rides at carnival, for now'",
+      "excerpt": "The government said amusement rides at the AIA Carnival at the Central harbourfront will not be open for public use…",
+      "fullText": "The government said amusement rides at the AIA Carnival at the Central harbourfront will not be open for public use when it opens on Tuesday.\n\nIn responding to media enquiries, a government spokesperson said it is believed that some components only arrived at the venue on Thursday.\n\nIt said the Electrical and Mechanical Services Department has already made it clear to the organisers that it is technically not feasible to complete the approval work for the rides before Tuesday.\n\nAuthorities said public safety is their main concern.\n\nRides are only allowed upon the department's approval.\n\nThe department was notified by the organisers early this month that the components would arrive later than scheduled due to shipping delays, and officials will carry out inspections after the organisers finish assembling and testing the rides.\n\nThe department has also told the organisers that they should inform visitors and relevant stakeholders about the rides’ status as soon as possible and make appropriate ticketing arrangements.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T14:20:19.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882089-20261218.htm"
+    },
     {
       "id": "7a8fbbded8addcd8",
       "title": "Extended hours at 2 checkpoints for New Year rush",
@@ -764,17 +775,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881893-20261217.htm"
-    },
-    {
-      "id": "1b159e14a8a07fcf",
-      "title": "AI welfare push to comply with privacy laws: Chris Sun",
-      "excerpt": "The government will ensure that all projects carried out under an initiative to drive the greater use of artificial intelligence…",
-      "fullText": "The government will ensure that all projects carried out under an initiative to drive the greater use of artificial intelligence in social welfare services comply with data-privacy laws, Secretary for Labour and Welfare Chris Sun said on Thursday.\n\nThe assurance came in line with Chief Executive John Lee's announcement in his Policy Address that the government would allocate HK$300 million to set up an \"AI for welfare lab\".\n\nProposed applications include speech-to-text transcription and summary generation to help social workers, psychologists and other professionals keep track of service users' case histories.\n\nIn response to privacy concerns raised in a Legislative Council welfare services panel meeting on Thursday, Sun stressed that organisations would not need to share sensitive information with others.\n\n\"We can see the technology being used in the business sector and also being tried out in other places,\" he said.\n\n\"It removes the need to type everything. Once social workers finish a case, a text version will be automatically generated as they speak.\n\n\"That's it, and it doesn't involve the transmission of personal data or data used for AI training.\"\n\nSun said AI would significantly speed up workflows and boost efficiency for social workers and other such professionals.\n\nThis, he said, includes minimising the burden of heavy documentation on them and ensuring social workers can stay up to date on the latest circumstances of service users who may change addresses frequently.\n\nSun stressed that officials would continue to consult the sector to identify right-use cases.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T06:47:17.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881877-20261217.htm"
     },
     {
       "id": "58ee0f8f79d6c202",
