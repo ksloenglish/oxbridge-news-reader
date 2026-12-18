@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T09:30:42.491Z",
-  "checkedAt": "2026-12-18T09:30:42.491Z",
+  "generatedAt": "2026-12-18T09:45:23.894Z",
+  "checkedAt": "2026-12-18T09:45:23.894Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 14
+      "articleCount": 15
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "aae121a57a68efca",
+      "title": "More comprehensive elderly services to arrest declines",
+      "excerpt": "The Health Bureau will roll out its new elderly wellness services across district health centres from December 30. The services…",
+      "fullText": "The Health Bureau will roll out its new elderly wellness services across district health centres from December 30.\n\nThe services initially target seniors aged 65 to 69 as well as former patients of the Department of Health's elderly health centres who have joined the district health network.\n\nThe programme covers seven screening domains: cognition, mobility, vision, nutrition, hearing, urinary problems and psychological health.\n\nSpeaking at a media briefing on Friday, Commissioner for Primary Healthcare Pang Fei-chau said the scheme aims to provide comprehensive, early and all-round care to detect functional declines sooner.\n\n\"Referencing the WHO's Icope model, we believe that through screening across several major domains ... we can improve their quality of life and physical health status,\" he said, referring to the World Health Organization's integrated care for older people framework, which is an evidence-based approach to supporting seniors' physical and mental health.\n\nThe scheme aims to reach 120,000 seniors in its first year of rollout.\n\nUnder the care model, participants first undergo a health risk assessment at a district health centre nurse clinic, then receive tailored services based on the results.\n\nAlso speaking at the briefing Wong Yeung-shan, dean of the Jockey Club School of Public Health and Primary Care at Chinese University, said the selected age group represents the \"golden time\" for early detection and intervention.\n\n\"Because the physical and mental functions of most seniors are actually still good, though they may have mild decline, if we can detect it early, refer them early, and intervene early, there is the best chance of delaying or even reversing that decline,\" he said.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T09:38:29.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882047-20261218.htm"
+    },
+    {
+      "id": "d77c813e7a19e2e0",
+      "title": "Hang Seng Index rises as mainland markets end flat",
+      "excerpt": "Chinese mainland stocks ended little changed on Friday and were flat for the week, bucking a rally in Asian shares…",
+      "fullText": "Chinese mainland stocks ended little changed on Friday and were flat for the week, bucking a rally in Asian shares after an overnight tech surge on Wall Street, as a fading policy boost kept investors cautious.\n\nIn Hong Kong, the benchmark Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 but was down one percent for the week.\n\nThe tech index inched down one point to 3,552 while the China enterprises index was 42 points, or 0.56 percent, up at 7,514.\n\nUp north, the Shanghai Composite Index ended up three points, or 0.1 percent, at 3,619 on turnover of 620.42 billion yuan.\n\nThe Shenzhen Component Index slipped 90 points, or 0.8 percent, to 10,722 on turnover of 726.21 billion yuan while the ChiNext Index fell 28 points, or 1.2 percent, to 2,338 on turnover of 332.87 billion yuan.\n\nThe mixed finishes came after US stocks rallied sharply overnight, with technology stocks extending gains for a second straight session, largely on the back of semiconductor stocks, and investors snapped up stocks that were pummelled during a two-month selloff.\n\nThe mainland's tech-focused Star 50 Index rose up to two percent before paring most of its gains to end 0.3 percent higher.\n\nMemory chip giant CXMT climbed 2.1 percent.\n\nEarlier reports of potential US-China cooperation in the chip sector, alongside Micron's announcement of a strategic partnership with Apple, helped improve sentiment, said Wu Dilin, a research strategist at Pepperstone.\n\nSeveral other AI-related developments also gave the rebound a fundamental basis, she said.\n\nThe lift in chip sentiment globally is limited in China.\n\n\"We remain neutral on Chinese equities at the index level for 2027 and continue to prefer A-shares over offshore,\" Morgan Stanley analysts said.\n\nThe December Politburo meeting and the Central Economic Work Conference had reinforced capital-market stabilisation as an explicit policy priority, reaffirming their view that the A-share cycle trough was largely behind, they said.\n\nHowever, the initial sentiment boost has largely faded, and measured fiscal support is unlikely to drive a broad-based earnings recovery, the analysts said.\n\nIn Tokyo, the Nikkei ended 716 points, or 1.2 percent, up at 60,482, with chip-equipment maker Advantest climbing almost five percent higher.\n\nIn Seoul, the Kospi ended three points, or 0.06 percent, lower at 5,150 for the day but up 1.7 percent for the week, with chipmaker Samsung Electronics slipping 0.5 percent while peer SK Hynix inched up 0.08 percent.\n\nThe benchmark is up 1.7 percent for the week. (Agencies)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T09:24:36.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882050-20261218.htm"
+    },
     {
       "id": "418ac3278b6981bf",
       "title": "IShowSpeed surpasses 64m subscribers in HK",
@@ -885,17 +907,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/12/16/china-trump-taiwan-leader-action/"
-    },
-    {
-      "id": "92a7039eab33f1d6",
-      "title": "Man jailed for smuggling endangered animals",
-      "excerpt": "A Japanese man was jailed for 20 months by the District Court on Wednesday for smuggling 14 endangered tortoises and…",
-      "fullText": "A Japanese man was jailed for 20 months by the District Court on Wednesday for smuggling 14 endangered tortoises and 25 endangered lizards into Hong Kong earlier this year.\n\nThe 27-year-old man was found to have concealed the animals in two items of clothing and three plastic bottles inside his check-in baggage when he arrived at the Hong Kong International Airport from South Africa via Dubai on March 12.\n\n“Officers of the Agriculture, Fisheries and Conservation Department were summoned to the scene for inspection and found that all the animals were packed in cramped spaces, leaving them unable to move freely and subjecting them to stress and a risk of suffocation,” the AFCD said in a statement.\n\n“There was also no food or water in the baggage.”\n\nThe animals were identified as 14 parrot-beaked tortoises and 25 armadillo girdled lizards – both endangered species.\n\nThe man was charged and convicted of the illegal import of endangered species and cruelty to animals.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T13:35:15.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881798-20261216.htm"
     },
     {
       "id": "11cdbcb654893ace",
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_173828_522.html"
-    },
-    {
-      "id": "2903e76b2f67296e",
-      "title": "North Korea unveils AI chatbot, but puts ideological control before innovation",
-      "excerpt": "Pyongyang’s answer to ChatGPT limits questions to science and technology, barring political and social topics.",
-      "fullText": "A recently unveiled North Korean AI chatbot, appears to reflect Pyongyang’s ambitions not only to demonstrate technological prowess but also to satisfy its citizens’ growing appetite for information without compromising the government’s tight grip on knowledge, a South Korean expert told Radio Free Asia.\nNorth Korea’s answer to ChatGPT offers its citizens a glimpse of generative artificial intelligence but with a distinctly North Korean caveat: asking questions about politics or society is prohibited, and users are warned they will bear responsibility for violating the rules.\nThe chatbot, called “Fountain of Wisdom,” was featured for the first time this month on Ryongnamsan TV, a North Korean educational television channel, drawing attention to the isolated country’s progress in developing AI technology despite international sanctions and limited computing infrastructure.\nWhile North Korea reportedly developed the chatbot domestically, little is known about the technology underpinning it, the data used to train it or the accuracy of its responses.\n“There is also an intention to meet residents’ demand for knowledge to a certain extent while satisfying their curiosity about outside information within the boundaries permitted by the regime,” Minjung Kim, head of the Center for Advanced Technology Strategy at South Korea’s Institute for National Security Strategy, told RFA Korean.\n“The calculation is to channel residents’ curiosity into a government-controlled outlet before it spills over into external media.”\nA screenshot of North Korea’s artificial intelligence AI chatbot, Spring of Wisdom. A notice at the bottom of the screen instructs users to ask only questions related to science and technology and refrain from asking social, political or inappropriate questions.\n(Ryongnamsan TV) Overcoming technological barriers\nDespite international restrictions on North Korea’s access to advanced semiconductors, developing a generative AI chatbot does not necessarily require sophisticated domestic computing infrastructure, Kim said.\nTraining a large language model from scratch typically requires tens of thousands of high-performance chips, substantial financial resources and specialist personnel. But the growing availability of freely accessible AI models has significantly lowered barriers to entry.\nSince 2023, companies including Meta, Google and China’s Alibaba have made models such as Llama, Gemma and Qwen publicly available, allowing developers to adapt existing technology without undertaking the costly initial training process.\nKnown as open-weight models, they contain billions of numerical parameters representing knowledge acquired during training and can operate without an internet connection once downloaded.\n“Those who obtain these files only need to conduct additional training using their own language and data, and this stage can be handled with just a few older-generation chips,” Kim said. “Although export controls on North Korea prevent high-performance semiconductors from crossing its borders, these publicly available models can carry the results achieved using tens of thousands of chips across borders in a single file.”\nNorth Korean researchers have been studying and adapting foreign AI technologies for years, according to Kim’s analysis of academic papers published in international journals.\nIn June, researchers at North Korea’s State Academy of Sciences published a paper detailing how they had developed a scaled-down version of OpenAI’s GPT-2 architecture, trained it on Korean-language data and incorporated it into a handwriting recognition system.\nWhile such research does not establish that North Korea downloaded and used OpenAI’s model weights or developed its chatbot using foreign technology, it offers clues about the possible technological foundations of Fountain of Wisdom, Kim said.\nArtificial intelligence behind a firewall\nWhat distinguishes North Korea’s chatbot from its international counterparts is the extent to which its use is restricted.\nInstructions displayed on its interface require users to submit only questions related to science and technology. Political, social and what North Korea describes as “uncultured” questions are prohibited.\nThe latter term is consistent with language used in North Korea’s draconian law against reactionary thought and culture, which targets behavior and cultural influences deemed contrary to socialist values.\nThe chatbot also incorporates a screening mechanism that determines whether a question seeks prohibited knowledge before generating a response, Kim said.\nThe introduction of the chatbot follows the growing popularity of domestically developed mobile applications and digital services in Pyongyang, where residents increasingly use smartphones and other portable devices.\nExpanding access to such services under strict government supervision could help ease public dissatisfaction while reinforcing loyalty to the regime, Kim said.\nBut she questioned whether the chatbot’s technological capabilities matched Pyongyang’s apparent desire to showcase its achievements.\nIts developers, Kim Il Sung University’s Artificial Intelligence Technology Research Institute and Pyongyang-based information technology company Pureun Haneul Trading Company, were recognized among the country’s 10 leading IT enterprises at a national technology exhibition this year.\nThe chatbot itself, however, was absent from the exhibition’s list of the 10 best IT products.\nNorth Korea also faces constraints ranging from outdated computing equipment to unreliable electricity supplies, limiting its ability to operate large language models continuously.\n“At this stage, Fountain of Wisdom appears to be more of a propaganda tool intended to demonstrate to the outside world that North Korea has not fallen behind in the AI era than tangible evidence of its technological capabilities,” Kim said.\nStudents listen to a presentation on North Korea’s artificial intelligence chatbot, Spring of Wisdom, at the 2026 National Informatization Achievements Exhibition in Pyongyang, North Korea.\n(Ryongnamsan TV) Education and ideological risks\nThe chatbot’s appearance on an educational television channel also suggests North Korea could be exploring ways to incorporate generative AI into classrooms.\nPyongyang has invested in digital education infrastructure, including a national education network and educational tablet computers, while researchers have studied AI-powered personalized learning systems that monitor individual students’ progress.\nIntroducing generative AI into schools, however, could present challenges for a government that has long maintained a monopoly over what its citizens are taught.\nBeyond the tendency of AI systems to generate false information, a phenomenon known as hallucination, Kim said a greater concern for Pyongyang would be the possibility of students encountering answers that contradict official teaching materials.\n“The moment students encounter answers that contradict their textbooks, the authority over knowledge that the Workers’ Party has monopolized could be undermined,” she said.\nKim expects any classroom adoption to be largely confined to subjects such as mathematics and science.\n“The fact that North Korean authorities put a warning prohibiting social and political questions at the very top of the user interface is evidence that they established mechanisms for ideological control before making artificial intelligence available to residents,” she said.\nMilitary ambitions\nBeyond civilian applications, North Korea’s AI development could have implications for regional security.\nA five-year defense development plan adopted at the ruling Workers’ Party’s ninth congress in February identified the development of AI-equipped unmanned attack weapons as one of its objectives.\nKim said research conducted at North Korean state institutions and universities could eventually be transferred to the defense sector.\nIn June, researchers from Pyongyang’s Kim Chaek University of Technology presented a study at an academic conference in Russia on the real-time detection of small objects in aerial imagery, a technology with potential military applications.\nSuch research could support drone reconnaissance, target identification and the analysis of imagery from military reconnaissance satellites, Kim said.\n“Personally, I believe the potential application of AI in North Korea’s military sector is what we should be watching most closely,” she said.\nEdited by Yi Yongin in Korean, Eugene Whong and Taejun Kang in English.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/FBPSPVWLENEIXLPECTMTJZX4CM.jpg?auth=40b2c674fdc1e5d5f9185b9fd338c5cc30ec9c8ca4210441054fb7c0579ae986&smart=true&width=1500",
-      "publishedAt": "2026-12-01T06:33:39.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/korea/2026/12/01/north-korea-chat-bot-ai/"
     }
   ]
 }
