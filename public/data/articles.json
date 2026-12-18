@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T14:58:17.496Z",
-  "checkedAt": "2026-12-18T15:00:31.454Z",
+  "generatedAt": "2026-12-18T15:15:22.764Z",
+  "checkedAt": "2026-12-18T15:15:22.764Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "edd7823c40d7e24d",
+      "title": "7.2 magnitude quake hits off northern Japan",
+      "excerpt": "A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological…",
+      "fullText": "A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological agency said.\n\nThe Japan Meteorological Agency said the quake on Friday night struck off the eastern coast of Hokkaido at a depth of 40 kilometres (25 miles).\n\nThere was no danger of a tsunami.\n\nThere were no immediate reports of damage or injuries from the quake.\n\nNo abnormality was reported at a nuclear power plant in Aomori prefecture, just south of Hokkaido, the Nuclear Regulation Authority said.\n\nJapan is one of the world's most earthquake-prone countries. (AP)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T14:53:54.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882094-20261218.htm"
+    },
     {
       "id": "d4e2e8d457caf2fd",
       "title": "'No go for amusement rides at carnival, for now'",
@@ -786,17 +797,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881893-20261217.htm"
-    },
-    {
-      "id": "58ee0f8f79d6c202",
-      "title": "Trump vetoes bill ordering more Epstein file releases",
-      "excerpt": "US President Donald Trump has vetoed a bill that would have forced the release of more files on sex offender…",
-      "fullText": "US President Donald Trump has vetoed a bill that would have forced the release of more files on sex offender Jeffrey Epstein minutes before a midnight deadline in which it would become law.\n\nThe Epstein Files Transparency Act II would have automatically passed into law early on Thursday if Trump took no action, but the president's veto on Wednesday night now poses a potentially damaging showdown with lawmakers, who overwhelmingly approved the measure by 419 votes to four in the House and unanimously in the Senate.\n\nThe clerk for the US House of Representatives \"read a veto message from the president regarding HR185 – Epstein Files Transparency Act II,\" the House Daily Press Gallery said in a post on X.\n\nDemocratic congresswoman Alexandria Ocasio-Cortez accused Trump of seeking to avoid scrutiny because he was named in the investigative materials.\n\n\"This guy's all over the Epstein files,\" she said.\n\nOcasio-Cortez said Trump faced a choice between having to \"veto it in front of the entire country\" or allowing it to become law without his signature.\n\nTrump has denied wrongdoing in connection with Epstein, who died in a New York jail in 2019 while awaiting trial on sex trafficking charges.\n\nThe president has repeatedly dismissed congressional scrutiny of the case as a waste of time, complaining that lawmakers and the Justice Department have more important business.\n\nDespite Trump's veto, the bill could still become law if passed by a two-thirds vote of House and Senate, but time was running out before the holiday recess and the arrival of the new Congress in January.\n\nThe legislation would strengthen a transparency law Trump signed in November 2025 that required the Justice Department to release records related to Epstein and his associates.\n\nAlthough millions of documents have since been made public, the department has withheld millions more, citing privacy concerns and legal privileges.\n\nThe legislation would allow Epstein survivors, state attorneys general and members of Congress to sue over improperly withheld or redacted records, while tightening restrictions on the department's ability to invoke legal privileges.\n\nThe Justice Department has warned that the measure could conflict with court orders and risk exposing victims' identities.\n\nRepublican congressman Thomas Massie, who championed the legislation alongside Democrat Ro Khanna, had predicted that Trump would allow it to become law without signing it.\n\nMassie also said that Congress has time to override a veto before lawmakers adjourn.\n\nDemocrats, who take control of Congress in January, have vowed to intensify investigations into Epstein's network and the administration's handling of the files. (AFP)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T06:17:04.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881879-20261217.htm"
     },
     {
       "id": "2e93c6f7368ba3f1",
