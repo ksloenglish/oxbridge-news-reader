@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T04:30:26.629Z",
-  "checkedAt": "2026-12-18T04:30:26.629Z",
+  "generatedAt": "2026-12-18T04:45:19.506Z",
+  "checkedAt": "2026-12-18T04:45:19.506Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "036f127e96ba8d0c",
+      "title": "Action stations as MTR on track for Hung Shui Kiu",
+      "excerpt": "The MTR on Friday said it had started assembling the structures for Hung Shui Kiu Station that will form part…",
+      "fullText": "The MTR on Friday said it had started assembling the structures for Hung Shui Kiu Station that will form part of the Tuen Ma Line when its construction is completed.\nThe station is the first in the world to be constructed using a \"build first, skid later\" approach on an operating railway viaduct.\n\nThe structures – two modules weighing around 10,000 tonnes each – will be guided into place using a hydraulic skidding system next year.\n\nAlan Yan, the railway operator's head of project delivery for New Territories South, said foundation work on both sides of the operating viaduct has been completed and that the skidding operation would be carried out in phases.\n\nHe said work would start on the track heading towards the direction of Wu Kai Sha, known as the down track.\n\nIt would then shift to the up track, which heads towards Tuen Mun.\n\n\"The main station structures on the down track have been largely completed. We are now installing electrical and mechanical equipment, as well as platform screen doors,\" Yan said.\n\n\"We will first conduct the skidding operation on the down track in the first half of next year, followed by the up track in the second half.\"\n\nThe MTR, he said, is carrying out ground engineering works and several skidding tests have been conducted, with the results matching expectations.\n\nThe MTR expects Hung Shui Kiu Station to open in 2030.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T04:31:51.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882006-20261218.htm"
+    },
     {
       "id": "76be419e9eef12d2",
       "title": "Bank of Japan hikes rates to 31-year high",
@@ -852,17 +863,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881764-20261216.htm"
-    },
-    {
-      "id": "74d9f76047d9768d",
-      "title": "Govt proposes sweeping privacy law overhaul",
-      "excerpt": "The government has proposed a major overhaul of the Personal Data (Privacy) Ordinance, including mandatory reporting in the case of…",
-      "fullText": "The government has proposed a major overhaul of the Personal Data (Privacy) Ordinance, including mandatory reporting in the case of a breach within 48 hours, direct regulation of data processors and administrative fines of up to HK$8 million.\n\nThe Constitutional and Mainland Affairs Bureau and the Office of the Privacy Commissioner for Personal Data set out six proposed directions in a paper submitted to the Legislative Council's Panel on Constitutional Affairs.\n\nThe moves come amid a sharp rise in data breaches in Hong Kong. The privacy commissioner received 203 breach notifications in 2024, rising to 246 in 2025 and 345 in the first 11 months of 2026.\n\nIt also said some breaches were followed by customers receiving suspected scam calls, showing leaked personal data could be used for \"precision fraud\".\n\nA single breach in October triggered 55 criminal reports involving claimed losses of HK$11 million, the paper said, adding that existing penalties are disproportionate to the risks and damages and lack deterrence.\n\nReporting is currently voluntary, and some data users notified the privacy commissioner and affected parties only days – or in the worst cases, more than four months – after a breach, the paper said.\n\nThe government proposed a mandatory mechanism requiring data users to notify the commissioner and affected subjects within a specified time of becoming aware of a breach, which it suggests should be 48 hours.\n\nData processors would also have to notify data users without undue delay, to meet the 48-hour deadline.\n\nThe government also proposed requiring data users to draw up clear personal data retention policies specifying a maximum retention period or criteria for determining the length of the period, and to inform data subjects of the policy at or before collection.\n\nOfficials also proposed regulating data processors directly.\n\nCurrently, they are only regulated indirectly through contractual requirements imposed by data users.\n\nUnder the government proposal, the privacy commissioner will have the powers to issue practical guidance, conduct inspections and investigations, obtain information, issue enforcement notices and impose fines.\n\nMany large breaches in recent years have involved third-party IT or cloud service providers or outsourcing arrangements, the paper noted, and the mainland, the EU and Singapore already regulate processors directly.\n\nThe proposed overhaul also includes the introduction of maximum administrative fines of HK$8 million for breaching the mandatory reporting requirement or the data protection principles.\n\nThe government will also review penalties for other offences, including providing false or misleading information in data access or correction requests and obstructing the commissioner, and will consider adjusting the penalty for failing to comply with an enforcement notice.\n\nAs AI becomes more widespread, the government proposed requiring data users to clearly inform data subjects before collecting their data that it will be used in automated decision-making.\n\nThe government also proposed clarifying the definition of \"personal data\" to cover data relating to an \"identifiable\" person, as well as an \"identified\" person.\n\nThe current definition, drafted before the internet became widespread, does not account for online data such as cookies, geolocation data, IP addresses or mobile device identifiers, which can be used to identify users.\n\nThe proposed raft of measures will be discussed in Legco later and the government said it will proceed with drafting work promptly, with a view to implementing the amendments as soon as possible.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T08:47:48.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881769-20261216.htm"
     },
     {
       "id": "d04f56b71b8c9639",
