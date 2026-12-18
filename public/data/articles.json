@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T13:45:20.598Z",
-  "checkedAt": "2026-12-18T14:00:31.871Z",
+  "generatedAt": "2026-12-18T14:15:21.583Z",
+  "checkedAt": "2026-12-18T14:15:21.583Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "rthk-world",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 9
+      "articleCount": 10
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "7a8fbbded8addcd8",
+      "title": "Extended hours at 2 checkpoints for New Year rush",
+      "excerpt": "The government has announced that two boundary control points will stay open longer in anticipation of a surge in mainland…",
+      "fullText": "The government has announced that two boundary control points will stay open longer in anticipation of a surge in mainland visitors celebrating the arrival of 2027.\n\nChief Secretary Eric Chan on Friday chaired a meeting of an interdepartmental working group on arrangements for the long weekend holiday from December 31 to January 3.\n\nAuthorities expect about 725,000 mainland visitors will be in the SAR for various celebratory and countdown activities during that period, with daily average arrivals up by more than 10 percent year-on-year.\n\nThe government said the Lo Wu control point – which usually opens till midnight – will operate till 3am on January 1. The final MTR East Rail train to Lo Wu will depart from Admiralty at 1.56am.\n\nThe Shenzhen Bay port, meanwhile, will operate round-the-clock, instead of closing at midnight.\n\nThe Hong Kong port of the Hong Kong-Zhuhai-Macao Bridge and the Huanggang port will open 24 hours as usual.\n\nThe interdepartmental working group also said the Transport Department has contacted various public transport operators to step up capacity, and reserve sufficient vehicles and manpower for passengers during peak periods.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T13:55:22.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882071-20261218.htm"
+    },
     {
       "id": "12ef7398090452be",
       "title": "Evening News on TV32 - Dec 18",
@@ -777,17 +788,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881879-20261217.htm"
     },
     {
-      "id": "edec6adaa9715d07",
-      "title": "Travel platforms 'must play gatekeeper over bookings'",
-      "excerpt": "Online travel platforms have been urged to stay in close contact with suppliers and promptly update the information it passes…",
-      "fullText": "Online travel platforms have been urged to stay in close contact with suppliers and promptly update the information it passes on to customers on bookings for overseas attractions, transport passes and day tours.\n\nThe call by the Consumer Council came as complaints reached almost 500 from the start of 2023 to November this year.\n\nThis included one filed by a customer, Leung, who was initially told by a platform that she would be given a full refund after the attraction passes she purchased were not accepted.\n\nHowever, when she followed up on the refund days later, Leung was only offered a partial one as she had been told that the passes had expired.\n\nAnother complainant, Ho, turned to the watchdog after he and his friends failed to gain entry to a museum in Pattaya with tickets that a service platform had claimed to be \"book now, use today\", with staff at the attraction informing them that the tickets were only valid two hours after completion of the purchase.\n\nHo stressed that nowhere was the two-hour restriction specified in the product information and terms of use.\n\nCouncil chief executive Alaina Shum said platform operators act as a channel between consumers and service providers and that they have to shoulder the responsibility of informing customers on a proactive basis of any service changes and updates.\n\nThey should, she added, also verify information and list out refund policies clearly.\n\n\"They should always be gatekeepers to try to select those reliable suppliers that could offer trustful services,\" Shum said.\n\n\"And platforms should also provide quality customer service to handle enquiries and disputes.\"\n\nConsumers, for their part, must also study the terms and conditions on top of the details of the travel package that they are about to purchase, Shum said.\n\nThey are also urged to keep relevant communication records as evidence when discussing refunds and compensation with customer services personnel.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T06:12:07.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881869-20261217.htm"
-    },
-    {
       "id": "2e93c6f7368ba3f1",
       "title": "HK stocks slip as US gains lift rest of region",
       "excerpt": "Stocks rose at the start of trading in Asia on Thursday as a rally in US equities overnight lifted regional…",
@@ -1349,17 +1349,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881451-20261214.htm"
     },
     {
-      "id": "63cdc9c687ca286f",
-      "title": "Follow party lead on self-improvement, officials urged",
-      "excerpt": "Chief Executive John Lee stressed the importance of studying and implementing the spirit of the fifth plenary session of the…",
-      "fullText": "Chief Executive John Lee stressed the importance of studying and implementing the spirit of the fifth plenary session of the 20th Communist Party of China Central Committee on Monday, saying it was crucial for Hong Kong’s development.\n\nIn his opening speech at a seminar to promote the spirit of the plenary session, he said SAR officials should also be guided by that spirit into coming up with concrete action to help drive the city’s long term prosperity and stability, as well as contribute to the nation’s development.\n\n“We must deeply grasp the spirit of the plenary session, and transform it into the SAR governance team’s execution ability for continuous self-improvement, knowing how to change, responding to change as well as pursuing change,” he said.\n\nThe plenary session emphasises continuous efforts to achieve the Party’s self-purification, self-improvement, self-innovation and self-enhancement, he pointed out, adding that implementing the SAR’s inaugural five-year plan and resolving the deep-rooted conflicts and issues in economic and social development also require the courage to improve and innovate.\n\nHe thanked Beijing for approving members of the central government’s publicity delegation to host the seminar in the SAR.\n\nThe director of Beijing’s liaison office in Hong Kong, Zhou Ji, said the Party’s continued strengthening and firm leadership is the foundation that keeps \"One Country, Two Systems\" advancing steadily.\n\nHe said the seminar would allow Hong Kong’s governance team to grasp the essence and value of the session's spirit.\n\n“I believe everyone present can certainly take the lead to tell the good stories of the Communist Party of China, and the stories of the successful implementation of 'One Country, Two Systems' in Hong Kong, step up the cohesion and influence of patriotic groups dedicated to the nation and Hong Kong, fully implement the principle of patriots administering Hong Kong, better support the SAR government in administering according to the law, driving Hong Kong society to further boost confidence in development, and further step up the awareness and motivation to integrate into and serve the nation’s development,” he said.\n\nBy holding the seminar at a time when the SAR had just launched its five-year blueprint and ahead of the 30th anniversary of the SAR's establishment, Zhou said it fully shows President Xi Jinping's and the central government’s care and support for Hongkongers and staunch support for the SAR's development.\n\nSenior government officials and people from various sectors of the community attended the seminar either at government headquarters or a satellite venue at Sheung Wan Civic Centre.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:23:05.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881434-20261214.htm"
-    },
-    {
       "id": "5427c9abf397397b",
       "title": "49ers clinch NFL playoff spot as Bengals dump Chiefs",
       "excerpt": "Brock Purdy threw for 217 yards and two touchdowns on Sunday as the San Francisco 49ers became the first team…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/myanmar/2026/12/01/myanmar-military-arson-campaign/"
+    },
+    {
+      "id": "b35cd9e05ae375a5",
+      "title": "HKUST med school gets initial nod",
+      "excerpt": "The Government said today it was pleased to note that the Medical Council of Hong Kong has granted conditional provisional…",
+      "fullText": "The Government said today it was pleased to note that the Medical Council of Hong Kong has granted conditional provisional accreditation to the proposed four-year graduate-level entry Bachelor of Medicine and Bachelor of Surgery programme at the Hong Kong University of Science and Technology (HKUST).\n\nSecretary for Health Prof Lo Chung-mau said that obtaining provisional accreditation marks a key step for HKUST in establishing Hong Kong's third medical school. He added that the Government will continue to provide full support to the university in advancing its preparatory work, including the construction of the Medical Education and Research Complex on the Clear Water Bay campus and a facility at the Ngau Tam Mei campus in the San Tin University Town.\n\nHe remarked that the accreditation recognises the outstanding achievements of the HKUST team over the past year in developing the curriculum design, building the school's teaching and research framework, actively recruiting faculty, and carrying out various foundational tasks at full speed.\n\n“I look forward to the new medical school, once established, nurturing healthcare professionals with both clinical competence and a scientific research perspective for Hong Kong, with a view to providing quality medical services for the public,\" Prof Lo said.\n\nMeanwhile, Secretary for Education Choi Yuk-lin stated that establishing the third medical school is an important milestone in the development of higher education in Hong Kong, which will expand training capacity and enhance academic quality, as well as further consolidate the city's position as an international post-secondary education hub.\n\nShe noted that HKUST's medical programme draws on its multidisciplinary strengths in clinical medicine, science, engineering, artificial intelligence, and data science. The Government believes it will complement the two existing institutions, together building a more comprehensive and diversified learning ecosystem while nurturing more outstanding doctors with a global vision, humanistic care, and innovative thinking.\n\nThe Chief Executive in Council approved the establishment of the third medical school in November last year and gave approval in principle for it to be operated by HKUST, with the target of admitting the first cohort of 50 students in the 2028/29 academic year. The Memorandum of Understanding signed between the Government and the university, which came into effect in September this year, sets out a clear framework for the preparatory work.\n\nThe Government said it will continue to closely monitor, through the Task Group on New Medical School and its three working groups, HKUST's implementation of the various preparatory arrangements for the upcoming institution.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_173828_522/images/20261202192050219.jpg",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_173828_522.html"
     }
   ]
 }
