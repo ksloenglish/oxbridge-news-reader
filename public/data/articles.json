@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T08:45:23.064Z",
-  "checkedAt": "2026-12-18T08:45:23.064Z",
+  "generatedAt": "2026-12-18T09:00:26.007Z",
+  "checkedAt": "2026-12-18T09:00:26.007Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -412,6 +412,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/how-technology-help-avoid-overpaying-new-car"
+    },
+    {
+      "id": "6fa644ef7811b7d6",
+      "title": "Undergraduate subsidy announced",
+      "excerpt": "The annual subsidy amount under the \"Non-means-tested Subsidy Scheme for Self-financing Undergraduate Studies in Hong Kong\" in the 2027-28 academic…",
+      "fullText": "The annual subsidy amount under the \"Non-means-tested Subsidy Scheme for Self-financing Undergraduate Studies in Hong Kong\" in the 2027-28 academic year will be $35,120, the Education Bureau announced today.\n\nThe scheme covers approved, full-time, self-financing undergraduate and top-up degree programmes offered by 15 institutions . Local and non-local degree programmes are included, but they must be locally accredited.\n\nApplications for the subsidy need to be made through the institutions concerned.\n\nThe subsidy level will apply to both new and continuing eligible students and is tenable for the normal duration of the programmes concerned.\n\nEligible students enrolling in the relevant programmes will pay a tuition fee with the subsidy applied.\n\nStudents in need can still apply for financial assistance from the Student Finance Office to cover the actual tuition fees payable.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_114044_403/images/20261218122136293.JPG",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_114044_403.html"
     },
     {
       "id": "e45cd2c078a99674",
@@ -1259,17 +1270,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_182101_533.html"
-    },
-    {
-      "id": "4f0267ed4a9d4439",
-      "title": "DH updates screen use guidelines",
-      "excerpt": "The Department of Health (DH) today released a report from the Advisory Group on the Health Effects of Screen and…",
-      "fullText": "The Department of Health (DH) today released a report from the Advisory Group on the Health Effects of Screen and Social Media Use for Children and Adolescents, along with updated health recommendations, covering screen and social media use, eye care, correct posture, and warning signs.\n\nThe advisory group is formed by representatives from the DH, the Education Bureau, the Social Welfare Department, the Digital Policy Office, the Primary Healthcare Commission, the Hong Kong Academy of Medicine and non-governmental organisations.\n\nIt iterated that while screen and social media use can expand opportunities for learning and social connection among children and adolescents, it can also expose children and adolescents to potential harms related to privacy, safety, crime and health.\n\nWith regard to health, prolonged screen use is linked to myopia, obesity, metabolic syndrome and musculoskeletal problems. It is also associated with negative impacts on young children’s cognitive and linguistic development and attention, as well as socioemotional problems and a higher risk of depressive symptoms.\n\nThe group also highlighted that in the adolescent brain, the reward system and amygdala – the region responsible for processing emotions – are highly active, while the prefrontal cortex – which governs impulse control – is not yet fully mature, resulting in limited self-regulation capabilities.\n\nWith a view to encouraging healthy and balanced screen and social media use among children and adolescents, the group formulated a set of health recommendations covering four main aspects.\n\nFirstly, screen time should be age-appropriate. Children aged under two should avoid all screen devices. For those aged two to five, screen time should be limited to a maximum of one hour per day, with parents and caregivers encouraged to view the content with their children and discuss it. For children and adolescents aged six to 18, recreational screen time should be limited to less than two hours per day. If prolonged screen time for study purposes is unavoidable, regular breaks should be taken.\n\nSecondly, pre-school and primary school children are generally advised against using social media. Children should only begin using these platforms when they are mentally mature and equipped with the knowledge, attitudes and skills for positive and safe use. Parents and caregivers are advised to enable appropriate parental control on social media platforms, and to discuss and monitor their children’s online activity.\n\nThirdly, eye care practices should be adopted during screen use. These include taking regular breaks, ensuring appropriate lighting, and getting at least two hours of outdoor time during the day to prevent the onset and slow the progression of myopia. An appropriate screen viewing distance and correct posture should also be maintained.\n\nFourthly, children, adolescents, parents and caregivers are advised to watch out for warning signs of health impacts from screen and social media use, and to seek professional help as appropriate.\n\nThe DH will launch a series of public awareness and educational initiatives to help parents and caregivers understand the specific health recommendations for children and adolescents of different age groups.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_162207_418/images/20261215180601110.jpg",
-      "publishedAt": "2026-12-14T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_162207_418.html"
     },
     {
       "id": "ca8c203527907bbb",
