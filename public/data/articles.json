@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T05:15:25.015Z",
-  "checkedAt": "2026-12-18T05:45:16.499Z",
+  "generatedAt": "2026-12-18T05:57:32.301Z",
+  "checkedAt": "2026-12-18T05:57:32.301Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "1846015a2e018198",
+      "title": "Inquiry finds police outgunned in Bondi Beach attack",
+      "excerpt": "An Australian inquiry into the Bondi Beach mass shooting has found \"no reasonable basis\" to conclude intelligence agencies or more…",
+      "fullText": "An Australian inquiry into the Bondi Beach mass shooting has found \"no reasonable basis\" to conclude intelligence agencies or more police could have prevented it, but identified flaws in the process that allowed one of the gunmen to obtain a firearms licence.\n\nIn a 1,000-page report released on Friday, the Royal Commission found that while deploying only four police officers to the Jewish Hanukkah celebration where the attack occurred was inadequate, additional officers might not have changed the outcome as their pistols were no match for the gunmen's rifles.\n\n\"I am satisfied that there is no reasonable basis for finding that the Bondi attack might have been prevented but for some intelligence failure,\" commissioner Virginia Bell said.\n\n\"Within 29 seconds of the first round being fired 11 people were shot, 10 of them fatally... if more than four officers had been tasked it is by no means clear that the attack would have unfolded differently.\"\n\nThe December 14, 2025, attack killed 16 people and injured 57 in Australia's deadliest mass shooting in three decades, shocking a nation known for its strict gun laws and intensifying calls for stronger measures to combat antisemitism.\n\nThe government established the Royal Commission, Australia's highest-level public inquiry, in January to investigate the shooting.\n\nAuthorities said the alleged attackers, a father and son, were inspired by the Islamic State militant group.\n\nThe inquiry, which cost more than A$100 million, received more than 20,000 submissions and heard from nearly 350 witnesses, also found flaws in the process that led to one gunman's firearms licence being issued.\n\nIt said police had not acted as effectively as they could have in deciding to grant the licence.\n\nThe commission made 74 recommendations, including calls for all Australian police forces to establish and maintain armed rapid-response units and for priority funding to develop advanced analytics and AI tools for the National Criminal Intelligence System.\n\nIt recommended adequate resources to protect Jewish places of worship, schools, cultural facilities and public events, while strengthening community reassurance efforts.\n\nChanges were also advised across schools, universities, the public sector and healthcare system to address antisemitism, which it said had spiked since the Gaza war.\n\nAustralian Prime Minister Anthony Albanese said his government supported all the recommendations in principle and would consult the Jewish community on a broader response. (Reuters)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T05:47:47.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882025-20261218.htm"
+    },
     {
       "id": "8f358f7f0e47b797",
       "title": "AI fear as Tsinghua postdoc beats encryption puzzle",
@@ -621,17 +632,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881821-20261217.htm"
-    },
-    {
-      "id": "80a69e80850a4130",
-      "title": "France wants April 1 start for kids social media ban",
-      "excerpt": "The French government wants a ban on social media for under-15s to take effect as early as April 1, the…",
-      "fullText": "The French government wants a ban on social media for under-15s to take effect as early as April 1, the presidency said on Wednesday.\n\nThe government of President Emmanuel Macron, who has championed the ban as a flagship reform of his final term in office, was set to present its draft legislation in a cabinet meeting on Thursday.\n\n\"We're aiming for implementation on April 1,\" the Élysée said, which would see it take effect before Macron steps down.\n\nThe bill is due to be debated in the National Assembly, the lower house of parliament, during the week of January 18, before moving to the Senate.\n\nThe government has reworked its proposal in a second attempt to introduce such a ban after an earlier version, approved by parliament, was struck down by the Constitutional Council over the summer.\n\nThe new bill defines which social media platforms would be covered by the ban according to the features they offer.\n\nThese include \"automatic video playback, the ability to scroll indefinitely, interactions with accounts not previously approved by the user, recommendations of other accounts not followed by the user,\" or unsolicited notifications intended \"to regain users' attention,\" the Élysée said.\n\nPlatforms would only need to have one of these features to fall under the ban.\n\nThe government also plans to introduce a strict ban for children under 13, while allowing teenagers aged 13 to 15 to use social media with parental consent.\n\nThe European Commission, which is working towards an EU-wide ban on social media for younger users through legislation known as the \"Kids Act,\" said on Monday it would allow France to pursue its own legislation in parallel.\n\nThe French bill will include a sunset clause, meaning it would cease to apply once the Kids Act comes into force, the presidency said. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T23:40:43.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881820-20261217.htm"
     },
     {
       "id": "3085de1dc2c169c2",
