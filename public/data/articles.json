@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T20:45:28.841Z",
-  "checkedAt": "2026-12-19T22:00:27.661Z",
+  "generatedAt": "2026-12-19T22:15:20.712Z",
+  "checkedAt": "2026-12-19T22:15:20.712Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "1293ee5252cc3927",
+      "title": "US pushing for AI takeover of some air-traffic roles",
+      "excerpt": "US Federal Aviation Administration (FAA) officials are pushing for artificial intelligence to take over some duties performed by human air…",
+      "fullText": "US Federal Aviation Administration (FAA) officials are pushing for artificial intelligence to take over some duties performed by human air traffic controllers, according to a New York Times report.\n\nFAA administrator Bryan Bedford is spearheading the effort, which is in the early stages, the Times said, citing officials and an account of a recent meeting.\n\nThere is no clear timeline for implementation, it added.\n\nAccording to the report, Chris Wilbanks, the deputy chief of the FAA's air traffic division, said last month that the agency intends to begin allowing AI to \"direct aircraft at high altitudes,\" with human supervisors taking over \"in emergencies or other unforeseen circumstances\".\n\nThe FAA has already begun using AI-powered systems including the Strategic Management of Airspace, Routes and Trajectories (Smart) and Flow Management Data and Services (FMDS) platforms.\n\nSmart, which was deployed nationwide on November 10, is an AI programme that provides rerouting recommendations to controllers to avoid weather and scheduling-related delays.\n\nThe technology has raised safety concerns.\n\n\"The use of artificial intelligence within Smart has rightfully raised serious questions about its reliability and safety benefits, particularly on its potential to interfere with decision-making by experienced air traffic controllers or to hallucinate safety-critical information,\" Democratic lawmakers said in a statement released by the House Committee on Transportation and Infrastructure in October.\n\nThe FAA came under scrutiny in November following a nationwide ground stop that left hundreds of thousands of passengers in limbo and disrupted travel worldwide.\n\nThe ground stop was blamed on a botched replacement of old copper wire communication lines, raising concerns about the country's ageing infrastructure. (AFP)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T22:06:32.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882156-20261220.htm"
+    },
     {
       "id": "bc2e0a46a8ad4d38",
       "title": "That harmless-looking alert could be a sign of identity theft",
@@ -698,17 +709,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881984-20261218.htm"
-    },
-    {
-      "id": "cb5e1acf0f1b47bb",
-      "title": "No serious negotiations with US underway: Iran",
-      "excerpt": "Messages have been exchanged between Iran and the United States but there is no serious negotiation process currently, Iran's Foreign…",
-      "fullText": "Messages have been exchanged between Iran and the United States but there is no serious negotiation process currently, Iran's Foreign Minister Abbas Araghchi said in an interview with state TV on Thursday.\n\nReiterating Iran's position that no solution for the Iran-US war can be achieved without Tehran's conditions being met, Araghchi added Iran could adopt stricter conditions if the pressure on Tehran, which is facing a US naval blockade, becomes stronger.\n\nThe United States and Israel attacked Iran on February 28, prompting Tehran to launch strikes against Israel and Gulf states hosting US military bases. The conflict has drawn in countries across the region, disrupted shipping and pushed up global energy prices.\n\nIran has insisted the US must meet seven conditions set out in a June interim agreement before the Strait of Hormuz can reopen and negotiations resume.\n\nAraghchi said on Thursday that no serious negotiation process is underway currently with the US, due to two reasons: \"They depend to a big extent on these sanctions, in which they will soon be disappointed and that there is confusion in the White House.\"\n\n\"Our conditions are clear to them... if the situation becomes more intense, our conditions for negotiations will change,\" the Iranian diplomat added. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T23:39:17.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881983-20261218.htm"
     },
     {
       "id": "b51d6f6c0f868490",
