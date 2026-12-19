@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T12:45:20.909Z",
-  "checkedAt": "2026-12-19T13:45:20.038Z",
+  "generatedAt": "2026-12-19T14:00:26.200Z",
+  "checkedAt": "2026-12-19T14:00:26.200Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "1906d9564f39e460",
+      "title": "Toll rises in Mediterranean migrant shipwreck",
+      "excerpt": "The death toll from a migrant shipwreck off the Italian island of Lampedusa rose to 19, including nine children, after…",
+      "fullText": "The death toll from a migrant shipwreck off the Italian island of Lampedusa rose to 19, including nine children, after rescuers recovered four more bodies on Saturday, the Italian coast guard said.\n\nThe latest victims were a woman, a man and two children.\n\nRescuers were working to determine whether any other migrants remain missing.\n\nThe dinghy apparently struck rocks along Lampedusa’s southeastern coast after leaving Zuwara, Libya, on Wednesday, according to the coast guard.\n\nPolice found a group of survivors near Cala Maluk early on Friday, while a woman was rescued from the sea.\n\nThirty-two people survived, including four who were hospitalised, the coast guard said.\n\nSurvivors initially reported 49 people aboard, but that estimate may be revised after the recovery of more bodies brought the combined number of dead and survivors to 51.\n\nLampedusa, a small Italian island closer to North Africa than to mainland Italy, is a major arrival point for migrants attempting the dangerous Mediterranean crossing to Europe.\n\nItalian Premier Giorgia Meloni expressed condolences to the victims’ families and said the tragedy underscored the need to combat human smuggling.\n\nHumanitarian rescue groups criticised Italy’s migration policies following the shipwreck.\n\nGiorgia Linardi, a spokesperson for Sea-Watch, described it as another tragedy in what she said was a particularly deadly year in the Mediterranean.\n\nMeloni’s government has sought to curb migrant arrivals through tighter border controls and agreements with North African countries, while humanitarian groups have criticised restrictions on rescue operations. (AP)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T13:31:47.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882166-20261219.htm"
+    },
     {
       "id": "3b5858501228986e",
       "title": "Evening News on TV32 - Dec 19",
@@ -676,17 +687,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881983-20261218.htm"
-    },
-    {
-      "id": "2d2bec71b5596b4f",
-      "title": "India mine blast death toll rises to 36",
-      "excerpt": "The death toll from a coal mine explosion in eastern India rose to 36 on Thursday, authorities said, as hope…",
-      "fullText": "The death toll from a coal mine explosion in eastern India rose to 36 on Thursday, authorities said, as hope faded for the other miners still feared trapped.\n\nThe blast struck late on Sunday at the Chinakuri mine in West Bengal state after a build-up of toxic methane gas, trapping 58 workers deep underground.\n\nState-run Eastern Coalfields Limited, the Coal India subsidiary which owns the mine near the industrial city of Asansol, said three more bodies had been found by the rescue teams.\n\n\"Toll reaches 36. Efforts are underway to recover the bodies and bring them to the surface,\" it said in a statement posted on social media.\n\nEarlier in the day rescuers found 15 bodies, a day after 18 others were pulled from the mine.\n\nRescuers, including army personnel, have battled extreme heat and poisonous gases in a desperate search for the missing miners.\n\n\"Five members of the rescue team had to be hospitalised due to the effects of the chemicals, which is why their safety remains our absolute priority,\" coal minister G Kishan Reddy told reporters.\n\nDistraught relatives have camped outside the mine since Sunday, awaiting news of their loved ones.\n\nSome were taken to a government hospital on Thursday to provide DNA samples to match with the recovered bodies.\n\nEastern Coalfields Limited said efforts were underway to restore ventilation along underground passages.\n\nWith hope fading of finding any survivors, criticism mounted from several quarters, including labour unions.\n\nThe New Trade Union Initiative argued that handing over the operations of a state-owned mine to a private player had diluted safety standards.\n\nThe union said the change amounted to \"the withdrawal of the state from its duty to protect workers' lives,\" it said in a statement.\n\nSome survivors have accused Coal India of ignoring safety warnings and reports of gas building up inside the mine.\n\nState Chief Minister Suvendu Adhikari announced a monetary compensation of 9.7 million Indian rupees (HK$823,000) for the victims' families, after meeting some of them in Asansol.\n\nRahul Gandhi, leader of the opposition Congress party, called for an investigation into the accident, recalling the deaths of 176 workers at the same mine in 1958.\n\n\"Coal India and the government must conduct an impartial investigation, establish accountability, and put robust measures in place for gas monitoring, emergency evacuation, and worker safety,\" he said on social media.\n\nTwo officials with the private mine operator were detained on negligence charges earlier this week and a third suspect was arrested on Thursday, a senior state police official, Partha Roy, said. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T23:19:28.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881961-20261218.htm"
     },
     {
       "id": "b51d6f6c0f868490",
