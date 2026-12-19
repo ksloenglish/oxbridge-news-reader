@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T14:00:26.200Z",
-  "checkedAt": "2026-12-19T14:30:33.058Z",
+  "generatedAt": "2026-12-19T14:34:09.402Z",
+  "checkedAt": "2026-12-19T14:34:09.402Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -50,7 +50,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "news-gov-hk-top",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "39568ef92f4a6317",
+      "title": "Carnival to open as scheduled despite parts delays",
+      "excerpt": "Organisers of the AIA Carnival said it will open at the Central harbourfront on Tuesday as scheduled, even though the…",
+      "fullText": "Organisers of the AIA Carnival said it will open at the Central harbourfront on Tuesday as scheduled, even though the amusement rides won't be ready.\n\nShipping delays had pushed back the arrival of some ride components, and the Electrical and Mechanical Services Department announced on Friday that it would not be technically feasible to complete the approval work before the carnival's opening.\n\nIn a statement, the organisers said extra technicians from around the world have been flown in to finish assembling and testing work, adding that they're working closely with the department.\n\nOrganisers made it clear the rides will only be open for public use after all safety checks are completed and the required operating permits are obtained.\n\nThey also said holders of tickets for the first three days of the carnival can get them automatically extended.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T14:21:23.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882168-20261219.htm"
+    },
     {
       "id": "1906d9564f39e460",
       "title": "Toll rises in Mediterranean migrant shipwreck",
@@ -904,8 +915,8 @@
       "fullText": "Lawmaker Kenneth Fok was elected as the new president of the Sports Federation & Olympic Committee of Hong Kong, China (SF&OC) on Thursday.\n\nHe succeeded his father Timothy Fok, who stepped down from the position after 28 years.\n\nKenneth Fok said the organisation will serve as a bridge between sports associations, athletes, the government and the international community.\n\nIt'll also facilitate the development of athletes, he said.\n\nKenneth Fok represents the sports, performing arts, culture and publication constituency in Legco.\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-17T13:45:35.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Sport",
+      "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881946-20261217.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/vietnam/2026/12/03/vietnam-state-secrecy-corruption-cases/"
-    },
-    {
-      "id": "0e4054e1ea2ca81f",
-      "title": "For retired Tibetans, a sacred pilgrimage risks costing them their pensions",
-      "excerpt": "Chinese restrictions mean former government employees must choose between their faith and financial security.",
-      "fullText": "Read a version of this story in Tibetan .\nA retired Tibetan who once worked for the Chinese government traveled from Lhasa to Mount Kailash this summer, hoping to complete a pilgrimage to the sacred western Tibetan mountain during the Year of the Horse, a period in the Tibetan calendar’s 12-year cycle when a single pilgrimage is like 13 in any other year.\nBut upon discovering that he had to submit to surveillance measures before taking even one step, he decided not to go through with it, fearing that Chinese authorities could suspend his pension payments.\n“When I arrived at the starting point of the Mount Kailash pilgrimage route, I found that visitors were required to register their identity cards,” he told Radio Free Asia on condition of anonymity, citing personal safety concerns. “After learning that numerous cameras had also been installed along the route, I had to abandon my plans to complete the pilgrimage.”\nThe former government worker’s experience is an example of how restrictions on religious activities in Tibet extend beyond the workplace and into retirement, leaving some Tibetans facing a choice between practicing their faith and protecting their livelihoods.\nSeveral Tibetans inside Tibet, who requested anonymity for their safety, told RFA Tibetan that current and retired Chinese government employees have faced obstacles to visiting Mount Kailash this year, even as the sacred mountain has attracted large numbers of Tibetan pilgrims, Chinese Buddhists, and tourists.\nAnother Tibetan said several elderly acquaintances in the Tibetan capital who receive government welfare benefits had wanted to embark on pilgrimages but feared losing their financial assistance if the authorities discovered their participation in religious activities.\nRestrictions beyond retirement\nChinese authorities introduced a ban on religious activities by government employees in the Tibet Autonomous Region in 1994, as Beijing tightened its control over religious and cultural life in the region.\nIn 2019, Human Rights Watch reported that a Communist Party directive violated China’s commitments to religious freedom by extending restrictions on public religious activities to retired government employees, including those who were not party members.\nThe organization called on Beijing to abandon policies threatening retirees with the loss of pensions and other benefits for participating in religious practices.\nThe accounts gathered by RFA Tibetan confirm that fears of financial repercussions continue to deter Tibetans from engaging in religious activities, even years after they’ve left government service.\nA young Tibetan working in China, who requested anonymity to protect the safety of relatives, described how the restrictions are affecting everyday life.\n“There has been a case in Lhasa in which someone I know had their pension suspended for participating in religious activities after retirement,” he said. “Government employees are not even allowed to keep Buddhist protective amulets or similar religious objects in their own cars.”\nPeople perform a pilgrimage near Jokhang Temple in Lhasa, Tibet, in this photo taken during a government-organized tour, March 29, 2025.\n(Go Nakamura/Reuters) The young man said his father, a retired government employee, was afraid even to visit religious sites in Lhasa or walk around the Barkhor, a traditional pilgrimage circuit surrounding the city’s Jokhang Temple, one of the holiest sites in Tibetan Buddhism.\nThe consequences of participating in religious activities have also extended to Tibetans traveling abroad.\nIn 2012, when the Dalai Lama conferred the Kalachakra initiation, a major religious ceremony, in the Indian pilgrimage town of Bodh Gaya, some serving and retired government employees who attended were subsequently dismissed from their jobs or had their pensions suspended when they returned to Tibet, several sources told RFA Tibetan.\nBeijing regards the Dalai Lama, who fled Tibet for India in 1959, as a separatist. The spiritual leader has long advocated greater autonomy for Tibet within China rather than independence.\nAccording to the sources, even government employees who had obtained official permission to visit Bodh Gaya for the ceremony were reluctant to meet people freely or travel to other locations in India, particularly Dharamsala, the seat of the Central Tibetan Administration, Tibet’s government-in-exile and home to the Dalai Lama.\nFaith and political loyalty\nAt a recent meeting, He Luchun, a senior Communist Party and security official in the Tibet Autonomous Region, called for increased monitoring and inspections in sectors including public security, transportation, culture and tourism as part of a campaign against “organized crime.”\nRights groups have said that China’s “anti-crime” campaigns are used to escalate restrictions on religious freedom.\nThe restrictions highlight a longstanding tension between China’s constitutional guarantees of religious freedom and the Communist Party’s insistence on ideological loyalty among its members. This is particularly significant in Tibet, where most people are not Communist Party members but are still affected by its policies.\nArticle 36 of China’s constitution guarantees freedom of religious belief and prohibits discrimination against citizens on the basis of their religious beliefs. It also stipulates that religious activities must not disrupt public order or be subject to foreign control.\nBut in practice, the religious protections outlined in the constitution do not apply, Dawa Tashi, a researcher at the Dharamsala-based Tibetan Centre for Human Rights and Democracy, told RFA Tibetan.\n“The Chinese Communist Party has regulations requiring all its members to embrace atheism and prohibiting them from holding religious beliefs,” he said. “This not only infringes upon the religious freedom of the party’s more than 100 million members but also contradicts the provisions of China’s constitution.”\nTibetan version edited by Tawang. English version edited by Taejun Kang and Eugene Whong.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/ZO76ECWWAVB7FNKLZAU5M2YQRA.JPG?auth=5012b96f0d3a7ddcb1cc953283c7e741af996cbf7efa24def56e3e7c7cd0717c&smart=true&width=1500",
-      "publishedAt": "2026-12-02T22:47:23.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/tibet/2026/12/02/tibet-pilgrimage-retired-pension-risk/"
     }
   ]
 }
