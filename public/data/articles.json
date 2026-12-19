@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T00:30:25.744Z",
-  "checkedAt": "2026-12-19T00:30:25.744Z",
+  "generatedAt": "2026-12-19T00:43:28.904Z",
+  "checkedAt": "2026-12-19T00:43:28.904Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 16
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "b46bf3386a01f4c9",
+      "title": "Luigi Mangione sentenced to 35 years in jail",
+      "excerpt": "Luigi Mangione was jailed for 35 years on Friday on federal stalking charges related to his deadly shooting of a…",
+      "fullText": "Luigi Mangione was jailed for 35 years on Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York in what prosecutors called a \"targeted assassination.\"\n\nThe 28-year-old, who is separately charged with murder in state court, pleaded guilty in August to two stalking counts leading to the death of UnitedHealthcare CEO Brian Thompson in 2024.\n\nIn a brazen shooting that shook the United States, some Americans sympathized with Mangione as a symbol of anger over the country's for-profit health care system. But others, including President Donald Trump, called for a heavy punishment.\n\nJudge Margaret Garnett sentenced Mangione to 425 months imprisonment.\n\nAhead of sentencing, Mangione rejected public praise of him as a \"hero\" and penned a letter of apology to Thompson's family in a bid to get a reduced 25-year jail sentence.\n\n\"I am sorry for the terrible thing that I have done to the Thompson family,\" Mangione wrote. He had previously denied any role in the killing.\n\nDemonstrators gathered outside the court ahead of sentencing brandishing placards reading \"they deny we die\" and \"fear is their business model.\"\n\nSurveillance footage captured the shooting on December 4, 2024, showing a masked gunman emerge from the shadows of a Manhattan street and fire at the suited executive.\n\nFive days later, police arrested Mangione at a McDonald's restaurant in Pennsylvania after a staff member recognized his distinctive thick eyebrows from images shared by authorities.\n\nPolice found a 3D-printed gun in his backpack, apparently the weapon he used in the shooting.\n\nFederal prosecutors had initially sought the death penalty against Mangione.\n\nMangione's defense had argued that a severe back injury he suffered in a surfing accident fueled his anger at the US health care industry.\n\nSince his arrest, supporters united by the rallying cry \"Free Luigi\" have raised more than US$1.6 million in an online legal fund for his defense.\n\nPeople Over Profit, a health care advocacy group, organized a rally outside the court on Friday and displayed images of people killed or harmed due to apparent insurance denials.\n\nMangione is also due to stand trial for murder in New York state court in February, where he faces a possible life sentence.\n\nDefendants in the United States can be tried at both the state and federal level for the same crime although charges tend to differ, as they do in Mangione's case. (AFP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T00:20:40.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882117-20261219.htm"
+    },
     {
       "id": "4fd6a9d7047bc566",
       "title": "US stock markets leap on hopes of higher profits",
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/12/02/north-korea-china-xi-kim-jong-un-state-visit/"
-    },
-    {
-      "id": "1557b4c3e0a573b1",
-      "title": "Myanmar military’s arson campaign continues despite transition to civilian government",
-      "excerpt": "More than 17,000 homes have been burned this year as the military seeks to consolidate its grip on power.",
-      "fullText": "Myanmar’s military and its affiliated groups have burned down more than 17,000 homes this year, a Radio Free Asia investigation found, indicating that the country’s transition to a nominally civilian government has done little to end violence against civilian communities.\nAt least 17,136 homes were destroyed in arson attacks between Jan. 1 and Nov. 30, according to an analysis of RFA Burmese reporting and data compiled by civil society organizations. The actual figure is likely higher due to limited access to affected areas.\nThe findings highlight the continuing human cost of military rule in Myanmar, where the leadership that seized power in a 2021 coup has sought to consolidate its authority through elections and the formation of a new government.\nThe coup plunged the nation into a civil war that still rages on, and the military has employed tactics that target civilians in airstrikes and arson attacks in areas contested with ethnic armed groups and anti-military militias.\n“We lost everything – our house, belongings, shops, motorcycles,” a woman from Myingyan Township in central Myanmar, who lost an arm after being struck by an artillery shell in a recent attack, told RFA Burmese.\nMyanmar's military chief Min Aung Hlaing (2nd R) speaks to a voter during his visit to a polling station on the third and final phase of Myanmar's general election in Mandalay on Jan. 25, 2026.\n(Anthony Wallace/AFP) The widespread destruction of homes has left families dependent on community assistance, with many unable to rebuild their lives or return to their villages.\n“We couldn’t salvage a single thing. All we had left were our lives,” said the woman, who requested anonymity for security reasons.\nAn air of legitimacy\nMyanmar held its first general election since the coup between December 2025 and January 2026, with the military-backed Union Solidarity and Development Party securing a parliamentary majority in a vote widely criticized for excluding major opposition parties.\nMin Aung Hlaing, the military chief who ousted Aung San Suu Kyi’s elected government, was sworn in as president on April 10, marking the formal transition to a nominally civilian administration while preserving the military’s dominance over the country’s political institutions.\nBetween March and May, 10,671 homes were burned down in 102 villages and urban wards across nine regions and states, according to a Nov. 26 report by monitoring group Data for Myanmar.\nThe destruction has continued in the months since. In November alone, at least 395 homes were burned down in 30 villages across six regions and states, RFA Burmese found.\nResidents and aid providers told RFA Burmese that despite the change in the country’s political structure, military operations and the destruction of civilian communities had continued unabated.\nRFA Burmese requested comment from Deputy Minister Khaing Khaing Soe, spokesperson for the presidential office of the military-led government, but received no response.\nA deepening humanitarian crisis\nWith their homes destroyed, many families that have been displaced have little hope of returning to their villages.\nA resident of Salin Township in the central Magway Region said only a small number of villagers had managed to rebuild makeshift homes using bamboo and tarpaulins amid the ruins of their former community.\n“As for my family, it’s been months, even years, since we were last able to return to our village after our house was burned down. There are many others like us who still haven’t been able to go back,” she said.\nElsewhere, repeated arson attacks have left entire communities virtually uninhabitable, forcing residents to seek work in towns or live in temporary shelters on farmland.\nPeople extinguish a fire in a building that was destroyed in a bombardment carried out by Myanmar's military in Thabeikkyin Township in Mandalay Region of Central Myanmar on April 19, 2025.\n(AFP) “There’s hardly anything left of the village. It’s been set on fire about six times,” a resident of Chaung-U Township in the northern Sagaing Region told RFA Burmese.\n“Right now, people are really struggling to make ends meet. It’s been a long time since anyone came to distribute rice or other supplies.”\nHolding on to power\nKo Lwan Thu, a member of the secretariat of the General Strike Coordination Body, a coalition of pro-democracy activists and civil society groups coordinating nonviolent resistance to military rule in Myanmar, said the continued destruction of civilian property reflected the military leadership’s determination to retain power rather than address the needs of the population.\n“It’s quite clear that this is not a government that represents the people. It operates on its own terms to preserve military rule and strengthen the mechanisms through which the military controls the entire country,” he said.\n“No matter how much the people suffer, holding on to power remains its top priority. In my view, they are simply following the dictator’s playbook.”\nThe scale of destruction since the coup illustrates the magnitude of the challenges facing Myanmar’s eventual recovery.\nBetween February 2021 and the end of May this year, 132,893 homes were burned down across 14 regions and states, according to Data for Myanmar.\nSagaing Region was the worst affected, accounting for 80,133 destroyed homes – more than 60% of the nationwide total.\nFor displaced residents, however, the immediate concern remains survival as military operations continue.\n“We’re worried they might be getting close to displaced civilians, so we’re preparing to flee again,” an eyewitness to recent arson attacks in the Magway Region told RFA Burmese.\nEdited by Taejun Kang and Eugene Whong.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/OBNEMKSULJDUJAVNFKDHUUIS7Y.jpg?auth=80689f2706e93db2a2bd3a49364b7198cbd081ea667a953e502fd0fc2fe82425&smart=true&width=1500",
-      "publishedAt": "2026-12-01T20:03:19.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/myanmar/2026/12/01/myanmar-military-arson-campaign/"
     }
   ]
 }
