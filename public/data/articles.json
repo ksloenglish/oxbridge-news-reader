@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T07:45:21.168Z",
-  "checkedAt": "2026-12-19T08:30:25.183Z",
+  "generatedAt": "2026-12-19T08:45:34.207Z",
+  "checkedAt": "2026-12-19T08:45:34.207Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "0fb2765441383c8f",
+      "title": "Gradual resumption for eClass services days after hack",
+      "excerpt": "Online school platform eClass said services had gradually resumed since 9am on Friday in the wake of a cyberattack that…",
+      "fullText": "Online school platform eClass said services had gradually resumed since 9am on Friday in the wake of a cyberattack that exposed data from about 50 schools.\n\nThe platform said restoration times will vary among schools as it is working with third-party specialists to conduct security checks and ensure systems are stable and safe before fully reopening them.\n\nThe gradual resumption came days after eClass informed schools on Monday that its system had come under a malicious cyberattack and that it had suspended all services to protect school systems and data.\n\nThe company added that it had filed a report with the police over the incident.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T08:33:12.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882131-20261219.htm"
+    },
+    {
+      "id": "1f09f0958ea13849",
+      "title": "Cost, war, AI curbs top plans for Dems in new Congress",
+      "excerpt": "Top US senator Chuck Schumer has vowed Democrats will work to cut costs for average Americans, curb the widely unpopular…",
+      "fullText": "Top US senator Chuck Schumer has vowed Democrats will work to cut costs for average Americans, curb the widely unpopular Iran war and put limits on AI, as he laid out the party's priorities for the new Congress.\n\n\"In 16 days, folks, this Congress stops working for Donald Trump and starts working for the American people,\" he told a news conference alongside other Senate Democrats on Friday.\n\n\"We'll open the Congress with simple, impactful bills that can pass both chambers quickly, to show Americans we can deliver and deliver fast,\" he said. \"If it takes more than a sentence to explain what the bill does for a working family, it's not ready.\"\n\nKey goals include lowering costs, reining in corruption, restraining the war against Iran, working to demilitarise US Immigration and Customs Enforcement and putting guardrails on AI, which \"must be our highest priority\".\n\nTrump has staunchly defended the Iran war as necessary to keep Tehran from acquiring a nuclear bomb and has opposed restrictions on AI, setting up a showdown with Democrats over those and other issues.\n\nDemocrats won sweeping majorities in both chambers of Congress in midterm elections last month in a stinging rebuke to Trump's Republican Party.\n\nBoth Trump and Vice President JD Vance have blamed the election losses on the unpopularity of the war against Iran, which the United States and Israel launched in late February and which sharply increased prices in the US, especially of fuel. (AFP)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T08:27:47.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882126-20261219.htm"
+    },
+    {
+      "id": "89ffa3fa1b86360d",
+      "title": "Cold weather warning in force",
+      "excerpt": "The Hong Kong Observatory issued the cold weather warning at 11.45am on Saturday. Rain is expected as a cold front…",
+      "fullText": "The Hong Kong Observatory issued the cold weather warning at 11.45am on Saturday.\n\nRain is expected as a cold front moves across the coast of Guangdong with temperatures forecast to drop further later in the day.\n\nUrban temperatures are expected to fall to around 10 to 11 degrees Celsius on Sunday and Monday.\n\n\"Temperatures over high ground may even be close to the freezing point,\" the observatory said.\n\nThe Social Welfare Department is reminding the elderly to take precautions during the cold spell and urging residents to check on neighbours who live alone.\n\nThe Department of Health has also urged people with chronic illnesses, especially those with untreated hypothyroidism, to take extra care to stay warm in the cold weather.\n\nThe observatory forecasts temperature to go up above 20 degrees by next week.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T08:22:30.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882148-20261219.htm"
+    },
     {
       "id": "644176904f7b5d41",
       "title": "AFCD set for start on Po Pin Chau bans, dog controls",
@@ -634,17 +667,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881979-20261218.htm"
     },
     {
-      "id": "17a585989acfbc81",
-      "title": "US commerce chief shifts blame over Nvidia chip sales",
-      "excerpt": "US Commerce Secretary Howard Lutnick insisted in combative testimony on Thursday that it was not his job to block Singapore-based…",
-      "fullText": "US Commerce Secretary Howard Lutnick insisted in combative testimony on Thursday that it was not his job to block Singapore-based Megaspeed from buying Nvidia's advanced artificial intelligence chips, defending himself before the Senate Banking Committee in a widening national security probe.\n\nA defiant Lutnick stood by his department's handling of Nvidia's exports and fought with senators questioning whether his family has profited from the lucrative chip sales.\n\nUnder sharp questioning from Republican and Democratic senators, he repeatedly refused to take responsibility for the US Commerce Department's lag in restricting sales to Megaspeed, which was under scrutiny for allegedly diverting chips to China.\n\nA former Megaspeed executive, Alice Huang, is alleged to have ties to Chinese intelligence by some US officials and was having an affair with Nvidia CEO Jensen Huang. Beijing denies the allegations that Huang is an intelligence asset.\n\n\"It’s not the secretary of commerce's job,” Lutnick said.\n\nLutnick dismissed senators' concerns over his family's finances as “fake news” and shifted blame for the delay in blocking Megaspeed to a process that involved multiple government agencies.\n\nPressed about US Treasury Secretary Scott Bessent’s suggestion that it was Lutnick who was stalling the Megaspeed ban, the commerce secretary denied he was the one slow-walking it.\n\n“Completely wrong,\" he said. \"I was not the holdup.”\n\nFrustrated senators, Republicans and Democrats, appeared floored by the secretary's testimony during more than three hours of blistering questioning. Some questioned why he was still in the job.\n\nLutnick did seem to win over one key viewer. “I thought he comported himself from what I’m hearing,” Trump said during a call-in interview with Maria Bartiromo at the America Business Forum.\n\n“He did very well today,\" Trump said. \"And, you know, he knew his business.”\n\nLutnick told the senators that he expected Alice Huang and an associate, Kang Wei, will be indicted “very soon” by the US Department of Justice. Attorney General Todd Blanche said later he had no knowledge of any imminent indictment.\n\nAlice Huang has not publicly commented on the matter, and Megaspeed has said she left the company last year. Beijing has rebutted claims that she was a spy, calling the allegation “unsubstantiated” and “nothing but smears against China.”\n\nThe hearing was the latest in swiftly unfolding congressional probes into shipments of advanced US chips that are fuelling the AI race.\n\nThe committee on Thursday requested public testimony from several members of the Nvidia board of directors, including Chairman Harvey C Jones, and transcribed interviews with others.\n\nLutnick, a close Trump ally who was appearing under oath and threat of subpoena from the committee, drew on his past as the head of investment firm Cantor Fitzgerald.\n\n“I will not sit quietly while I’m called soft on national security. I won’t do it now. I won’t do it ever,” he said.\n\nLutnick denies delaying a chip rule to benefit his family\n\nWhen Senator Elizabeth Warren, the top Democrat on the panel, asked if Lutnick had delayed a Commerce Department rule restricting China’s ability to access US chips to protect his “family’s ability to get rich” off Nvidia’s sales, Lutnick shot back.\n\n“No, no, no. Stop quoting fake news,” he said.\n\nLutnick insisted he isn’t discussing the Commerce Department with his sons, who now run Cantor Fitzgerald, the investment bank that is central to financing the chip business.\n\n“I’ve talked no Commerce business with my sons since I was confirmed,” Lutnick said.\n\nThe committee's Republican chairman, Senator Tim Scott of South Carolina, opened the hearing by demanding that Trump's administration turn over all documents related to the department’s handling of Nvidia.\n\n“This committee has a keen interest in finding out what you learned, when you learned it,” he told Lutnick. “Documents, emails and texts – they all have good memories.”\n\nHe closed by saying the panel wants to hear next from Bessent and US Trade Representative Jamieson Greer. (AP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T22:56:30.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881959-20261218.htm"
-    },
-    {
       "id": "6258c54f3ff7a02c",
       "title": "Nvidia supercharges Wall Street surge",
       "excerpt": "US stocks rallied sharply on Thursday, with technology stocks extending gains for a second straight session, and investors snapped up…",
@@ -863,28 +885,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881939-20261217.htm"
-    },
-    {
-      "id": "483af7351930fdda",
-      "title": "Evening News on TV32 - Dec 17",
-      "excerpt": "Top stories for Thursday, Dec 17, 2026 - Two education institutions report data breaches as hundreds of SMEs apply for…",
-      "fullText": "Top stories for Thursday, Dec 17, 2026\n\n- Two education institutions report data breaches as hundreds of SMEs apply for free AI-powered security scans.\n\n- Philippine senators find Vice President Sara Duterte guilty of holding unexplained wealth.\n\n- Experts say the majority of tropical coral reefs may suffer serious bleaching in the coming months.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T12:34:42.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881936-20261217.htm"
-    },
-    {
-      "id": "597e5619f898f85a",
-      "title": "New QMH clinical block to begin services on Jan 11",
-      "excerpt": "The Hospital Authority (HA) said clinical services at Queen Mary Hospital will be moved to its new clinical block starting…",
-      "fullText": "The Hospital Authority (HA) said clinical services at Queen Mary Hospital will be moved to its new clinical block starting from January 11.\n\nA new emergency room at the new facility is expected to open on January 20, while all services at the new building will come into operation by the Lunar New Year, which starts on February 6.\n\nSpeaking to reporters on Thursday, HA chief executive Libby Lee said authorities have completed inspections of the 28 lifts at the building.\n\nFaulty lifts at the new block had delayed the launch of the hospital's clinical services.\n\nLee added that the new facility would become a hub for acute and critical care services on Hong Kong Island.\n\n“Following the opening of the new clinical block, Queen Mary Hospital will become the largest public hospital on Hong Kong Island,” she said.\n\n“The new building features a rooftop helipad, which can enhance the city’s air rescue network for emergency and critically ill patients while strengthening support for patients on outlying islands.\n\n“It reinforces the role of the hospital as a trauma centre.”\n\nWhen there is a major disaster or an incident involving a large number of injured people, the helipad can be used as an emergency landing site for rescue operations, Lee said.\n\nShe also said the new facility would improve treatment for patients who suffer a stroke or chest pain. The HA hopes to cut the time required for patients to receive treatment from 100 minutes to 50 minutes.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T11:12:33.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881919-20261217.htm"
     },
     {
       "id": "c53840f9e7b937ce",
