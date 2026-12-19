@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T21:45:20.037Z",
-  "checkedAt": "2026-12-19T00:15:20.085Z",
+  "generatedAt": "2026-12-19T00:30:25.744Z",
+  "checkedAt": "2026-12-19T00:30:25.744Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "4fd6a9d7047bc566",
+      "title": "US stock markets leap on hopes of higher profits",
+      "excerpt": "US stocks rallied on Friday and added to their leap from the day before as companies keep delivering fatter profits…",
+      "fullText": "US stocks rallied on Friday and added to their leap from the day before as companies keep delivering fatter profits than analysts expected.\n\nThe S&P 500 rose 104.73 points, or 1.5 percent, to 7,301.33. The Dow Jones Industrial Average climbed 600.84, or 1.2 percent, to 49,574.63, and the Nasdaq composite gained 468.00 points, or 1.9 percent to 24,888.18.\n\nStrong profit reports from Oracle, Jabil and other companies helped steady Wall Street following two straight losing weeks.\n\nNvidia’s stock rose 2.5 percent, a day after soaring 11.8 percent to its best day since Jensen Huang made his surprise return as CEO last month.\n\nNike fell 6.6 percent after reporting weaker profit and revenue for the latest quarter than analysts expected.\n\nIn the bond market, Treasury yields held relatively steady following their jump from the prior day. The 10-year Treasury yield edged down to 4.98 percent from 4.99 percent late on Thursday. (AP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T00:15:09.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882116-20261219.htm"
+    },
     {
       "id": "3bef569644b7e86b",
       "title": "Cuban economy comes under pressure",
@@ -1248,17 +1259,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881609-20261215.htm"
-    },
-    {
-      "id": "4d679b46c7848bac",
-      "title": "'Strait of Hormuz remains perilous for shipping'",
-      "excerpt": "The number of incidents affecting ships along the Strait of Hormuz has increased despite the recent ease of overall tensions…",
-      "fullText": "The number of incidents affecting ships along the Strait of Hormuz has increased despite the recent ease of overall tensions in the Middle East, according to the International Chamber of Shipping (ICS).\n\nICS chairman John Denholm on Tuesday said the situation for traffic through the Bab el-Mandeb – the strait at the mouth of the Red Rea – had improved, even though the Hormuz strait had become more dangerous than it had been during the summer.\n\n\"Against that, Bab el-Mandeb has really opened up. I think unless you’re one of the nationalities that the Houthis are targeting, it’s pretty safe for you to go through Bab el-Mandeb, and we are seeing a huge amount of increased traffic going through the Suez Canal again, which is effectively that artery returning to normality,” he said.\n\n“I think Hormuz hasn’t become easier, but actually Bab el-Mandeb has become easier. That has a huge impact on reducing the amount of tonne miles [that ships need to sail] and increasing the efficiency of shipping.”\n\nHe expressed hope there would be a peaceful resolution to the war that broke out in February, when US and Israeli forces attacked Iran, adding that the conflict has put sea farers and the marine environment at risk.\n\nSeparately, Denholm expects Hong Kong to take on a new role in leading the green revolution and decarbonisation within the shipping sector due to its ability to supply green fuel to vessels.\n\nIt comes as the government is working to turn the city into a high-quality green maritime fuel bunkering and trading centre.\n\nIt aims to establish five green shipping and energy corridors by 2030 as unveiled in its inaugural five-year plan.\n\n“Availability of fuels is one of the big impediments to decarbonisation,” Denholm said.\n\n“Through China’s development of hydrogen, in bulk and in volume, Hong Kong is going to be one of the few places, one of the leaders in producing modern green fuels, and that is therefore going to be central to the revolution in decarbonisation.”\n\nHe described the SAR as \"strategically, ideally placed on the mouth of a great river with a great seaport on the main trade route\", which will go from strength to strength under the government's support for the shipping sector.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T07:24:31.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881599-20261215.htm"
     },
     {
       "id": "66c25daf6d28b843",
