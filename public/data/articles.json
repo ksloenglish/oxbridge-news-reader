@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T09:00:26.773Z",
-  "checkedAt": "2026-12-19T09:30:28.293Z",
+  "generatedAt": "2026-12-19T09:45:25.597Z",
+  "checkedAt": "2026-12-19T09:45:25.597Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 17
     },
     {
       "id": "rthk-finance",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "rthk-sport",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "7655c9362a13860e",
+      "title": "Anthropic moves to rein in AI advances",
+      "excerpt": "Anthropic is expanding safeguards on the use of Claude for AI research and will block pretraining research in its next…",
+      "fullText": "Anthropic is expanding safeguards on the use of Claude for AI research and will block pretraining research in its next Opus model for large language models, a move aimed at preventing rapid, hard-to-control advances in AI.\n\nUnder the new policy announced on Friday, Claude will refuse requests related to pretraining, the first stage of building large language models. The blocked areas include training data, tokenisers, model architectures, optimisers and scaling at all model sizes.\n\nAnthropic said it will also change how it trains its publicly released models so that they improve more slowly at this kind of work. The company aims to keep new models from moving far beyond the capabilities of Claude Opus 5.5 in this area.\n\nAnthropic is limiting Claude's AI research capabilities to tackle the issue of \"compute multipliers\", which are algorithmic improvements that let developers train a model with less computing power.\n\nIt believes that chips are produced in a small number of specialised factories and it is relatively easy to control their dissemination, but compute multipliers are ideas that can spread through published papers, leaked material, shared code, or by researchers changing jobs. They cannot be recalled once they are public.\n\nThe company also warned that AI is getting better at finding these shortcuts, so work that once took experts more than a year could soon take a model only a few hours.\n\nAnthropic said it would not block all AI research and claimed that coding and machine-learning work on models other than LLMs, including financial models, recommendation systems, or fraud prevention tools are not targeted.\n\nAnthropic has also delayed its next major pretraining run by at least six weeks and is testing a 14-day wait before using any new advanced model to help build its successors, a step aimed at recursive self-improvement. (Reuters)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T09:27:58.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882141-20261219.htm"
+    },
     {
       "id": "0fb2765441383c8f",
       "title": "Gradual resumption of eClass services days after hack",
@@ -1270,17 +1281,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881623-20261215.htm"
-    },
-    {
-      "id": "71409ae6c1ece495",
-      "title": "International commerce chamber set on HK finance hub",
-      "excerpt": "The world's largest business organisation, representing more than 45 million companies across over 170 countries, is set to establish a…",
-      "fullText": "The world's largest business organisation, representing more than 45 million companies across over 170 countries, is set to establish a dedicated global trade and finance hub in Hong Kong.\n\nThe initiative is part of a bilateral agreement signed between the International Chamber of Commerce (ICC) and the Hong Kong Monetary Authority (HKMA) to deepen collaboration on trade finance.\n\nHKMA chief executive Eddie Yue said the new hub offers significant benefits both internationally and locally.\n\n\"From a global perspective, the hub will strengthen the ICC's capacity to develop and maintain international trade finance rules and standards,\" he said.\n\n\"With Asia playing an increasingly important role in global trade, bringing more regional perspective and practical market experience into this process will help ensure that these standards remain relevant.\n\n\"For Hong Kong, having the hub here will bring our financial community closer to the ICC's global network and expertise as well.\n\n\"This will help our industry keep pace with international developments, facilitate the adoption of global standards, and also support the further modernisation of trade finance in Hong Kong.\"\n\nICC secretary-general, John Denton, said the establishment of the hub could help narrow a US$2.7 trillion global trade finance gap, referring to the shortfall between what businesses may seek in funding and what lenders approve.\n\n\"Our aim is to bridge that gap to ensure that US$2.7 trillion gap, which actually is making it impossible for so many good businesses to prosper, to get finance, to drive trade, to actually enable their families and their communities to be as prosperous as they can, is actually met,\" he said.\n\n\"We have to build the rules, we have to lower the cost, we actually have to make it available to all those businesses, and that's what we want to do so we can bridge that gap, and that'll be a key part, I think, underlying why we're pulling this whole hub together and placing it in Hong Kong.\"\n\nUnder the agreement, the HKMA will work with the ICC and industry associations to help local firms adopt ICC trade finance rules and standards, while supporting the ICC Global Banking Commission in developing practical global rules.\n\nHong Kong will also host the ICC's flagship summit on global digital trade and finance next year, alongside the annual meeting of the ICC Global Banking Commission.\n\nIn addition, the HKMA, the ICC and the Asia Global Institute of the University of Hong Kong will launch a multi-year research programme on global trade developments.\n\nThe HKMA and ICC also agreed to boost capacity building through fellowship programmes and pursue closer cooperation in sustainable trade finance, market intelligence, and emerging technologies such as tokenisation and digital money.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T08:33:38.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881616-20261215.htm"
     },
     {
       "id": "0805a77c9c8bc078",
