@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T12:30:23.878Z",
-  "checkedAt": "2026-12-19T12:30:23.878Z",
+  "generatedAt": "2026-12-19T12:45:20.909Z",
+  "checkedAt": "2026-12-19T12:45:20.909Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "3b5858501228986e",
+      "title": "Evening News on TV32 - Dec 19",
+      "excerpt": "Top stories for Saturday, Dec 19, 2026 - Chief Executive John Lee departs for Beijing tomorrow on a duty visit…",
+      "fullText": "Top stories for Saturday, Dec 19, 2026\n\n- Chief Executive John Lee departs for Beijing tomorrow on a duty visit.\n\n- The Observatory issues the cold weather warning as monsoon winds approach from the north.\n\n- Family and officials pay tribute to Jacky Liang at a memorial in New York.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T12:26:28.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882162-20261219.htm"
+    },
     {
       "id": "d1af7a97cb787c79",
       "title": "Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand",
@@ -896,17 +907,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881946-20261217.htm"
-    },
-    {
-      "id": "f0e8d78aea5188b3",
-      "title": "'New Asean HK centre will boost trade'",
-      "excerpt": "Members of the Association of Southeast Asian Nations (Asean) believe Hong Kong's accession to the Regional Comprehensive Economic Partnership (RCEP)…",
-      "fullText": "Members of the Association of Southeast Asian Nations (Asean) believe Hong Kong's accession to the Regional Comprehensive Economic Partnership (RCEP) benefit both sides, its secretary-general Kao Kim Hourn said.\n\nSpeaking at the opening ceremony of the Asean Hong Kong Economic and Trade Centre on Thursday, Kao reiterated his support for Hong Kong to join the RCEP.\n\nKao expressed his hope that the new centre would consolidate existing free trade and investment agreements, support small and medium enterprises, as well as promote trade, investment and exchanges.\n\nHe also said the new platform could draw on the SAR's strengths in finance, trade, innovation and professional services to support Asean’s digital and green transformation.\n\nKao went on to say that Hong Kong could serve as a bridge between the Chinese mainland and Asean to boost exchanges and cooperation in tourism, education and professional fields.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T13:25:38.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881939-20261217.htm"
     },
     {
       "id": "c53840f9e7b937ce",
