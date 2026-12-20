@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T05:00:27.819Z",
-  "checkedAt": "2026-12-20T05:42:45.935Z",
+  "generatedAt": "2026-12-20T05:45:22.694Z",
+  "checkedAt": "2026-12-20T05:45:22.694Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 16
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 8
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "6ac28f16689cbb07",
+      "title": "More cyberattacks ahead, HKPC warns",
+      "excerpt": "Cyberattacks and data leaks are surging in the city, with incidents in December already surpassing November’s tally of 25 publicly…",
+      "fullText": "Cyberattacks and data leaks are surging in the city, with incidents in December already surpassing November’s tally of 25 publicly reported cases and more than 7.5 million personal data records compromised, the Hong Kong Productivity Council (HKPC) said on Sunday.\n\nSpeaking on Commercial Radio, the HKPC's Executive Director Edmond Lai said he foresees a continued upward trend and warned of increased risks over the upcoming Christmas and New Year holiday season.\n\nHe urged companies to exercise utmost precaution and put holiday response rosters in place.\n\n\"If something does happen, who is responsible during the holiday? That person has to make sure they are monitoring their communications devices at all times and can respond immediately,\" Lai said.\n\nLai stressed the need for human oversight when deploying artificial intelligence.\n\n\"We really emphasise one thing — when businesses use AI, humans must be involved, especially when making important decisions,\" Lai stressed.\n\nThe council rolled out internal AI training this year through its \"AI 100\" programme, where every staff member receives training guided by an AI specialist to solve real workplace problems and develop solutions usable across departments.\n\nLai said the council plans to introduce \"AI 100+\" next year to incorporate AI agents.\n\n\"We will have a new AI 100+ programme next year that brings in AI agents. The risks are greater because they can execute tasks for you, so you need proper controls in place yet you really do need them to further boost productivity and even transform your operating model. It brings both risks and opportunities, so we want to try it ourselves first.\"\n\nLai added that organisations would increasingly need versatile, cross-disciplinary talent.\n\n\"Our surveys show the talent businesses will need most in the future are multi-skilled people who understand both these technologies and industry knowledge, so we are helping them build those skills,\" Lai said.\n\nAlso speaking on the radio programme, Cola Lam, General Manager of the Digital Trust and AI Transformation Division at the HKPC, stressed the importance of foundational AI literacy and understanding AI risks, rather than focusing only on specific tools and chasing the latest model.\n\nLast month, the government rolled out 18 measures to address cybersecurity risks including free, one-time AI-powered security scans for high-risk systems operated by small and medium-sized enterprises and NGOs.\n\nLam urged eligible organisations to apply as soon as possible and said a report detailing risk levels would be provided following the initial scan.\n\nOrganisations would then be given three to four months to implement remediation measures before a follow-up scan is conducted.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-20T05:22:21.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882211-20261220.htm"
+    },
     {
       "id": "1dc5afe9625dd0fb",
       "title": "New harbour experience lined up for festivals: FS",
@@ -607,8 +618,8 @@
       "fullText": "The Hong Kong Association of Banks on Friday said it had detected abnormal activity on its website and immediately suspended the site's service and is taking additional security measures so it can resume operations as soon as possible.\n\nThe association apologised for the inconvenience caused, and said the public could check the Hong Kong interbank offered rates on the website of the Treasury Markets Association.\n\nSeparately, Hong Kong Interbank Clearing Limited said its public website had resumed normal operations and that other services, including its interbank clearing and settlement systems, were not affected.\n\nThe company said it had temporarily suspended its public website's services as a precautionary arrangement because of cybersecurity considerations.\n\nEdited by Tony Sabine",
       "imageUrl": null,
       "publishedAt": "2026-12-18T07:50:28.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882042-20261218.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/myanmar/2026/12/04/myanmar-onion-prices-top-20000/"
-    },
-    {
-      "id": "eda13f9223186183",
-      "title": "School national security quiz opens",
-      "excerpt": "The launch ceremony for the Territory-wide Inter-school National Security Knowledge Challenge for this academic year was held today. Jointly organised…",
-      "fullText": "The launch ceremony for the Territory-wide Inter-school National Security Knowledge Challenge for this academic year was held today.\n\nJointly organised by the Department of Justice, the Security Bureau, the Education Bureau and the Hong Kong Shine Tak Foundation, the competition aims to enhance students' understanding of the Constitution, the Basic Law, the Hong Kong National Security Law and the Safeguarding National Security Ordinance, as well as other relevant aspects of national security.\n\nIn a video speech, Chief Executive John Lee said that Hong Kong's First Five-Year Plan clearly sets out the need to strengthen national security education. He noted that the challenge is a flagship initiative for national security education in schools, helping students nurture patriotism and national security awareness from an early age while consolidating the efforts within the education sector to safeguard national security.\n\nHe encouraged the participants to grasp the national security knowledge they acquire in the competition, share it with their families and peers, become active advocates for national security, and strive to be active builders of \"one country, two systems\".\n\nOfficiating at the ceremony, Secretary for Justice Paul Lam said that the Constitution is the root and origin of the HKSAR and carries the vital function of safeguarding national security. As Hong Kong proactively aligns with the nation's 15th Five-Year Plan, the city must continuously improve its legal system and enforcement mechanisms for safeguarding national security, ensuring that a high standard of security underpins high-quality development.\n\nMr Lam expressed hope that participants would learn from one another and make progress together during the competition, and contribute to upholding national security and the rule of law.\n\nSecretary for Security Tang Ping-keung, also officiating at the ceremony, said that national security is rooted in people's hearts, and its most crucial line of defence lies in everyday life. Participants of previous competitions have demonstrated increasingly in-depth mastery of national security knowledge, alongside a growing understanding of the country and stronger national pride.\n\nHe added that the Security Bureau will continue to promote national security education in an all-encompassing manner through a multipronged approach.\n\nSecretary for Education Choi Yuk-lin noted that this year's challenge boasts a rich scope of content. It covers not only national security laws and the holistic approach to national security, but also includes the National 15th Five-Year Plan Outline and the white paper titled \"Hong Kong: Safeguarding China's National Security Under the Framework of One Country, Two Systems\".\n\nShe said the competition seeks to further deepen teachers' and students' understanding of national security and nurture their sense of national pride. She was pleased to see the education sector's active participation in the challenge, which shows that national security education has taken root on campus.\n\nThis year’s event attracted a record 145,000 participants from 675 primary and secondary schools. A total of 54 secondary and primary schools, as well as 12 teams of non-Chinese speaking secondary school students, have advanced to the finals scheduled for National Security Education Day on April 15 next year.\n\nHighlights of today’s launch ceremony and the challenge will be broadcast on Sundays at 10 pm, starting from December 6 until mid-April next year, on the \"Our Home Our Country\" programme on HOY Infotainment.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_143848_625/images/20261204183250614.jpeg",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_143848_625.html"
     }
   ]
 }
