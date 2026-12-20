@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T15:30:23.887Z",
-  "checkedAt": "2026-12-20T22:45:30.653Z",
+  "generatedAt": "2026-12-20T23:00:28.125Z",
+  "checkedAt": "2026-12-20T23:00:28.125Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "4babbcc295300fd6",
+      "title": "Frost warning as temperatures plunge again",
+      "excerpt": "Temperatures plunged again overnight across Hong Kong, with the mercury falling to 2.3 degrees Celsius at Tate's Cairn and 2.5…",
+      "fullText": "Temperatures plunged again overnight across Hong Kong, with the mercury falling to 2.3 degrees Celsius at Tate's Cairn and 2.5 degrees at Ngong Ping.\n\nThe Hong Kong Observatory warned the intense winter monsoon could even bring frost over inland areas of the New Territories, as well as icy conditions on high ground.\n\nClear skies over Hong Kong also meant more efficient cooling, it added, with temperatures falling to 7 degrees or below over parts of the New Territories.\n\nAt the Observatory, the mercury fell to 9.5 degrees early on Monday morning – the lowest so far this winter.\n\nIt urged members of the public to keep warm and take care of the elderly and people with chronic medical conditions.\n\nThe weather will remain cool in the morning for the Winter Solstice on Tuesday, though temperatures are forecast to rise during the day on Wednesday and Christmas Eve, before falling again on Christmas Day.\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-20T22:48:58.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882261-20261221.htm"
+    },
     {
       "id": "6f2d619f76170a2a",
       "title": "New robot could deliver your dinner without delivery fees",
@@ -676,17 +687,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882050-20261218.htm"
-    },
-    {
-      "id": "418ac3278b6981bf",
-      "title": "IShowSpeed surpasses 64m subscribers in HK",
-      "excerpt": "American YouTuber IShowSpeed surpassed 64 million subscribers during his livestream in Hong Kong on Friday. Born Darren Watkins Jr, the…",
-      "fullText": "American YouTuber IShowSpeed surpassed 64 million subscribers during his livestream in Hong Kong on Friday.\n\nBorn Darren Watkins Jr, the 21-year-old online personality was in the city as part of his second Asian tour.\n\nHe began streaming around noon, exploring Hong Kong from a ride on the Aqua Luna to a visit to fortune tellers on Temple Street.\n\n\"To be honest, next time I'm going to learn Cantonese ... I'm going to learn more languages when I come come back. I promise you all,\" he said.\n\nAt around 3.15pm, he reached 64 million subscribers and celebrated with fans by doing a backflip.\n\nIn the afternoon, he visited the old Yau Ma Tei police station with his brother before taking a helicopter tour around Hong Kong Island.\n\n\"I love my Hong Kong fans...the support you all give me is unmatchable,\" he said.\n\nThroughout the livestream, IShowSpeed was greeted by local stars, including Cantopop group Grasshopper, singer Gareth.T and actor Tony Hung.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T08:52:25.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882055-20261218.htm"
     },
     {
       "id": "8c1b6a8b1360f2cc",
