@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T06:15:23.228Z",
-  "checkedAt": "2026-12-20T07:30:23.885Z",
+  "generatedAt": "2026-12-20T07:45:20.748Z",
+  "checkedAt": "2026-12-20T07:45:20.748Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a344ae1ba9f1fd7b",
+      "title": "'Better protection from toxic chemicals needed'",
+      "excerpt": "Commissioner for Labour Sam Hui on Sunday reminded construction contractors to ensure their workers get sufficient protection when they handle…",
+      "fullText": "Commissioner for Labour Sam Hui on Sunday reminded construction contractors to ensure their workers get sufficient protection when they handle materials containing toxic substances.\n\nA fatal incident in Sham Shui Po a week ago saw a man die after becoming unconscious while working inside a water tank at a construction site. Another worker was also injured in the incident.\n\nSpeaking on a TVB programme, Hui said the deceased worker was doing pasting work, and the glue used at the construction site contained dichloromethane – a chemical that can be toxic.\n\n\"If this chemical evaporates into the air, it can be harmful to the human body,\" he said.\n\n\"On a preliminary view, the symptoms it causes, to some extent, appear to correspond with the physical condition of the worker.\n\n\"But this is a preliminary finding, and we still need to look at environmental evidence to see whether it evaporated into the air, whether it could be detected in the air, and if so, if there is a medical link between it and the deceased worker’s condition.\"\n\nHui said the use of the chemical in glue was common and reminded contractors to take sufficient protection measures to avoid accidents.\n\nConstruction workers who handle harmful materials should wear masks, gloves and protective gear to avoid direct contact with such items, he said.\n\nContractors also need to ensure enough ventilation at the construction sites, he added.\n\nHui said while the authorities are still investigating the relation between the chemical and the worker's death, evidence showed the construction site had failed to implement these protection measures.\n\nThe commissioner went on to say that Hong Kong has recorded 24 fatal industrial accidents this year.\n\nHe said authorities would adjust the licence renewal requirements for those who handle high-risk works to ensure their awareness on work safety.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-20T07:20:17.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882218-20261220.htm"
+    },
     {
       "id": "551de4c8f67902a2",
       "title": "Vance faces hecklers as he makes his case in Phoenix",
@@ -610,17 +621,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882039-20261218.htm"
-    },
-    {
-      "id": "7a6d9ff0b8b25387",
-      "title": "'Only 20pc of HK firms meet cybersecurity standards'",
-      "excerpt": "Results of a recently conducted survey found that while nearly two-thirds of Hong Kong enterprises use at least two types…",
-      "fullText": "Results of a recently conducted survey found that while nearly two-thirds of Hong Kong enterprises use at least two types of third-party IT and cloud services, only 20 percent meet basic security governance standards.\n\nThe study, carried out by the Hong Kong Productivity Council and released on Friday, polled 574 local companies during the second half of the year.\n\nThe council's executive director, Edmond Lai, said only a fifth of the surveyed firms reached a passing level, urging businesses to bolster their defences immediately.\n\n“We have seen recent cases that because one service provider are being used by many different clients of the same industry,” he said.\n\n“When they are being impacted, we see that multiple organisations in Hong Kong are facing the issue of their services being affected, or more importantly, or urgently, the privacy data being breached.”\n\nHe noted that slow response times from service providers often leave clients unaware that their systems have been compromised.\n\nLai urged businesses to collect only necessary personal data and delete it once used, warning that retaining redundant information adds both operational burdens and costs.\n\nHe also welcomed the recent overhaul of the Personal Data (Privacy) Ordinance as a major step forward that would improve the city's overall cybersecurity landscape.\n\n“It can help the companies to really think about what kind of data they really need to collect, and how long do they really need to keep it,” he said, citing examples of companies keeping the information of people who had already deceased.\n\n“Hopefully with this enhancement of laws, it can force a lot of the organisations to really improve in this aspect,” he added.\n\nThe ordinance amendments include mandatory reporting in the case of a breach within 48 hours, direct regulation of data processors and administrative fines of up to HK$8 million.\n\nLai stressed that companies must adopt a new mindset and bear full responsibility for safeguarding the personal data entrusted to them by clients.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T08:02:35.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882044-20261218.htm"
     },
     {
       "id": "8c1b6a8b1360f2cc",
