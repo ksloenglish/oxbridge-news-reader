@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T04:30:24.742Z",
-  "checkedAt": "2026-12-20T04:45:22.611Z",
+  "generatedAt": "2026-12-20T05:00:27.819Z",
+  "checkedAt": "2026-12-20T05:00:27.819Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "1dc5afe9625dd0fb",
+      "title": "New harbour experience lined up for festivals: FS",
+      "excerpt": "Financial Secretary Paul Chan on Sunday said the drone show at the Hung Hom habourfront on December 30 would deploy…",
+      "fullText": "Financial Secretary Paul Chan on Sunday said the drone show at the Hung Hom habourfront on December 30 would deploy as many as 5,000 drones for the first time.\n\nThe show, which has been regularised since this year, would also feature pyrotechnic elements on New Year’s Day to enrich its visual effects, he said.\n\nWriting in his weekly blog, Chan said festive decorations had been put up along both sides of Victoria Harbour as Christmas and New Year approach.\n\nHe said new experiences would be introduced to the harbourfront this year, including a Christmas market at the Central harbourfront event space.\n\nRefreshment stalls would also be set up at the Central and Tsim Sha Tsui harbourfronts, offering noodles, snacks and coffee, he said.\n\nChan said the government had been working with different sectors to connect the city's harbourfront promenades.\n\n“The latest progress in harbourfront enhancement has now reached Kowloon West,” he said.\n\n“A pedestrian link connecting the West Kowloon Cultural District and Tai Kok Tsui will open on December 28.\n\n“This nearly one-kilometre-long link – a walk of about 15 minutes – will make travel between the two waterfront areas more convenient and provide the public with more options for recreation and running.”\n\nChan said the government aims to develop the city’s harbourfront promenades into landmarks that the public can enjoy and share good memories.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-20T04:45:45.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882209-20261220.htm"
+    },
     {
       "id": "63c1a6cf93a9b6f3",
       "title": "HK records lowest min temperature this winter",
@@ -610,17 +621,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882032-20261218.htm"
-    },
-    {
-      "id": "16fb31c02aeeabad",
-      "title": "Seven more new drugs approved under '1+' mechanism",
-      "excerpt": "Seven more new drugs have been approved for registration under the \"1+\" drug approval mechanism, bringing the total approved under…",
-      "fullText": "Seven more new drugs have been approved for registration under the \"1+\" drug approval mechanism, bringing the total approved under it to 30, the government announced on Friday.\n\nThe seven drugs include two in different dosages for treating symptomatic obstructive hypertrophic cardiomyopathy, one for treating advanced or metastatic non-small cell lung cancer, and four in different dosages for treating schizophrenia, offering patients more treatment options.\n\nA spokesman said the government would continue to accelerate the introduction of innovative drugs and medical devices so that patients can gain early access to advanced diagnosis and treatment, while developing Hong Kong into an international health and medical innovation hub.\n\nThe \"1+\" mechanism has been in force since November 1, 2023, to facilitate the registration of new drugs used to treat serious or rare diseases.\n\nOf the 30 drugs approved under the mechanism, eight have been listed in the Hospital Authority Drug Formulary, six of them under the \"Special Drug\" category.\n\nIf prescribed under specified clinical applications, patients pay only the standard fee of HK$20 every four weeks, significantly easing their financial burden and realising the concept of \"good drugs for use in Hong Kong,\" the government said in a statement.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T07:20:18.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882035-20261218.htm"
     },
     {
       "id": "41b6e343f6c48c57",
