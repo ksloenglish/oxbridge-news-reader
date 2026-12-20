@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T09:45:21.084Z",
-  "checkedAt": "2026-12-20T10:00:49.486Z",
+  "generatedAt": "2026-12-20T10:15:21.367Z",
+  "checkedAt": "2026-12-20T10:15:21.367Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 17
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "71149d64c443cda9",
+      "title": "SpaceX aims again for Starship rocket double catch",
+      "excerpt": "SpaceX is gearing up for its next test flight on Sunday, when it will try once more to catch both…",
+      "fullText": "SpaceX is gearing up for its next test flight on Sunday, when it will try once more to catch both stages of its next-generation Starship rocket.\n\nElon Musk's company made history last month with the first-ever \"catch\" of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas.\n\nSpaceX has caught the other piece, the lower-stage booster, a handful of times since first doing so in late 2024. But last month, the booster aborted the attempt on its descent and splashed down in the Gulf of Mexico instead.\n\nPairing the two accomplishments would mark a milestone in the space industry's decades-long pursuit of a fully reusable rocket system that would cut costs and allow for more frequent launches.\n\n\"If successful, this will mark the first full recovery of an orbital launch system,\" SpaceX said in a statement.\n\nStanding 124 metres tall, Starship is the world's biggest and most powerful rocket system.\n\nIt is key to Musk's long-term vision of colonising Mars, with one version set to act as a Moon lander during upcoming Nasa Artemis missions.\n\nOther versions are intended to deploy Starlink internet satellites – as Starship has successfully done in prior tests – and, more ambitiously, orbital data centres.\n\nSunday's orbital flight is set to last about 22.5 hours, capped by another spaceship catch.\n\nThe booster catch attempt was to take place about six minutes into the mission.\n\nSpaceX said it had identified \"low fuel mass\" in the booster as the reason for scratching last month's attempt to catch it, and had implemented fixes.\n\nSpaceX will deploy 24 Starlink satellites, three equipped with cameras to watch the spaceship's all-important heat shield, which allows it to safely re-enter Earth's atmosphere, and gather data on its performance.\n\nThere is still work to be done for the project that is significantly delayed.\n\nSpaceX said it was incorporating lessons from past flights to improve the heat shield, such as a curved design for the tiles that reduces heating in the gaps between them.\n\nA highly robust heat shield is key to quickly turning around spaceships for re-use.\n\nA forthcoming challenge is the unresolved problem of transferring fuel to the spaceship in orbit, a requirement for journeys beyond low-Earth orbit to the Moon or Mars.\n\nThe idea is to place one Starship in orbit then have it refueled via multiple \"tankers\".\n\nBut because the fuel is super-cooled, heat from the Sun will cause some to evaporate, with the rate of that loss key to whether the platform is viable.\n\nSpaceX's next launch, Flight 17, will be the first from Florida as the company looks to scale its operations and increase launch frequency. (AFP)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-20T09:56:19.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882226-20261220.htm"
+    },
     {
       "id": "a344ae1ba9f1fd7b",
       "title": "'Better protection from toxic chemicals needed'",
@@ -142,7 +153,7 @@
       "id": "63c1a6cf93a9b6f3",
       "title": "HK records lowest min temperature this winter",
       "excerpt": "The Observatory said it recorded a minimum temperature of 10.3 degrees on Sunday morning, the lowest so far this winter…",
-      "fullText": "The Observatory said it recorded a minimum temperature of 10.3 degrees on Sunday morning, the lowest so far this winter, as an intense winter monsoon brought cold weather to the coast of Guangdong.\n\nAccording to the Observatory’s website, the temperature at Tai Mo Shan dropped to 2.8 degrees at around 4am, and fell further to one degree at around 9.30am.\n\nSeveral districts also saw temperature drop below 10 degrees, including Tate's Cairn which saw the mercury drop to as low as 4.1 degrees, Ngong Ping to 4.5 degrees and Tai Mei Tuk to 7.7 degrees.\n\nThe weather forecaster said it would be cold in the morning and at night on Sunday and Monday, with a minimum temperature of around nine degrees in the urban areas.\n\nIt warned that it would be very cold over parts of the New Territories, and that temperatures on high ground would even be close to freezing.\n\nThe Observatory also warned that there may be frost over inland areas of the New Territories and on high ground.\n\nIt reminded the public to keep warm and take care of the elderly and chronically ill patients.\n\nWith the weather turning colder, some people are opting to have hot pot to stay warm.\n\nAt Kowloon City Market, queues were seen at stall selling hot pot ingredients and beef.\n\nThey said business is up by 70 percent.\n\n\"Business is very good, very good. A lot of people are coming to buy – people do not want to cook so they do hot pot.\n\n\"Our business is up by 60 to 70 percent. When the weather was hot, we had no business and were running at a loss. It’s only now that we are making money.\"\n\nSome people said they plan to spend up to HK$2,000 to buy hot pot ingredients, such as beef, seafood and meat balls.\n_____________________________\nLast updated: 2026-12-20 HKT 17:21\n\nEdited by Tony Sabine",
+      "fullText": "The Observatory said it recorded a minimum temperature of 10.3 degrees on Sunday morning, the lowest so far this winter, as an intense winter monsoon brought cold weather to the coast of Guangdong.\n\nAccording to the Observatory’s website, the temperature at Tai Mo Shan dropped to 2.8 degrees at around 4am, and fell further to one degree at around 9.30am.\n\nSeveral districts also saw temperature drop below 10 degrees, including Tate's Cairn which saw the mercury drop to as low as 4.1 degrees, Ngong Ping to 4.5 degrees and Tai Mei Tuk to 7.7 degrees.\n\nThe weather forecaster said it would be cold in the morning and at night on Sunday and Monday, with a minimum temperature of around nine degrees in the urban areas.\n\nIt warned that it would be very cold over parts of the New Territories, and that temperatures on high ground would even be close to freezing.\n\nThe Observatory also warned that there may be frost over inland areas of the New Territories and on high ground.\n\nIt reminded the public to keep warm and take care of the elderly and chronically ill patients.\n\nWith the weather turning colder, some people are opting to have hot pot to stay warm.\n\nAt Kowloon City Market, queues were seen at a stall selling hot pot ingredients and beef.\n\nThey said business is up by 70 percent.\n\n\"Business is very good, very good. A lot of people are coming to buy – people do not want to cook so they do hot pot.\n\n\"Our business is up by 60 to 70 percent. When the weather was hot, we had no business and were running at a loss. It’s only now that we are making money.\"\n\nSome people said they plan to spend up to HK$2,000 to buy hot pot ingredients, such as beef, seafood and meat balls.\n_____________________________\nLast updated: 2026-12-20 HKT 17:21\n\nEdited by Tony Sabine",
       "imageUrl": null,
       "publishedAt": "2026-12-20T03:57:40.000Z",
       "source": "RTHK English — Local",
@@ -684,8 +695,8 @@
       "fullText": "The Bank of Japan raised interest rates to a 31-year high on Friday and stressed its resolve to continue pushing up borrowing costs, as the yen's renewed slide puts it under pressure to keep pace with its US counterpart's hawkish shift.\n\nThe move aligns the BoJ with other major central banks tightening monetary policy to combat inflationary pressure from the Middle East conflict and robust AI demand.\n\nIn a widely expected move, the bank raised its short-term policy rate by 25 basis points to 1.5 percent, taking rates to levels unseen since 1995.\n\nThe decision was made in a 7-2 vote that saw doveish board members Toichiro Asada and Ayano Sato dissenting to the hike.\n\n\"Underlying inflation has been at a level that is generally consistent with our two percent target, and is expected to remain at around that level as we adjust the degree of monetary accommodation,\" the bank said in a statement.\n\nThe BoJ maintained its view that financial conditions remain loose, signalling scope for more hikes next year.\n\nMarkets are focusing on governor Kazuo Ueda's post-meeting news briefing for clues on the pace and timing of rate hikes in 2027.\n\nUeda is likely to signal that more rate hikes are to come next year with labour shortages, rising energy costs from the Iran war and a weak yen keeping policymakers focused on minimising inflation risks, analysts say.\n\nIn a sign of mounting price pressures, Japan's annual core consumer inflation hit 2.6 percent in November, well above the BoJ's target and the fastest pace in a year, data showed on Friday.\n\nThe latest rate increase followed hikes in June and September, a shorter interval than the roughly twice-a-year hikes seen in 2024 and 2025, reinforcing market bets of another hike around March or April next year.\n\nStill, the BoJ's policy rate remains well below the Federal Reserve's four percent to 4.25 percent, leaving the yen vulnerable to selling.\n\nDollar gains driven by prospects of further Fed hikes have pushed down the yen well below the 160 level seen as heightening the chance of yen-buying intervention. (Reuters)\n\nEdited by Tony Sabine",
       "imageUrl": null,
       "publishedAt": "2026-12-18T04:16:29.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882012-20261218.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
-    },
-    {
-      "id": "ca975c075b848a87",
-      "title": "Myanmar’s war reaches the dinner table as onion prices surge sixfold",
-      "excerpt": "Onions are integral to every Burmese meal, and increased costs add stress to household food budgets.",
-      "fullText": "Updated on Dec. 4, 2026 at 12:22 p.m. ET\nRead a version of this story in Burmese .\nOnion prices in Myanmar have surged sixfold over the past year as the civil war triggered by the 2021 military coup disrupts agricultural production and supply chains, with rising fuel costs, higher road tolls and restrictions on fertilizer transport exacerbating shortages, residents told Radio Free Asia.\nOnions are a staple of Burmese cuisine, used as a base for curries or fried and added to noodle dishes and salads. Their widespread use makes onion prices a barometer of broader food costs, and the recent surge is putting pressure on household budgets and driving up operating costs for restaurants.\nPrices in Yangon climbed to an unprecedented high in November, exceeding 20,000 kyats (about US$4) per viss, a traditional Burmese weight measurement that equals exactly 3.6 pounds (1.63 kilograms). A year ago, a viss of onions cost only 3,000 kyats (roughly 60 US cents).\nThe pungent bulbs are primarily grown in central Myanmar, particularly in the hot and dry but well-irrigated Mandalay, Sagaing and Magway regions, where conditions are ideal for cultivation, but where intense fighting between the military and armed resistance groups has been fiercest.\nMyanmar has been in civil war since the military seized power in a 2021 coup. Although the military has sought to consolidate authority through elections and the formation of a new government, it has also relied on brutal tactics that target civilians – and in the onion-growing regions, crop yields have cratered.\nFarmers have had to flee raids and arson attacks on their villages, a farmer in Myingyan Township in the Mandalay Region told RFA Burmese on condition of anonymity for security reasons.\n“Over the last year, we couldn’t plant anything. That’s why onion prices have skyrocketed,” the farmer said. “We couldn’t farm last year. Whenever the military raided, we had to flee. What else could we do?”\n“The soldiers come in, we run, and they burn down the villages ... Then they loot whatever belongings are left. That’s what’s been happening.”\nOnion hauled at a market in Yangon, Myanmar in November 2026.\n(RFA Burmese) The cost of business\nEven farmers who have managed to remain on their land face mounting challenges, they told RFA Burmese.\nThe military has restricted transport of fertilizer, while fuel shortages have pushed up gasoline prices, and the trade routes controlled by both the military and the armed resistance groups extract tolls, driving up the prices of transported goods.\nTolls along some routes can be excessive, with at least 10 checkpoints along a 20-mile (32-kilometer) stretch of highway between the neighboring townships of Myingyan and Natogyi in the Mandalay Region.\nIn the villages within Myingyan Township, increased costs for fertilizer, pesticides and labor mean that growing an acre of onions now costs over 4 million kyats, double what it cost last year, the farmers said.\n“When there are fewer people planting and more people consuming, prices go up like this,” a wholesale market owner in Mandalay, who requested anonymity for personal safety, told RFA Burmese. The wholesaler explained that transport costs also factor into prices, making onions sold in Mandalay cost more or less depending on where they were grown.\nAt Yangon’s Bayintnaung Commodity Exchange on Nov. 30, wholesale onion prices ranged from 14,000 to 16,500 kyats per viss. However, retail prices at neighborhood markets ran noticeably higher, ranging from 17,000 to more than 20,000 kyats per viss, Hla Hla Aye, a resident of Dagon Seikkan Township in Yangon, told RFA Burmese.\nShe said that prices increased from 16,000 kyats per viss in September to 18,000 kyats in October before crossing 20,000 kyats in November.\n“The hardship is so severe that people who used to buy a full viss can now only buy half a viss and those who used to buy half a viss can now only afford to buy about 3,000 kyats’ worth.”\nEdited by Eugene Whong and Taejun Kang.\nUpdate uses the market conversion rate from kyats to U.S. dollars, which RFA Burmese estimated to be around 5,000 kyats per dollar.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/ESYFL6QD5BEGLGXHRK64ZBQHFA.jpg?auth=f648f6d10c520234cee8394dd8f49ede945294441142b596f01f572b4e2f42d6&smart=true&width=1500",
-      "publishedAt": "2026-12-04T07:39:52.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/myanmar/2026/12/04/myanmar-onion-prices-top-20000/"
     }
   ]
 }
