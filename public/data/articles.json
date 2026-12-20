@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T01:45:36.159Z",
-  "checkedAt": "2026-12-20T04:00:31.314Z",
+  "generatedAt": "2026-12-20T04:15:35.411Z",
+  "checkedAt": "2026-12-20T04:15:35.411Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "63c1a6cf93a9b6f3",
+      "title": "HK records lowest min temperature this winter",
+      "excerpt": "The Observatory said it recorded a minimum temperature of 10.3 degrees on Sunday morning, the lowest so far this winter…",
+      "fullText": "The Observatory said it recorded a minimum temperature of 10.3 degrees on Sunday morning, the lowest so far this winter, as an intense winter monsoon brought cold weather to the coast of Guangdong.\n\nAccording to the Observatory’s website, the temperature at Tai Mo Shan dropped to 2.8 degrees at around 4am, and fell further to one degree at around 9.30am.\n\nSeveral districts also saw temperature drop below 10 degrees, including Tate's Cairn which saw the mercury drop to as low as 4.1 degrees, Ngong Ping to 4.5 degrees and Tai Mei Tuk to 7.7 degrees.\n\nThe weather forecaster said it would be cold in the morning and at night on Sunday and Monday, with minimum temperatures at around 10 degrees in the urban areas.\n\nIt warned that it would be very cold over parts of the New Territories, and that temperatures on high ground would even be close to freezing.\n\nThe Observatory reminded the public to keep warm and take care of the elderly and chronically ill patients.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-20T03:57:40.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882202-20261220.htm"
+    },
     {
       "id": "39e71c3b0828ee19",
       "title": "29 police hurt in protests against new Israeli govt",
@@ -643,17 +654,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882022-20261218.htm"
-    },
-    {
-      "id": "036f127e96ba8d0c",
-      "title": "Action stations as MTR on track for Hung Shui Kiu",
-      "excerpt": "The MTR on Friday said it had started assembling the structures for Hung Shui Kiu Station that will form part…",
-      "fullText": "The MTR on Friday said it had started assembling the structures for Hung Shui Kiu Station that will form part of the Tuen Ma Line when its construction is completed.\nThe station is the first in the world to be constructed using a \"build first, skid later\" approach on an operating railway viaduct.\n\nThe structures – two modules weighing around 10,000 tonnes each – will be guided into place using a hydraulic skidding system next year.\n\nAlan Yan, the railway operator's head of project delivery for New Territories South, said foundation work on both sides of the operating viaduct has been completed and that the skidding operation would be carried out in phases.\n\nHe said work would start on the track heading towards the direction of Wu Kai Sha, known as the down track.\n\nIt would then shift to the up track, which heads towards Tuen Mun.\n\n\"The main station structures on the down track have been largely completed. We are now installing electrical and mechanical equipment, as well as platform screen doors,\" Yan said.\n\n\"We will first conduct the skidding operation on the down track in the first half of next year, followed by the up track in the second half.\"\n\nThe MTR, he said, is carrying out ground engineering works and several skidding tests have been conducted, with the results matching expectations.\n\nThe MTR expects Hung Shui Kiu Station to open in 2030.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T04:31:51.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882006-20261218.htm"
     },
     {
       "id": "76be419e9eef12d2",
