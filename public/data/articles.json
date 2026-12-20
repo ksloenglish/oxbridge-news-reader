@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T10:15:21.367Z",
-  "checkedAt": "2026-12-20T10:30:25.336Z",
+  "generatedAt": "2026-12-20T10:45:44.835Z",
+  "checkedAt": "2026-12-20T10:45:44.835Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 6
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "9b72c1d17dc7e96d",
+      "title": "Israel PM vows no surrender after violent protests",
+      "excerpt": "Israeli Prime Minister Gadi Eisenkot on Sunday condemned violence the previous night during mass right-wing protests against him and his…",
+      "fullText": "Israeli Prime Minister Gadi Eisenkot on Sunday condemned violence the previous night during mass right-wing protests against him and his government, vowing not to give in.\n\n\"We will not surrender to violence,\" Eisenkot said at a cabinet meeting.\n\nHe also called on the opposition to \"act responsibly\".\n\n\"I'm asking the opposition, the leaders of the opposition, the people who oppose us, to act responsibly. Words have meaning, and we saw it yesterday through the number of injured in the protests,\" Eisenkot said.\n\nIsraeli authorities said on Sunday morning they had detained 45 people during right-wing protests in Tel Aviv, where dozens of police officers were injured.\n\nAccording to the police, 43 of their officers were hurt in the violence, including 13 who were taken to hospital. Magen David Adom, Israel's Red Cross equivalent, said its staff evacuated 34 injured, including nine police.\n\nAmong those injured, according to MDA, were \"a 25-year-old man suffering head trauma and two teenagers aged 17\" who were all now in a moderate condition. The remaining 31 were only lightly injured.\n\nEarlier, Security Minister Yair Golan directly blamed opposition leader and former prime minister Benjamin Netanyahu, who had drummed up the protest, for the violence.\n\n\"Netanyahu incites hatred against Israeli police officers and puts their lives in danger,\" Golan posted on X.\n\n\"The police are not the enemies of the people: they are the people,\" he added, saying Netanyahu \"should be ashamed\".\n\n\"I hold him responsible for the consequences of his inciting hatred.\" (AFP)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-20T10:36:21.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882229-20261220.htm"
+    },
     {
       "id": "71149d64c443cda9",
       "title": "SpaceX aims again for Starship rocket double catch",
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/12/04/north-korea-samjiyon-satellite-imagery/"
-    },
-    {
-      "id": "c6d7375f097992af",
-      "title": "‘Study in HK’ drive eyes top talent",
-      "excerpt": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to…",
-      "fullText": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to develop the city into an international education hub.\n\n“Apart from advancing the development of the Northern Metropolis University Town to create fresh space for international academic and research collaboration, we are adopting a multipronged approach in building the city as a magnet for international talent of high calibre by stepping up both the scale and reach of our ‘Study in Hong Kong’ initiatives,” Ms Choi said at the event.\n\nHeld ahead of the Yidan Prize Awards Ceremony on the same day, the reception preceded an event that has celebrated leading contributors to educational research and development since its inception. Ms Choi said hosting the ceremony in Hong Kong caps a year of major international education gatherings that have drawn global attention and strengthened the city’s voice in international education dialogue.\n\nShe highlighted that under the Chief Executive’s 2026 Policy Address, the annual quota for the Belt & Road Scholarship will increase to 200 places to attract more outstanding talent to Hong Kong. Ms Choi said expanding the quota will open the city’s doors to even more top students, ensuring they can thrive in an open, diverse and supportive environment.\n\nShe added that the Government is tapping into the scholarship’s growing global alumni network so graduates returning home can serve as lifelong ambassadors, encouraging peers to study or conduct research in Hong Kong.\n\nThe reception also featured a panel discussion in which Belt & Road Scholarship Student Ambassadors shared their experiences of studying in the city.\n\nSince its launch in the 2016-17 academic year, the scholarship has supported more than 980 students from 58 Belt & Road countries and regions up to the 2026-27 academic year. All awardees receive full tuition coverage for full-time, publicly funded university studies in Hong Kong.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119/images/20261205220955013.jpeg",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
     }
   ]
 }
