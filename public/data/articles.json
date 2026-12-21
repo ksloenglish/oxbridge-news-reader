@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T11:00:27.939Z",
-  "checkedAt": "2026-12-21T12:30:44.383Z",
+  "generatedAt": "2026-12-21T12:45:20.920Z",
+  "checkedAt": "2026-12-21T12:45:20.920Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "aed715eb4bd58eda",
+      "title": "Evening News on TV32 - Dec 21",
+      "excerpt": "Top stories for Monday, Dec 21, 2026 - President Xi Jinping says the central government fully affirms the work of…",
+      "fullText": "Top stories for Monday, Dec 21, 2026\n\n- President Xi Jinping says the central government fully affirms the work of Chief Executive John Lee and his administration.\n\n- A cold snap triggers concerns about a potential surge in seasonal flu infections.\n\n- Hong Kong Exchanges and Clearing says it's aware of a suspected cybersecurity incident.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T12:36:43.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882364-20261221.htm"
+    },
     {
       "id": "f3d033906e884dba",
       "title": "President Xi fully affirms Hong Kong's work",
@@ -698,17 +709,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882145-20261219.htm"
-    },
-    {
-      "id": "ea6a0c79cde25add",
-      "title": "Kai Tak transit 'may stop during extreme weather'",
-      "excerpt": "Operations at the planned Kai Tak Smart and Green Mass Transit System may be suspended during extreme weather to ensure…",
-      "fullText": "Operations at the planned Kai Tak Smart and Green Mass Transit System may be suspended during extreme weather to ensure passenger safety.\n\nThat's according to a project manager at the government department overseeing the project.\n\nThe 3.5-kilometre system will feature six elevated stops linking the cruise terminal and Kai Tak MTR station, with operations expected to begin in 2031.\n\nSpeaking on a television programme, Michael Leung of the Civil Engineering and Development Department said that while the system is designed to withstand severe weather, safety considerations will dictate whether services run.\n\n\"The structural design has no issue running during a Black Rainstorm Warning or a No. 10 Typhoon Signal,\" he said.\n\n\"But we have to consider the safety of passengers.\n\n\"Usually, when a No. 8 typhoon signal or higher is in effect, viaduct sections have to suspend services.\n\n\"The arrangement is similar to that of the MTR. Services will be suspended about two to three hours after a No. 8 signal is raised.\"\n\nThe operator of the system, Smart and Green Transit, has set the estimated cost of a single journey at around HK$6, regardless of how far a traveller goes.\n\nLeung said it's reasonable not to have sectional fares since the full trip takes only 10 minutes, though he stressed that future fares will follow arrangements similar to the MTR's fare adjustment mechanism.\n\nHe added that there will also be discounts for the elderly and schoolchildren.\n\nEdited by Robert Kemp",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T05:13:21.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882142-20261219.htm"
     },
     {
       "id": "4fd6a9d7047bc566",
