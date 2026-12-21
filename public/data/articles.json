@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T14:00:31.612Z",
-  "checkedAt": "2026-12-21T14:30:25.181Z",
+  "generatedAt": "2026-12-21T14:45:21.724Z",
+  "checkedAt": "2026-12-21T14:45:21.724Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "rthk-world",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "e324f36488b792c6",
+      "title": "'Xi asks SAR to devote efforts to Tai Po fire reforms'",
+      "excerpt": "Chief Executive John Lee on Monday said President Xi Jinping has asked his administration to devote efforts to implement the…",
+      "fullText": "Chief Executive John Lee on Monday said President Xi Jinping has asked his administration to devote efforts to implement the raft of reforms that were rolled out following the Wang Fuk Court fire.\n\nSpeaking to the press following his annual duty visit in Zhongnanhai, Lee said the reforms were part of the conversation he had with President Xi Jinping.\n\n“I reported to President Xi that the government continues to provide full support to affected residents for their financial and livelihood needs, and has introduced long-term housing arrangements to help them resume normal life as soon as possible,\" he said.\n\n“We have taken action to pursue accountability.”\n\nWhile the administration has amended a number of laws aimed at combatting bid-rigging and corruption, and to step up the fire safety control regime after the release of the Tai Po fire report, the CE stressed that it would continue to eliminate risks and hidden dangers, and improve governance.\n\nHe also expressed gratitude to Xi for his full affirmation to the SAR government's work over the past year.\n\nLee noted that he also reported the city’s inaugural five-year plan to Xi, saying that he attaches great importance to the blueprint.\n\n“Because it is an important initiative of the Hong Kong SAR to proactively align with strategies in the national 15th Five-Year plan, and it will lay a solid foundation for Hong Kong to better integrate into and serve the overall national development, and it will help enhance Hong Kong's economic development, competitiveness, and also promote people's livelihood in the long run.”\n\nMeanwhile, as next year marks the 30th anniversary of the city’s return to the motherland, Lee revealed that celebrations to mark the occasion will be unprecedented.\n\nMore than a thousand celebratory events have already been planned, running throughout the year.\n\n“It is a historic moment. The government is devoted to making full preparations for the celebration. My team and I will spare no effort to make it a success.”\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T14:35:04.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882375-20261221.htm"
+    },
     {
       "id": "fa80dba1da698224",
       "title": "Worker injured after TV screen falls in Kai Tak",
@@ -709,17 +720,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882131-20261219.htm"
-    },
-    {
-      "id": "89ffa3fa1b86360d",
-      "title": "Cold weather warning in force",
-      "excerpt": "The Hong Kong Observatory issued the cold weather warning at 11.45am on Saturday. Rain is expected as a cold front…",
-      "fullText": "The Hong Kong Observatory issued the cold weather warning at 11.45am on Saturday.\n\nRain is expected as a cold front moves across the coast of Guangdong with temperatures forecast to drop further later in the day.\n\nUrban temperatures are expected to fall to around 10 to 11 degrees Celsius on Sunday and Monday.\n\n\"Temperatures over high ground may even be close to the freezing point,\" the observatory said.\n\nThe Social Welfare Department is reminding the elderly to take precautions during the cold spell and urging residents to check on neighbours who live alone.\n\nThe Department of Health has also urged people with chronic illnesses, especially those with untreated hypothyroidism, to take extra care to stay warm in the cold weather.\n\nThe observatory forecasts temperature to go up above 20 degrees by next week.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:22:30.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882148-20261219.htm"
     },
     {
       "id": "4fd6a9d7047bc566",
@@ -1569,17 +1569,6 @@
       "link": "https://www.foxnews.com/tech/when-grid-goes-down-how-solar-generators-help-households-produce-own-power"
     },
     {
-      "id": "7389ef0431e4768a",
-      "title": "National academy vows full support for HK's I&T push",
-      "excerpt": "The head of the Chinese Academy of Engineering, Zhang Yuzhuo, on Monday said the institution would fully support the SAR…",
-      "fullText": "The head of the Chinese Academy of Engineering, Zhang Yuzhuo, on Monday said the institution would fully support the SAR in developing into an international innovation and technology centre.\n\nZhang is one of two members of the central government's publicity delegation who visited Hong Kong to speak at a seminar on the spirit of the fifth plenary session of the 20th Central Committee of the Communist Party of China.\n\nSpeaking at the seminar held by the Hong Kong government, he said Hong Kong is a major hub for technological innovation and gathering of talent.\n\n\"The national 15th Five-Year Plan explicitly supports Hong Kong and Macao in establishing a hub for high-end international talent – the one included in the ‘four centres and one hub’ proposed by Hong Kong,\" Zhang said.\n\n\"So far, seven academics of the Chinese Academy of Engineering are based in Hong Kong, while another seven foreign members also work here.\n\n\"The Chinese Academy of Engineering maintains close exchanges and cooperation with Hong Kong.\"\n\nHe expressed the institution's full support for Hong Kong to develop into an international innovation and technology centre, which could further contribute to the SAR’s integration into national development.\n\nZhang said the Party's leadership in state-owned enterprises ensured that these companies better served the overall work of the Party and the nation, as well as the high-quality development of the economy and society.\n\nHe said by the end of 2025, 90 state-owned companies had set up more than 3,000 operating units in Hong Kong.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T08:03:00.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881449-20261214.htm"
-    },
-    {
       "id": "5427c9abf397397b",
       "title": "49ers clinch NFL playoff spot as Bengals dump Chiefs",
       "excerpt": "Brock Purdy threw for 217 yards and two touchdowns on Sunday as the San Francisco 49ers became the first team…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/12/04/north-korea-samjiyon-satellite-imagery/"
+    },
+    {
+      "id": "c6d7375f097992af",
+      "title": "‘Study in HK’ drive eyes top talent",
+      "excerpt": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to…",
+      "fullText": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to develop the city into an international education hub.\n\n“Apart from advancing the development of the Northern Metropolis University Town to create fresh space for international academic and research collaboration, we are adopting a multipronged approach in building the city as a magnet for international talent of high calibre by stepping up both the scale and reach of our ‘Study in Hong Kong’ initiatives,” Ms Choi said at the event.\n\nHeld ahead of the Yidan Prize Awards Ceremony on the same day, the reception preceded an event that has celebrated leading contributors to educational research and development since its inception. Ms Choi said hosting the ceremony in Hong Kong caps a year of major international education gatherings that have drawn global attention and strengthened the city’s voice in international education dialogue.\n\nShe highlighted that under the Chief Executive’s 2026 Policy Address, the annual quota for the Belt & Road Scholarship will increase to 200 places to attract more outstanding talent to Hong Kong. Ms Choi said expanding the quota will open the city’s doors to even more top students, ensuring they can thrive in an open, diverse and supportive environment.\n\nShe added that the Government is tapping into the scholarship’s growing global alumni network so graduates returning home can serve as lifelong ambassadors, encouraging peers to study or conduct research in Hong Kong.\n\nThe reception also featured a panel discussion in which Belt & Road Scholarship Student Ambassadors shared their experiences of studying in the city.\n\nSince its launch in the 2016-17 academic year, the scholarship has supported more than 980 students from 58 Belt & Road countries and regions up to the 2026-27 academic year. All awardees receive full tuition coverage for full-time, publicly funded university studies in Hong Kong.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119/images/20261205220955013.jpeg",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
     }
   ]
 }
