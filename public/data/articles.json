@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T05:00:31.112Z",
-  "checkedAt": "2026-12-21T05:30:45.236Z",
+  "generatedAt": "2026-12-21T05:45:46.049Z",
+  "checkedAt": "2026-12-21T05:45:46.049Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 16
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 14
+      "articleCount": 15
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "2b269a7e0bbb1cbc",
+      "title": "HKEX monitoring hack, rogue trades at brokerage",
+      "excerpt": "Hong Kong Exchanges and Clearing on Monday said it is aware of a suspected cybersecurity incident and that suspected unauthorised…",
+      "fullText": "Hong Kong Exchanges and Clearing on Monday said it is aware of a suspected cybersecurity incident and that suspected unauthorised trades had affected the system of one of its exchange participants, which subsequently suspended trading voluntarily.\n\nA spokesman said the HKEX is committed to ensuring market resilience and continued sound operation, and is closely monitoring developments.\n\nThe exchange also understands individual exchange participants have likewise reported cybersecurity problems, and it is continuing to maintain communication with all participants and urging the industry to be well prepared on cybersecurity.\n\nEarlier, the Securities and Futures Commission said that in response to the recent cybersecurity incident at Hung Sing Securities it had swiftly contacted the relevant brokers, requiring them to review and report suspicious trades and take appropriate measures under relevant laws and regulatory requirements to safeguard the funds concerned.\n\nThe commission said it would continue to closely monitor developments and act swiftly when necessary.\n\nHung Sing Securities said on Thursday its trading system had suffered an unauthorised third-party intrusion and that it had implemented temporary trading arrangements, including suspending online account operations and all online trading platform and mobile app functions for its clients.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T05:29:54.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882312-20261221.htm"
+    },
     {
       "id": "a7ca576ede7f583e",
       "title": "Fight looms over bid to relocate central Bank of Korea",
@@ -744,17 +755,6 @@
       "link": "https://www.foxnews.com/tech/amazons-drone-delivery-service-offers-relief-last-minute-shoppers-select-areas"
     },
     {
-      "id": "676a674823212577",
-      "title": "Intangible cultural heritage bears honour for its reps",
-      "excerpt": "The first batch of bearers for items on the Representative List of the Intangible Cultural Heritage of Hong Kong has…",
-      "fullText": "The first batch of bearers for items on the Representative List of the Intangible Cultural Heritage of Hong Kong has been named, with 21 individuals and 15 groups recognised across 18 traditions.\n\nThe items cover a wide range of local performing arts, festivals and traditional craftsmanship.\n\nThey include Cantonese opera; Hakka Unicorn Dance in Hang Hau in Sai Kung; Quanzhen Temples Taoist Ritual Music; Tai O Dragon Boat Water Parade; Yu Lan Festival of the Hong Kong Chiu Chow Community; Cheung Chau Jiao Festival; the Tai Hang and Pok Fu Lam fire dragon dances; Wong Tai Sin Belief and Customs; the Taoist Ritual Tradition of the Zhengyi School; the Tai Po Night Dragon Boat Parade; and the Yu Lan Festival.\n\nTraditional crafts and skills recognised include the Arts of the Guqin, the technique of making Hong Kong cheongsam and Kwan Kwa wedding costumes, the Hong Kong-style milk tea making technique, paper crafting, bamboo theatre building, and Guangcai – the Canton Famille Rose Porcelain making technique.\n\nThe bearers will be awarded certificates, and the list will be uploaded to the Intangible Cultural Heritage Office's website.\n\nThe mechanism for recognising bearers was announced in the chief executive's 2024 Policy Address as part of the effort promote the safeguarding and passing on of intangible cultural heritage.\n\nCandidates were assessed on their mastery of techniques and the role they played in passing on these traditions – requiring at least 20 years of inheritance and practical experience in Hong Kong.\n\nThey were also required to be patriotic and demonstrate excellence in both moral integrity and the practice of the items on the Representative List.\n\nJudith Ng, head of the Intangible Cultural Heritage Office, said officials took reference from the assessment mechanisms of the country and Guangdong.\n\n\"Applicants for national intangible cultural heritage bearer have to have more than 25 years of inheritance and practical experience, while Guangdong requires 20 years of experience,\" she said.\n\n\"Since Hong Kong and Guangdong have similar traditional cultural customs and social development, we referred to Guangdong's requirements that applicants must accumulate more than 20 years of practical experience.\"\n\nTo help the public better understand the bearers and their crafts, the office will film a series of promotional videos in the coming months.\n\nNg said she believed the list would help the bearers gain greater recognition and participate in community events to promote their respective fields.\n\nAs for the remaining six items on the Representative List that currently have no bearers, including the Tin Hau Festival and Nanyin – the southern tunes, she said some saw no applications, while others did not meet the assessment criteria.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T09:52:40.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882045-20261218.htm"
-    },
-    {
       "id": "d77c813e7a19e2e0",
       "title": "Hang Seng Index rises as mainland markets end flat",
       "excerpt": "Chinese mainland stocks ended little changed on Friday and were flat for the week, bucking a rally in Asian shares…",
@@ -1316,17 +1316,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881740-20261216.htm"
     },
     {
-      "id": "d56570e16e0060db",
-      "title": "Stocks open lower on renewed concerns about AI trade",
-      "excerpt": "Hong Kong and mainland markets opened lower on Wednesday, with the Hang Seng Index falling below 22,000 at the start…",
-      "fullText": "Hong Kong and mainland markets opened lower on Wednesday, with the Hang Seng Index falling below 22,000 at the start of the trading day.\n\nThe index opened 318 points or 1.44 percent lower at 21,807.\n\nMainland shares fared little better with the benchmark Shanghai Composite Index down 0.53 percent while the Shenzhen Component Index opened 0.72 percent lower.\n\nThe opening losses in Hong Kong and mainland markets were matched in other parts of Asia where stocks slid sharply.\n\nMeanwhile, the US dollar marched higher as worries about the durability of the AI trade mounted and US data suggested interest rates are likely to stay higher for longer.\n\nMSCI's broadest index of Asia-Pacific shares fell 1.9 percent to its lowest since April.\n\nJapan's Nikkei and South Korea's Kospi fell over two percent.\n\n\"I think we could be in for some more pain before we hit real Christmas markets and those waiting for a 'Santa Claus' rally might be bitterly disappointed this year,\" said Nick Twidale, chief market analyst at ATFX.\n\nGlobal stocks have been hit by bouts of selloffs in recent months due to rising doubts about the massive debt-funded spending on AI infrastructure and whether it can turn profitable quickly enough.\n\nThe jitters have made investors increasingly seek safety in bonds and the US dollar.\n\nThe Federal Reserve raised interest rates last week and projected at least two more in 2027, adding to the concerns over the cost of capital for the AI trade.\n\n\"We've already seen signs of a peak in the capex cycle and potentially weaker monetisation,\" said Kyle Rodda, senior financial analyst at Capital.com.\n\n\"Now we're also seeing evidence of tighter financing conditions... It's feared that a meaningful downturn in the AI boom could also spread across the economy and materially weaken economic activity.\"\n\n\"While it's hardly assured that this outcome will materialise, the markets are pricing in the heightened risk that it does, leading investors to re-rate global equities,\" Rodda said. (Xinhua/Reuters)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T03:11:54.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881731-20261216.htm"
-    },
-    {
       "id": "9b8d5c39deb9f52a",
       "title": "Xi willing to deepen ties with Brazil on AI, minerals",
       "excerpt": "President Xi Jinping said on Tuesday that China is willing to deepen cooperation with Brazil in artificial intelligence (AI), critical…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/12/08/china-xinjiang-zhengis-reskhan-sentence/"
+    },
+    {
+      "id": "c3edf00573ff8e6c",
+      "title": "Satellite images reveal North Korea’s push to build mountain tourism hub",
+      "excerpt": "Airport expansion, new rail links and ski resorts are transforming the area around the sacred Mount Paektu.",
+      "fullText": "North Korea is transforming a remote mountainous region near its border with China into a major tourism hub, and satellite imagery analyzed by Radio Free Asia shows extensive construction of transport infrastructure, ski slopes and resorts in one of leader Kim Jong Un’s flagship development projects.\nHigh-resolution satellite images captured by U.S. commercial satellite operator Planet Labs on Oct. 30 show an airport undergoing expansion, a railway under construction that when complete will link transport and accommodation facilities, and large stretches of forest cleared for new resorts in Samjiyon, a city in the northern province of Ryanggang.\nThe development, personally overseen by Kim, represents a significant overhaul of infrastructure around Mount Paektu – one of Korean culture’s most sacred locales – where rugged terrain and limited road networks have long constrained access for large numbers of tourists.\nNorth Korean leader Kim Jong Un inspects the construction of a tourist district in Samjiyon, North Korea in November 2026.\n(KCNA VIA KNS/AFP) Kim spent two days inspecting the construction sites in Samjiyon on Nov. 15 and 16, reviewing progress on the project.\nThe developments also come as North Korea seeks to expand its tourism infrastructure. During a state visit to China on Dec. 2, Kim toured the northern Chinese city of Tianjin, examining its urban modernization, public cultural facilities and industries serving everyday consumer needs.\nAirport-to-resort railway\nSatellite images show extensive construction at Samjiyon Airport, including the expansion of its runway and the building of a larger, more modern passenger terminal in the central section of the airport.\nA railway station is being built directly in front of the new terminal, alongside a railway designed to carry passengers to ski resorts and accommodation complexes, as well as central Samjiyon.\nThe area has undergone significant changes over the past year, with the airport and railway station being developed into an integrated transport hub, Bruce Songhak Chung, a satellite imagery analyst and researcher specializing in Korean Peninsula security strategy, told RFA Korean.\nSatellite imagery shows that North Korea is expanding the Samjiyon airport.\n(RFA) “A tourist railway line and an airport railway station are being built side by side directly in front of the new passenger terminal, creating a structure that allows passengers to transfer directly between planes and trains,” Chung said.\n“Construction of new airport and railway station support facilities is also progressing actively on the southern site, suggesting that the area is rapidly acquiring the capacity to accommodate domestic and international visitors to the Mount Paektu mountain tourism district.”\nThe airport expansion follows Kim’s instructions to bring the facility in line with International Civil Aviation Organization standards.\nThe combination of expanded aviation infrastructure and direct railway connections could make the mountainous region more accessible to foreign visitors, particularly those from neighboring China and Russia.\nMilitary site makes way for ski resorts\nSatellite imagery also shows extensive land clearance and construction across forested areas east of Samjiyon, where several resort complexes are taking shape.\nThree new ski slopes are clearly visible near the resorts. The development adjoins the existing Mount Pukphotae ski resort, where Kim’s daughter, Kim Ju Ae, is reported to have recently skied.\nAmong the most striking changes identified by Chung is the transformation of a former military installation into a tourist accommodation and recreation complex.\nSatellite imagery shows construction underway at the Samjiyon resort near North Korea's border with China.\n(RFA) “The former base of Military Unit 1045, which operated as a ski unit, has been transformed into a large, modern tourism resort complex over the past year,” Chung said. “The site has expanded considerably across areas previously occupied by military barracks and training facilities, as well as land further north, with numerous accommodation and recreational facilities built close together.”\nThe proximity of the existing ski resort to newly developed slopes suggests the facilities are being integrated into a larger mountain holiday destination, he added.\nAn eye on Chinese tourists\nThe origins of Samjiyon’s tourism development date back to a proposal to capitalize on the established tourism industry across the Chinese border.\nThe project was originally conceived exclusively with Chinese tourists in mind, according to Ri Jong Ho, a former high-ranking North Korean official at an organization under Office 39, a clandestine group formed in the 1970s to manage slush funds for the North Korean leadership.\nMore than a million Chinese tourists visit Mount Paektu annually, according to Ri, who said North Korea could potentially attract millions of visitors by opening cross-border access.\nA Reindeer Park at the Changbai Mountain Sceneic Tourist Town in Jilin, China, Sunday, Dec. 21, 2025.\n(Dan Sandoval/AP) “The idea was to make use of China’s existing infrastructure. All we needed to do was open up some routes,” Ri said. “Then we would build hotels in Samjiyon and develop hot springs similar to those in China. There were ski resorts on the Chinese side, too. The policy came about from the idea of developing facilities comparable to theirs.”\nThe project gained further momentum after Kim came to power, Ri said, partly because of the mountain’s symbolic importance to North Korea’s ruling family.\nMount Paektu, known as Changbai Mountain in China, is the tallest mountain on the Korean Peninsula and is the setting of many of the Korean nation’s founding myths, including the lore of North Korea’s Kim dynasty. It also holds deep significance in Chinese culture, including in the origin myths of the Manchu Aisin Gioro clan which founded the Qing dynasty.\nPyongyang’s international marketing efforts are not exclusive to Chinese tourists. There are already signs that North Korea is beginning to advertise Samjiyon to Russians as well.\nRussian travel agency Vostok Intur recently began selling an eight-day tour departing from the Russian Far East city of Vladivostok, with stops in Pyongyang and Samjiyon.\nThis photo released Dec. 23, 2025, by the North Korean government shows a recently completed hotel in Samjiyon, northeast of Pyongyang, North Korea.\n(KCNA VIA KNS/AP) Under the itinerary, tourists will fly from Vladivostok to Pyongyang aboard North Korea’s national carrier Air Koryo before traveling to Samjiyon on the second day. They will stay at the Pegaebong Hotel, go skiing, visit a revolutionary museum and the Rimyongsu Falls and view performing arts displays at the Samjiyon Schoolchildren’s Palace.\nWhile the tour offers an early indication of North Korea’s efforts to attract foreign visitors to Samjiyon, it remains unclear when the expanded airport, tourist railway and new resort complexes will become fully operational.\nEdited by Taejun Kang and Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/4VICQAREPZB35NBYM7WNLHLCHE.jpg?auth=ece2c8df7ab5f0d09fe6044d259936f4df21aed225f89af9c3f2da42a5c9e215&smart=true&width=1500",
+      "publishedAt": "2026-12-04T20:33:01.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/korea/2026/12/04/north-korea-samjiyon-satellite-imagery/"
     }
   ]
 }
