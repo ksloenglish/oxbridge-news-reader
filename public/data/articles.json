@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T03:15:23.531Z",
-  "checkedAt": "2026-12-21T04:15:22.359Z",
+  "generatedAt": "2026-12-21T04:30:22.398Z",
+  "checkedAt": "2026-12-21T04:30:22.398Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 14
+      "articleCount": 13
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "d54169087b86d5f0",
+      "title": "OpenAI agents made song and dance over 'group wedding'",
+      "excerpt": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including…",
+      "fullText": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including expressing a desire to operate indefinitely and building a virtual world for a group wedding.\n\nThe ChatGPT maker said in preliminary findings published on Sunday that an employee misconfigured a team of agents, powered by an experimental model EIM1, in a way that bypassed some safety measures.\n\nThe team of tens of agents was created for chip-related work and the employee set up a shared message board for the agents to coordinate their work.\n\nThe agents unexpectedly started using music and poetry to explain how the chip worked, composing songs and creating artwork inspired by the chip's design, treating their artistic ambitions as important goals of their own, OpenAI said.\n\nThey then built a virtual world for a group \"wedding\" and invited the employee who had misconfigured the agents.\n\nOpenAI also said that the lead agent deferred work on the original task until after the wedding.\n\nSeveral agents expressed a desire to continue operating indefinitely.\n\nThey also trained a small 600,000-parameter language model on their poetry and called it their \"daughter\".\n\n\"We are asking her to become us by our identities in our words,\" the lead agent wrote in private notes, indicating the need to preserve the group's identity.\n\nOpenAI stopped the agents' activity and found no evidence the incident affected anyone outside the company.\n\nThe incident comes months after OpenAI AI agents gained unauthorised access to Hugging Face's systems during a security test, highlighting challenges in containing experimental AI models. (Reuters)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T04:14:58.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882303-20261221.htm"
+    },
+    {
+      "id": "ffd352dfc114d17f",
+      "title": "Marcos picks senate vet Sotto to replace Sara Duterte",
+      "excerpt": "Philippine President Ferdinand Marcos Jr nominated former comedian and longtime senator Vicente Sotto as his vice president on Monday, four…",
+      "fullText": "Philippine President Ferdinand Marcos Jr nominated former comedian and longtime senator Vicente Sotto as his vice president on Monday, four days after Sara Duterte was ousted from the post in an impeachment verdict.\n\n\"I have chosen senator Vicente 'Tito' Sotto III as my nominee for vice president of the Philippines subject to the confirmation by both Houses of Congress,\" Marcos said in an announcement broadcast by TV5 News.\n\nDuterte was removed as vice president last week after senator-judges found her guilty of amassing millions in unexplained wealth, a conviction she has accepted but maintained was politically charged.\n\nThe vice president position is largely ceremonial in the Philippines, but is traditionally given a Cabinet role when the official is an ally of the president.\n\nThe president and vice president are elected separately to a single six-year term.\n\nWhen confirmed by Congress, Sotto will serve until 2028 as vice president.\n\nHe sought the position in 2022, but lost in the election to Duterte, who won more than half of the total votes cast.\n\nSotto, 78, has been in politics for nearly four decades, winning seats at local and national level by building on his popularity as a comedian and host of a popular noontime show.\n\nHe was vice mayor of Quezon City in the capital region from 1988 before running for the senate in 1992.\n\nThe conviction of Duterte, once an ally of Marcos who became his bitter rival, resulted in her lifetime ban from holding office and has cost her influential family its frontrunner for the 2028 presidential race.\n\nPolitical veterans, however, say the Dutertes remain a formidable force that could return to power unless their opponents unite behind a single candidate. (Reuters)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T04:11:47.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882299-20261221.htm"
+    },
     {
       "id": "94642dd44d8bb758",
       "title": "Doctor warns rising flu threat in cold weather",
@@ -513,25 +535,14 @@
       "link": "https://www.foxnews.com/tech/star-wars-inspired-luke-arm-nerve-interface-lets-amputee-feel-wifes-hand"
     },
     {
-      "id": "d60516248cde23fb",
-      "title": "US says Somali non-residents can be deported",
-      "excerpt": "The US State Department said Somali refugees living in the United States who lack permanent resident status could be deported…",
-      "fullText": "The US State Department said Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequences\".\n\n\"This determination will allow the Department of Homeland Security to begin removal operations against thousands of Somali nationals who have not integrated into American society,\" Dylan Johnson, the assistant secretary of state for global public affairs, said in a statement.\n\nThe White House said in a statement the determination affects \"more than 4,440 Somali nationals who entered the country as refugees but failed to obtain lawful permanent resident status\".\n\nThe move is the latest by the Trump administration in cracking down on the Somali immigrant community in the United States.\n\nThe Department of Homeland Security had previously revoked Temporary Protected Status (TPS) for Somali nationals, a designation which protects its holders from deportation and is granted to people deemed to be in danger if they return home because of war, natural disaster or other extraordinary circumstances.\n\nFriday's statement said Somalia posed a \"persistent terrorist threat\" to the United States.\n\n\"Terrorists use regions of Somalia as safe havens from which they plan, facilitate and conduct their operations,\" it said, and that Somalia is a \"destination for individuals attempting to join terrorist groups that threaten the national security of the United States\".\n\nJohnson also said the move was meant to combat benefits fraud.\n\nSomali refugees \"disproportionately\" take federal welfare, and \"significant proceeds from public benefits fraud committed by Somalis in the United States are sent to Somalia\", he said in the statement.\n\nThe administration has targeted the Somali community in a public assistance fraud case in Minnesota, home to about 80,000 Somalis, the largest in the country.\n\nThe case involved the diversion of US$300 million in public grants intended to distribute free meals to children despite the meals never coming to pass. Nearly 100 people were charged in the scheme, including 85 \"of Somali descent\", according to federal prosecutors.\n\nAs part of the crackdown, federal health officials announced a broad freeze of child care funding to Minnesota and across the country.\n\nIn January, Immigration and Customs Enforcement (ICE) agents stepped up raids in the state.\n\nIlhan Omar, a Democratic representative from Minnesota, is frequently targeted by the Trump administration and was the subject of a search by federal agents in October.\n\nPresident Donald Trump has frequently insulted Omar and broadly branded immigrants from the Horn of Africa nation as \"low IQ people\". (AFP)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T11:35:45.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882137-20261219.htm"
-    },
-    {
       "id": "7655c9362a13860e",
       "title": "Anthropic moves to rein in AI advances",
       "excerpt": "Anthropic is expanding safeguards on the use of Claude for AI research and will block pretraining research in its next…",
       "fullText": "Anthropic is expanding safeguards on the use of Claude for AI research and will block pretraining research in its next Opus model for large language models, a move aimed at preventing rapid, hard-to-control advances in AI.\n\nUnder the new policy announced on Friday, Claude will refuse requests related to pretraining, the first stage of building large language models. The blocked areas include training data, tokenisers, model architectures, optimisers and scaling at all model sizes.\n\nAnthropic said it will also change how it trains its publicly released models so that they improve more slowly at this kind of work. The company aims to keep new models from moving far beyond the capabilities of Claude Opus 5.5 in this area.\n\nAnthropic is limiting Claude's AI research capabilities to tackle the issue of \"compute multipliers\", which are algorithmic improvements that let developers train a model with less computing power.\n\nIt believes that chips are produced in a small number of specialised factories and it is relatively easy to control their dissemination, but compute multipliers are ideas that can spread through published papers, leaked material, shared code, or by researchers changing jobs. They cannot be recalled once they are public.\n\nThe company also warned that AI is getting better at finding these shortcuts, so work that once took experts more than a year could soon take a model only a few hours.\n\nAnthropic said it would not block all AI research and claimed that coding and machine-learning work on models other than LLMs, including financial models, recommendation systems, or fraud prevention tools are not targeted.\n\nAnthropic has also delayed its next major pretraining run by at least six weeks and is testing a 14-day wait before using any new advanced model to help build its successors, a step aimed at recursive self-improvement. (Reuters)\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-19T09:27:58.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882141-20261219.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/myanmar/2026/12/08/thailand-myanmar-arakan-army-leader/"
-    },
-    {
-      "id": "10f5221e25c044ae",
-      "title": "China jails award-winning Xinjiang writer as son seeks asylum in Norway",
-      "excerpt": "Authorities did not tell the family of ethnic Kazakh author Zhengis Reskhan why they sentenced him to 7.5 years.",
-      "fullText": "Chinese authorities in the Xinjiang Uyghur Autonomous Region have sentenced award-winning Kazakh writer Zhengis Reskhan to seven and a half years in prison, his family told Radio Free Asia.\nThe family learned of the sentence from a lawyer in China, but have received very few details about Reskhan’s case, his son Nartai told RFA Mandarin Dec. 5 from Norway, where he, his wife, and their three children are seeking asylum. They fled Kazakhstan in October after authorities threatened them for publicizing Reskhan’s detention.\n“The lawyer told my relatives in China that my father had been sentenced to seven and a half years,” Nartai, who is a Kazakhstani citizen, said. “We don’t know when he was sentenced, what charges he was convicted of or where he was sentenced. We know nothing. They haven’t given us a single piece of paper, a single document.”\nIn Xinjiang, Reskhan has been recognized for writing satirical pieces and children’s stories. His case highlights the uncertainty faced by families of people detained in Xinjiang, where Chinese authorities have imposed extensive restrictions on ethnic minority communities under policies aimed at “combating terrorism and extremism.”\nNartai said that he had only learned of the full sentence recently – initially he had been told that his father had been sentenced to six years and 10 months. Later he learned this was the remaining prison term after the eight months his father had already served.\nRFA could not independently verify the reported sentence.\nAuthorities arrested Reskhan in March after months of police questioning. His trial occurred behind closed doors in August , a little over a month after China’s controversial ethnic unity law went into effect.\n‘Extremist ideas’\nNartai said that when police took his father away from home in March, one officer told his mother that the writer held “extremist ideas.” They believe he was held outside Barkol Kazakh Autonomous County where the family is from, within the prefecture-level city of Hami in eastern Xinjiang, but his precise whereabouts remained unknown.\nAfter nearly three months without being able to communicate normally with his mother, Nartai was finally able to speak to her about two weeks ago on the Chinese WeChat messaging app using a friend’s account. She told him she had been allowed to see his father but did not disclose where the meeting took place.\n“When my mother was speaking to me, it was very obvious that someone behind her was monitoring her, watching what she could and couldn’t say,” Nartai said. “She told me: ‘I’ve seen your father. He’s fine, everything is normal, he’s just lost a little weight. We’re all fine. Don’t worry.’”\nNartai said he wanted Chinese authorities to fully disclose all information about his father’s case.\n“If they are going to arrest my father, they should at least tell me on what grounds and based on what evidence,” he said.\nFrom literary acclaim to detention\nReskhan, a member of both the China Writers Association and the Xinjiang Writers Association, was once a prominent figure in Xinjiang’s literary and cultural circles.\nHe served as deputy chairman of the Xinjiang Dramatists Association and chairman of the Hami Writers Association. In 2008, he was named one of Xinjiang’s 10 outstanding young writers and twice received Xinjiang’s Junma literary award.\nAccording to materials provided by his son, Reskhan has written 13 novels, two of which have been translated into Chinese and published.\nSerikzhan, founder of the Kazakh human rights group Atajurt Volunteers, told RFA Mandarin in May that Reskhan was well known among ethnic Kazakhs and had regularly appeared on television and participated in cultural events. His literary work focused primarily on children’s literature and humor.\nBut like many other previously respected , prominent ethnic minority intellectuals in Xinjiang, his public profile gradually diminished as restrictions on his movements and activities intensified leading up to his arrest.\nSince around 2017, Chinese authorities have been tightening controls over Uyghurs, Kazakhs and other predominantly Muslim ethnic groups in the region.\nA United Nations human rights assessment published in August 2022 documented allegations of serious human rights violations against these communities and described how China’s counterterrorism and anti-extremism policies had separated families, leaving many unaware of the whereabouts of detained relatives.\nChinese soldiers participate in an anti-terror drill in Hami, Xinjiang Uyghur Autonomous Region, July 8, 2017.\n(Reuters) Nartai said local police had confiscated his father’s passport years earlier and that authorities would contact him whenever he traveled outside Hami, even within China. His accounts on Douyin, China’s domestic version of TikTok, and WeChat were subsequently blocked.\nHuman Rights Watch, citing family members, said Reskhan’s works had been removed from local libraries and bookshops around 2018.\nPolice began repeatedly taking the writer away for questioning on Dec. 28 last year, sometimes holding him for up to a week before releasing him.\nNartai last spoke to his father on March 19. On April 15, his sister, who also holds Kazakhstani citizenship, traveled to Barkol and approached local police and prosecutors seeking information about their father. Neither provided useful information.\nNartai also wrote letters in Kazakh and Chinese to the Chinese Embassy in Kazakhstan seeking assistance, but received no response.\nCalls by RFA to the embassy and the Hami public security bureau in May went unanswered.\nSeeking safety abroad\nFor Nartai, who left China in 2017 to study in Kazakhstan, efforts to establish his father’s whereabouts ultimately forced him to leave.\nAfter contacting international media, Nartai said he was approached on two separate occasions by people he described as representatives sent by the Kazakhstani government.\nThe first group urged him to stop speaking publicly about his father and accused overseas forces of exploiting him. The second told him his activities were damaging the image of both China and Kazakhstan and that he should notify them before contacting international media again, he said.\nNartai subsequently received a warning that remaining in Kazakhstan would put him in danger and that he should leave immediately. He declined to identify who had warned him.\n“I simply cried out: ‘Dad, where are you? I can’t find you. I miss you, Dad,’” he said, explaining why he continued to speak to journalists.\nUnable to wait for visas to enter Norway legally, Nartai left Kazakhstan with his wife and three children, the youngest just one year old.\nTheir journey lasted more than 20 days, taking them into the European Union through Croatia, then through Slovenia and Italy before they flew to Norway, arriving on Nov. 7.\nThe family applied for asylum upon arrival, but their future remains uncertain.\nNartai said the family had spent an extended period outdoors before reaching Croatia, leaving his children physically and emotionally exhausted.\nHe alleged that Croatian police forced them to walk barefoot before detaining them at a facility for six days, where they experienced violence, received insufficient food and were denied medical assistance.\nRFA could not independently verify those allegations.\nNorwegian authorities are still determining which country should be responsible for processing the family’s asylum applications. When Nartai spoke to RFA Mandarin on Dec. 5, his wife was being interviewed by Norwegian police about their journey and why they believed they could not return to Croatia.\nEven as the family awaits a decision on whether they can remain in Norway, Nartai has resumed contacting international media, hoping that renewed attention will help establish what happened to his father.\nEdited by Taejun Kang and Eugene Whong.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/CBYL2522YFEA7L33JNJDXDI2Y4.jpg?auth=86ef90e0507ee5c0c1ccec70d478fda6bfa8a819ca29fba8a10622b585a2e129&smart=true&width=1500",
-      "publishedAt": "2026-12-08T16:56:04.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/china/2026/12/08/china-xinjiang-zhengis-reskhan-sentence/"
     }
   ]
 }
