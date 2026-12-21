@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T03:00:25.579Z",
-  "checkedAt": "2026-12-21T03:00:25.579Z",
+  "generatedAt": "2026-12-21T03:15:23.531Z",
+  "checkedAt": "2026-12-21T03:15:23.531Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "94642dd44d8bb758",
+      "title": "Doctor warns rising flu threat in cold weather",
+      "excerpt": "A family doctor has warned of a recent surge in seasonal flu infections as cold weather grips the city. This…",
+      "fullText": "A family doctor has warned of a recent surge in seasonal flu infections as cold weather grips the city.\n\nThis came as health authorities said overall influenza activity rebounded in the past few weeks, as the city recorded 31 cases of severe paediatric influenza infections in the current flu season.\n\nSpeaking on an RTHK programme, Lam Wing-wo said the flu virus could spread faster in cold weather.\n\nHolding indoor gatherings during the holiday might also increase the infection risk, he added.\n\n“The flu infection [rate] had been dropping since late June and was close to the baseline level, but eventually there was a U-shaped rebound in the recent two weeks,” he said.\n\n“We also noticed that many countries in the Northern Hemisphere, such as the UK, the US and Japan – popular tourist destination during Christmas – are seeing flu outbreaks and increasing cases.”\n\nLam urged the public to get vaccinated and maintain good personal hygiene to curb the community outbreak.\n\nHe said unvaccinated children and elderly are four to five times more likely to develop complications after infections compared with those who got the jab.\n\nLam also said the cold weather had led to a spike in clinic visits in recent days.\n\nThe falling temperature would pose higher risk on patients with cardiovascular and lung diseases, and might also trigger allergies.\n\nLam also warned of hypothermia among the elderly, especially those who live alone.\n\nIf the elderly fail to stay warm during the cold weather, their temperature may drop continuously to below 35 degrees, which is life-threatening, he said.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T03:07:11.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882295-20261221.htm"
+    },
+    {
+      "id": "a8acb6f2107ee5e4",
+      "title": "HK stocks rise amid wait for US inflation direction",
+      "excerpt": "Asian share markets mostly crept higher on Monday to track gains on Wall Street, though a key US inflation report…",
+      "fullText": "Asian share markets mostly crept higher on Monday to track gains on Wall Street, though a key US inflation report due this week is likely to underline the risk that yet higher interest rates are coming from the Federal Reserve.\n\nIn Hong Kong, the benchmark Hang Seng Index opened trading up 30 points, or 0.14 percent, at 22,037 and moved on up to be 152 points up at one stage in early trading.\n\nThe tech index was 17 points, or 0.49 percent, higher at 3,570 while the China enterprises index edged 10 points, or 0.14 percent, higher to 7,525.\n\nUp north, the Shanghai Composite Index opened down six points, or 0.17 percent, at 3,613.\n\nThe Shenzhen Component Index opened up 17 points, or 0.16 percent, at 10,740 while the ChiNext Index opened up five points, or 0.24 percent, at 2,343.\n\nIn Tokyo, the Nikkei opened 573 points, or 0.95 percent, higher at 61,055 and was 637 points up at one stage before lunch.\n\nIn Seoul, the Kospi opened 62 points, or 1.21 percent, up at 5,212 before losing a bit of ground to be 42 points higher at one stage before noon.\n\nThe tentative gains come as concerns over the AI boom are also unlikely to go away as the US House of Representatives is set to consider new export-control legislation aimed at cracking down on access to sensitive American technology.\n\nLawmakers are still trying to call US Treasury Secretary Scott Bessent to testify on the Nvidia saga, though it is not clear if that will happen this week.\n\n\"The [semiconductor] trade has come under the most pressure as the AI playbook faces intense scrutiny,\" wrote analysts at Citi in a note.\n\n\"A hawkish Fed has added to the angst.\n\n\"Interestingly, the combination of forces has resulted in a broadening bias away from tech and comm services but with a defensive leaning.\"\n\nCiti recommends being overweight communications, consumer discretionary and healthcare, while underweight energy, financials, consumer staples, materials and industrials.\n\nFor bond markets, yields on 10-year US Treasuries held at 4.987 percent, having climbed almost 10 basis points last week as equities rallied.\n\nTwo-year yields stood at 4.826 percent, after rising six basis points last week as the yield curve steepened and Federal Reserve officials kept up a hawkish drumbeat on inflation.\n\nMarkets imply an 83 percent chance the Fed will hike rates again when it next meets on January 27, and are fully priced for a further 25 basis points by June.\n\nThose odds could change depending on what the Fed's favoured inflation measures show on Wednesday, with analysts expecting the core personal consumption index to rise 0.2 percent in November.\n\nThat would nudge the annual rate up to 3.4 percent and further away from the Fed's target of two percent.\n\n\"Inflation still above target with robust activity makes the bar high for the Fed to not hike in January,\" analysts at TD Securities said.\n\nThey also said it would take a lot more than a pullback in Wall Street stocks to stop the central bank from acting.\n\n\"The Fed is hyper-focused on inflation, and tighter financial conditions are necessary to quell price pressures,\" they added.\n\n\"A declining stock market is a feature, not a bug.\" (Agencies)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T02:59:46.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882287-20261221.htm"
+    },
     {
       "id": "57f884d7c005dc60",
       "title": "Malaysia's BN coalition to withdraw support for PM",
@@ -720,17 +742,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882045-20261218.htm"
-    },
-    {
-      "id": "aae121a57a68efca",
-      "title": "More comprehensive elderly services to arrest declines",
-      "excerpt": "The Health Bureau will roll out its new elderly wellness services across district health centres from December 30. The services…",
-      "fullText": "The Health Bureau will roll out its new elderly wellness services across district health centres from December 30.\n\nThe services initially target seniors aged 65 to 69 as well as former patients of the Department of Health's elderly health centres who have joined the district health network.\n\nThe programme covers seven screening domains: cognition, mobility, vision, nutrition, hearing, urinary problems and psychological health.\n\nSpeaking at a media briefing on Friday, Commissioner for Primary Healthcare Pang Fei-chau said the scheme aims to provide comprehensive, early and all-round care to detect functional declines sooner.\n\n\"Referencing the WHO's Icope model, we believe that through screening across several major domains ... we can improve their quality of life and physical health status,\" he said, referring to the World Health Organization's integrated care for older people framework, which is an evidence-based approach to supporting seniors' physical and mental health.\n\nThe scheme aims to reach 120,000 seniors in its first year of rollout.\n\nUnder the care model, participants first undergo a health risk assessment at a district health centre nurse clinic, then receive tailored services based on the results.\n\nAlso speaking at the briefing Wong Yeung-shan, dean of the Jockey Club School of Public Health and Primary Care at Chinese University, said the selected age group represents the \"golden time\" for early detection and intervention.\n\n\"Because the physical and mental functions of most seniors are actually still good, though they may have mild decline, if we can detect it early, refer them early, and intervene early, there is the best chance of delaying or even reversing that decline,\" he said.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T09:38:29.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882047-20261218.htm"
     },
     {
       "id": "d77c813e7a19e2e0",
@@ -1435,17 +1446,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881666-20261215.htm"
-    },
-    {
-      "id": "39ad22facf2c5a16",
-      "title": "HK, mainland slip amid soft domestic demand, AI fears",
-      "excerpt": "Hong Kong and mainland stocks ended lower on Tuesday after economic data highlighted persistent softness in domestic demand, while losses…",
-      "fullText": "Hong Kong and mainland stocks ended lower on Tuesday after economic data highlighted persistent softness in domestic demand, while losses in overseas markets over concerns about the AI trade further weighed on sentiment.\n\nThe benchmark Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 on turnover of HK$165.79 billion.\n\nThe tech index fell 36 points, or one percent, to 3,596 while the China enterprises index was 52 points, or 0.7 percent, lower at 7,535.\n\nOn the mainland, the Shanghai Composite Index fell five points, or 0.14 percent, to end at 3,627 on turnover of 649.5 billion yuan.\n\nThe Shenzhen Component Index rose 22 points, or 0.21 percent, to 10,771 on turnover of 702 billion yuan while the ChiNext Index edged up six points, or 0.28 percent, to 2,329 on turnover of 310.1 billion yuan.\n\nThe losses came with China's economy closing out the year increasingly reliant on exports as faltering domestic demand and investment expose vulnerabilities that could worsen if rising trade tensions hit growth next year.\n\n\"China's domestic data came in weaker than expected, with retail sales recovering less robustly and industrial production and fixed asset investment slowing,\" said Lynn Song, chief economist for Greater China at ING.\n\n\"The auto sector weighed on activity across the board. Momentum looks sluggish in the fourth quarter, upping the odds of stronger policy support to bolster growth next year.\"\n\nMeanwhile, trade relations between the world's largest economies remained in focus, with a China-US trade truce set to expire on January 10, though US President Donald Trump last week said Washington would extend it.\n\nPresident Xi Jinping said on Monday trade imbalances should be addressed through cooperation rather than restrictions, in contrast to Trump's defence of tariffs as a driver of investment and growth at the G20 summit.\n\n\"A significant deterioration in external demand remains the most likely trigger for a stronger policy response,\" ANZ said in a note.\n\n\"Without such a shock, we expect policymakers to maintain a measured approach, prioritising structural adjustments over broad-based stimulus.\"\n\nIn Tokyo, the Nikkei ended 485 points, or 0.8 percent, down for the day at 58,198.21, with losses for chip-equipment makers Advantest and Lasertec.\n\nThe broader Topix slipped 29 points, or 0.8 percent, to 3,785.84.\n\nIn Seoul, the Kospi closed down 121 points, or 2.36 percent, at 5,010 on losses of 2.17 and 3.02 percent, respectively, for heavyweights Samsung Electronics and SK Hynix. (Agencies)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T09:07:01.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881623-20261215.htm"
     },
     {
       "id": "0805a77c9c8bc078",
