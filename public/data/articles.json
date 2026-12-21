@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T08:45:22.576Z",
-  "checkedAt": "2026-12-21T08:45:22.576Z",
+  "generatedAt": "2026-12-21T09:00:33.015Z",
+  "checkedAt": "2026-12-21T09:00:33.015Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "1fcad91eda28a142",
+      "title": "60-year-old driver dies as car hits Castle Peak kerb",
+      "excerpt": "Police said a man died after losing control of his vehicle in Castle Peak on Monday morning. The 60-year-old was…",
+      "fullText": "Police said a man died after losing control of his vehicle in Castle Peak on Monday morning.\n\nThe 60-year-old was driving a car along Tuen Mun Road headed towards Kowloon at around 6.20am when the vehicle appeared to lose control and struck a kerb.\n\nHe was rushed to Tuen Mun Hospital unconscious and declared dead a few hours later.\n\nThe special investigation team of traffic in New Territories South is investigating the accident.\n\nPolice are urging anyone who witnessed the incident to contact the investigating team at 3661-1446.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T08:40:43.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882330-20261221.htm"
+    },
     {
       "id": "563d75a3ade909cd",
       "title": "Man arrested over alleged jewellery shop knife robbery",
@@ -731,17 +742,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261219/20261219_110800_016.html"
-    },
-    {
-      "id": "d4e2e8d457caf2fd",
-      "title": "'No go for amusement rides at carnival, for now'",
-      "excerpt": "The government said amusement rides at the AIA Carnival at the Central harbourfront will not be open for public use…",
-      "fullText": "The government said amusement rides at the AIA Carnival at the Central harbourfront will not be open for public use when it opens on Tuesday.\n\nIn responding to media enquiries, a government spokesperson said it is believed that some components only arrived at the venue on Thursday.\n\nIt said the Electrical and Mechanical Services Department has already made it clear to the organisers that it is technically not feasible to complete the approval work for the rides before Tuesday.\n\nAuthorities said public safety is their main concern.\n\nRides are only allowed upon the department's approval.\n\nThe department was notified by the organisers early this month that the components would arrive later than scheduled due to shipping delays, and officials will carry out inspections after the organisers finish assembling and testing the rides.\n\nThe department has also told the organisers that they should inform visitors and relevant stakeholders about the rides’ status as soon as possible and make appropriate ticketing arrangements.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T14:20:19.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882089-20261218.htm"
     },
     {
       "id": "7a8fbbded8addcd8",
