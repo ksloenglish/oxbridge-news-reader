@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T04:30:22.398Z",
-  "checkedAt": "2026-12-21T04:45:43.230Z",
+  "generatedAt": "2026-12-21T05:00:31.112Z",
+  "checkedAt": "2026-12-21T05:00:31.112Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 13
+      "articleCount": 14
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a7ca576ede7f583e",
+      "title": "Fight looms over bid to relocate central Bank of Korea",
+      "excerpt": "South Korea's presidential office on Monday said it saw no connection between a potential relocation of the Bank of Korea…",
+      "fullText": "South Korea's presidential office on Monday said it saw no connection between a potential relocation of the Bank of Korea and the country's creditworthiness, after the central bank raised concerns about a possible move out of Seoul.\n\n\"I would like them to explain what connection there is between relocating the Bank of Korea and the country's creditworthiness,\" a presidential office official said, adding that relocating the central bank would not undermine its independence.\n\nThe bank's governor, Shin Hyun-song, has warned that moving the central bank would undermine its independence and damage South Korea's international credibility.\n\nLee's government plans to move 44 government agencies to Sejong, about 120 kilometres south of Seoul, by 2031 as part of efforts to decentralise economic and political power and ease congestion in the capital.\n\nThe government is scheduled to announce the next round of public institution relocations on Wednesday, with around 350 agencies under consideration.\n\nThe presidential official declined to say whether the bank would be included.\n\nThe presidential official said the bank, as a state institution, had an obligation to comply with national policies.\n\nThe bank's labour union has threatened to hold a strike ballot if the institution is included in the government's relocation plans, potentially paving the way for the first walkout in its 76-year history. (Reuters)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T04:40:38.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882305-20261221.htm"
+    },
     {
       "id": "d54169087b86d5f0",
       "title": "OpenAI agents made song and dance over 'group wedding'",
@@ -500,17 +511,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882168-20261219.htm"
-    },
-    {
-      "id": "1906d9564f39e460",
-      "title": "Toll rises in Mediterranean migrant shipwreck",
-      "excerpt": "The death toll from a migrant shipwreck off the Italian island of Lampedusa rose to 19, including nine children, after…",
-      "fullText": "The death toll from a migrant shipwreck off the Italian island of Lampedusa rose to 19, including nine children, after rescuers recovered four more bodies on Saturday, the Italian coast guard said.\n\nThe latest victims were a woman, a man and two children.\n\nRescuers were working to determine whether any other migrants remain missing.\n\nThe dinghy apparently struck rocks along Lampedusa’s southeastern coast after leaving Zuwara, Libya, on Wednesday, according to the coast guard.\n\nPolice found a group of survivors near Cala Maluk early on Friday, while a woman was rescued from the sea.\n\nThirty-two people survived, including four who were hospitalised, the coast guard said.\n\nSurvivors initially reported 49 people aboard, but that estimate may be revised after the recovery of more bodies brought the combined number of dead and survivors to 51.\n\nLampedusa, a small Italian island closer to North Africa than to mainland Italy, is a major arrival point for migrants attempting the dangerous Mediterranean crossing to Europe.\n\nItalian Premier Giorgia Meloni expressed condolences to the victims’ families and said the tragedy underscored the need to combat human smuggling.\n\nHumanitarian rescue groups criticised Italy’s migration policies following the shipwreck.\n\nGiorgia Linardi, a spokesperson for Sea-Watch, described it as another tragedy in what she said was a particularly deadly year in the Mediterranean.\n\nMeloni’s government has sought to curb migrant arrivals through tighter border controls and agreements with North African countries, while humanitarian groups have criticised restrictions on rescue operations. (AP)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T13:31:47.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882166-20261219.htm"
     },
     {
       "id": "3b5858501228986e",
@@ -1360,17 +1360,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881674-20261216.htm"
     },
     {
-      "id": "ccaa9f577cf440a2",
-      "title": "Wall Street closes lower as rally fizzles out",
-      "excerpt": "Wall Street stocks endured another ugly day on Tuesday after an early rally fizzled as uncertainty over the artificial intelligence…",
-      "fullText": "Wall Street stocks endured another ugly day on Tuesday after an early rally fizzled as uncertainty over the artificial intelligence buildout and interest rates led to more hefty losses.\n\nMajor US indices had retreated more than one percent on Monday, part of a December pull-back that has prompted hopes that bargain hunting could lead the way to an end-of-year rally.\n\nThe tech-heavy Nasdaq opened up nearly one percent but quickly gave up the gains, finishing down 0.9 percent after repeat efforts at a rally failed to take hold.\n\nInvestors \"can look at any number of indices, stocks, sectors, industries, and say that they're oversold and due for a bounce, but you're still not seeing it,\" said Briefing.com analyst Patrick O'Hare.\n\n\"There's definitely a lack of buying interest here, there's just not a lot of conviction,\" O'Hare said.\n\nShares of Nvidia plunged 3.6 percent, pushing the stock to less than half its peak level in early October. The company has lost nearly US$2.9 trillion in market value.\n\nBut Tuesday's losses went well beyond tech and AI. All 30 companies in the Dow finished in the red along with each of the 11 sectors in the S&P 500.\n\nAn exception was Oracle, which surged nearly 10 percent after reporting better than expected sales, with revenue from cloud infrastructure more than doubling.\n\nBut the report did not dispel growing concerns about profitability and the rising costs of financing for data centres and other crucial AI infrastructure hounded stocks last week.\n\nThe Dow Jones Industrial Average fell 786.04 points, or 1.6 percent, to 47,713.51, the S&P 500 lost 91.12 points, or 1.3 percent, to 6,893.46 and the Nasdaq Composite gave up 202.32 points, or 0.9 percent, to 23,106.43.\n\nThe Dow recorded its fifth consecutive decline and closed down on a year-to-date basis for the first time in 2026.\n\nMonthly US producer prices eased in November, but an increase in the cost of services suggested inflation could stay elevated for a while, as consumer inflation data last week also indicated. In the 12 months through November, the PPI advanced 5.7 percent after rising 6.3 percent in October.\n\nNew York Federal Reserve President John Williams said higher borrowing costs will likely be needed next year to get inflation back to desired levels.\n\nExpectations for a Fed hike of at least 25 basis points at its January meeting stand at 82.7 percent, according to CME FedWatch, up from roughly 67 percent a week ago.\n\nSome brokerages have recently turned cautious in their outlooks. JP Morgan lowered its S&P 500 target to 7,700, while Jefferies cut its target to 8,200 from 9,000 late on Monday, warning tighter financial conditions and AI investment uncertainty could pressure stocks. (Agencies)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T22:46:07.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881694-20261216.htm"
-    },
-    {
       "id": "b56b2cefb10c9359",
       "title": "Xi calls for people-centred AI development at G20",
       "excerpt": "President Xi Jinping on Tuesday told the G20 summit that the development of artificial intelligence should remain \"people-centred\". He also…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/myanmar/2026/12/08/thailand-myanmar-arakan-army-leader/"
+    },
+    {
+      "id": "10f5221e25c044ae",
+      "title": "China jails award-winning Xinjiang writer as son seeks asylum in Norway",
+      "excerpt": "Authorities did not tell the family of ethnic Kazakh author Zhengis Reskhan why they sentenced him to 7.5 years.",
+      "fullText": "Chinese authorities in the Xinjiang Uyghur Autonomous Region have sentenced award-winning Kazakh writer Zhengis Reskhan to seven and a half years in prison, his family told Radio Free Asia.\nThe family learned of the sentence from a lawyer in China, but have received very few details about Reskhan’s case, his son Nartai told RFA Mandarin Dec. 5 from Norway, where he, his wife, and their three children are seeking asylum. They fled Kazakhstan in October after authorities threatened them for publicizing Reskhan’s detention.\n“The lawyer told my relatives in China that my father had been sentenced to seven and a half years,” Nartai, who is a Kazakhstani citizen, said. “We don’t know when he was sentenced, what charges he was convicted of or where he was sentenced. We know nothing. They haven’t given us a single piece of paper, a single document.”\nIn Xinjiang, Reskhan has been recognized for writing satirical pieces and children’s stories. His case highlights the uncertainty faced by families of people detained in Xinjiang, where Chinese authorities have imposed extensive restrictions on ethnic minority communities under policies aimed at “combating terrorism and extremism.”\nNartai said that he had only learned of the full sentence recently – initially he had been told that his father had been sentenced to six years and 10 months. Later he learned this was the remaining prison term after the eight months his father had already served.\nRFA could not independently verify the reported sentence.\nAuthorities arrested Reskhan in March after months of police questioning. His trial occurred behind closed doors in August , a little over a month after China’s controversial ethnic unity law went into effect.\n‘Extremist ideas’\nNartai said that when police took his father away from home in March, one officer told his mother that the writer held “extremist ideas.” They believe he was held outside Barkol Kazakh Autonomous County where the family is from, within the prefecture-level city of Hami in eastern Xinjiang, but his precise whereabouts remained unknown.\nAfter nearly three months without being able to communicate normally with his mother, Nartai was finally able to speak to her about two weeks ago on the Chinese WeChat messaging app using a friend’s account. She told him she had been allowed to see his father but did not disclose where the meeting took place.\n“When my mother was speaking to me, it was very obvious that someone behind her was monitoring her, watching what she could and couldn’t say,” Nartai said. “She told me: ‘I’ve seen your father. He’s fine, everything is normal, he’s just lost a little weight. We’re all fine. Don’t worry.’”\nNartai said he wanted Chinese authorities to fully disclose all information about his father’s case.\n“If they are going to arrest my father, they should at least tell me on what grounds and based on what evidence,” he said.\nFrom literary acclaim to detention\nReskhan, a member of both the China Writers Association and the Xinjiang Writers Association, was once a prominent figure in Xinjiang’s literary and cultural circles.\nHe served as deputy chairman of the Xinjiang Dramatists Association and chairman of the Hami Writers Association. In 2008, he was named one of Xinjiang’s 10 outstanding young writers and twice received Xinjiang’s Junma literary award.\nAccording to materials provided by his son, Reskhan has written 13 novels, two of which have been translated into Chinese and published.\nSerikzhan, founder of the Kazakh human rights group Atajurt Volunteers, told RFA Mandarin in May that Reskhan was well known among ethnic Kazakhs and had regularly appeared on television and participated in cultural events. His literary work focused primarily on children’s literature and humor.\nBut like many other previously respected , prominent ethnic minority intellectuals in Xinjiang, his public profile gradually diminished as restrictions on his movements and activities intensified leading up to his arrest.\nSince around 2017, Chinese authorities have been tightening controls over Uyghurs, Kazakhs and other predominantly Muslim ethnic groups in the region.\nA United Nations human rights assessment published in August 2022 documented allegations of serious human rights violations against these communities and described how China’s counterterrorism and anti-extremism policies had separated families, leaving many unaware of the whereabouts of detained relatives.\nChinese soldiers participate in an anti-terror drill in Hami, Xinjiang Uyghur Autonomous Region, July 8, 2017.\n(Reuters) Nartai said local police had confiscated his father’s passport years earlier and that authorities would contact him whenever he traveled outside Hami, even within China. His accounts on Douyin, China’s domestic version of TikTok, and WeChat were subsequently blocked.\nHuman Rights Watch, citing family members, said Reskhan’s works had been removed from local libraries and bookshops around 2018.\nPolice began repeatedly taking the writer away for questioning on Dec. 28 last year, sometimes holding him for up to a week before releasing him.\nNartai last spoke to his father on March 19. On April 15, his sister, who also holds Kazakhstani citizenship, traveled to Barkol and approached local police and prosecutors seeking information about their father. Neither provided useful information.\nNartai also wrote letters in Kazakh and Chinese to the Chinese Embassy in Kazakhstan seeking assistance, but received no response.\nCalls by RFA to the embassy and the Hami public security bureau in May went unanswered.\nSeeking safety abroad\nFor Nartai, who left China in 2017 to study in Kazakhstan, efforts to establish his father’s whereabouts ultimately forced him to leave.\nAfter contacting international media, Nartai said he was approached on two separate occasions by people he described as representatives sent by the Kazakhstani government.\nThe first group urged him to stop speaking publicly about his father and accused overseas forces of exploiting him. The second told him his activities were damaging the image of both China and Kazakhstan and that he should notify them before contacting international media again, he said.\nNartai subsequently received a warning that remaining in Kazakhstan would put him in danger and that he should leave immediately. He declined to identify who had warned him.\n“I simply cried out: ‘Dad, where are you? I can’t find you. I miss you, Dad,’” he said, explaining why he continued to speak to journalists.\nUnable to wait for visas to enter Norway legally, Nartai left Kazakhstan with his wife and three children, the youngest just one year old.\nTheir journey lasted more than 20 days, taking them into the European Union through Croatia, then through Slovenia and Italy before they flew to Norway, arriving on Nov. 7.\nThe family applied for asylum upon arrival, but their future remains uncertain.\nNartai said the family had spent an extended period outdoors before reaching Croatia, leaving his children physically and emotionally exhausted.\nHe alleged that Croatian police forced them to walk barefoot before detaining them at a facility for six days, where they experienced violence, received insufficient food and were denied medical assistance.\nRFA could not independently verify those allegations.\nNorwegian authorities are still determining which country should be responsible for processing the family’s asylum applications. When Nartai spoke to RFA Mandarin on Dec. 5, his wife was being interviewed by Norwegian police about their journey and why they believed they could not return to Croatia.\nEven as the family awaits a decision on whether they can remain in Norway, Nartai has resumed contacting international media, hoping that renewed attention will help establish what happened to his father.\nEdited by Taejun Kang and Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/CBYL2522YFEA7L33JNJDXDI2Y4.jpg?auth=86ef90e0507ee5c0c1ccec70d478fda6bfa8a819ca29fba8a10622b585a2e129&smart=true&width=1500",
+      "publishedAt": "2026-12-08T16:56:04.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/china/2026/12/08/china-xinjiang-zhengis-reskhan-sentence/"
     }
   ]
 }
