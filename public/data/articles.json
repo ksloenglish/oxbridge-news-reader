@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T09:30:30.377Z",
-  "checkedAt": "2026-12-21T09:45:21.342Z",
+  "generatedAt": "2026-12-21T10:00:37.093Z",
+  "checkedAt": "2026-12-21T10:00:37.093Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "rthk-world",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 6
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "f3d033906e884dba",
+      "title": "President Xi fully affirms Hong Kong's work",
+      "excerpt": "President Xi Jinping on Monday said the central government fully affirmed the work of Chief Executive John Lee and his…",
+      "fullText": "President Xi Jinping on Monday said the central government fully affirmed the work of Chief Executive John Lee and his administration, including hosting the Apec Finance Ministers' Meeting in October.\n\nXi met Lee in Beijing during the CE's annual duty visit to the capital.\n\nAt the meeting, the president called on Lee and the SAR government to continue to uphold the principle of patriots administering Hong Kong to better coordinate security and development, ensure the city’s stability and implement its five-year plan.\n\nHe also urged the SAR to consolidate its traditional advantages and enhance new development momentum to contribute to the great rejuvenation of the Chinese nation.\n\nLee, for his part, thanked Xi and the central government for supporting the SAR.\n\nHe said the SAR authorities had been upholding the “One Country, Two Systems” principle, the executive-led governance system and the principle of patriots administering Hong Kong.\n\nThe government also safeguarded national security while boosting economic development and reforms to improve people’s livelihoods, Lee said.\n\nThe CE added that Hong Kong formulated its first five-year blueprint in September to proactively align with the national 15th Five-Year Plan and turn development opportunities into concrete plans.\n\nThe CE headed to Beijing on Sunday for the three-day visit.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T09:47:25.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882344-20261221.htm"
+    },
     {
       "id": "80fd59845414c38e",
       "title": "Inflation holds steady in November",
@@ -676,17 +687,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882142-20261219.htm"
-    },
-    {
-      "id": "aeab422e17344cf6",
-      "title": "John Lee to head to Beijing on Sunday for duty visit",
-      "excerpt": "Chief Executive John Lee will travel to Beijing on Sunday for his annual duty visit to meet senior officials. During…",
-      "fullText": "Chief Executive John Lee will travel to Beijing on Sunday for his annual duty visit to meet senior officials.\n\nDuring his three-day stay in the capital, Lee will \"brief state leaders on the latest developments in various aspects of Hong Kong\", the government said in a statement on Saturday.\n\nThe director of the Chief Executive's Office Carol Yip will also join the visit.\n\nChief Secretary Eric Chan will be acting chief executive during Lee's absence.\n\nEdited by Robert Kemp",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T04:25:42.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882138-20261219.htm"
     },
     {
       "id": "4fd6a9d7047bc566",
@@ -1569,17 +1569,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881449-20261214.htm"
     },
     {
-      "id": "083e8a0d7e0f6155",
-      "title": "Officials urged to think out of box to deliver for HK",
-      "excerpt": "Chief Executive John Lee on Monday called on Hong Kong officials to step out of their comfort zone and not…",
-      "fullText": "Chief Executive John Lee on Monday called on Hong Kong officials to step out of their comfort zone and not shy away from difficulties.\n\nHis remarks came at the conclusion of a seminar on promoting the spirit of the fifth plenary session of the 20th Communist Party of China Central Committee.\n\nCalling the two-and-a-half-hour-long seminar highly instructive and inspiring, Lee said SAR officials must not take words for deeds or accomplishments and plans for implementation.\n\nThe SAR government, he added, must closely apply that spirit to the SAR’s actual circumstances to constantly innovate itself and better meet residents’ demands.\n\nEnhancing the level and effectiveness of governance to improve livelihoods is part of the spirit of the plenary session, Lee noted, pointing out that the SAR had been carrying out reforms to tackle long-standing, complex and difficult issues in recent years, including passing laws on ride-hailing services as well as basic housing units.\n\nHe said these laws embodied executive-led governance, making use of policy formulation and legislative proposals to ensure enhanced governance effectiveness.\n\nHe noted that reform is a continuous process with no end point.\n\n“For the first time, we have formulated Hong Kong’s first five-year plan that aligns with the nation’s 15th Five-Year Plan – shifting from the past mindset of positive non-interventionism to a better combination of effective market and capable government,” Lee said.\n\n“This itself is a self-innovation, showcasing Hong Kong’s determination to proactively knowing how to change, responding to change and pursuing change.”\n\nThe governance team, Lee stressed, will transform the spirit into execution ability for continuous self-improvement, knowing how to change, responding to change as well as pursuing change to resolve deeply-rooted conflicts and issues in society and the economy.\n\nIt will also think outside the box and deliver tangible outcomes across various fields through more proactive ownership to allow the public to enjoy development dividends, he added.\n\nMore than 1,000 people attended the seminar, with some 600 SAR officials, Executive Council members and lawmakers present at the main venue at the central government offices in Tamar, while more than 400 senior civil servants joined via a satellite venue at Sheung Wan Civic Centre.\n\nStaff across departments also watched the broadcast live at their respective offices.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T07:16:06.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881451-20261214.htm"
-    },
-    {
       "id": "5427c9abf397397b",
       "title": "49ers clinch NFL playoff spot as Bengals dump Chiefs",
       "excerpt": "Brock Purdy threw for 217 yards and two touchdowns on Sunday as the San Francisco 49ers became the first team…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/12/04/north-korea-samjiyon-satellite-imagery/"
+    },
+    {
+      "id": "c6d7375f097992af",
+      "title": "‘Study in HK’ drive eyes top talent",
+      "excerpt": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to…",
+      "fullText": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to develop the city into an international education hub.\n\n“Apart from advancing the development of the Northern Metropolis University Town to create fresh space for international academic and research collaboration, we are adopting a multipronged approach in building the city as a magnet for international talent of high calibre by stepping up both the scale and reach of our ‘Study in Hong Kong’ initiatives,” Ms Choi said at the event.\n\nHeld ahead of the Yidan Prize Awards Ceremony on the same day, the reception preceded an event that has celebrated leading contributors to educational research and development since its inception. Ms Choi said hosting the ceremony in Hong Kong caps a year of major international education gatherings that have drawn global attention and strengthened the city’s voice in international education dialogue.\n\nShe highlighted that under the Chief Executive’s 2026 Policy Address, the annual quota for the Belt & Road Scholarship will increase to 200 places to attract more outstanding talent to Hong Kong. Ms Choi said expanding the quota will open the city’s doors to even more top students, ensuring they can thrive in an open, diverse and supportive environment.\n\nShe added that the Government is tapping into the scholarship’s growing global alumni network so graduates returning home can serve as lifelong ambassadors, encouraging peers to study or conduct research in Hong Kong.\n\nThe reception also featured a panel discussion in which Belt & Road Scholarship Student Ambassadors shared their experiences of studying in the city.\n\nSince its launch in the 2016-17 academic year, the scholarship has supported more than 980 students from 58 Belt & Road countries and regions up to the 2026-27 academic year. All awardees receive full tuition coverage for full-time, publicly funded university studies in Hong Kong.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119/images/20261205220955013.jpeg",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
     }
   ]
 }
