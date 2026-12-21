@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T21:00:27.756Z",
-  "checkedAt": "2026-12-21T22:45:19.453Z",
+  "generatedAt": "2026-12-21T23:00:28.806Z",
+  "checkedAt": "2026-12-21T23:00:28.806Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "5234ebe269d1fa8f",
+      "title": "Wall Street bounces on renewed appetite for AI stocks",
+      "excerpt": "Stock markets rose on Monday at the start of a holiday-shortened week as AI sentiment recovered after recent volatility. A…",
+      "fullText": "Stock markets rose on Monday at the start of a holiday-shortened week as AI sentiment recovered after recent volatility.\n\nA series of spending announcements from tech giants including Apple, Samsung, Anthropic and Nvidia provided some much-needed support to traders who had grown worried about the outlook for the AI boom, sparking a bout of selling in December.\n\n\"AI-focused stocks have crept back onto Christmas lists, as investors pounce on perceived bargains after weeks of selling,\" noted Susannah Streeter, chief investment strategist at Wealth Club.\n\n\"With some of the biggest names still raking in eye-watering revenues, the sharp falls in valuations have brought buyers back in,\" she added.\n\nAlphabet and Meta were up 2.7 percent and 1.4 percent respectively, driving the S&P 500 communication services index 1.95 percent higher.\n\nClaude maker Anthropic closed 4.2 percent lower in its first session as a Nasdaq 100 index component.\n\nThe Dow Jones Industrial Average closed up 225.20 points, or 0.5 percent, at 49,799.83, the S&P 500 gained 47.83 points, or 0.7 percent, to 7,349.16 and the Nasdaq Composite gained 129.10 points, or 0.5 percent, to 25,017.28.\n\nMarkets are betting on a year-end rally after two months of volatility in AI stocks, driven by concerns over debt-funded investment and fears of a potential slowdown in AI infrastructure spending.\n\n\"For stock pickers, there's good news,\" said Andrew Slimmon, senior portfolio manager at Morgan Stanley Investment Management.\n\n\"This year the market has not rewarded fundamental strength, which is highly unusual,\" he said. \"Many companies across a range of industries have consistently beaten earnings expectations, yet their stocks have gone nowhere. That disconnect creates a wealth of opportunity for investors willing to do the work.\"\n\nDespite the recent recovery, the S&P 500 is eyeing a fourth consecutive monthly decline, which would mark its first such streak at year-end since 1941.\n\nThe Personal Consumption Expenditures report for November, scheduled for release later this week, will be the rally's next test.\n\nOther economic data this month reinforced assumptions of interest rate hikes in 2027, with markets widely pricing in a quarter-point increase in January. (Agencies)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T22:44:18.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882396-20261222.htm"
+    },
     {
       "id": "97028844251082eb",
       "title": "Assaults on Tibetan activists at G20 raise concerns over China’s global reach",
@@ -1281,17 +1292,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881811-20261217.htm"
-    },
-    {
-      "id": "f0ddf2c0c9ef47ed",
-      "title": "EU, India formally sign 'mother of all' trade deals",
-      "excerpt": "The European Union and India on Wednesday formally signed a trade deal to create a market of two billion people…",
-      "fullText": "The European Union and India on Wednesday formally signed a trade deal to create a market of two billion people, sealed earlier this year after two decades of negotiations.\n\n\"This is the mother of all deals,\" European Commission head Ursula von der Leyen said at a signing ceremony in Brussels with Indian Prime Minister Narendra Modi.\n\nThe pact, agreed in New Delhi in January, will cut or eliminate tariffs on almost 97 percent of European exports, saving up to four billion euros annually in duties, the 27-nation bloc has said.\n\nBrussels and India hope the pact will reduce their dependence on the world's two leading economies, the United States and China.\n\nVon der Leyen hailed the agreement as \"a true landmark of global trade\" in a post on X.\n\n\"The world around us is more uncertain and contested than it has been for a long time,\" Von der Leyen said.\n\n\"One thing is abundantly clear. In times like these, partners need to stand together.\"\n\nEU officials have touted the deal as the most ambitious India has ever agreed, and said Europe's key agricultural, automotive and service sectors stand to gain.\n\nNew Delhi sees the European bloc as an important source of much-needed technology and investment to rapidly upscale its infrastructure and create much-needed jobs.\n\n\"It will open up new markets for our farmers and craftsmen, and will create hundreds of thousands of jobs for our skilled professionals,\" Modi said in signing the deal.\n\nThe signing comes in the same week that India has concluded talks for pacts with the United States and Canada.\n\nThe EU and India already trade more than €180 billion of goods and services per year. The European Commission, which oversees EU trade policy, said it expected EU exports to India to increase by 54 percent by 2037. (Agencies)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T23:35:56.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881812-20261217.htm"
     },
     {
       "id": "85f1147ff798b77d",
