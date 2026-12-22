@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T14:45:21.775Z",
-  "checkedAt": "2026-12-22T14:45:21.775Z",
+  "generatedAt": "2026-12-22T15:00:33.426Z",
+  "checkedAt": "2026-12-22T15:00:33.426Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "d87d5bd84ce8f90c",
+      "title": "Serbia factory blast death toll rises to 20",
+      "excerpt": "The death toll from a blast at an explosives factory near Belgrade that devastated a small town has risen to…",
+      "fullText": "The death toll from a blast at an explosives factory near Belgrade that devastated a small town has risen to at least 20, Serbia's interior minister said on Tuesday.\n\nThe new toll came amid intense speculation over the cause of the December 12 pre-dawn explosions at the Prva Iskra factory at Baric.\n\nThe blast has placed Belgrade at the centre of tensions between Moscow and the West after the New York Times reported over the weekend that US intelligence believes Russia's military spy agency was responsible.\n\nRussia has dismissed the \"insinuations\" of its involvement, accusing Western media of an \"information attack\" on Russia-Serbia relations.\n\nCaretaker Interior Minister Ivica Dacic said the official death toll had risen from 16 to 20 following new reports.\n\n\"One person has since died in hospital, while the Institute of Forensic Medicine has confirmed three others as victims of the explosion,\" Dacic told private television channel K1.\n\nExperts have so far found that nearly 200 homes were completely destroyed and more than 2,200 buildings damaged.\n\nSome 100 civil engineers in more than 30 teams are still assessing buildings in Baric.\n\nSerbian authorities have yet to announce the cause of the blast. Prosecutors opened an investigation last week after the last fires were extinguished.\n\nSerbia has sought international help and EU judicial cooperation agency Eurojust organised a mission that arrived on Monday. The United States and Britain have also offered help.\n\nRussia said Monday it wanted to be involved in any international probe amid the arrival of the EU experts and the allegations made by the New York Times.\n\nDuring a surprise visit to Belgrade on Monday, Russia's Economic Development Minister Maxim Reshetnikov dismissed the \"insinuations\" of Moscow's involvement.\n\n\"We expect an objective investigation to be conducted to establish all the circumstances of what happened,\" Reshetnikov told a press conference. (AFP)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T14:42:50.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882501-20261222.htm"
+    },
     {
       "id": "2234c18390cf2b75",
       "title": "Trump and Eisenkot to discuss Iran, Gaza, and Syria",
@@ -720,17 +731,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882287-20261221.htm"
-    },
-    {
-      "id": "57f884d7c005dc60",
-      "title": "Malaysia's BN coalition to withdraw support for PM",
-      "excerpt": "Malaysia's Barisan Nasional coalition will withdraw all its ministers from the government after losing confidence in Malaysian Prime Minister Anwar…",
-      "fullText": "Malaysia's Barisan Nasional coalition will withdraw all its ministers from the government after losing confidence in Malaysian Prime Minister Anwar Ibrahim, the bloc's chairman said on Monday, a move that could lead to an early election.\n\nThe withdrawal of the bloc would leave Anwar with only a slim parliamentary majority.\n\nAnwar's office did not immediately respond to a request for comment.\n\nThe coalition, which includes the once-dominant United Malays National Organisation (UMNO), no longer supports Anwar's unity government, its chairman Ahmad Zahid Hamidi said in a statement.\n\nThe announcement follows days of uncertainty and simmering tensions that followed Anwar's announcement on Thursday that Malaysia had been shaken by attempts to \"topple the government\", which had now been \"put on hold\".\n\nUMNO on Friday said that it had no plans to withdraw its support for Anwar's ruling alliance and denied holding discussions about staging a takeover or toppling the country's senior leadership.\n\nAnwar leads a unity government consisting of several blocs, including his own Pakatan Harapan coalition and the UMNO-led Barisan Nasional.\n\nAhmad Zahid said the decision came after he heard that he would be replaced as deputy premier, as early as Tuesday.\n\nAhmad Zahid said a top leader of UMNO had received a phone call from Anwar about the plan.\n\n\"This move by the Prime Minister is perceived as an attempt to sow division within the party’s top leadership and undermine internal unity in UMNO,\" he said in the statement.\n\nTensions have been brewing between the two coalition partners after allies raised concerns about corruption allegations and the rollback of democratic reforms.\n\nMalaysia's next general election must be held by February 2028, but Anwar has previously said a snap poll is possible if there are problems in the ruling alliance. (Reuters)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T02:35:24.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882289-20261221.htm"
     },
     {
       "id": "ec931ec6ac5136e1",
