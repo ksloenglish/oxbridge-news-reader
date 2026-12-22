@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T01:30:23.722Z",
-  "checkedAt": "2026-12-22T01:30:23.722Z",
+  "generatedAt": "2026-12-22T01:39:43.287Z",
+  "checkedAt": "2026-12-22T01:39:43.287Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "5a2e627f69b890e2",
+      "title": "Driver killed as car overturns on Mid-levels",
+      "excerpt": "A driver was confirmed dead at the scene after the private car overturned and caught fire in a fatal traffic…",
+      "fullText": "A driver was confirmed dead at the scene after the private car overturned and caught fire in a fatal traffic accident on Mid-Levels.\n\nThe incident happened at around 7.45 on Tuesday morning\n\nPolice said it was reported that a private car had overturned and caught fire, with the driver trapped inside at the junction of Robinson Road and Old Peak Road.\n\nPolice and rescue personnel rushed to the scene, and the driver was confirmed dead after the fire was put out.\n\nPart of the road at the scene had to be temporarily closed.\n\nReports say the car crashed through an exterior wall at a nearby housing estate.\n\nEdited by Nazvi Careem",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T01:22:23.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882420-20261222.htm"
+    },
     {
       "id": "e0dfc2181fbb1712",
       "title": "SpaceX targets first double catch after rocket launch",
@@ -808,17 +819,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882141-20261219.htm"
-    },
-    {
-      "id": "0fb2765441383c8f",
-      "title": "Gradual resumption of eClass services days after hack",
-      "excerpt": "Online school platform eClass said services had gradually resumed since 9am on Friday in the wake of a cyberattack that…",
-      "fullText": "Online school platform eClass said services had gradually resumed since 9am on Friday in the wake of a cyberattack that exposed data from about 50 schools.\n\nThe platform said restoration times will vary among schools as it is working with third-party specialists to conduct security checks and ensure systems are stable and safe before fully reopening them.\n\nThe gradual resumption came days after eClass informed schools on Monday that its system had come under a malicious cyberattack and that it had suspended all services to protect school systems and data.\n\nThe company added that it had filed a report with the police over the incident.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:33:12.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882131-20261219.htm"
     },
     {
       "id": "4fd6a9d7047bc566",
