@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T15:00:33.426Z",
-  "checkedAt": "2026-12-22T15:30:28.616Z",
+  "generatedAt": "2026-12-22T15:45:19.871Z",
+  "checkedAt": "2026-12-22T15:45:19.871Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a0b3638c1152b55e",
+      "title": "China is Europe's partner, not rival: Wang Yi",
+      "excerpt": "Foreign Minister Wang Yi on Tuesday spoke on the phone with the European Union's High Representative for Foreign Affairs and…",
+      "fullText": "Foreign Minister Wang Yi on Tuesday spoke on the phone with the European Union's High Representative for Foreign Affairs and Security Policy Kaja Kallas, to discuss bilateral ties and exchange views on the situation in the Black Sea region, the Ukraine crisis and other issues.\n\nWang expressed the hope that the EU will view China objectively and rationally, continue to see it as a partner and keep mutually beneficial cooperation at the heart of bilateral relations.\n\nHe also stressed that China is a partner of Europe, not a rival.\n\nWang noted that China has always viewed Europe as an important pole in a multipolar world and supported the EU in achieving strategic autonomy. (Xinhua)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T15:22:58.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882504-20261222.htm"
+    },
     {
       "id": "d87d5bd84ce8f90c",
       "title": "Serbia factory blast death toll rises to 20",
@@ -1457,17 +1468,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881674-20261216.htm"
-    },
-    {
-      "id": "b56b2cefb10c9359",
-      "title": "Xi calls for people-centred AI development at G20",
-      "excerpt": "President Xi Jinping on Tuesday told the G20 summit that the development of artificial intelligence should remain \"people-centred\". He also…",
-      "fullText": "President Xi Jinping on Tuesday told the G20 summit that the development of artificial intelligence should remain \"people-centred\".\n\nHe also called for continued advances in the technology and said it must \"be used for good\", while US President Donald Trump rejected global regulation of AI.\n\nXi pitched China as a partner on international AI governance and promoted a Beijing-led framework for cooperation.\n\n\"China and the United States have established an AI dialogue, and China is prepared to have dialogue and cooperation with other countries in this field,\" Xi said.\n\nThe president said China would establish a joint research centre on emerging technology governance and said it had established the World Artificial Intelligence Cooperation Organization, an intergovernmental body Beijing launched in July with 29 countries aimed at promoting international cooperation and global governance in AI. Xi invited G20 members to participate.\n\n\"Be it artificial intelligence or superintelligence, it must remain people-centred, keep making advances, and be used for good,\" Xi said.\n\nXi said that G20 members are responsible for guiding innovation toward the benefit of all humanity, calling on countries to adopt macroeconomic policies and international cooperation that are conducive to innovation.\n\nTrump, meanwhile, spoke out against imposing overly harsh barriers to the continued development of AI.\n\n\"The United States totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence,\" Trump said, using his preferred term for AI.\n\nHe also signalled that he was leaning towards having the world's two biggest economies, the United States and China, play a leading role.\n\nBritish Prime Minister Andy Burnham, whose country takes over the G20 presidency next year, said that the UK will make forging global rules on AI an urgent priority.\n\nBut Trump told G20 leaders: \"We can do it ourselves, or we can do it as a group. We can do it with one or two other countries that are really leaders.\"\n\nFor a start, Trump said, he expected that it would be China and the United States \"talking as to whether or not we want to put on some guardrails.\"\n\nBurnham warned that the world could potentially be \"weeks away\" from a dangerous incident involving AI.\n\nOther leaders echoed Burnham's views, with Brazilian President Luiz Inacio Lula da Silva cautioning that the current lack of regulation was a \"recipe for disaster.\"\n\nFrench President Emmanuel Macron said it was important to have \"a safe AI that we can trust,\" which calls for international regulatory standards.\n\nItalian Prime Minister Giorgia Meloni called for G20 governments and AI developers to agree on \"verifiable commitments\" in areas where humans risk losing control of the technology, citing the use and design of nuclear, biological and chemical weapons, cyberattacks on critical infrastructure, and systems able to improve themselves without human oversight.\n\nFinnish President Alexander Stubb said frontier AI models needed to be contained and that governments had to act together, comparing the stakes to climate change.\n\n\"AI is going to destroy us and cause conflict if we don't do it together,\" Stubb said, adding that the European Union already has a regulatory framework in place through its AI Act and Chips Act. (Agencies)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T22:34:13.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881686-20261216.htm"
     },
     {
       "id": "5275749fd7898b78",
