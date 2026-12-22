@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T06:00:28.663Z",
-  "checkedAt": "2026-12-22T07:00:29.469Z",
+  "generatedAt": "2026-12-22T07:15:46.541Z",
+  "checkedAt": "2026-12-22T07:15:46.541Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "e06fe966673bf662",
+      "title": "Winter solstice warms up business at wet market",
+      "excerpt": "Wet-market stalls have seen an uptick in business with people shopping around for family meals to celebrate the winter solstice…",
+      "fullText": "Wet-market stalls have seen an uptick in business with people shopping around for family meals to celebrate the winter solstice.\n\nAt Kowloon City Market, a person managing a vegetable stall said vegetable prices had risen due to the recent cold.\n\nShe said business was up by 10 to 20 percent on Tuesday but not as good as the winter solstice in previous years.\n\nMore people, she added, were opting to dine out instead of cooking by themselves.\n\nA person in charge of a poultry stall also said she noticed that business had risen slightly by 10 percent.\n\n“Things are different now – fewer people are ordering chicken,” she said.\n\n“With Christmas approaching, people are taking their children out to play and take photos,\" she added. \"It’s completely different now.”\n\nSome people are set on hot pot at home for the family meal even though things have warmed up since the big chill on Monday.\n\nOne such person said he planned to spend around HK$1,000 on hot-pot ingredients for a family meal of around 10 people.\n\nAnother, a woman, said she spent more than HK$3,000, buying beef and seafood for her gathering.\n\nEdited by Altis Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T07:01:46.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882449-20261222.htm"
+    },
     {
       "id": "cd70a03e1cf73e23",
       "title": "Moonshot AI chips in with home run as US curbs deepen",
@@ -346,6 +357,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261222/20261222_114829_905.html"
+    },
+    {
+      "id": "55fda6214952fcbf",
+      "title": "HK waste disposal down for 4th year",
+      "excerpt": "The total quantity of Hong Kong’s municipal solid waste (MSW) disposal has dropped for four consecutive years, while the overall…",
+      "fullText": "The total quantity of Hong Kong’s municipal solid waste (MSW) disposal has dropped for four consecutive years, while the overall MSW recovery rate has risen for five years straight, according to a report issued by the Environmental Protection Department today.\n\nIn 2025, total MSW disposal was 3.77 million tonnes, down 1.8% from the previous year, with an average daily quantity of 10,326 tonnes.\n\nSince the Integrated Waste Management Facilities Phase 1 (I·PARK1) entered its first phase of operation at the end of 2025, 0.03 million tonnes of MSW were processed there that year. The remaining 3.74 million tonnes were disposed of at landfills.\n\nWithin MSW, disposal of waste paper dropped by 7.2% and food waste by 5.1%, while waste plastic decreased by 3.1%.\n\nThe daily per capita MSW disposal rate was 1.38kg, down 1.4% from 1.4kg in 2024.\n\nWith the implementation of various Government measures to promote food waste recycling, the share of food waste disposed of has decreased continuously since 2021, from 30.3% to 27.6%.\n\nThe disposal of waste plastics also declined, reflecting growing global awareness of plastic-free living and the effectiveness of related Government measures. The amount of plastic shopping bags disposed of continued to drop, falling 12% from 2024 to 49,412 tonnes in 2025.\n\nAs for the overall MSW recovery rate, it rose further from 34% in 2024 to 35% in 2025, reflecting the Government’s persistent efforts in promoting waste reduction and recovery.\n\nRegarding construction waste, the overall quantity generated in 2025 increased marginally by 0.6% compared to 2024, to an average of about 50,826 tonnes per day. The quantity disposed of at landfills increased by 3.6% year-on-year to an average of about 4,862 tonnes per day, slightly lower than the approximately 6% increase recorded in 2024.\n\nThe department explained that the increase in construction waste was primarily due to the progressive commencement of works projects in new development areas, as well as active transactions in the secondary residential property market, which drove demand for small-scale renovation works and increased the overall flow of construction materials.\n\nThe overall construction waste recovery rate remained high at over 90%.\n\nLooking ahead, the Government will upgrade the GREEN@COMMUNITY recycling infrastructure, leveraging technology to enhance efficiency and build a smart recycling network logistics system to further facilitate public participation in waste reduction and recycling.\n\nIn the meantime, the Government is pressing ahead with building an advanced and efficient network of modern waste-to-energy facilities, alongside public efforts to practise waste reduction at source and clean recycling to achieve the goal of zero landfill.\n\nIn response to the increase in construction waste, the department will strengthen publicity, education and enforcement, as well as assist in implementing a pilot scheme to collect and recycle construction waste from small-scale renovation works to encourage the trade to dispose of it properly. It will also promote the upcycling of construction waste and offer support to the industry.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261222/20261222_123401_708/images/20261222144702162.jpg",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261222/20261222_123401_708.html"
     },
     {
       "id": "2b4dd3c0d0e4d08b",
@@ -788,17 +810,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882211-20261220.htm"
     },
     {
-      "id": "1dc5afe9625dd0fb",
-      "title": "New harbour experience lined up for festivals: FS",
-      "excerpt": "Financial Secretary Paul Chan on Sunday said the drone show at the Hung Hom habourfront on December 30 would deploy…",
-      "fullText": "Financial Secretary Paul Chan on Sunday said the drone show at the Hung Hom habourfront on December 30 would deploy as many as 5,000 drones for the first time.\n\nThe show, which has been regularised since this year, would also feature pyrotechnic elements on New Year’s Day to enrich its visual effects, he said.\n\nWriting in his weekly blog, Chan said festive decorations had been put up along both sides of Victoria Harbour as Christmas and New Year approach.\n\nHe said new experiences would be introduced to the harbourfront this year, including a Christmas market at the Central harbourfront event space.\n\nRefreshment stalls would also be set up at the Central and Tsim Sha Tsui harbourfronts, offering noodles, snacks and coffee, he said.\n\nChan said the government had been working with different sectors to connect the city's harbourfront promenades.\n\n“The latest progress in harbourfront enhancement has now reached Kowloon West,” he said.\n\n“A pedestrian link connecting the West Kowloon Cultural District and Tai Kok Tsui will open on December 28.\n\n“This nearly one-kilometre-long link – a walk of about 15 minutes – will make travel between the two waterfront areas more convenient and provide the public with more options for recreation and running.”\n\nChan said the government aims to develop the city’s harbourfront promenades into landmarks that the public can enjoy and share good memories.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T04:45:45.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882209-20261220.htm"
-    },
-    {
       "id": "16ee3cf49bd5f8c9",
       "title": "City edge closer to Arsenal; Newcastle crush Brentford",
       "excerpt": "Erling Haaland struck twice as Manchester City beat Hull 2-1 to close the gap on Premier League leaders Arsenal on…",
@@ -1127,17 +1138,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_182844_747.html"
-    },
-    {
-      "id": "1d800579210dfa30",
-      "title": "Land leases extended for 50 years",
-      "excerpt": "The Lands Department today published a fourth Extension Notice under the Extension of Government Leases Ordinance to extend the land…",
-      "fullText": "The Lands Department today published a fourth Extension Notice under the Extension of Government Leases Ordinance to extend the land leases of 18 lots for a term of 50 years.\n\nThe notice, covering five lots located in Kowloon and 13 on Hong Kong Island, concern general purpose leases which are due to expire in 2033 and do not contain a right of renewal. The lease extension involves about 700 properties in total.\n\nThe department explained that while land leases extended under the ordinance do not require payment of additional premiums, they are subject to an annual payment of government rent equivalent to 3% of the rateable value of the relevant land.\n\nEncumbrances, interests and rights under the original lease will be carried forward to the extended lease term. Owners do not have to perform any procedures, nor are they required to execute lease extension documents with the Government or rearrange mortgages.\n\nThe Development Bureau remarked that the arrangement brings tremendous convenience to the public and businesses, enhances the confidence of property owners and investors in the real estate market, and is warmly welcomed by various sectors of the community.\n\nIt added that the mechanism manifests solid safeguards for the long-term prosperity and stability of Hong Kong under the implementation of the “one country, two systems' principle”.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_183831_208/images/20261218193333991.jpg",
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_183831_208.html"
     },
     {
       "id": "5e03b81cbd177d26",
