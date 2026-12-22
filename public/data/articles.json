@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-22T13:15:40.491Z",
-  "checkedAt": "2026-12-22T13:30:26.615Z",
+  "checkedAt": "2026-12-22T13:45:40.568Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -18,8 +18,8 @@
       "url": "https://rthk.hk/rthk/news/rss/e_expressnews_egreaterchina.xml",
       "category": "rthk",
       "enabled": true,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "fetch failed",
       "articleCount": 18
     },
     {
@@ -28,8 +28,8 @@
       "url": "https://rthk.hk/rthk/news/rss/e_expressnews_einternational.xml",
       "category": "rthk",
       "enabled": true,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "fetch failed",
       "articleCount": 17
     },
     {
