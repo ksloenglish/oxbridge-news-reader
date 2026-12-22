@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T12:30:23.818Z",
-  "checkedAt": "2026-12-22T12:30:23.818Z",
+  "generatedAt": "2026-12-22T12:45:22.369Z",
+  "checkedAt": "2026-12-22T12:45:22.369Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -95,6 +95,17 @@
   ],
   "articles": [
     {
+      "id": "341edbcd052aeb2b",
+      "title": "Evening News on TV32 - Dec 22",
+      "excerpt": "Top stories for Tuesday, Dec 22, 2026 - A driver dies after his car crashes through the wall of a…",
+      "fullText": "Top stories for Tuesday, Dec 22, 2026\n\n- A driver dies after his car crashes through the wall of a Mid-levels car park and plunges down a slope.\n\n- Restaurants and wet markets enjoy a boost in business as Hong Kong families celebrate winter solstice.\n\n- China warns of countermeasures if the US restricts the export of semi-conductor chips.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T12:31:56.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882495-20261222.htm"
+    },
+    {
       "id": "4a9abaf54bd5b67d",
       "title": "Lost your wallet? A $20,000 robot could help with that",
       "excerpt": "A New York City robotics company, Tuesday Labs, opens reservations for its $20,000 Voxel home robot that tidies rooms and…",
@@ -140,7 +151,7 @@
     },
     {
       "id": "5770c3b82056e969",
-      "title": "New snub for Anwar as deputy PM move fails to pay of",
+      "title": "New snub for Anwar as deputy PM move fails to pay off",
       "excerpt": "Malaysian Prime Minister Anwar Ibrahim's choice for a deputy skipped a swearing-in ceremony on Tuesday, dealing a fresh blow to…",
       "fullText": "Malaysian Prime Minister Anwar Ibrahim's choice for a deputy skipped a swearing-in ceremony on Tuesday, dealing a fresh blow to the embattled leader a day after a key political coalition withdrew its support for his government.\n\nMohamed Khaled Nordin did not attend the ceremony televised live from the Istana national palace, after his party, the United Malays National Organisation (UMNO), decided to reject any government appointments following its withdrawal of support.\n\nUMNO and the broader Barisan Nasional coalition it leads said on Monday they had lost confidence in Anwar, 79, accusing him of violating an agreement that led to the formation of the unity government that brought him to power in 2022 following a hung parliament.\n\nThey said all members holding cabinet posts – including Khaled as defence minister – were deemed to have resigned and urged Anwar to dissolve parliament and call for early elections.\n\nAnwar, however, said he still commanded a \"comfortable majority\" in parliament.\n\nHe announced a cabinet reshuffle, including naming Khaled as deputy premier to replace Ahmad Zahid Hamidi, the UMNO president and Barisan Nasional chairman who led the withdrawal.\n\nBut after a meeting late into Monday night, UMNO decided to reject any offer for cabinet posts.\n\nKhaled is an UMNO vice president, and the party said Anwar's move to pick him as his deputy \"was merely a ploy to divide the party's top leadership and undermine... internal unity\".\n\n\"The reality is that the term 'Unity Government' is no longer relevant,\" UMNO said in a statement late Monday.\n\nKhaled's skipping the swearing-in ceremony suggests that Anwar may have underestimated Zahid's influence over UMNO, said Asrul Sani, associate vice-president at strategic advisory firm The Asia Group.\n\n\"Anwar's attempt to retain UMNO's representation in government while moving beyond Zahid has not worked as intended,\" Asrul said.\n\n\"At this point, the king may be the only figure capable of bringing UMNO back to the negotiating table with Anwar.\"\n\nAnwar's government now controls a diminished majority of around 126 seats – down from 156 – in the 222-seat parliament.\n\nBeyond finishing its term, \"the bigger question is whether Anwar's coalition can remain electorally competitive\" ahead of the next general elections which must be called by February 2028, Asrul said.\n\nAnwar's coalition failed to secure enough seats to form a government in Malaysia's 2022 general elections, prompting him to form an alliance with former political rivals Barisan Nasional with the king's blessing. (AFP)\n\nEdited by Aaron Tam",
       "imageUrl": null,
@@ -852,17 +863,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/major-energy-company-data-breach-exposes-personal-information"
-    },
-    {
-      "id": "927ec14ac7383bcf",
-      "title": "Evening News on TV32 - Dec 20",
-      "excerpt": "Top stories for Sunday, Dec 20, 2026 - Hong Kong records its lowest temperature this winter. - Experts warn there…",
-      "fullText": "Top stories for Sunday, Dec 20, 2026\n\n- Hong Kong records its lowest temperature this winter.\n\n- Experts warn there could be a surge in cyberattacks over the upcoming holiday period.\n\n- Officials say work is underway to further inject vibrancy into the city's harbourfront.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T12:28:49.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882237-20261220.htm"
     },
     {
       "id": "16ee3cf49bd5f8c9",
