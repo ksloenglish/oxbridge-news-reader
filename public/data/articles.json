@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T22:45:27.862Z",
-  "checkedAt": "2026-12-22T22:45:27.862Z",
+  "generatedAt": "2026-12-22T23:00:27.769Z",
+  "checkedAt": "2026-12-22T23:00:27.769Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "d2a2edca3b11d13a",
+      "title": "US consumer confidence takes a dive in December",
+      "excerpt": "US consumer confidence dipped sharply in December, according to a key indicator published on Tuesday, driven by equity market losses…",
+      "fullText": "US consumer confidence dipped sharply in December, according to a key indicator published on Tuesday, driven by equity market losses, interest rate hikes, inflation and perceptions of a stagnant labour market.\n\nThe Conference Board's Consumer Confidence Index dropped by 10.2 points to 92.2 in December, the organisation said in a statement.\n\nEconomists polled by the Wall Street Journal and Dow Jones Newswires expected that figure to come in at 103.3, a modest increase from the previous month.\n\nInstead, consumer confidence went in the opposite direction, dipping to around the level seen in October.\n\n\"Consumer confidence nearly reversed the upswing seen in November,\" said Fergus McCormick of The Conference Board.\n\n\"This probably reflected equity market losses, higher interest rates signalled by the Fed, persistent inflation, and perceptions of weakening employment growth.\"\n\nMcCormick attributed November's unexpected rise in consumer confidence to optimism among supporters of Democrats and independents following the rout of the Republican Party in mid-term elections.\n\n\"In December, the headline index adjusted back towards the previous trend, especially among independents,\" he said.\n\nUS households and businesses have been battered by years of high prices since the pandemic, with the US Federal Reserve failing to tame inflation back to its long-term two-percent target for almost six years.\n\nAmong respondents' write-in responses to The Conference Board's survey, \"consumers continued to indicate frustration with high prices and rising costs, and commonly mentioned war and geopolitical conflict,\" the organisation said. (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T22:42:13.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882508-20261223.htm"
+    },
     {
       "id": "c2deb7f47f4063b6",
       "title": "Wall St falls on chip-export curbs, Nvidia downgrade",
@@ -1149,17 +1160,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881982-20261218.htm"
-    },
-    {
-      "id": "bbffb58547611b41",
-      "title": "HK rises amid Micron concern for potential Santa rally",
-      "excerpt": "Asian equities edged higher on Friday as disappointing earnings from US chipmaker Micron sounded a note of caution for investors…",
-      "fullText": "Asian equities edged higher on Friday as disappointing earnings from US chipmaker Micron sounded a note of caution for investors after a blistering rally in American tech stocks, while the yen loitered near a four-and-a-half-month low ahead of the Bank of Japan's policy decision.\n\nIn Hong Kong, the benchmark Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043.\n\nThe tech index rose 32 points, or 0.92 percent, to 3,586 while the China Enterprises Index was 51 points, or 0.68 percent, higher at 7,523.\n\nOn the mainland, the Shanghai Composite Index opened up nine points, or 0.27 percent, at 3,625.\n\nThe Shenzhen Component Index climbed 96 points, or 0.89 percent, to 10,909, while the ChiNext Index rose 31 points, or 1.32 percent, to 2,397.\n\nThe gains came after a US rally overnight was halted by Micron Technology announcing a forecast revenue that fell short of investors' expectations.\n\nAmerica's largest memory chipmaker said that export controls and weak consumer demand in China, along with data-centre regulation, were denting demand for some of its chips.\n\nThat pushed Nasdaq futures down 0.9 percent in early Asian hours after the index closed up more than 4 percent during regular trading.\n\nGlobal stocks have been hammered in the past few weeks due to mounting worries about the AI trade, but investors have rushed back into the beaten-down stocks in the past couple of days.\n\n\"The sheer magnitude of the rally in AI and semiconductor names suggests there is far more at play than a fundamental reassessment of the AI investment cycle,\" said Chris Weston, head of research at Pepperstone.\n\n\"The real test of discretionary demand may come once Friday's mechanical flows have passed. The fundamental concerns around AI financing haven't disappeared overnight, but this was an impressive show of strength from the market.\"\n\nThe Bank of Japan is widely expected to raise rates later on Friday, and the final major central bank policy decision of the year will give investors an opportunity to assess diverging outlooks for global policy rates.\n\nIn Tokyo, the Nikkei rose 402 points, or 0.67 percent, to 60,168 and put on more gains to be 713 points higher at one stage before lunch amid wide expectations of a quarter-point rate hike and attention focused on signals of further tightening.\n\nIn Seoul, the Kospi opened eight points, or 0.16 percent, lower at 5,145 but soon climbed into the black zone to be 16 points up at one stage before noon. (Agencies)\n\nEdited by Raymond Yeung",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T02:51:18.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882003-20261218.htm"
     },
     {
       "id": "5fb2d51af9fb0653",
