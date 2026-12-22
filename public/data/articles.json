@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T02:15:21.572Z",
-  "checkedAt": "2026-12-22T03:00:28.826Z",
+  "generatedAt": "2026-12-22T03:15:19.542Z",
+  "checkedAt": "2026-12-22T03:15:19.542Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "21252c82114ebfd3",
+      "title": "Woman dies, four injured in Lantau traffic accident",
+      "excerpt": "A woman died and four others were injured after two vehicles collided near Pak Kung Au on Tung Chung Road…",
+      "fullText": "A woman died and four others were injured after two vehicles collided near Pak Kung Au on Tung Chung Road on Tuesday morning.\n\nThe crash happened at around 8am, with photos showing one of the vehicles, a car, had crashed into a hillside while the other, a light goods vehicle, had overturned and was severely damaged.\n\nPolice said a female passenger in the light goods vehicle died after being taken to North Lantau Hospital.\n\nAnother passenger and the driver of the light goods vehicle – along with the driver and a passenger in the private car – were also injured.\n\nEdited by Nazvi Careem",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T03:03:43.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882434-20261222.htm"
+    },
+    {
+      "id": "bd7c69a66a36edf4",
+      "title": "HK stocks open down as US chip controls bite region",
+      "excerpt": "Asian shares weakened on Tuesday as worries about the AI trade returned after the US House of Representatives approved broad…",
+      "fullText": "Asian shares weakened on Tuesday as worries about the AI trade returned after the US House of Representatives approved broad chip export-control legislation, while thin trading ahead of the holiday kept moves small.\n\nIn Hong Kong, the benchmark Hang Seng Index started trading for the day down 18 points, or 0.08 percent, at 22,196 before climbing up to be 113 points higher at one stage in early trading.\n\nThe tech index fell 16 points, or 0.45 percent, to 3,626 while the China enterprises index was 18 points, or 0.25 percent, lower at 7,584.\n\nUp north, the Shanghai Composite Index opened down three points, or 0.11 percent, at 3,620.\n\nThe Shenzhen Component Index was 22 points, or 0.21 percent, lower at 10,810 while the ChiNext Index fell five points, or 0.22 percent, to 2,360.\n\nIn Tokyo, the Nikkei started 41 points, or percent, lower at 61,397 before finding its way up to be 121 points higher at one stage before noon.\n\nIn Seoul, the Kospi opened 28 points, or 0.54 percent, down at 5,261, stayed in loss territory and was 79 points lower at one stage before lunch with losses for index-heavyweight chipmakers such as 2.86 percent for Samsung Electronics and 3.29 percent for SK Hynix.\n\nThe opening losses came as sentiment towards the AI trade turned jittery again, ignoring a hyperscaler-led rally overnight, after the US House of Representatives approved broad export-control legislation to crack down on Chinese access to sensitive American technology.\n\nThe legislation would also force allies such as the Netherlands and Japan to adopt tougher export controls or face unilateral US restrictions on their equipment.\n\n\"The chip restrictions are likely weighing on sentiment. I think the even bigger issue right now is the risk of even tighter, growth-sapping AI regulation coming down the pipeline from what will soon be a Democrat-dominated Congress,\" said Kyle Rodda, senior financial market analyst at Capital.com.\n\nFutures also pointed to some weakness on Wall Street. Nasdaq futures declined 0.1 percent while the S&P 500 futures were also a shade weaker.\n\nThe safe-haven dollar struggled to extend a rally after the US currency logged an eighth week of gains, its longest winning streak since July 2023, while some investors appeared to be taking profits.\n\nThe US dollar index, which measures the greenback's performance against a basket of six currencies, last traded 106.15 to pull back from a 21-month high.\n\nThe core personal consumption expenditures index for November, due on Wednesday, is this week's main US economic focus as traders look for signs of easing inflation.\n\nThe yield on benchmark 10-year US Treasury notes rose to 5.0196 percent. The two-year note, which rises with traders' expectations of higher Federal Reserve funds rates, rose to 4.8582 percent. (Agencies)\n\nEdited by Nazvi Careem",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T02:52:58.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882432-20261222.htm"
+    },
     {
       "id": "271639b82b04f5e6",
       "title": "Neymar renews Santos contract through 2027",
@@ -799,17 +821,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882168-20261219.htm"
     },
     {
-      "id": "3b5858501228986e",
-      "title": "Evening News on TV32 - Dec 19",
-      "excerpt": "Top stories for Saturday, Dec 19, 2026 - Chief Executive John Lee departs for Beijing tomorrow on a duty visit…",
-      "fullText": "Top stories for Saturday, Dec 19, 2026\n\n- Chief Executive John Lee departs for Beijing tomorrow on a duty visit.\n\n- The Observatory issues the cold weather warning as monsoon winds approach from the north.\n\n- Family and officials pay tribute to Jacky Liang at a memorial in New York.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T12:26:28.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882162-20261219.htm"
-    },
-    {
       "id": "d1af7a97cb787c79",
       "title": "Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand",
       "excerpt": "Avi Davidson can feel his wife's hand through a Star Wars-inspired bionic arm in a University of Utah trial, sensing…",
@@ -1226,17 +1237,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881946-20261217.htm"
-    },
-    {
-      "id": "c53840f9e7b937ce",
-      "title": "HK stocks fall as mainland ends mixed on chip hopes",
-      "excerpt": "Chinese mainland stocks were largely flat on Thursday as optimism about US-China chip cooperation countered concerns over still-weak domestic fundamentals…",
-      "fullText": "Chinese mainland stocks were largely flat on Thursday as optimism about US-China chip cooperation countered concerns over still-weak domestic fundamentals.\n\nIn Hong Kong, the benchmark Hang Seng Index ended trading for the day down 84 points, or 0.4 percent, at 21,872 on turnover of HK$150.43 billion.\n\nThe tech index slipped two points to 3,553 while the China Enterprises Index lost 15 points, or 0.2 percent, to finish at 7,472.\n\nOn the mainland, the benchmark Shanghai Composite Index ended down six points, or 0.17 percent, at 3,616.\n\nThe Shenzhen Component Index closed seven points, or 0.07 percent, higher at 10,813 while the ChiNext rose seven points, or 0.31 percent, to 2,366.\n\nThe combined turnover of the Shanghai and Shenzhen stock markets amounted to 1.35 trillion yuan, down from 1.4 trillion yuan on Wednesday.\n\nShares in the medical device, electronic information and automobile manufacturing sectors gained while those in the ceramics, furniture and textile machinery sectors declined.\n\nThe CSI AI Index gained 0.9 percent while the info tech index climbed 0.4 percent.\n\nThe US is willing to sell China less advanced chips, US President Donald Trump said after leaders of the two countries agreed on cooperating on chips and AI for mutual benefit.\n\nHowever, it remains unclear whether they have made progress towards extending their trade truce before its January 10 expiry.\n\nIn Tokyo, the Nikkei surged up 1,732 points, or 2.99 percent, to 59,765 for its sharpest gain in three weeks on the back of gains such as 8.24 percent for chip-testing equipment maker Advantest, 5.88 percent for chip-making equipment maker, 10.72 percent for memory chip maker Kioxia and 11.23 percent for technology investor SoftBank.\n\nThe broader Topix advanced 67 points, or 1.8 percent, to 3,815.\n\nIn Seoul, the Kospi climbed up 113 points, or 2.26 percent, to 5,153, helped by gains of 2.87 percent for chipmaker Samsung Electronics and 4.08 percent for peer SK Hynix. (Agencies)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T09:06:53.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881898-20261217.htm"
     },
     {
       "id": "3ca1c5053ca3d9b4",
