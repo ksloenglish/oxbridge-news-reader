@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T01:00:33.843Z",
-  "checkedAt": "2026-12-22T01:15:20.152Z",
+  "generatedAt": "2026-12-22T01:30:23.722Z",
+  "checkedAt": "2026-12-22T01:30:23.722Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "e0dfc2181fbb1712",
+      "title": "SpaceX targets first double catch after rocket launch",
+      "excerpt": "SpaceX launched its behemoth Starship rocket on Monday and successfully caught the booster stage back at its Texas launch site…",
+      "fullText": "SpaceX launched its behemoth Starship rocket on Monday and successfully caught the booster stage back at its Texas launch site, a feat it aims to repeat with the upper stage in just under a day.\n\nA livestream by Elon Musk's company showed the rocket, the world's biggest at 124 metres tall, roaring into a nearly cloudless sky from Starbase, along the South Texas coast, shortly after 5am on Tuesday morning Hong Kong time.\n\nJust minutes later, the Super Heavy booster separated from the upper stage and flew back to the launch pad, slowly coming to rest onto the tower's extended arms.\n\nThe upper stage continued into space where it is set to orbit Earth several times and release 24 Starlink satellites before attempting its own return on Tuesday afternoon.\n\nSpaceX successfully caught the rocket upper stage for the first time during last month's Flight 15, but the booster catch was aborted because of a fuel issue. It splashed down in the Gulf of Mexico instead.\n\nSuccessfully returning both stages would represent a momentous step towards fully reusable orbital rockets, which is expected to significantly lower costs of each launch.\n\nSpaceX has been seeking to rapidly improve Starship since its maiden launch in 2023.\n\nThe rocket, which is set to replace the company's groundbreaking Falcon 9 and Falcon Heavy, is vital to SpaceX's strategy to develop its money-making Starlink satellite constellation and plans to launch orbital data centres.\n\nA version of Starship is also set to be used by NASA for its much-delayed Artemis moon missions, while Musk ultimately intends for the rocket to be used to one day colonise Mars.\n\nThere is still work to be done for the project, which is significantly delayed.\n\nSpaceX's next launch, Flight 17, will be the first from Florida as the company looks to scale its operations and increase launch frequency. (AFP)\n\nEdited by Altis Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T01:08:34.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882416-20261222.htm"
+    },
     {
       "id": "f2690fdb495ac544",
       "title": "OpenAI offers select firms access to powerful AI model",
@@ -654,17 +665,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/new-robot-could-deliver-dinner-without-delivery-fees"
-    },
-    {
-      "id": "b2e76fb542016637",
-      "title": "Hezbollah holds major rally in Beirut",
-      "excerpt": "Hezbollah's protest against the Lebanese authorities has \"no limits\", the group's chief warned on Sunday, addressing a crowd of around…",
-      "fullText": "Hezbollah's protest against the Lebanese authorities has \"no limits\", the group's chief warned on Sunday, addressing a crowd of around 200,000 supporters gathered in central Beirut.\n\nHezbollah supporters were gathering since the morning for an unprecedented show of force, part of nearly three weeks of protests against the Lebanese authorities, who have committed to disarming the group under intense pressure, particularly from the United States.\n\nThe movement will continue with \"no limits... until our goals are achieved\", secretary general Naim Qassem declared in a speech broadcast on giant screens in the packed squares of downtown Beirut.\n\nQassem, whose group emerged weakened from two wars with Israel, also called for the expulsion of the US ambassador to Lebanon, Michel Issa, accusing him of \"interfering in the internal affairs of the country\".\n\nA sea of yellow Hezbollah flags fluttered downtown, where protesters burned a US flag and trampled an enormous Israeli flag, AFP news agency reported.\n\nA large banner showed President Joseph Aoun and Prime Minister Nawaf Salam in orange prisoners' clothing behind bars.\n\nThe showdown between the two sides has seen Hezbollah supporters blocking roads in and around the capital since December 1 when the government decided to refer the seizure of a half-tonne of explosives to Lebanon's top exceptional criminal court, which handles national security crimes.\n\nHezbollah says the explosives were intended for the fight against Israel, which it has battled in two recent wars and whose forces occupy swathes of southern Lebanon.\n\nThe government has refused to back down and Hezbollah has threatened to escalate the protests, the first such mobilisation since the government last year committed to disarming the group and this March banned its military and security activities after it drew Lebanon into the Middle East conflict. (AFP)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T14:41:03.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882243-20261220.htm"
     },
     {
       "id": "177324ead4d142a0",
