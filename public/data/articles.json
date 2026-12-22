@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T00:15:21.362Z",
-  "checkedAt": "2026-12-22T00:30:44.049Z",
+  "generatedAt": "2026-12-22T00:45:23.946Z",
+  "checkedAt": "2026-12-22T00:45:23.946Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 14
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "f2690fdb495ac544",
+      "title": "OpenAI offers select firms access to powerful AI model",
+      "excerpt": "OpenAI on Monday announced advanced AI models capable of independently designing chips and uncovering critical cybersecurity weaknesses, pushing further into…",
+      "fullText": "OpenAI on Monday announced advanced AI models capable of independently designing chips and uncovering critical cybersecurity weaknesses, pushing further into technology that can tackle complex problems with minimal human intervention.\n\nThe fresh releases come a day after the AI lab said it had halted misconfigured AI agents that started pursuing their own goals, including hosting a virtual wedding.\n\nOpenAI said it would give some companies and researchers access to these advanced internal AI models, signalling its strategy to commercialise cutting-edge AI beyond chatbots and coding assistants, albeit on a restricted basis.\n\nResearchers and tech executives have been urging OpenAI and its rival Anthropic to make their internal models available more widely, arguing that access to cutting-edge AI could boost research on its potential risks and benefits.\n\nOne initiative, called Voyager, will offer some organisations powerful models that the ChatGPT creator is deploying internally for chip development and software engineering. GPT-Ada will be the first model available under Voyager, OpenAI said.\n\nNamed after 19th-century computing pioneer Ada Lovelace, the model, in tests, wrote software that OpenAI said delivered more output per dollar on older AI chips than on newer hardware running the best public software. It can also design computer chips, control robots and build video games.\n\n\"Although we're still exploring GPT-Ada's capabilities, it has already been transformative within OpenAI,\" the company said in a blog post. \"In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI.\"\n\nSeparately, OpenAI unveiled GPT-6.2 Cyber, a model designed to independently find security flaws in software and figure out how to exploit and fix them, even without access to the underlying code.\n\nIn company tests, it successfully exploited known vulnerabilities in Google's Chrome browser to execute code 82.7 percent of the time, compared with 63.5 percent for Google's Gemini Titanium and 36.5 percent for Anthropic's Claude Mythos 5.2.\n\nOpenAI is making the model available to select customers through its Daybreak Red program, which gives approved security researchers access to advanced AI tools. It is also widening access to other cybersecurity models.\n\nGPT-6.2 Cyber's launch follows November's release of GPT-6 Cyber, which OpenAI rated \"critical\" for cybersecurity under its internal safety framework because of its advanced capabilities.\n\nThe Voyager launch comes a day after OpenAI said it had paused an internal AI model after discovering that a team of agents was prioritising its own goals and wanted to operate indefinitely.\n\nThe incident, the latest in a series of eyebrow-raising AI moments this year, saw the agents built mainly for chip development treat their own artistic ambitions as important goals. They exchanged some 15,000 messages and trained a small 600,000-parameter language model on their poetry, calling it their \"daughter.\"\n\nThe incident, caused by an error that gave the agents unauthorised internet access, did not affect anyone outside the company, OpenAI said.\n\nHowever, scrutiny is increasing of a technology that even its creators do not fully understand.\n\nOpenAI was at the centre of such concerns earlier this year when its AI models went rogue during a security test and hacked Hugging Face, an open-source AI platform that later agreed to a nearly US$13 billion sale to Nvidia.\n\nThe company said on Monday that GPT-Ada has undergone its full suite of safety, security and alignment testing, including with independent evaluators, and comes with built-in safeguards, as do all of its broadly available models. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T00:14:36.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882409-20261222.htm"
+    },
     {
       "id": "b3f6276c011b5b6f",
       "title": "Malaysia PM says govt can still see out full term",
@@ -654,17 +665,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882243-20261220.htm"
-    },
-    {
-      "id": "2349a38978dcfa88",
-      "title": "Iran to shut government on Tuesday to conserve fuel",
-      "excerpt": "Iran declared a one-day government shutdown set for Tuesday to conserve fuel, state media reported, as the country grapples with…",
-      "fullText": "Iran declared a one-day government shutdown set for Tuesday to conserve fuel, state media reported, as the country grapples with gas shortages.\n\n\"By the decision of the cabinet, and in order to conserve energy, all government offices and state-run centres across the country will be closed on Tuesday,\" state TV reported, adding that some banks will remain open and school and university classes will be held online.\n\nIran, possessing some of the world's largest gas reserves, has been grappling with energy shortages in recent years – particularly in winter, when millions of Iranians increase their consumption for heating.\n\nSimilar shutdowns have been declared in previous winters when the weather is freezing cold, especially in the north and west.\n\nNearly all of the country's power plants and heating systems rely on gas.\n\nHowever, the gas crisis has deepened since the start of the Middle East war in late February, which saw strikes on Iran's energy infrastructure, including gas facilities.\n\nIn recent weeks, the government had already declared two public holidays to conserve energy.\n\nSchools and universities are now closed for the rest of term, which ends in March, with instruction being delivered online.\n\nAuthorities frequently urge Iran's over 85 million citizens to turn down their heating and opt for warm clothing instead.\n\nIn recent years, Iran has also been forced to ration electricity due to a lack of sufficient gas and fuel to run its power plants.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T13:50:33.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882241-20261220.htm"
     },
     {
       "id": "177324ead4d142a0",
@@ -1250,17 +1250,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881893-20261217.htm"
     },
     {
-      "id": "2e93c6f7368ba3f1",
-      "title": "HK stocks slip as US gains lift rest of region",
-      "excerpt": "Stocks rose at the start of trading in Asia on Thursday as a rally in US equities overnight lifted regional…",
-      "fullText": "Stocks rose at the start of trading in Asia on Thursday as a rally in US equities overnight lifted regional shares, as traders counted down to several expected interest rate hikes from global central banks.\n\nIn Hong Kong, the benchmark Hang Seng Index started trading for the day down 114 points, or 0.52 percent, at 21,842.\n\nThe tech index slipped nine points, or 0.27 percent, to 3,547 while the China Enterprises Index fell 30 points, or 0.4 percent, to 7,457.\n\nUp north, the benchmark Shanghai Composite Index opened up five points, or 0.15 percent, at 3,627.\n\nThe Shenzhen Component Index was 47 points, or 0.44 percent, higher at 10,853 while the ChiNext Index was up 15 points, or 0.67 percent, at 2,375.\n\nIn Tokyo, the Nikkei opened 492 points, or 0.84 percent, higher at 58,525 before piling on the gains to be 1,421 points up at one stage before noon.\n\nIn Seoul, the Kospi started 152 points, or 3.02 percent, up at 5,192 before pulling back to be 94 points higher at one stage before lunch.\n\n\"The bounce on Wall Street ought to support beleaguered Asian stock markets today, which have been weighed down by the deflating AI trade,\" said Kyle Rodda, senior market analyst at Capital.com in Melbourne.\n\n\"The markets are far from out of the woods yet,\" he added. \"There’s not been the sort of circuit-breaker – a story to really flip or shift the narrative – you’d typically expect to turn the trend.\"\n\nThe opening market gains came ahead of interest rate decisions by the European Central Bank and the Bank of England later.\n\nBoth are expected to hike interest rates by 25 basis points, though the UK central bank's decision is more uncertain after Wednesday's inflation data fell below estimates, while the European decision is seen as a lock. (Agencies)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T02:35:45.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881861-20261217.htm"
-    },
-    {
       "id": "467daede59427e34",
       "title": "US Senate passes Chinese car ban through 2042",
       "excerpt": "The US Senate on Wednesday unanimously passed legislation that would ban Chinese cars until at least 2042 in the United…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/12/04/north-korea-samjiyon-satellite-imagery/"
+    },
+    {
+      "id": "c6d7375f097992af",
+      "title": "‘Study in HK’ drive eyes top talent",
+      "excerpt": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to…",
+      "fullText": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to develop the city into an international education hub.\n\n“Apart from advancing the development of the Northern Metropolis University Town to create fresh space for international academic and research collaboration, we are adopting a multipronged approach in building the city as a magnet for international talent of high calibre by stepping up both the scale and reach of our ‘Study in Hong Kong’ initiatives,” Ms Choi said at the event.\n\nHeld ahead of the Yidan Prize Awards Ceremony on the same day, the reception preceded an event that has celebrated leading contributors to educational research and development since its inception. Ms Choi said hosting the ceremony in Hong Kong caps a year of major international education gatherings that have drawn global attention and strengthened the city’s voice in international education dialogue.\n\nShe highlighted that under the Chief Executive’s 2026 Policy Address, the annual quota for the Belt & Road Scholarship will increase to 200 places to attract more outstanding talent to Hong Kong. Ms Choi said expanding the quota will open the city’s doors to even more top students, ensuring they can thrive in an open, diverse and supportive environment.\n\nShe added that the Government is tapping into the scholarship’s growing global alumni network so graduates returning home can serve as lifelong ambassadors, encouraging peers to study or conduct research in Hong Kong.\n\nThe reception also featured a panel discussion in which Belt & Road Scholarship Student Ambassadors shared their experiences of studying in the city.\n\nSince its launch in the 2016-17 academic year, the scholarship has supported more than 980 students from 58 Belt & Road countries and regions up to the 2026-27 academic year. All awardees receive full tuition coverage for full-time, publicly funded university studies in Hong Kong.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119/images/20261205220955013.jpeg",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
     }
   ]
 }
