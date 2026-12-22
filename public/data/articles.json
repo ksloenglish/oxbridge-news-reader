@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T08:00:30.764Z",
-  "checkedAt": "2026-12-22T08:00:30.764Z",
+  "generatedAt": "2026-12-22T08:15:18.252Z",
+  "checkedAt": "2026-12-22T08:15:18.252Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-finance",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 14
+      "articleCount": 13
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 8
+      "articleCount": 9
     },
     {
       "id": "rfa-english",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -95,15 +95,59 @@
   ],
   "articles": [
     {
+      "id": "5770c3b82056e969",
+      "title": "New snub for Anwar as deputy PM move fails to pay of",
+      "excerpt": "Malaysian Prime Minister Anwar Ibrahim's choice for a deputy skipped a swearing-in ceremony on Tuesday, dealing a fresh blow to…",
+      "fullText": "Malaysian Prime Minister Anwar Ibrahim's choice for a deputy skipped a swearing-in ceremony on Tuesday, dealing a fresh blow to the embattled leader a day after a key political coalition withdrew its support for his government.\n\nMohamed Khaled Nordin did not attend the ceremony televised live from the Istana national palace, after his party, the United Malays National Organisation (UMNO), decided to reject any government appointments following its withdrawal of support.\n\nUMNO and the broader Barisan Nasional coalition it leads said on Monday they had lost confidence in Anwar, 79, accusing him of violating an agreement that led to the formation of the unity government that brought him to power in 2022 following a hung parliament.\n\nThey said all members holding cabinet posts – including Khaled as defence minister – were deemed to have resigned and urged Anwar to dissolve parliament and call for early elections.\n\nAnwar, however, said he still commanded a \"comfortable majority\" in parliament.\n\nHe announced a cabinet reshuffle, including naming Khaled as deputy premier to replace Ahmad Zahid Hamidi, the UMNO president and Barisan Nasional chairman who led the withdrawal.\n\nBut after a meeting late into Monday night, UMNO decided to reject any offer for cabinet posts.\n\nKhaled is an UMNO vice president, and the party said Anwar's move to pick him as his deputy \"was merely a ploy to divide the party's top leadership and undermine... internal unity\".\n\n\"The reality is that the term 'Unity Government' is no longer relevant,\" UMNO said in a statement late Monday.\n\nKhaled's skipping the swearing-in ceremony suggests that Anwar may have underestimated Zahid's influence over UMNO, said Asrul Sani, associate vice-president at strategic advisory firm The Asia Group.\n\n\"Anwar's attempt to retain UMNO's representation in government while moving beyond Zahid has not worked as intended,\" Asrul said.\n\n\"At this point, the king may be the only figure capable of bringing UMNO back to the negotiating table with Anwar.\"\n\nAnwar's government now controls a diminished majority of around 126 seats – down from 156 – in the 222-seat parliament.\n\nBeyond finishing its term, \"the bigger question is whether Anwar's coalition can remain electorally competitive\" ahead of the next general elections which must be called by February 2028, Asrul said.\n\nAnwar's coalition failed to secure enough seats to form a government in Malaysia's 2022 general elections, prompting him to form an alliance with former political rivals Barisan Nasional with the king's blessing. (AFP)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T07:51:36.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882454-20261222.htm"
+    },
+    {
+      "id": "ff0f58f1af078fbe",
+      "title": "Chinese express deliveries pass 200b a year in a first",
+      "excerpt": "The nation's annual express delivery volume has surpassed 200 billion packages for the first time, data from the State Post…",
+      "fullText": "The nation's annual express delivery volume has surpassed 200 billion packages for the first time, data from the State Post Bureau showed on Tuesday.\n\nThe country's 200 billionth parcel of the year, a shipment of computing servers handled by SF Express, was dispatched on Monday from Hangzhou, Zhejiang, to Ulanqab in the northern Inner Mongolia Autonomous Region.\n\nThis milestone comes just five years after China's annual express delivery volume first surpassed 100 billion parcels.\n\nThe continued expansion and steady improvements in the quality of China's postal and express delivery services reflect sustained economic growth, emerging growth drivers and an increasingly optimised economic structure, analysts said.\n\nThe shipment highlights the growing role of the nation's courier industry in supporting the real economy.\n\nIn recent years, Chinese courier companies have become increasingly embedded in advanced manufacturing supply chains, expanding beyond parcel delivery to provide integrated logistics and supply chain services.\n\nIn Fujian, courier companies have developed tailored logistics solutions for battery giant CATL, integrating warehousing and distribution services into its production bases by sharing transport capacity and maximising vehicle loads on both outbound and return trips.\n\nIn neighbouring Anhui province, logistics services for automaker Chery cover the entire process, from inbound logistics and finished vehicle distribution to after-sales services.\n\nBehind the increasingly efficient movement of parcels across regions is a denser and more geographically balanced delivery network.\n\nIn the first 11 months of 2026, central and western China accounted for 20.9 percent and 10.5 percent of the country's total express delivery volume, respectively, up 1.1 percentage points and one percentage point from 2025, according to the bureau. (Xinhua)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T07:47:51.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882452-20261222.htm"
+    },
+    {
       "id": "5a7dfefbf0cad94c",
       "title": "China vows countermoves if US chip curbs take effect",
       "excerpt": "China said on Tuesday that new chip export restrictions approved by US lawmakers were \"egregious in nature\" and vowed to…",
       "fullText": "China said on Tuesday that new chip export restrictions approved by US lawmakers were \"egregious in nature\" and vowed to take countermeasures.\n\nUS lawmakers unanimously passed legislation on Monday aimed at tightening restrictions on semiconductor chips, following a scandal at AI giant Nvidia after its chief executive had an affair with a woman alleged to have ties to Chinese intelligence who circumvented existing export bans.\n\nBeijing denies the allegations that the woman is an intelligence asset.\n\nThe legislation has also raised concerns among Washington's allies who could be affected by the proposed restrictions.\n\nBeijing said the new bill \"overstretches the concept of 'national security' and seriously undermines the international economic and trade order\".\n\n\"The US actions disregard international rules and are egregious in nature,\" a Commerce Ministry spokesperson said in a statement.\n\nThe new measures from Washington \"forcibly rewrite the consensus reached by multiple parties and place US domestic law above international economic and trade rules, seriously undermining the sovereignty of other countries\", the spokesperson added.\n\nThe push for tighter restrictions on advanced chips, backed by many Democratic and Republican lawmakers, runs counter to US President Donald Trump's position.\n\nTrump – who could veto the new legislation – has cast himself as a staunch defender of Nvidia and its boss Jensen Huang, who has long advocated opening up chip exports to China.\n\nBeijing's Commerce Ministry warned Washington that it will \"resolutely take countermeasures\" if \"the United States insists on going its own way\". (AFP)\n\nEdited by Altis Wong",
       "imageUrl": null,
       "publishedAt": "2026-12-22T07:45:56.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882460-20261222.htm"
+    },
+    {
+      "id": "182f557dd4ff739c",
+      "title": "'New privacy law penalties will be fairly levied'",
+      "excerpt": "Privacy Commissioner Ada Chung said on Tuesday that administrative fines under a proposed overhaul of Hong Kong's privacy law would…",
+      "fullText": "Privacy Commissioner Ada Chung said on Tuesday that administrative fines under a proposed overhaul of Hong Kong's privacy law would not be applied across the board, but would instead be decided by weighing a basket of factors.\n\nAccording to the amendment bill, institutions that violate the mandatory reporting mechanism may be fined up to HK$8 million or, for institutions whose local annual turnover in the previous fiscal year was higher than HK$80 million, up to 10 percent of that turnover.\n\n\"In setting an administrative fine, we will consider a basket of factors, including the scale of the data breach, the number of people affected, how much data was leaked and its nature,\" Chung said on an RTHK programme.\n\n\"We will also consider the size of the organisation – whether it is a large enterprise or an SME – and the measures it had taken previously.\"\n\nChung stressed that a data breach does not automatically amount to a violation or mean a fine will be levied.\n\nThe ordinance requires organisations to take practicable measures, and \"if everyone has done their best to safeguard their information security, this may not constitute a breach of the Privacy Ordinance\" even if hackers still got in, she said.\n\nBut where genuine negligence is found and the responsibility is heavy, that will be reflected in the fine, Chung stressed.\n\nAsked why there is only a maximum penalty and no minimum, she said the commissioner will judge each case on its merits – in some cases there may be no breach at all, while in others \"a fine of a few thousand dollars\" may be imposed, as happens in some other places.\n\nChung stressed the process will be fair: the commission will first issue a notice of intended administrative fine, giving the organisation a chance to make representations, before a final notice confirming the penalty is issued.\n\nThe proposed amendments also cover a 48-hour mandatory breach notification period.\n\n\"The idea behind 48 hours is to protect the data subject as soon as possible and reduce their losses,\" Chung said, adding that it also lets the privacy watchdog know quickly so it can help the organisation cut its losses and stop the scope of the leak from expanding further.\n\nShe said the proposal was necessary as Hong Kong has already seen cases of \"targeted fraud\".\n\n\"Victims who have just shopped online basically receive scam calls the same day, or the next day they get a call saying their flight has been cancelled,\" she pointed out.\n\nChung said the clock starts when an organisation becomes aware of a breach or has a reasonable suspicion of one.\n\nIf a company's customer or staff databases are suspected to have been hacked, or records have been accessed, she stressed, that should trigger reporting.\n\nThe commission, Chung said, will issue comprehensive guidelines and provide support including seminars, a hotline and a dedicated website to help small and medium enterprises comply with the proposed requirements.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T07:37:55.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882446-20261222.htm"
+    },
+    {
+      "id": "64ff3ef0e8f972d8",
+      "title": "Party calls for all-out effort in quake-hit Gansu",
+      "excerpt": "Xi Jinping, general secretary of the Communist Party of China Central Committee, on Tuesday chaired a meeting of the Standing…",
+      "fullText": "Xi Jinping, general secretary of the Communist Party of China Central Committee, on Tuesday chaired a meeting of the Standing Committee of the Political Bureau of the CPC Central Committee to discuss and plan earthquake relief efforts in northwest Gansu Province.\n\nThe meeting called for all-out efforts to treat every injured person and ensure the adequate supply of urgently needed medicines, medical equipment and other medical resources.\n\nEvery effort must be made to minimise deaths and disabilities resulting from injuries, it said.\n\nThe meeting urged proper arrangements for those affected by the earthquake and the delivery of sufficient relief supplies to meet their basic needs.\n\nIt also called for special care for the elderly and children to ensure that all those affected stay safe and warm through the winter.\n\nA 5.8-magnitude earthquake struck Huining county in Gansu on December 14, leaving 62 people dead. (Xinhua)\n\nEdited by Altis Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T07:32:31.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882463-20261222.htm"
     },
     {
       "id": "e06fe966673bf662",
@@ -678,28 +722,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882268-20261221.htm"
     },
     {
-      "id": "db79678326bd2885",
-      "title": "Nepalese FM visits UN base after deadly Israeli strike",
-      "excerpt": "Nepal's foreign minister on Sunday visited a UN peacekeeping base in Syria where seven Nepalese troops were receiving treatment following…",
-      "fullText": "Nepal's foreign minister on Sunday visited a UN peacekeeping base in Syria where seven Nepalese troops were receiving treatment following an Israeli strike on their position in a buffer zone in the Golan Heights that killed four others.\n\nAn AFP correspondent saw the Nepalese delegation's convoy enter the base in Quneitra province, accompanied by the province's governor and security chief, under security escort.\n\nA source within the UN force and another government source told AFP that seven wounded Nepalese peacekeepers were being treated inside the Nabaa al-Fawwar headquarters, located several kilometres from the peacekeepers' position hit by the Israeli strike on Wednesday, in the buffer zone in the Golan Heights.\n\nIsrael seized most of the Golan Heights during the 1967 Arab-Israeli war and later annexed the territory it held in a move not recognised by most of the world.\n\nFollowing the ousting of Syrian ruler Bashar al-Assad in December 2024, Israel invaded the UN-patrolled buffer zone that separated Israeli and Syrian forces on the Golan Heights for 50 years.\n\nFamily members of Syrians detained by Israel gathered outside the base during the visit on Sunday, demanding the release of their loved ones.\n\nSpeaking in Damascus on Saturday, Nepalese Foreign Minister Shisir Khanal had called for accountability over the deaths of the Nepalese peacekeepers.\n\n\"To the international community, to the United Nations, to Israel, we demand full accountability,\" Khanal said.\n\n\"In that, we have requested (the) government of Syria to stand by us in calling for (an) impartial United Nations-led... independent investigation.\"\n\nThe Israeli military said on Wednesday that its forces fired an artillery shell that \"deviated from its intended target\" and \"inadvertently\" hit a UN post.\n\nNew Prime Minister Gadi Eisenkot expressed \"deep regret\" over the deaths and ordered an investigation into the incident.\n\nSyrian Foreign Minister Asaad al-Shaibani on Sunday said: \"We hope that international pressure will help bring about Israel's withdrawal from the Syrian territories that its forces entered after December 8, 2024.\" (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T23:13:25.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882265-20261221.htm"
-    },
-    {
-      "id": "79414dd6d082e34a",
-      "title": "SpaceX postpones Starship test flight",
-      "excerpt": "SpaceX on Sunday postponed the test flight of its next-generation Starship rocket, delaying the company's attempt to catch both stages…",
-      "fullText": "SpaceX on Sunday postponed the test flight of its next-generation Starship rocket, delaying the company's attempt to catch both stages of the spacecraft just minutes before the scheduled launch window.\n\n\"During propellant load for Flight 16, we experienced a significant leak in our ground side propellant system and flight controllers called an abort to the operation,\" the company said in a post on X.\n\nElon Musk's company had previously said backup launch dates for Flight 16 were available on Monday, Tuesday and January 4.\n\nThe company said it expects to make repairs quickly and was aiming for Monday afternoon for its next attempt, when it also expects weather to be significantly improved.\n\nSpaceX made history last month with the first-ever \"catch\" of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas.\n\nSpaceX has caught the other piece, the lower-stage booster, a handful of times since first doing so in late 2024. But last month, the booster aborted the attempt on its descent and splashed down in the Gulf of Mexico instead.\n\nPairing the two accomplishments would mark a milestone in the space industry's decades-long pursuit of a fully reusable rocket system that would cut costs and allow for more frequent launches.\n\n\"If successful, this will mark the first full recovery of an orbital launch system,\" SpaceX said in a statement.\n\nStanding 124 metres tall, Starship is the world's biggest and most powerful rocket system.\n\nIt is key to Musk's long-term vision of colonising Mars, with one version set to act as a Moon lander during upcoming Nasa Artemis missions.\n\nOther versions are intended to deploy Starlink internet satellites – as Starship has successfully done in prior tests – and, more ambitiously, orbital data centres.\n\nSunday's orbital flight was set to last about 22.5 hours, capped by another spaceship catch.\n\nThe booster catch attempt was to take place about six minutes into the mission.\n\nSpaceX said it had identified \"low fuel mass\" in the booster as the reason for scratching last month's attempt to catch it, and had implemented fixes.\n\nSpaceX plans to deploy 24 Starlink satellites, three equipped with cameras to watch the spaceship's all-important heat shield, which allows it to safely re-enter Earth's atmosphere, and gather data on its performance. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T23:06:26.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882263-20261221.htm"
-    },
-    {
       "id": "4babbcc295300fd6",
       "title": "Frost warning as temperatures plunge again",
       "excerpt": "Temperatures plunged again overnight across Hong Kong, with the mercury falling to 2.3 degrees Celsius at Tate's Cairn and 2.5…",
@@ -808,17 +830,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882218-20261220.htm"
-    },
-    {
-      "id": "6ac28f16689cbb07",
-      "title": "More cyberattacks ahead, HKPC warns",
-      "excerpt": "Cyberattacks and data leaks are surging in the city, with incidents in December already surpassing November’s tally of 25 publicly…",
-      "fullText": "Cyberattacks and data leaks are surging in the city, with incidents in December already surpassing November’s tally of 25 publicly reported cases and more than 7.5 million personal data records compromised, the Hong Kong Productivity Council (HKPC) said on Sunday.\n\nSpeaking on Commercial Radio, the HKPC's Executive Director Edmond Lai said he foresees a continued upward trend and warned of increased risks over the upcoming Christmas and New Year holiday season.\n\nHe urged companies to exercise utmost precaution and put holiday response rosters in place.\n\n\"If something does happen, who is responsible during the holiday? That person has to make sure they are monitoring their communications devices at all times and can respond immediately,\" Lai said.\n\nLai stressed the need for human oversight when deploying artificial intelligence.\n\n\"We really emphasise one thing — when businesses use AI, humans must be involved, especially when making important decisions,\" Lai stressed.\n\nThe council rolled out internal AI training this year through its \"AI 100\" programme, where every staff member receives training guided by an AI specialist to solve real workplace problems and develop solutions usable across departments.\n\nLai said the council plans to introduce \"AI 100+\" next year to incorporate AI agents.\n\n\"We will have a new AI 100+ programme next year that brings in AI agents. The risks are greater because they can execute tasks for you, so you need proper controls in place yet you really do need them to further boost productivity and even transform your operating model. It brings both risks and opportunities, so we want to try it ourselves first.\"\n\nLai added that organisations would increasingly need versatile, cross-disciplinary talent.\n\n\"Our surveys show the talent businesses will need most in the future are multi-skilled people who understand both these technologies and industry knowledge, so we are helping them build those skills,\" Lai said.\n\nAlso speaking on the radio programme, Cola Lam, General Manager of the Digital Trust and AI Transformation Division at the HKPC, stressed the importance of foundational AI literacy and understanding AI risks, rather than focusing only on specific tools and chasing the latest model.\n\nLast month, the government rolled out 18 measures to address cybersecurity risks including free, one-time AI-powered security scans for high-risk systems operated by small and medium-sized enterprises and NGOs.\n\nLam urged eligible organisations to apply as soon as possible and said a report detailing risk levels would be provided following the initial scan.\n\nOrganisations would then be given three to four months to implement remediation measures before a follow-up scan is conducted.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T05:22:21.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882211-20261220.htm"
     },
     {
       "id": "16ee3cf49bd5f8c9",
@@ -1514,39 +1525,6 @@
       "link": "https://rfa.org/english/laos/2026/12/15/laos-largest-ever-mass-scammer-arrest/"
     },
     {
-      "id": "96bd5a2b51269f5c",
-      "title": "'China will ensure safety of panda cubs born in ROK'",
-      "excerpt": "China is ready to receive two giant panda cubs born in the Republic of Korea (ROK) and provide proper care…",
-      "fullText": "China is ready to receive two giant panda cubs born in the Republic of Korea (ROK) and provide proper care to ensure their safety and health, Foreign Ministry Spokesperson Guo Jiakun told a daily press briefing on Tuesday.\n\nThe ROK's Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao, who were born there. Many of their fans came to the event and wished the two bears good health.\n\nNoting that the giant panda cubs' scheduled return is a standard arrangement between China and the ROK under a cooperation agreement, Guo said preparations have been made for the twins' return.\n\nTheir parents, Le Bao and Ai Bao, have lived at Everland since 2016, where the twins' younger sibling, born on June 3, will also remain. (Xinhua)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T14:30:17.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881666-20261215.htm"
-    },
-    {
-      "id": "0805a77c9c8bc078",
-      "title": "Hundreds of flights axed as winter bites in China",
-      "excerpt": "Freezing rain, blizzards, strong winds and plunging temperatures have brought parts of central and eastern China to a halt, forcing…",
-      "fullText": "Freezing rain, blizzards, strong winds and plunging temperatures have brought parts of central and eastern China to a halt, forcing hundreds of flight cancellations and closing schools, tourist attractions, railways and highways, local authorities said on Tuesday.\n\nThat came as the National Meteorological Centre issued alerts for freezing conditions, blizzards and low temperatures.\n\nIt said parts of Hubei, Hunan and Anhui provinces could see exceptionally heavy snowfall, with precipitation up to 29 millimetres and snow more than 15 cm deep in some locations\n\nHeavy snow has already blanketed parts of Shaanxi, Henan, Hubei and Anhui provinces, with some areas expected to experience three to four days of snow in a row – which state media called rare for mid-December\n\nAlong the middle and lower reaches of the Yangtze River, local authorities have suspended classes and halted rail services.\n\nAirports including Wuhan's have reported significant flight cancellations and delays.\n\nThe China Weather Network warned that a second wave of snow and ice would hit the region from Thursday to Sunday. (Reuters)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T07:50:35.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881609-20261215.htm"
-    },
-    {
-      "id": "66c25daf6d28b843",
-      "title": "Xi meets leaders of UK, France on G20 sidelines",
-      "excerpt": "President Xi Jinping on Monday held talks with the leaders of Britain and France on the sidelines of the G20…",
-      "fullText": "President Xi Jinping on Monday held talks with the leaders of Britain and France on the sidelines of the G20 summit in Florida, highlighting stronger cooperation.\n\nIn his meeting with British Prime Minister Andy Burnham, Xi said China and the UK should deepen trade and investment cooperation in areas including finance, biomedicine, new energy and artificial intelligence.\n\nThe president said mutual respect is the cornerstone of positive interaction among major countries, and that historical experience shows that advancing mutually beneficial cooperation between the two nations based on mutual respect best serves their common interests, according to Xinhua News Agency.\n\nXi also said the international situation is complex and volatile and global challenges keep emerging, so China and Britain – as permanent members of the UN Security Council – need to shoulder their responsibilities as major countries and enhance strategic communication on major issues concerning world peace and stability.\n\nBurnham said London attaches great importance to its relations with Beijing, and his country – which will assume the G20 presidency next year – looks forward to close coordination and cooperation.\n\nThe two leaders also discussed the Ukraine crisis and other matters of mutual concern.\n\nMeanwhile, the UK government announced that Premier Li Qiang will visit Britain in January, the highest-level trip by a Chinese official in over a decade.\n\nSeparately, Xi told French President Emmanuel Macron that China and France should jointly tackle global challenges such as AI governance, energy security and climate change.\n\nXi also said China welcomes more French enterprises and products into the Chinese market, and supports enterprises of the two countries in tapping emerging cooperation potential in energy transition, green development, AI, quantum technology and the silver economy.\n\nHe added that cultivating sound relations between China and the European Union benefits both sides and is vital to building an equal and orderly multipolar world and safeguarding world peace and stability.\n\nMacron, for his part, said France attaches great importance to its relations with China and will adhere to the one-China policy. (Xinhua and agencies)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T05:27:23.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881594-20261215.htm"
-    },
-    {
       "id": "2fdaa3faede617e1",
       "title": "Trump pitches US oil exports to China at G20 as Xi warns against protectionism",
       "excerpt": "The leaders outlined contrasting approaches to global trade at the G20 summit in Miami ahead of their talks.",
@@ -1743,6 +1721,28 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/myanmar/2026/12/04/myanmar-onion-prices-top-20000/"
+    },
+    {
+      "id": "eda13f9223186183",
+      "title": "School national security quiz opens",
+      "excerpt": "The launch ceremony for the Territory-wide Inter-school National Security Knowledge Challenge for this academic year was held today. Jointly organised…",
+      "fullText": "The launch ceremony for the Territory-wide Inter-school National Security Knowledge Challenge for this academic year was held today.\n\nJointly organised by the Department of Justice, the Security Bureau, the Education Bureau and the Hong Kong Shine Tak Foundation, the competition aims to enhance students' understanding of the Constitution, the Basic Law, the Hong Kong National Security Law and the Safeguarding National Security Ordinance, as well as other relevant aspects of national security.\n\nIn a video speech, Chief Executive John Lee said that Hong Kong's First Five-Year Plan clearly sets out the need to strengthen national security education. He noted that the challenge is a flagship initiative for national security education in schools, helping students nurture patriotism and national security awareness from an early age while consolidating the efforts within the education sector to safeguard national security.\n\nHe encouraged the participants to grasp the national security knowledge they acquire in the competition, share it with their families and peers, become active advocates for national security, and strive to be active builders of \"one country, two systems\".\n\nOfficiating at the ceremony, Secretary for Justice Paul Lam said that the Constitution is the root and origin of the HKSAR and carries the vital function of safeguarding national security. As Hong Kong proactively aligns with the nation's 15th Five-Year Plan, the city must continuously improve its legal system and enforcement mechanisms for safeguarding national security, ensuring that a high standard of security underpins high-quality development.\n\nMr Lam expressed hope that participants would learn from one another and make progress together during the competition, and contribute to upholding national security and the rule of law.\n\nSecretary for Security Tang Ping-keung, also officiating at the ceremony, said that national security is rooted in people's hearts, and its most crucial line of defence lies in everyday life. Participants of previous competitions have demonstrated increasingly in-depth mastery of national security knowledge, alongside a growing understanding of the country and stronger national pride.\n\nHe added that the Security Bureau will continue to promote national security education in an all-encompassing manner through a multipronged approach.\n\nSecretary for Education Choi Yuk-lin noted that this year's challenge boasts a rich scope of content. It covers not only national security laws and the holistic approach to national security, but also includes the National 15th Five-Year Plan Outline and the white paper titled \"Hong Kong: Safeguarding China's National Security Under the Framework of One Country, Two Systems\".\n\nShe said the competition seeks to further deepen teachers' and students' understanding of national security and nurture their sense of national pride. She was pleased to see the education sector's active participation in the challenge, which shows that national security education has taken root on campus.\n\nThis year’s event attracted a record 145,000 participants from 675 primary and secondary schools. A total of 54 secondary and primary schools, as well as 12 teams of non-Chinese speaking secondary school students, have advanced to the finals scheduled for National Security Education Day on April 15 next year.\n\nHighlights of today’s launch ceremony and the challenge will be broadcast on Sundays at 10 pm, starting from December 6 until mid-April next year, on the \"Our Home Our Country\" programme on HOY Infotainment.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_143848_625/images/20261204183250614.jpeg",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_143848_625.html"
+    },
+    {
+      "id": "5353d95900b4dd9c",
+      "title": "Vietnam extends state secrecy to major economic and corruption cases",
+      "excerpt": "Lawyers warn that new restrictions could make it harder to scrutinize investigations involving politically connecte",
+      "fullText": "Read a version of this story in Vietnamese .\nVietnam has expanded its state secrecy rules to cover the handling of serious economic and corruption cases, prompting concerns among lawyers about transparency in criminal proceedings involving major businesses and government officials.\nUnder a decision issued on Nov. 27 that went into immediate effect, a range of documents concerning such cases are now classified as state secrets, including records relating to prosecution decisions, measures taken against suspects and the handling of assets involved in criminal cases.\nThe restrictions apply to the People’s Procuracy, the state institution responsible for prosecuting criminal cases and overseeing the legality of police investigations.\nInternal directives and discussions between prosecutors and Communist Party officials over how cases should be handled are classified as top secret.\nThe rules also cover national security cases, criminal proceedings affecting Vietnam’s political affairs or foreign relations, and serious cases deemed “complex and of public interest.”\nA Hanoi-based lawyer, identified by the initials D.T. for security reasons, told Radio Free Asia that the addition of economic crimes to the secrecy list would extend confidentiality requirements to cases involving trillions of dong (1 trillion dong = US$38 million) and some of Vietnam’s largest companies.\n“By nature, major enterprises today all have ties to government officials,” D.T. said.\nVietnam, a major manufacturing hub that has attracted multinational companies seeking to diversify production away from China, has in recent years prosecuted senior government officials and prominent business executives as part of a nationwide anti-corruption campaign.\nPolice accountability\nThe new secrecy rules follow the National Assembly’s approval of the abolition of the Supreme People’s Procuracy’s investigative agency, which was responsible for investigating certain crimes committed by judicial and law enforcement officials, including police officers.\nAlthough the procuracy retains its supervisory responsibilities, the abolition of its investigative agency removes a separate mechanism for investigating certain offenses committed by police officers.\nD.T. said that under previous arrangements, prosecutors could intervene to ensure the impartiality of investigative agencies.\n“Now, the police can investigate on their own and supervise themselves as well,” the lawyer said.\nIn a separate decision issued on the same day, the government tasked the Ministry of Public Security, which oversees Vietnam’s police and domestic security operations, with digitizing all criminal proceedings data before June 2027, with prosecutors required to connect their case records to the ministry’s National Data Center.\nAnother lawyer, identified by the initials H.T., expressed concern about the possibility of police interference in court proceedings.\n“The police are now the first agency to have access to case files and the processes involved in criminal cases concerning economic crimes, corruption, national security and other special cases,” H.T. told RFA Vietnamese.\nInternational legal and human rights organizations have previously raised concerns about the lack of transparency in Vietnam’s criminal justice system, particularly in politically sensitive cases.\nIn a 2023 submission to the United Nations, the International Commission of Jurists said Vietnamese investigators, prosecutors and courts often held joint meetings to agree on how complex criminal cases should be handled before trials began, without the participation of defense lawyers.\nThe organization said it had received information confirming the practice in prominent cases involving human rights activists, with courts reportedly reproducing police investigation findings rather than independently examining evidence at trial.\nEdited by Eugene Whong and Taejun Kang.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/6BBUGCSRKVFC5KBPLNLX2A4KBA.JPG?auth=5ed6d0940e1d990a430a2c643b34b33f447f776d11ff1fd01bc835bf6ac6a25b&smart=true&width=1500",
+      "publishedAt": "2026-12-03T15:50:18.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/vietnam/2026/12/03/vietnam-state-secrecy-corruption-cases/"
     }
   ]
 }
