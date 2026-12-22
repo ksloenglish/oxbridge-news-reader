@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T04:30:23.293Z",
-  "checkedAt": "2026-12-22T04:30:23.293Z",
+  "generatedAt": "2026-12-22T04:45:22.411Z",
+  "checkedAt": "2026-12-22T04:45:22.411Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "cd70a03e1cf73e23",
+      "title": "Moonshot AI chips in with home run as US curbs deepen",
+      "excerpt": "Chinese mainland startup Moonshot AI launched its first lightweight model on Tuesday and said it can run on domestic chips…",
+      "fullText": "Chinese mainland startup Moonshot AI launched its first lightweight model on Tuesday and said it can run on domestic chips, just as US lawmakers seek to further restrict the country's access to semiconductors.\n\nMoonshot AI said \"Kimi K3.2 Flash\" is designed for everyday use with a \"focus on speed and cost efficiency\".\n\nLarge language models underpin chatbots and other AI tools by crunching digital data.\n\n\"Kimi K3.2 Flash has been adapted and optimised on a variety of chips,\" so it can be powered by data centres using advanced silicon made by the likes of Chinese giants Huawei and Alibaba, the company said in a statement.\n\nThe United States, citing national security concerns, restricts sales to China of its industry-leading chips used to train and run AI.\nMoonshot AI said its new model can \"fully leverage\" select domestic chips' computing capacity to run efficiently, \"without any loss in model quality\".\n\nThe Beijing-based startup rattled the US tech industry in the summer with the much-hyped release of \"Kimi K3\".\n\nThat bigger, more powerful model sparked fresh discussion over the China-US rivalry to dominate the sensitive field of artificial intelligence.\n\nUS lawmakers on Monday unanimously passed a major bill aimed at tightening export controls on semiconductors crucial to AI technology, with Beijing vowing to take \"resolute measures\" if the legislation becomes law.\n\nIt comes in the wake of a scandal at AI chip giant Nvidia, after its chief executive had an affair with a woman who is alleged to have ties to Chinese intelligence and circumvented existing export bans. Beijing denies the allegations that she is an intelligence asset.\n\nLawmakers said passing the new measure – a combination of three bills – was crucial to maintaining Washington's lead in the tech race.\n\nBefore the scandal erupted, Nvidia boss Jensen Huang had lobbied US President Donald Trump to allow advanced chip sales to China – warning that the restrictions were fuelling the rise of competitive homegrown alternatives. (AFP)\n\nEdited by Nazvi Careem",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T04:31:42.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882441-20261222.htm"
+    },
     {
       "id": "fd405450a6b2d365",
       "title": "Chill 'brings hot-pot boon in solstice feasts'",
@@ -153,7 +164,7 @@
       "id": "5a2e627f69b890e2",
       "title": "Driver killed, minibus 'almost crushed' in Mid-levels",
       "excerpt": "A vehicle reportedly crashed through the wall of a Mid-levels housing estate and narrowly missed falling on a passing minibus…",
-      "fullText": "A vehicle reportedly crashed through the wall of a Mid-levels housing estate and narrowly missed falling on a passing minibus before bursting into flames on Tuesday morning, killing its driver.\n\nThe minibus was carrying ten passengers as it was driving along Robinson Road at around 7.45 am when the driver saw the private vehicle “falling out of the sky” at the intersection with Old Peak Road\n\nDashcam footage from the minibus showed the private vehicle landed on the road around a second before the larger vehicle bumped into it despite braking hard.\n\n“If I had been about half a second faster, that car would have landed right on my seat,” the driver said.\n\n\"All of a sudden there was a loud bang, and the car was already overturned before it hit the ground.\n\n\"When I reported the incident to the police, the private car hadn't caught fire or started smoking. But then after a minute or so, a faint wisp of smoke started coming out and it got thicker and thicker.”\n\nThe driver said he called the police and tried to douse the flames using a fire extinguisher, to no avail.\n\nThe driver was trapped inside, and was confirmed dead after police and rescue personnel rushed to the scene and put out the fire.\n\nPart of the road was temporarily closed to traffic after the accident.\n_____________________________\nLast updated: 2026-12-22 HKT 11:23\n\nEdited by Cecil Wong",
+      "fullText": "A vehicle reportedly crashed through the wall of a Mid-levels housing estate and narrowly missed falling on a passing minibus before bursting into flames on Tuesday morning, killing its driver.\n\nThe minibus was carrying ten passengers as it was driving along Robinson Road at around 7.45 am when the driver saw the private vehicle “falling out of the sky” at the intersection with Old Peak Road\n\nDashcam footage from the minibus showed the private vehicle landed on the road, upside-down, around one second before the larger vehicle bumped into it despite braking hard.\n\n“If I had been about half a second faster, that car would have landed right on my seat,” the driver said.\n\n\"All of a sudden there was a loud bang, and the car was already overturned before it hit the ground.\n\n\"When I reported the incident to the police, the private car hadn't caught fire or started smoking. But then after a minute or so, a faint wisp of smoke started coming out and it got thicker and thicker.”\n\nThe driver said he called the police and tried to douse the flames using a fire extinguisher, to no avail.\n\nThe driver, a 62-year-old man, was trapped inside, and was confirmed dead after police and rescue personnel rushed to the scene and put out the fire.\n\nPart of the road was temporarily closed to traffic after the accident.\n_____________________________\nLast updated: 2026-12-22 HKT 12:23\n\nEdited by Cecil Wong",
       "imageUrl": null,
       "publishedAt": "2026-12-22T01:22:23.000Z",
       "source": "RTHK English — Local",
@@ -643,17 +654,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882263-20261221.htm"
-    },
-    {
-      "id": "9a4cc1da6098fce3",
-      "title": "One killed after major anti-government rally in Beirut",
-      "excerpt": "One person was killed and several others wounded in unidentified gunfire in the Lebanese capital on Sunday, shortly after a…",
-      "fullText": "One person was killed and several others wounded in unidentified gunfire in the Lebanese capital on Sunday, shortly after a major anti-government rally organised by armed group Hezbollah began breaking up, health ministry officials said.\n\nThe deadly incident has driven home fears of an outbreak of sectarian violence, as Hezbollah stages near-daily protests across the capital in an attempt to force the government to reverse decisions outlawing the Shi'ite Muslim group's military activities.\n\nThose decisions have in recent weeks brought to a head a long-simmering standoff over the group's arsenal. On Sunday, streams of Hezbollah supporters carrying the group's yellow flags and portraits of militants killed fighting Israel filled the main squares near the Lebanese cabinet's headquarters in the group's largest anti-government rally yet.\n\nAfter people started leaving Sunday's rally, shooting broke out near a group of protesters passing by a Sunni-majority district in Beirut, the two security officials told Reuters. The health ministry said one man was killed.\n\nIt was not immediately clear what sparked the shooting or whether the victims were among the protesters.\n\nLebanese Prime Minister Nawaf Salam ordered a judge to conduct a swift investigation to determine the identity of the shooter, saying anyone proved to have been involved would face \"the harshest punishment,\" according to a statement from his office.\n\nThe Lebanese army later said it had deployed to the area to secure it and that it had arrested the shooter.\n\nHezbollah, founded by Iran's Revolutionary Guards in 1982, has cast the government's decisions as an existential threat to the entire Shi'ite Muslim community from which it draws its support, a narrative that has ratcheted up sectarian tensions in the country.\n\nOpponents of Hezbollah accuse the group of dragging Lebanon into wars in which it should not be involved and of undermining the state, whereas Hezbollah says its arsenal is vital to standing up against Israel.\n\nAfter weeks of rallies that have dampened the holiday mood in Lebanon, Hezbollah called on its supporters to gather on Sunday near the government's headquarters, known as the Serail. Several protesters climbed atop Beirut's famous Martyrs' Monument, sticking yellow Hezbollah flags in the statue's raised fist.\n\nIn a speech broadcast on a large screen in front of protesters, Hezbollah chief Naim Qassem defended the group's protests and said they would continue.\n\n\"There are no limits and no ceiling to our action until the objectives are achieved and this aggressive political course is halted, and this destructive and divisive course for Lebanon is stopped,\" Qassem said.\n\nQassem also criticised the government for what he said were \"politicised\" decisions under US and Saudi pressure, calling on Beirut to expel the US ambassador to Lebanon, Michel Issa, whose public statements have reflected Washington's tough anti-Hezbollah policy.\n\nLebanon's government has denied that it acted against Hezbollah under external pressure. Reuters reported earlier this month that Riyadh and Washington had intensified long-standing efforts to drive a wedge between Hezbollah and its main Shi'ite ally, Lebanese Speaker of Parliament Nabih Berri.\n\nBerri and his Amal Movement, notably, have not called on their supporters to join Hezbollah's protests, including the mass rally on Sunday.\n\nKareem Awada said he had come to the Beirut rally from the southern port city of Tyre, which has been hit in Israeli strikes during two Hezbollah-Israel wars in as many years.\n\n\"We came today to show these authorities that what they're doing is targeting a big part of the Lebanese people... We are here to get the authorities to walk back their decisions,\" Awada told Reuters.\n\nSeveral protesters said they saw the attempts by Salam, the Sunni Muslim prime minister, and Christian President Joseph Aoun to see Hezbollah disarmed as a move against the Shi'ite community as a whole.\n\n\"Oh Nawaf, relax, relax! We won't hand over our weapons!\" demonstrators chanted in Arabic.\n\nSalam and Aoun have denied that they are targeting Lebanon's Shi'ite constituency. Still, there are growing fears of a return to the deadly sectarian strife that ravaged the country during its 1975-1990 civil war.\n\nHezbollah has said it does not seek to clash with other Lebanese, nor with the Lebanese army, widely considered the guarantor of civil peace since 1990. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T22:57:00.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882262-20261221.htm"
     },
     {
       "id": "4babbcc295300fd6",
@@ -1547,17 +1547,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881594-20261215.htm"
     },
     {
-      "id": "27d602d0273e7330",
-      "title": "China's industrial output maintains growth for 2026",
-      "excerpt": "China's industrial output increased by 5.2 percent year-on-year in the first 11 months of 2026, official data showed on Tuesday…",
-      "fullText": "China's industrial output increased by 5.2 percent year-on-year in the first 11 months of 2026, official data showed on Tuesday.\n\nIndustrial output expanded 4.6 percent in November year on year, or 0.31 percent month on month, National Bureau of Statistics (NBS) data showed.\n\nThe NBS also said the country's total retail sales of goods and services increased by 2.5 percent year-on-year in the first 11 months of 2026.\n\nOn a monthly basis, retail sales grew 0.5 percent year-on-year in November, missing analysts' forecasts of 0.8 percent.\n\nDeclines in fixed-asset investments – a key gauge of capital spending on projects including property development, factory construction and state-funded infrastructure – deepened.\n\nThe NBS report showed an 8.9 percent year-on-year drop in the January-November period, following an 8.1 percent fall in the year to October.\n\nStill, the NBS said the economy \"remained stable\" in November.\n\n\"However, it should be noted that the international environment remains complex and severe, and the country's economic transformation and development still face significant challenges,\" it added.\n\nThe bureau said \"it is essential to prioritise the strategy of expanding domestic demand\" and called for \"proactive and effective macroeconomic policies\".\n\nDespite headwinds from geopolitical complexities and trade tensions, the country's economy is expected to grow \"around 4.6 percent\" this year, according to officials, meeting Beijing's target of a range between 4.5 and five percent growth for the whole of 2026. (Xinhua/AFP)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T04:21:32.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881583-20261215.htm"
-    },
-    {
       "id": "2fdaa3faede617e1",
       "title": "Trump pitches US oil exports to China at G20 as Xi warns against protectionism",
       "excerpt": "The leaders outlined contrasting approaches to global trade at the G20 summit in Miami ahead of their talks.",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
+    },
+    {
+      "id": "ca975c075b848a87",
+      "title": "Myanmar’s war reaches the dinner table as onion prices surge sixfold",
+      "excerpt": "Onions are integral to every Burmese meal, and increased costs add stress to household food budgets.",
+      "fullText": "Updated on Dec. 4, 2026 at 12:22 p.m. ET\nRead a version of this story in Burmese .\nOnion prices in Myanmar have surged sixfold over the past year as the civil war triggered by the 2021 military coup disrupts agricultural production and supply chains, with rising fuel costs, higher road tolls and restrictions on fertilizer transport exacerbating shortages, residents told Radio Free Asia.\nOnions are a staple of Burmese cuisine, used as a base for curries or fried and added to noodle dishes and salads. Their widespread use makes onion prices a barometer of broader food costs, and the recent surge is putting pressure on household budgets and driving up operating costs for restaurants.\nPrices in Yangon climbed to an unprecedented high in November, exceeding 20,000 kyats (about US$4) per viss, a traditional Burmese weight measurement that equals exactly 3.6 pounds (1.63 kilograms). A year ago, a viss of onions cost only 3,000 kyats (roughly 60 US cents).\nThe pungent bulbs are primarily grown in central Myanmar, particularly in the hot and dry but well-irrigated Mandalay, Sagaing and Magway regions, where conditions are ideal for cultivation, but where intense fighting between the military and armed resistance groups has been fiercest.\nMyanmar has been in civil war since the military seized power in a 2021 coup. Although the military has sought to consolidate authority through elections and the formation of a new government, it has also relied on brutal tactics that target civilians – and in the onion-growing regions, crop yields have cratered.\nFarmers have had to flee raids and arson attacks on their villages, a farmer in Myingyan Township in the Mandalay Region told RFA Burmese on condition of anonymity for security reasons.\n“Over the last year, we couldn’t plant anything. That’s why onion prices have skyrocketed,” the farmer said. “We couldn’t farm last year. Whenever the military raided, we had to flee. What else could we do?”\n“The soldiers come in, we run, and they burn down the villages ... Then they loot whatever belongings are left. That’s what’s been happening.”\nOnion hauled at a market in Yangon, Myanmar in November 2026.\n(RFA Burmese) The cost of business\nEven farmers who have managed to remain on their land face mounting challenges, they told RFA Burmese.\nThe military has restricted transport of fertilizer, while fuel shortages have pushed up gasoline prices, and the trade routes controlled by both the military and the armed resistance groups extract tolls, driving up the prices of transported goods.\nTolls along some routes can be excessive, with at least 10 checkpoints along a 20-mile (32-kilometer) stretch of highway between the neighboring townships of Myingyan and Natogyi in the Mandalay Region.\nIn the villages within Myingyan Township, increased costs for fertilizer, pesticides and labor mean that growing an acre of onions now costs over 4 million kyats, double what it cost last year, the farmers said.\n“When there are fewer people planting and more people consuming, prices go up like this,” a wholesale market owner in Mandalay, who requested anonymity for personal safety, told RFA Burmese. The wholesaler explained that transport costs also factor into prices, making onions sold in Mandalay cost more or less depending on where they were grown.\nAt Yangon’s Bayintnaung Commodity Exchange on Nov. 30, wholesale onion prices ranged from 14,000 to 16,500 kyats per viss. However, retail prices at neighborhood markets ran noticeably higher, ranging from 17,000 to more than 20,000 kyats per viss, Hla Hla Aye, a resident of Dagon Seikkan Township in Yangon, told RFA Burmese.\nShe said that prices increased from 16,000 kyats per viss in September to 18,000 kyats in October before crossing 20,000 kyats in November.\n“The hardship is so severe that people who used to buy a full viss can now only buy half a viss and those who used to buy half a viss can now only afford to buy about 3,000 kyats’ worth.”\nEdited by Eugene Whong and Taejun Kang.\nUpdate uses the market conversion rate from kyats to U.S. dollars, which RFA Burmese estimated to be around 5,000 kyats per dollar.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/ESYFL6QD5BEGLGXHRK64ZBQHFA.jpg?auth=f648f6d10c520234cee8394dd8f49ede945294441142b596f01f572b4e2f42d6&smart=true&width=1500",
+      "publishedAt": "2026-12-04T07:39:52.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/myanmar/2026/12/04/myanmar-onion-prices-top-20000/"
     }
   ]
 }
