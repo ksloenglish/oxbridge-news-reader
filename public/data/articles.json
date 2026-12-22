@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T07:15:46.541Z",
-  "checkedAt": "2026-12-22T07:45:19.375Z",
+  "generatedAt": "2026-12-22T08:00:30.764Z",
+  "checkedAt": "2026-12-22T08:00:30.764Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "5a7dfefbf0cad94c",
+      "title": "China vows countermoves if US chip curbs take effect",
+      "excerpt": "China said on Tuesday that new chip export restrictions approved by US lawmakers were \"egregious in nature\" and vowed to…",
+      "fullText": "China said on Tuesday that new chip export restrictions approved by US lawmakers were \"egregious in nature\" and vowed to take countermeasures.\n\nUS lawmakers unanimously passed legislation on Monday aimed at tightening restrictions on semiconductor chips, following a scandal at AI giant Nvidia after its chief executive had an affair with a woman alleged to have ties to Chinese intelligence who circumvented existing export bans.\n\nBeijing denies the allegations that the woman is an intelligence asset.\n\nThe legislation has also raised concerns among Washington's allies who could be affected by the proposed restrictions.\n\nBeijing said the new bill \"overstretches the concept of 'national security' and seriously undermines the international economic and trade order\".\n\n\"The US actions disregard international rules and are egregious in nature,\" a Commerce Ministry spokesperson said in a statement.\n\nThe new measures from Washington \"forcibly rewrite the consensus reached by multiple parties and place US domestic law above international economic and trade rules, seriously undermining the sovereignty of other countries\", the spokesperson added.\n\nThe push for tighter restrictions on advanced chips, backed by many Democratic and Republican lawmakers, runs counter to US President Donald Trump's position.\n\nTrump – who could veto the new legislation – has cast himself as a staunch defender of Nvidia and its boss Jensen Huang, who has long advocated opening up chip exports to China.\n\nBeijing's Commerce Ministry warned Washington that it will \"resolutely take countermeasures\" if \"the United States insists on going its own way\". (AFP)\n\nEdited by Altis Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T07:45:56.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882460-20261222.htm"
+    },
     {
       "id": "e06fe966673bf662",
       "title": "Winter solstice warms up business at wet market",
@@ -1215,17 +1226,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/12/17/china-us-congressional-report-hong-kong/"
-    },
-    {
-      "id": "94d1f51e5f27ab26",
-      "title": "ECB raises interest rates, more hikes possible",
-      "excerpt": "The European Central Bank (ECB) raised interest rates on Thursday to combat an energy price-induced inflation surge and kept the…",
-      "fullText": "The European Central Bank (ECB) raised interest rates on Thursday to combat an energy price-induced inflation surge and kept the door open to further tightening with a warning that price growth could turn out to be higher, even if risks were more balanced.\n\nInflation shot to 4 percent this autumn, twice the ECB's target, and continuing conflict in the Middle East is fuelling worries among policymakers that workers will demand more pay in compensation, creating a hard-to-break wage-price spiral.\n\nThursday's widely telegraphed and fully priced in 25-basis-point move takes the benchmark deposit rate to 2.75 percent, a level seen high enough to at least mildly restrict economic growth and cool price pressures.\n\n\"While the risks to the inflation outlook are still to the upside, they have become more balanced,\" the ECB said in a statement.\n\n\"The risks to the growth outlook are still to the downside, particularly in the near term.\"\n\nThe rate hike came as the ECB lifted its inflation projection for next year to 3.1 percent from 2.5 percent, indicating that any return to its 2 percent target has been pushed into 2028 from late 2027.\n\nThe projections show the ECB at target in 2029, however, reducing the urgency for any follow-up move and reinforcing market bets that Pablo Hernández de Cos, who takes over from Christine Lagarde as ECB president on February 8, will preside over the next \"live\" meeting.\n\n\"The energy shock that started in March has proved more persistent over recent months. This is expected to generate stronger inflationary pressures, especially in the near term,\" the ECB added.\n\nWhile Thursday's rate hike was fully expected, there is little consensus on the next move, as opposing forces will tug at prices in the coming months.\n\nInflation is still likely to rise on expensive energy, while a weakening euro, low gas storage levels, and crucial wage negotiations at the start of 2027 also present upside risks.\n\nGrowth is slowing, however, and energy prices have moderated from recent highs. The labour market also continues to soften, tempering some price pressures.\n\nThat is why financial investors and roughly half of ECB watchers see one more hike, in March or later, before a lengthy pause, while the other half see this third move as the last in the current cycle.\n\nLagarde is unlikely to settle the debate as she will want to avoid sending any signal in her last six weeks that would tie the hands of her successor.\n\nThe key clue in Lagarde's post-decision press conference will be whether she repeats her October assessment that the \"direction of travel is clear\" – a hint that more rate hikes are likely.\n\nThat would be a hawkish surprise that would suggest policymakers are leaning towards tightening policy further.\n\nThe absence of that language would still not mean the ECB is done, however, especially since crucial wage deals, that will fundamentally shape the price outlook, remain outstanding.\n\nWhile most wage negotiations are just starting, surveys point to muted pay pressures and a crucial agreement between German trade union IG Metall and employers, a benchmark for industry, was unexpectedly benign.\n\nStill, workers are losing purchasing power to high inflation and policymakers fully expect them to demand compensation, potentially putting upward pressure on inflation.\n\nOn the flip side, economic growth, which held up unexpectedly well this year, is now losing some of its momentum, weighed down by a deepening downturn in France and weakening private-sector growth in Germany.\n\nAnd while oil prices are still high, they have tumbled from recent peaks. Brent crude is now trading at US$87 per barrel, far below the US$117 level recorded in late October and also below its value at the cutoff date for the ECB's new projections, creating some downward risk for inflation. (Reuters)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T14:34:45.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881949-20261217.htm"
     },
     {
       "id": "f5c0af2fba62f4d4",
