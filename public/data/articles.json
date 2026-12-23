@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T07:00:28.138Z",
-  "checkedAt": "2026-12-23T07:10:20.411Z",
+  "generatedAt": "2026-12-23T07:15:21.732Z",
+  "checkedAt": "2026-12-23T07:15:21.732Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "7355618825979db5",
+      "title": "Worker killed in Tseung Kwan O industrial accident",
+      "excerpt": "A construction worker died on Wednesday after being caught in a crane at a work site on Pak Shing Kok…",
+      "fullText": "A construction worker died on Wednesday after being caught in a crane at a work site on Pak Shing Kok Road in Tseung Kwan O, with photos showing that the crane's jib appeared to have snapped.\n\nPolice were alerted to the incident at around 1.30pm.\n\nThe man was certified dead at the scene.\n\nThe Labour Department is investigating the case.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T07:07:51.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882585-20261223.htm"
+    },
     {
       "id": "c70bf597ebba9ce6",
       "title": "INTERVIEW: Unlike propaganda, ‘North Korea was not paradise on Earth’ for Zainichi",
@@ -863,17 +874,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882326-20261221.htm"
-    },
-    {
-      "id": "4787325b765cece4",
-      "title": "'Most complaints on private elderly homes over fees'",
-      "excerpt": "The Consumer Council on Monday said that most complaints regarding private Residential Care Homes for the Elderly, or RCHEs, are…",
-      "fullText": "The Consumer Council on Monday said that most complaints regarding private Residential Care Homes for the Elderly, or RCHEs, are about fees or charges.\n\nIt said the most common of these disputes concern withdrawal fees, followed by miscellaneous fees, monthly fees and pre-admission deposits.\n\nWith an ageing population, there is an increasing need of RCHEs in Hong Kong, with around 69,000 elderly living in these care homes, representing four percent of the total population aged 65 or above.\n\nSeventy-five percent of Hong Kong's RCHEs are privately run and fees for accommodation vary widely, ranging from HK$8,000 to more HK$80,000 per month.\n\nBetween 2019 and November 2026, the Council received 86 complaints in total against private RCHEs, with 85 percent of these complaints specifically about fees and charges totalling more than HK$598,000.\n\nThe Council's study revealed consumers often lacked sufficient knowledge in selecting private RCHEs, while the provision of service information was not always up to date.\n\nIt also found there were potentially problematic practices such as not explicitly disclosing fee amounts while there were variations in service quality across private RCHEs.\n\nThe Council listed its recommendations that it felt could increase the overall service quality of private RCHEs.\n\nThis included providing comprehensive and timely information about services and fees while encouraging private care homes to take part in accreditation schemes.\n\nConsumer Council chairman, Clement Chan, urged care homes, trade associations and the government to work together on clearer and fairer admission agreements.\n\n\"The Social Welfare Department may provide an admission agreement sample to all care homes, to serve as an example of best practices.\"\n\n\"Private care homes are encouraged to provide further details in admission agreements, regarding the fee charging arrangements, in case of resident's temporary absence, death or withdrawal,\" Chan said.\n\nChan also suggested private RCHEs adopt more considerate charging arrangements, such as refraining from charging for unused consumer items such as diapers.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T08:19:58.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882325-20261221.htm"
     },
     {
       "id": "2b269a7e0bbb1cbc",
