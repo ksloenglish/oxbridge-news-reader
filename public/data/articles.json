@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T01:00:48.613Z",
-  "checkedAt": "2026-12-23T02:00:44.905Z",
+  "generatedAt": "2026-12-23T02:15:24.012Z",
+  "checkedAt": "2026-12-23T02:15:24.012Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "8a0dde4967e9b51a",
+      "title": "Trump ponders veto on bill to curb chip exports",
+      "excerpt": "US President Donald Trump said on Tuesday he was still deciding whether to veto new export curbs on AI chips…",
+      "fullText": "US President Donald Trump said on Tuesday he was still deciding whether to veto new export curbs on AI chips, a day after Congress passed legislation for tighter restrictions that prompted a rebuke from Beijing.\n\n\"We'll see,\" Trump told reporters at his Mar-a-Lago estate in Florida when asked if he would sign the legislation approved by lawmakers on Monday. \"We're looking at it now. I just got it.\"\n\nChina and the European Union both hit out at the proposed curbs, which come weeks after it was revealed that the CEO of artificial intelligence giant Nvidia, Jensen Huang, had affair with a woman who some in the US said was linked to Chinese intelligence.\n\nBeijing has strongly denied she was an intelligence asset.\n\nChina on Tuesday accused the US of undermining international rules and threatened \"countermeasures\" after Congress passed the tighter export controls.\n\nThe measures, which Congress passed unanimously this week, could endanger a fragile trade truce between the world's top two economies.\n\nEU Commission President Ursula von der Leyen also expressed concern and called for talks with Washington.\n\nNetherlands-based chips maker ASML also criticised the legislation and said it was \"concerned\" the restrictions could exacerbate global semiconductor shortages, \"affecting companies and industries across the United States, Europe and other economies\".\n\nOn Tuesday, a report from The New York Times also claimed that Iran illegally accessed American chips through intermediaries in Southeast Asia.\n\nIranian drones inspected by US intelligence contained chips made by Nvidia, the Times reported.\n\nAmong the equipment identified were Jetson Thor chips, which contain Blackwell processors, some of Nvidia's most advanced AI processors. (AFP)\n\nEdited by Altis Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T02:02:22.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882551-20261223.htm"
+    },
     {
       "id": "bf1576d5e18a3f4c",
       "title": "Society should come together in combating scams",
@@ -588,17 +599,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882380-20261222.htm"
-    },
-    {
-      "id": "304be961903c7091",
-      "title": "Sheinbaum warns against US military action in Cuba",
-      "excerpt": "Mexican President Claudia Sheinbaum warned on Monday against military action in Cuba, amid growing speculation that US forces could intervene…",
-      "fullText": "Mexican President Claudia Sheinbaum warned on Monday against military action in Cuba, amid growing speculation that US forces could intervene soon to topple the island's communist leadership.\n\n\"It is the Cuban people who define Cuba's future,\" the leftist Sheinbaum told reporters at her regular morning press conference, adding that she was \"calling, first and foremost, for no military intervention in Cuba.\"\n\n\"Interventions never lead to anything good, ever,\" she added.\n\nMexico was one of Cuba's biggest oil suppliers, along with Venezuela, before the United States imposed a de facto fuel blockade of the island in January, aggravating a severe economic and humanitarian crisis.\n\nOn Saturday, Cuban President Miguel Diaz-Canel vowed that anyone who attacked Cuba would encounter \"hell on Earth.\"\n\nHis warning came after Trump, who has repeatedly threatened to \"take\" Cuba, predicted that \"something very dramatic and positive\" will happen in the island in the next two years.\n\n\"It may go faster than that,\" Trump added, when asked about the possibility of ending six decades of communist rule in Cuba.\n\nMexico has sent several aid shipments to the Caribbean island in the past year and offered to mediate between Havana and Washington. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T23:43:13.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882389-20261222.htm"
     },
     {
       "id": "7847d4a795a77731",
@@ -1514,17 +1514,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881740-20261216.htm"
     },
     {
-      "id": "9b8d5c39deb9f52a",
-      "title": "Xi willing to deepen ties with Brazil on AI, minerals",
-      "excerpt": "President Xi Jinping said on Tuesday that China is willing to deepen cooperation with Brazil in artificial intelligence (AI), critical…",
-      "fullText": "President Xi Jinping said on Tuesday that China is willing to deepen cooperation with Brazil in artificial intelligence (AI), critical minerals, satellite communications and finance.\n\nXi made the remarks while meeting with Brazilian President Luiz Inacio Lula da Silva on the sidelines of the 21st G20 Summit held in Miami, the United States. He congratulated Lula again on his re-election as Brazilian president.\n\nChina-Brazil relations have made leapfrog progress in recent years, evolving from a comprehensive strategic partnership to a community with a shared future, Xi said.\n\nPolitical mutual trust between the two countries has grown stronger, mutually beneficial cooperation has yielded more fruitful results, and the two sides have worked closely together on major issues concerning world peace and stability, he said.\n\nConsolidating and developing China-Brazil relations is the aspiration of the two peoples, a necessity for their respective development, and a shared expectation of the Global South, Xi said.\n\nThe two sides should promote the building of a China-Brazil community with a shared future to new heights and open up broader prospects for all-round strategic cooperation between the two countries, he added.\n\nChina stands ready to work with Brazil to continue leveraging the roles of the China-Brazil high-level coordination and cooperation commission and the synergy mechanism between the two countries' development strategies, jointly advance the implementation of a batch of long-term and directional institutional arrangements, and deepen cooperation in key areas such as AI, critical minerals, satellite communications and finance, Xi said.\n\nNoting that China-Brazil ties carry global, strategic and long-term significance, he urged both sides to continue standing firmly on the right side of history, jointly practice true multilateralism, play a greater role in safeguarding the common interests of all developing countries, and promote the development of a more just and equitable global governance system.\n\nFor his part, Lula said that Brazil-China relations have made significant progress through the joint efforts of both sides.\n\nLula said that during his new term, he is committed to further consolidating bilateral relations, strengthening cooperation in trade, finance, science and technology, AI and health, deepening people-to-people exchanges, and giving full play to the role of the Brazil-China high-level coordination and cooperation commission.\n\nLula congratulated Xi on successfully chairing the China-Russia-US summit in Shenzhen, during which important consensus was reached on promoting sound interactions between major countries.\n\nThe Brazilian side supports China in hosting the Brics \"China Year\" next year and stands ready to strengthen coordination and cooperation with China at the United Nations and the World Artificial Intelligence Cooperation Organization, Lula said. (Xinhua)\n\nEdited by Altis Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T02:13:24.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881722-20261216.htm"
-    },
-    {
       "id": "5275749fd7898b78",
       "title": "Tibetan Buddhist monk dies in Chinese police custody, sources say",
       "excerpt": "Sources said authorities handed Kelsang Tsultrim’s ashes to relatives without explaining how he died.",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/12/04/north-korea-samjiyon-satellite-imagery/"
+    },
+    {
+      "id": "c6d7375f097992af",
+      "title": "‘Study in HK’ drive eyes top talent",
+      "excerpt": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to…",
+      "fullText": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to develop the city into an international education hub.\n\n“Apart from advancing the development of the Northern Metropolis University Town to create fresh space for international academic and research collaboration, we are adopting a multipronged approach in building the city as a magnet for international talent of high calibre by stepping up both the scale and reach of our ‘Study in Hong Kong’ initiatives,” Ms Choi said at the event.\n\nHeld ahead of the Yidan Prize Awards Ceremony on the same day, the reception preceded an event that has celebrated leading contributors to educational research and development since its inception. Ms Choi said hosting the ceremony in Hong Kong caps a year of major international education gatherings that have drawn global attention and strengthened the city’s voice in international education dialogue.\n\nShe highlighted that under the Chief Executive’s 2026 Policy Address, the annual quota for the Belt & Road Scholarship will increase to 200 places to attract more outstanding talent to Hong Kong. Ms Choi said expanding the quota will open the city’s doors to even more top students, ensuring they can thrive in an open, diverse and supportive environment.\n\nShe added that the Government is tapping into the scholarship’s growing global alumni network so graduates returning home can serve as lifelong ambassadors, encouraging peers to study or conduct research in Hong Kong.\n\nThe reception also featured a panel discussion in which Belt & Road Scholarship Student Ambassadors shared their experiences of studying in the city.\n\nSince its launch in the 2016-17 academic year, the scholarship has supported more than 980 students from 58 Belt & Road countries and regions up to the 2026-27 academic year. All awardees receive full tuition coverage for full-time, publicly funded university studies in Hong Kong.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119/images/20261205220955013.jpeg",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
     }
   ]
 }
