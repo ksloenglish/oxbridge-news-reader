@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T22:45:45.779Z",
-  "checkedAt": "2026-12-23T22:45:45.779Z",
+  "generatedAt": "2026-12-23T23:00:48.551Z",
+  "checkedAt": "2026-12-23T23:00:48.551Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "52a204558f5645bc",
+      "title": "US stocks rise, stoking 'Santa Claus rally' hopes",
+      "excerpt": "Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market was…",
+      "fullText": "Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market was choppy as the latest inflation reading reinforced bets that the US Federal Reserve will tighten monetary policy further next year.\n\nTech stocks on the S&P 500 rose 1.4 percent after bearing the brunt of the previous session's selloff.\n\nNvidia climbed 4.4 percent and Broadcom gained 2.8 percent, pushing the broader chips index 1.7 percent higher.\n\nNvidia's gains came a day after S&P Global Ratings downgraded its long-term issuer credit rating by a notch to \"AA-\".\n\nWhile Nvidia shares surged, the other megacaps were steady to lower. Apple rose 0.3 percent, while Meta and Alphabet ended lower.\n\n\"The uncertainty remains. All we know is that AI is obviously growing exponentially here and we don't know whether it's going to be good or bad for the stock market. The biggest worry is cybersecurity attacks. All those just equal choppiness,\" said Dennis Dick, chief strategist at Stock Trader Network.\n\nDick also noted that liquidity generally drops as markets head into the holidays, which can amplify stock moves.\n\nThe S&P 500 gained 60.37 points, or 0.8 percent, to 7,378.44 points and the Nasdaq Composite gained 282.98 points, or 1.1 percent, to 25,028.96.\n\nThe Dow Jones Industrial Average rose 325.23 points, or 0.7 percent, to 50,106.46.\n\nOn Tuesday, Wall Street fell after a four-session rally that had marked the S&P 500's biggest such gain since April 2025. AI trade jitters returned after the US House of Representatives passed chip export-control legislation.\n\nUS President Donald Trump told the Wall Street Journal the US should curb sales to China only of Nvidia's Blackwell and future elite chips.\n\nThe tech sector had already been under pressure due to mounting concerns over debt-funded AI infrastructure investments, rising interest rates and uncertainty surrounding chip exports.\n\nStill, markets are betting on a \"Santa Claus rally,\" in which the S&P 500 has often posted gains in the last five trading days of the year and the first two in January, according to the Stock Trader's Almanac.\n\nHealthcare and industrials also helped boost the benchmark index. A 1.5 percent rise in Amgen lifted the Dow.\n\nBanking stocks also climbed, with Wells Fargo rising 1.4 percent.\n\n\"We remain neutral on the tech sector and favourable on healthcare, financials, industrials, and energy – a combination that provides exposure to cyclicals and defensives, rather than relying overwhelmingly on one investment theme,\" said Kevin Gordon, head of macro research and strategy at Schwab Center for Financial Research.\n\n\"Healthcare offers relatively defensive characteristics and opportunities tied to longer-term AI demand trends, while financials and industrials provide exposure to an economy that we expect to continue expanding.\"\n\nMeanwhile, monthly US inflation slowed in November amid lower energy costs, but underlying price pressures persisted. Separately, data showed the US economy grew 4.3 percent in the third quarter, matching expectations.\n\nThe reports together reinforced the view that the economy remained resilient despite persistent inflation, with traders adding slightly to rate-hike bets. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T22:48:23.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882656-20261224.htm"
+    },
     {
       "id": "9799262daaa077f6",
       "title": "US says trade truce with China extended until July",
@@ -1215,17 +1226,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882141-20261219.htm"
-    },
-    {
-      "id": "4fd6a9d7047bc566",
-      "title": "US stock markets leap on hopes of higher profits",
-      "excerpt": "US stocks rallied on Friday and added to their leap from the day before as companies keep delivering fatter profits…",
-      "fullText": "US stocks rallied on Friday and added to their leap from the day before as companies keep delivering fatter profits than analysts expected.\n\nThe S&P 500 rose 104.73 points, or 1.5 percent, to 7,301.33. The Dow Jones Industrial Average climbed 600.84, or 1.2 percent, to 49,574.63, and the Nasdaq composite gained 468.00 points, or 1.9 percent to 24,888.18.\n\nStrong profit reports from Oracle, Jabil and other companies helped steady Wall Street following two straight losing weeks.\n\nNvidia’s stock rose 2.5 percent, a day after soaring 11.8 percent to its best day since Jensen Huang made his surprise return as CEO last month.\n\nNike fell 6.6 percent after reporting weaker profit and revenue for the latest quarter than analysts expected.\n\nIn the bond market, Treasury yields held relatively steady following their jump from the prior day. The 10-year Treasury yield edged down to 4.98 percent from 4.99 percent late on Thursday. (AP)\n\nEdited by Robert Kemp",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T00:15:09.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882116-20261219.htm"
     },
     {
       "id": "c73efe8ff1f43468",
