@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T20:30:50.507Z",
-  "checkedAt": "2026-12-23T22:30:22.643Z",
+  "generatedAt": "2026-12-23T22:45:45.779Z",
+  "checkedAt": "2026-12-23T22:45:45.779Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "9799262daaa077f6",
+      "title": "US says trade truce with China extended until July",
+      "excerpt": "The United States and China have agreed to another extension of a trade truce, freezing tariff levels through July 10…",
+      "fullText": "The United States and China have agreed to another extension of a trade truce, freezing tariff levels through July 10, 2027, the Trump administration announced on Wednesday.\n\nThrough the truce, the two sides have agreed to keep tariff rates low on each other and ease export restrictions, such as on China’s rare earth products that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.\n\nThe truce came after Trump waged a tariff war in early 2025 with China, pushing up the tariff on Chinese imports to as high as 145 percent.\n\nAfter rounds of negotiations by their respective trade teams, the two leaders met in Busan, South Korea, in late 2025 and agreed to a one-year trade truce, which was already extended once to January 10.\n\nExtending the truce again \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,” Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said in a statement on Wednesday.\n\nChina did not offer any immediate confirmation of the US announcement.\n\nTrump, speaking Wednesday at Mar-a-Lago in Florida, touted his “strong relationship” with Xi, saying he is “a fantastic person” and the two leaders “get along great, and that’s a very positive thing.”\n\nHe mentioned their dinner following the G20 summit in Miami last week, saying their close relationship is “good for China and it’s good for us because China is our number one buyer, and they’re going to buy now more than they’ve ever bought before.”\n\nOf the trade deal, he said: “Both sides will avoid further escalation. That means tariffs.”\n\nThe extension comes shortly after the US Congress passed a bill that would ramp up restrictions against China and further curb its access to powerful US computing chips.\n\nIn response, Beijing has warned of possible countermeasures that could upset the trade truce. Trump has yet to sign the bill into law.\n\nOn Wednesday, Trump said the US will continue to sell chips overseas but “at a little bit lower level.”\n\n“We'll be selling them all over the world and making a lot of money,” Trump said. “And hopefully the world will be reliant on us, not on other countries, for making the chips.” (Agencies)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T22:35:08.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882661-20261224.htm"
+    },
     {
       "id": "6086a6619c45c02f",
       "title": "Insurance giant confirms data breach; is your info at risk?",
@@ -1305,17 +1316,6 @@
       "link": "https://www.foxnews.com/tech/amazons-drone-delivery-service-offers-relief-last-minute-shoppers-select-areas"
     },
     {
-      "id": "d77c813e7a19e2e0",
-      "title": "Hang Seng Index rises as mainland markets end flat",
-      "excerpt": "Chinese mainland stocks ended little changed on Friday and were flat for the week, bucking a rally in Asian shares…",
-      "fullText": "Chinese mainland stocks ended little changed on Friday and were flat for the week, bucking a rally in Asian shares after an overnight tech surge on Wall Street, as a fading policy boost kept investors cautious.\n\nIn Hong Kong, the benchmark Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 but was down one percent for the week.\n\nThe tech index inched down one point to 3,552 while the China enterprises index was 42 points, or 0.56 percent, up at 7,514.\n\nUp north, the Shanghai Composite Index ended up three points, or 0.1 percent, at 3,619 on turnover of 620.42 billion yuan.\n\nThe Shenzhen Component Index slipped 90 points, or 0.8 percent, to 10,722 on turnover of 726.21 billion yuan while the ChiNext Index fell 28 points, or 1.2 percent, to 2,338 on turnover of 332.87 billion yuan.\n\nThe mixed finishes came after US stocks rallied sharply overnight, with technology stocks extending gains for a second straight session, largely on the back of semiconductor stocks, and investors snapped up stocks that were pummelled during a two-month selloff.\n\nThe mainland's tech-focused Star 50 Index rose up to two percent before paring most of its gains to end 0.3 percent higher.\n\nMemory chip giant CXMT climbed 2.1 percent.\n\nEarlier reports of potential US-China cooperation in the chip sector, alongside Micron's announcement of a strategic partnership with Apple, helped improve sentiment, said Wu Dilin, a research strategist at Pepperstone.\n\nSeveral other AI-related developments also gave the rebound a fundamental basis, she said.\n\nThe lift in chip sentiment globally is limited in China.\n\n\"We remain neutral on Chinese equities at the index level for 2027 and continue to prefer A-shares over offshore,\" Morgan Stanley analysts said.\n\nThe December Politburo meeting and the Central Economic Work Conference had reinforced capital-market stabilisation as an explicit policy priority, reaffirming their view that the A-share cycle trough was largely behind, they said.\n\nHowever, the initial sentiment boost has largely faded, and measured fiscal support is unlikely to drive a broad-based earnings recovery, the analysts said.\n\nIn Tokyo, the Nikkei ended 716 points, or 1.2 percent, up at 60,482, with chip-equipment maker Advantest climbing almost five percent higher.\n\nIn Seoul, the Kospi ended three points, or 0.06 percent, lower at 5,150 for the day but up 1.7 percent for the week, with chipmaker Samsung Electronics slipping 0.5 percent while peer SK Hynix inched up 0.08 percent.\n\nThe benchmark is up 1.7 percent for the week. (Agencies)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T09:24:36.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882050-20261218.htm"
-    },
-    {
       "id": "8f358f7f0e47b797",
       "title": "AI fear as Tsinghua postdoc beats encryption puzzle",
       "excerpt": "A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption that underpins…",
@@ -1479,17 +1479,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881893-20261217.htm"
-    },
-    {
-      "id": "467daede59427e34",
-      "title": "US Senate passes Chinese car ban through 2042",
-      "excerpt": "The US Senate on Wednesday unanimously passed legislation that would ban Chinese cars until at least 2042 in the United…",
-      "fullText": "The US Senate on Wednesday unanimously passed legislation that would ban Chinese cars until at least 2042 in the United States, the most significant auto legislation in decades.\n\nA change was made to the threshold where minority ownership by Chinese investors would trigger the law's requirements clearing passage. The US House could vote as soon as later on Wednesday on the bill and send it to US President Donald Trump for his signature.\n\nThe legislation would allow the US Commerce Department to extend the ban indefinitely on national security grounds and could effectively keep Chinese vehicles out of the US market, the world's most profitable place to sell cars, for at least a generation.\n\n\"If Chinese vehicles come into the US artificially subsidised, it will be an extinction-level event for this industry,\" said US Senator Elissa Slotkin, a Michigan Democrat.\n\nLegislation approved by the Senate Commerce Committee in July would ban companies with more than 15 percent ownership by Chinese entities from selling vehicles in the US, even if the vehicles were made elsewhere. That measure could have barred sales from Mercedes-Benz, senators said.\n\n⁠The previous version would have applied until 2029 to automakers with 20 percent or more Chinese ownership and as of 2030 would have applied to automakers with 15 percent or more, but ⁠the Commerce Department could waive that provision for specific automakers.\n\nThe revised version would apply until 2029 to automakers with 25 percent or more Chinese ownership and then drop to 20 percent, two sources told Reuters.\n\nMercedes-Benz has just under 20 percent Chinese ownership. State-owned Chinese automaker BAIC Group owns nearly 10 percent of Mercedes-Benz, as does ⁠Chinese automaker Geely's Chair Li Shufu. The automaker has endorsed the bill.\n\nChina said on Saturday it had summoned General Motors and other US automakers over proposed legislation. China said it strongly opposed the US bill and had sought details from the automakers, urging them to help safeguard global automotive supply chains.\n\nTrump said in September he would not oppose Chinese automakers building cars in the United States despite widespread opposition from US lawmakers and car companies. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T00:17:29.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881842-20261217.htm"
     },
     {
       "id": "db3d3104ba7a5aec",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/laos/2026/12/09/laos-mekong-arsenic-water-safety/"
+    },
+    {
+      "id": "ac30f84af17bf01e",
+      "title": "Thailand urged to release detained Myanmar rebel leader",
+      "excerpt": "Myanmar civil society groups warn that the Arakan Army commander could face torture if handed to Myanmar military.",
+      "fullText": "Thailand should release a Myanmar rebel leader rather than handing him over to the military-backed government, where he could face torture or threats to his life, civil society groups in Myanmar told Radio Free Asia.\nThai immigration officials at Bangkok’s Suvarnabhumi Airport on Dec. 5 detained Kyaw Han, a senior commander of the Arakan Army (AA) and second vice-chairman of its political wing, the United League of Arakan (ULA). The rebel leader had attempted to board a flight when he was flagged for having an arrest warrant in Myanmar, Thai authorities said.\nThe rebel leader has been granted political asylum in the Czech Republic and reportedly holds valid travel documents issued by the European country.\nThai Foreign Minister Sihasak Phuangketkeow told reporters at parliament on Monday that Thailand would examine Kyaw Han’s Czech-issued documentation, and evaluate a request by Myanmar’s military government to hand him over in accordance with legal procedures.\nBut delivering Kyaw Han to Myanmar’s military would likely put him in danger, Khaing Kyaw Naing, a spokesperson for the Arakan Civil Society Forum, a coalition of civil society organizations from Myanmar’s western coastal state of Rakhine, told RFA Burmese.\n“We are concerned because if he is sent back to Myanmar, he could face torture, various charges and a lengthy prison sentence,” he said. “He is someone who has been granted permission to travel by the Czech Republic.”\nA Thai lawmaker criticized the decision to detain Kyaw Han, amid allegations that the AA leader had been detained for a possible exchange involving more than 800 Thai nationals held by Myanmar authorities in Myawaddy, a town on the Thai-Myanmar border known for its online scam compounds.\nForeign Minister Sihasak said Myanmar authorities had made no such request for an exchange.\nThe Arakan Army is one of several ethnic armed organizations fighting Myanmar’s military, which seized power from an elected civilian government in a coup in February 2021, triggering widespread armed resistance across the country.\nThe AA controls large parts of Rakhine state, which borders Bangladesh and is home to major Chinese and Indian-backed infrastructure projects.\nThese include Chinese oil and gas pipelines connecting Myanmar’s Indian Ocean coast to southwestern China and an Indian-backed transport corridor designed to connect India’s northeastern states to the Bay of Bengal.\nRakhine is also the homeland of the Rohingya, more than a million of whom are sheltering in neighboring Bangladesh.\nMyanmar seeks handover\nKyaw Han had been staying in Thailand on a valid visa, Thai media reported.\nSteven San Yu, an analyst specializing in Thai-Myanmar relations, said Myanmar’s military-backed government was pressing Thailand to hand over the rebel leader.\n“The military government is putting considerable pressure on Thailand, which is why Thailand is trying to balance both sides,” he told RFA Burmese. “By asking Myanmar to submit its request through legal channels, Thailand is essentially responding cautiously through diplomatic procedures.”\nThe Czech embassy in Bangkok, Thailand’s foreign ministry and immigration authorities did not immediately respond to RFA’s requests for comment.\nKhaing Khaing Soe, a spokesperson for the office of Myanmar’s military-backed president, and Arakan Army spokesperson Khaing Thukha also did not respond to requests for comment.\nAung Myo, a former Myanmar military officer, said Thailand could seek assurances from Myanmar authorities over Kyaw Han’s treatment before agreeing to his handover.\n“When countries extradite individuals, some seek assurances, such as a commitment that the person will not be sentenced to death,” he told RFA Burmese. “Rather than simply handing him over, there could be negotiations. Ultimately, this is something Thailand has to consider and decide.”\nProtection against forced return\nThailand is not a party to the 1951 United Nations Refugee Convention but is a party to the U.N. Convention Against Torture, which prohibits countries from returning individuals to places where they face a substantial risk of torture.\nThe Arakan Civil Society Forum called on Thailand on Monday to handle Kyaw Han’s case transparently and in accordance with the law, and to grant him access to his family and independent legal counsel.\nKyaw Win, executive director of the Burma Human Rights Network (BHRN), said returning Kyaw Han to Myanmar would violate the international legal principle of non-refoulement, which protects individuals against forced return to countries where they face persecution or serious harm.\n“If a person’s life is in danger, they cannot be sent back to their home country,” he told RFA Burmese. “He has already been granted refugee status by the Czech Republic. In my view, Thailand cannot violate this principle.”\nThe National Human Rights Commission of Thailand on Monday called on the government to release Kyaw Han as soon as possible and refrain from returning him to Myanmar, citing concerns for his safety.\nThe commission cited Section 13 of Thailand’s Prevention and Suppression of Torture and Enforced Disappearance Act, enacted in 2022, which prohibits authorities from deporting or extraditing individuals to countries where they face a substantial risk of torture, inhumane treatment or enforced disappearance.\nEdited by Taejun Kang and Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/SHZP2H4KL5EFNA3YKETYEKW6ZU.jpg?auth=dd4e9f2c7e0353e8b31c19c8fe0b41b336b235c31c0026578f04c4357e8e1c64&smart=true&width=1500",
+      "publishedAt": "2026-12-08T22:05:35.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/myanmar/2026/12/08/thailand-myanmar-arakan-army-leader/"
     }
   ]
 }
