@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T02:45:22.344Z",
-  "checkedAt": "2026-12-23T03:00:32.972Z",
+  "generatedAt": "2026-12-23T03:15:23.445Z",
+  "checkedAt": "2026-12-23T03:15:23.445Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -50,7 +50,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "news-gov-hk-top",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 8
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "d74f333ff6681d62",
+      "title": "Hang Seng shrugs off Wall Street tech slump",
+      "excerpt": "Local shares opened higher despite American lawmakers approving tighter restrictions on chip exports to China, a move which saw tech…",
+      "fullText": "Local shares opened higher despite American lawmakers approving tighter restrictions on chip exports to China, a move which saw tech stocks take a beating on Wall Street overnight as investors fret about new trade tensions between Washington and Beijing.\n\nThe Hang Seng Index gained 192 points, or 0.86 percent, to open at 22,422 on Wednesday.\n\nOn the mainland, however, stocks opened lower, with the benchmark Shanghai Composite Index down 0.29 percent while the Shenzhen Component Index opened 0.12 percent lower.\n\nIn Japan, equities fell for a second straight session in morning trade on Wednesday as an overnight rout in US semiconductor stocks weighed on the domestic sector.\n\nThe benchmark Nikkei 225 fell 0.89 percent to 60,472.\n\nThe broader Topix slipped 0.57 percent to 3,899.\n\nAlthough far off its record close of 72,366 reached in June, the Nikkei gauge is still on course for a 20 percent surge in 2026, driven largely by tech shares. (Agencies)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T03:08:29.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882562-20261223.htm"
+    },
     {
       "id": "2d340e06d1716606",
       "title": "Hollywood icon Clint Eastwood dies at 96",
@@ -1201,8 +1212,8 @@
       "fullText": "Netflix confirmed on Thursday it had won the US broadcasting rights for the next two Fifa World Cup tournaments in a deal reportedly worth up to US$4 billion.\n\nThe streaming giant said the deal covered English and Spanish-language US rights to both the 2030 and 2034 World Cups, with all 104 matches from each tournament broadcast live.\n\nNews of the agreement first emerged last Friday, with US reports saying Netflix was paying between US$3.5 to US$4 billion for the rights.\n\nIt followed a bidding war with US broadcaster Fox, who held the rights for both the 2022 and 2026 World Cups.\n\nFox has expressed dismay at losing out to Netflix, saying the deal would result in the World Cup being hidden \"behind an exclusive paywall.\"\n\nNetflix, which already has the US rights to the next two editions of the Fifa Women's World Cup, said Thursday it plans to make the tournament broadcasts freely available for watch parties in \"tens of thousands of bars, restaurants, and other local venues across the United States.\"\n\n\"These initiatives will give fans even more ways to watch matches together, cheer on their favourite teams and share in the excitement,\" the company said in a statement.\n\nMatches would be available across all of the platform's different subscription tiers, the company added.\n\nThe 2030 World Cup will be co-hosted by Morocco, Portugal, and Spain, with three special matches celebrating the tournament's 100th anniversary in Argentina, Paraguay, and Uruguay. Saudi Arabia will host the 2034 tournament.\n\nConfirmation of the deal comes amid surging interest in soccer in the United States, where viewership of the 2026 World Cup on Fox jumped 116 percent compared with 2022.\n\nNearly 40 million viewers, a record, watched this year's final between Spain and Argentina in July.\n\nLike other streaming platforms, Netflix is increasingly involved in live sports broadcasting, striking deals with the National Football League (NFL) and the leading professional wrestling company WWE. (AFP)\n\nEdited by Tony Sabine",
       "imageUrl": null,
       "publishedAt": "2026-12-18T03:19:11.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
+      "source": "RTHK English — Sport",
+      "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881982-20261218.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/12/04/north-korea-samjiyon-satellite-imagery/"
-    },
-    {
-      "id": "c6d7375f097992af",
-      "title": "‘Study in HK’ drive eyes top talent",
-      "excerpt": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to…",
-      "fullText": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to develop the city into an international education hub.\n\n“Apart from advancing the development of the Northern Metropolis University Town to create fresh space for international academic and research collaboration, we are adopting a multipronged approach in building the city as a magnet for international talent of high calibre by stepping up both the scale and reach of our ‘Study in Hong Kong’ initiatives,” Ms Choi said at the event.\n\nHeld ahead of the Yidan Prize Awards Ceremony on the same day, the reception preceded an event that has celebrated leading contributors to educational research and development since its inception. Ms Choi said hosting the ceremony in Hong Kong caps a year of major international education gatherings that have drawn global attention and strengthened the city’s voice in international education dialogue.\n\nShe highlighted that under the Chief Executive’s 2026 Policy Address, the annual quota for the Belt & Road Scholarship will increase to 200 places to attract more outstanding talent to Hong Kong. Ms Choi said expanding the quota will open the city’s doors to even more top students, ensuring they can thrive in an open, diverse and supportive environment.\n\nShe added that the Government is tapping into the scholarship’s growing global alumni network so graduates returning home can serve as lifelong ambassadors, encouraging peers to study or conduct research in Hong Kong.\n\nThe reception also featured a panel discussion in which Belt & Road Scholarship Student Ambassadors shared their experiences of studying in the city.\n\nSince its launch in the 2016-17 academic year, the scholarship has supported more than 980 students from 58 Belt & Road countries and regions up to the 2026-27 academic year. All awardees receive full tuition coverage for full-time, publicly funded university studies in Hong Kong.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119/images/20261205220955013.jpeg",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
     }
   ]
 }
