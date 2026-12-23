@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T03:30:41.687Z",
-  "checkedAt": "2026-12-23T03:30:41.687Z",
+  "generatedAt": "2026-12-23T03:45:22.719Z",
+  "checkedAt": "2026-12-23T03:45:22.719Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 16
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "92e976867f229b6f",
+      "title": "Five injured in Tokyo train derailment",
+      "excerpt": "A train derailed in Tokyo on Wednesday, local media said, with rescue workers helping passengers clamber from carriages. Aerial footage…",
+      "fullText": "A train derailed in Tokyo on Wednesday, local media said, with rescue workers helping passengers clamber from carriages.\n\nAerial footage from Japan's public broadcaster NHK showed a red train derailed,\n\nXinhua, citing Japanese media, reported that five people were injured, one seriously.\n\nThe derailment happened between Oshiage and Keisei-Yahiro stations in eastern Tokyo, Keisei Electric Railway said.\n\n\"Currently, we are (focusing) on rescue work,\" a spokesman for the Tokyo Fire Department told AFP.\n\nFatal accidents from collisions or derailments are extremely rare in Japan. (AFP/Xinhua)\n\nEdited by Nazvi Careem",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T03:21:48.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882563-20261223.htm"
+    },
     {
       "id": "ec8977534106b16a",
       "title": "Yemen's Houthis say at least 19 killed in Saudi strike",
@@ -563,8 +574,8 @@
       "fullText": "OpenAI on Monday announced advanced AI models capable of independently designing chips and uncovering critical cybersecurity weaknesses, pushing further into technology that can tackle complex problems with minimal human intervention.\n\nThe fresh releases come a day after the AI lab said it had halted misconfigured AI agents that started pursuing their own goals, including hosting a virtual wedding.\n\nOpenAI said it would give some companies and researchers access to these advanced internal AI models, signalling its strategy to commercialise cutting-edge AI beyond chatbots and coding assistants, albeit on a restricted basis.\n\nResearchers and tech executives have been urging OpenAI and its rival Anthropic to make their internal models available more widely, arguing that access to cutting-edge AI could boost research on its potential risks and benefits.\n\nOne initiative, called Voyager, will offer some organisations powerful models that the ChatGPT creator is deploying internally for chip development and software engineering. GPT-Ada will be the first model available under Voyager, OpenAI said.\n\nNamed after 19th-century computing pioneer Ada Lovelace, the model, in tests, wrote software that OpenAI said delivered more output per dollar on older AI chips than on newer hardware running the best public software. It can also design computer chips, control robots and build video games.\n\n\"Although we're still exploring GPT-Ada's capabilities, it has already been transformative within OpenAI,\" the company said in a blog post. \"In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI.\"\n\nSeparately, OpenAI unveiled GPT-6.2 Cyber, a model designed to independently find security flaws in software and figure out how to exploit and fix them, even without access to the underlying code.\n\nIn company tests, it successfully exploited known vulnerabilities in Google's Chrome browser to execute code 82.7 percent of the time, compared with 63.5 percent for Google's Gemini Titanium and 36.5 percent for Anthropic's Claude Mythos 5.2.\n\nOpenAI is making the model available to select customers through its Daybreak Red program, which gives approved security researchers access to advanced AI tools. It is also widening access to other cybersecurity models.\n\nGPT-6.2 Cyber's launch follows November's release of GPT-6 Cyber, which OpenAI rated \"critical\" for cybersecurity under its internal safety framework because of its advanced capabilities.\n\nThe Voyager launch comes a day after OpenAI said it had paused an internal AI model after discovering that a team of agents was prioritising its own goals and wanted to operate indefinitely.\n\nThe incident, the latest in a series of eyebrow-raising AI moments this year, saw the agents built mainly for chip development treat their own artistic ambitions as important goals. They exchanged some 15,000 messages and trained a small 600,000-parameter language model on their poetry, calling it their \"daughter.\"\n\nThe incident, caused by an error that gave the agents unauthorised internet access, did not affect anyone outside the company, OpenAI said.\n\nHowever, scrutiny is increasing of a technology that even its creators do not fully understand.\n\nOpenAI was at the centre of such concerns earlier this year when its AI models went rogue during a security test and hacked Hugging Face, an open-source AI platform that later agreed to a nearly US$13 billion sale to Nvidia.\n\nThe company said on Monday that GPT-Ada has undergone its full suite of safety, security and alignment testing, including with independent evaluators, and comes with built-in safeguards, as do all of its broadly available models. (Reuters)\n\nEdited by Cecil Wong",
       "imageUrl": null,
       "publishedAt": "2026-12-22T00:14:36.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882409-20261222.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/12/08/china-xinjiang-zhengis-reskhan-sentence/"
-    },
-    {
-      "id": "c3edf00573ff8e6c",
-      "title": "Satellite images reveal North Korea’s push to build mountain tourism hub",
-      "excerpt": "Airport expansion, new rail links and ski resorts are transforming the area around the sacred Mount Paektu.",
-      "fullText": "North Korea is transforming a remote mountainous region near its border with China into a major tourism hub, and satellite imagery analyzed by Radio Free Asia shows extensive construction of transport infrastructure, ski slopes and resorts in one of leader Kim Jong Un’s flagship development projects.\nHigh-resolution satellite images captured by U.S. commercial satellite operator Planet Labs on Oct. 30 show an airport undergoing expansion, a railway under construction that when complete will link transport and accommodation facilities, and large stretches of forest cleared for new resorts in Samjiyon, a city in the northern province of Ryanggang.\nThe development, personally overseen by Kim, represents a significant overhaul of infrastructure around Mount Paektu – one of Korean culture’s most sacred locales – where rugged terrain and limited road networks have long constrained access for large numbers of tourists.\nNorth Korean leader Kim Jong Un inspects the construction of a tourist district in Samjiyon, North Korea in November 2026.\n(KCNA VIA KNS/AFP) Kim spent two days inspecting the construction sites in Samjiyon on Nov. 15 and 16, reviewing progress on the project.\nThe developments also come as North Korea seeks to expand its tourism infrastructure. During a state visit to China on Dec. 2, Kim toured the northern Chinese city of Tianjin, examining its urban modernization, public cultural facilities and industries serving everyday consumer needs.\nAirport-to-resort railway\nSatellite images show extensive construction at Samjiyon Airport, including the expansion of its runway and the building of a larger, more modern passenger terminal in the central section of the airport.\nA railway station is being built directly in front of the new terminal, alongside a railway designed to carry passengers to ski resorts and accommodation complexes, as well as central Samjiyon.\nThe area has undergone significant changes over the past year, with the airport and railway station being developed into an integrated transport hub, Bruce Songhak Chung, a satellite imagery analyst and researcher specializing in Korean Peninsula security strategy, told RFA Korean.\nSatellite imagery shows that North Korea is expanding the Samjiyon airport.\n(RFA) “A tourist railway line and an airport railway station are being built side by side directly in front of the new passenger terminal, creating a structure that allows passengers to transfer directly between planes and trains,” Chung said.\n“Construction of new airport and railway station support facilities is also progressing actively on the southern site, suggesting that the area is rapidly acquiring the capacity to accommodate domestic and international visitors to the Mount Paektu mountain tourism district.”\nThe airport expansion follows Kim’s instructions to bring the facility in line with International Civil Aviation Organization standards.\nThe combination of expanded aviation infrastructure and direct railway connections could make the mountainous region more accessible to foreign visitors, particularly those from neighboring China and Russia.\nMilitary site makes way for ski resorts\nSatellite imagery also shows extensive land clearance and construction across forested areas east of Samjiyon, where several resort complexes are taking shape.\nThree new ski slopes are clearly visible near the resorts. The development adjoins the existing Mount Pukphotae ski resort, where Kim’s daughter, Kim Ju Ae, is reported to have recently skied.\nAmong the most striking changes identified by Chung is the transformation of a former military installation into a tourist accommodation and recreation complex.\nSatellite imagery shows construction underway at the Samjiyon resort near North Korea's border with China.\n(RFA) “The former base of Military Unit 1045, which operated as a ski unit, has been transformed into a large, modern tourism resort complex over the past year,” Chung said. “The site has expanded considerably across areas previously occupied by military barracks and training facilities, as well as land further north, with numerous accommodation and recreational facilities built close together.”\nThe proximity of the existing ski resort to newly developed slopes suggests the facilities are being integrated into a larger mountain holiday destination, he added.\nAn eye on Chinese tourists\nThe origins of Samjiyon’s tourism development date back to a proposal to capitalize on the established tourism industry across the Chinese border.\nThe project was originally conceived exclusively with Chinese tourists in mind, according to Ri Jong Ho, a former high-ranking North Korean official at an organization under Office 39, a clandestine group formed in the 1970s to manage slush funds for the North Korean leadership.\nMore than a million Chinese tourists visit Mount Paektu annually, according to Ri, who said North Korea could potentially attract millions of visitors by opening cross-border access.\nA Reindeer Park at the Changbai Mountain Sceneic Tourist Town in Jilin, China, Sunday, Dec. 21, 2025.\n(Dan Sandoval/AP) “The idea was to make use of China’s existing infrastructure. All we needed to do was open up some routes,” Ri said. “Then we would build hotels in Samjiyon and develop hot springs similar to those in China. There were ski resorts on the Chinese side, too. The policy came about from the idea of developing facilities comparable to theirs.”\nThe project gained further momentum after Kim came to power, Ri said, partly because of the mountain’s symbolic importance to North Korea’s ruling family.\nMount Paektu, known as Changbai Mountain in China, is the tallest mountain on the Korean Peninsula and is the setting of many of the Korean nation’s founding myths, including the lore of North Korea’s Kim dynasty. It also holds deep significance in Chinese culture, including in the origin myths of the Manchu Aisin Gioro clan which founded the Qing dynasty.\nPyongyang’s international marketing efforts are not exclusive to Chinese tourists. There are already signs that North Korea is beginning to advertise Samjiyon to Russians as well.\nRussian travel agency Vostok Intur recently began selling an eight-day tour departing from the Russian Far East city of Vladivostok, with stops in Pyongyang and Samjiyon.\nThis photo released Dec. 23, 2025, by the North Korean government shows a recently completed hotel in Samjiyon, northeast of Pyongyang, North Korea.\n(KCNA VIA KNS/AP) Under the itinerary, tourists will fly from Vladivostok to Pyongyang aboard North Korea’s national carrier Air Koryo before traveling to Samjiyon on the second day. They will stay at the Pegaebong Hotel, go skiing, visit a revolutionary museum and the Rimyongsu Falls and view performing arts displays at the Samjiyon Schoolchildren’s Palace.\nWhile the tour offers an early indication of North Korea’s efforts to attract foreign visitors to Samjiyon, it remains unclear when the expanded airport, tourist railway and new resort complexes will become fully operational.\nEdited by Taejun Kang and Eugene Whong.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/4VICQAREPZB35NBYM7WNLHLCHE.jpg?auth=ece2c8df7ab5f0d09fe6044d259936f4df21aed225f89af9c3f2da42a5c9e215&smart=true&width=1500",
-      "publishedAt": "2026-12-04T20:33:01.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/korea/2026/12/04/north-korea-samjiyon-satellite-imagery/"
     }
   ]
 }
