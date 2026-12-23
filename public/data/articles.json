@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T23:58:14.483Z",
-  "checkedAt": "2026-12-23T00:00:50.104Z",
+  "generatedAt": "2026-12-23T00:15:19.420Z",
+  "checkedAt": "2026-12-23T00:15:19.420Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "ad4e4652c2681c3d",
+      "title": "US airports brace for major holiday storm",
+      "excerpt": "US airlines promised on Tuesday to waive change fees across major travel markets through Christmas in anticipation of a winter…",
+      "fullText": "US airlines promised on Tuesday to waive change fees across major travel markets through Christmas in anticipation of a winter storm expected to hit much of the country.\n\nDelta's website described its action as a response to \"severe weather in Southeast and Midwest Regions,\" while American Airlines cited severe weather at its Dallas hub and throughout the North-east.\n\nUnited Airlines' online post referenced severe weather on the East Coast and thunderstorms in the South-eastern United States.\n\nForecasters have outlined a rough weather stretch beginning on Tuesday, when there will be a band of snow through the Central Plains area.\n\nA current advisory from the US National Weather Service forecasts heavy snow over the upper Midwest on Wednesday and excessive rainfall in the Gulf Coast through Wednesday morning leading to localised flooding.\n\nRain will move into the North-east and South-east by Wednesday night, leading to \"excessive rainfall\" over parts of the North-east and mid-Atlantic on Thursday, the NWS said.\n\nThe agency has faced questions after being caught off guard this week in the Pacific North-west where it had predicted only a one percent chance of snow in Seattle.\n\nInstead, the city saw an accumulation of about three inches of snow as part of a storm that also led to nearly 500 flight cancellations on Sunday and Monday and resulted in power outages affecting nearly 150,000 customers, according to local media.\n\nA Christmas storm would mark the second straight US holiday disrupted by weather after a bad winter storm led to the postponement of New York's Macy's parade for the first time in history.\n\nThe Thanksgiving storm led to the cancellation of some 400 flights and downed power for more than 900,000 homes and businesses. (AFP)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T23:52:52.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882517-20261223.htm"
+    },
     {
       "id": "21119947db543c44",
       "title": "Spanish Supreme Court confirms conviction of Rubiales",
@@ -577,17 +588,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882407-20261222.htm"
-    },
-    {
-      "id": "83cf951ed639600c",
-      "title": "Israeli shells hit UN warehouse in Gaza",
-      "excerpt": "At least three people including a child were killed when Israeli shells hit a UN aid centre sheltering displaced people…",
-      "fullText": "At least three people including a child were killed when Israeli shells hit a UN aid centre sheltering displaced people in Gaza, and three men were killed in a separate airstrike, Gaza authorities said on Monday, a day before Israel's new leader meets US President Donald Trump.\n\nAn Israeli military official said that the attack targeted two militants in the area and that its earlier airstrike in Gaza City that killed three men had also targeted a militant.\n\nUNRWA said that two shells hit one of its distribution centres in eastern Gaza City.\n\n\"The facility is currently non-operational, and no UNRWA staff were stationed there. We have received no reports of casualties among UNRWA staff in connection with the incident,\" an UNRWA spokesperson said.\n\nThe strikes took place a day before Israeli Prime Minister Gadi Eisenkot is scheduled to meet Trump in Florida.\n\nMore than 40 Palestinians have been killed in Gaza since Eisenkot took office, among them at least six children and three women. The Israeli military says the attacks targeted militants and has named at least 20 of the dead as Hamas men.\n\nEisenkot previewed his meeting with Trump by saying it will be \"very short and focused.\"\n\n\"We will act responsibly to advance the national and security interests of the State of Israel during a period full of risks, but alongside which there are also opportunities,\" Eisenkot told his cabinet.\n\nHe said \"the main issue on the agenda is Iran,\" reiterating his commitment to preventing Tehran from obtaining nuclear weapons and pointing to the US-Israeli campaign's successes, while noting that there were \"many steps that still need to be taken.\"\n\nEisenkot has also indicated he will move forward on a Gaza peace plan launched by Trump in October 2025.\n\nEisenkot on Monday met Trump's \"Board of Peace\", including former British prime minister Tony Blair.\n\nDuring the meeting, Eisenkot confirmed that his government would fully implement all agreements reached under his predecessor Benjamin Netanyahu, the board said.\n\nIt added that Eisenkot had made clear that if Hamas failed to comply, Israel would not accept the group remaining armed and would act to ensure its full disarmament.\n\nThe board did not specify how much time would be given to diplomatic efforts but said its teams would work closely with Israeli counterparts to finalise implementation plans in the coming weeks.\n\nEarlier on Monday, Eisenkot discussed Gaza in a phone call with Egyptian President Abdel Fattah al-Sisi, stressing the importance of demilitarising the territory and dismantling Hamas' capabilities, his office said.\n\nSisi called for the implementation of Trump's plan, including unhindered aid deliveries and reconstruction, the Egyptian presidency said. (Agencies)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T23:23:27.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882387-20261222.htm"
     },
     {
       "id": "7847d4a795a77731",
