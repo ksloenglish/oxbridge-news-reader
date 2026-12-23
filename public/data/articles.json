@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T12:30:30.124Z",
-  "checkedAt": "2026-12-23T13:00:28.515Z",
+  "generatedAt": "2026-12-23T13:15:21.401Z",
+  "checkedAt": "2026-12-23T13:15:21.401Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "d8fd1f254d2f0182",
+      "title": "Evening News on TV32 - Dec 23",
+      "excerpt": "Top stories for Wednesday, Dec 23, 2026 - Hong Kong's first astronaut Lai Ka-ying calls on young people to dream…",
+      "fullText": "Top stories for Wednesday, Dec 23, 2026\n\n- Hong Kong's first astronaut Lai Ka-ying calls on young people to dream big and work hard.\n\n- Officials propose bringing prize games with gambling elements, such as claw machines, under a licensing regime.\n\n- Hollywood icon Clint Eastwood dies at the age of 96.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T12:45:13.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882625-20261223.htm"
+    },
     {
       "id": "cba3a2b1a90c8d6b",
       "title": "Church leaders voice AI concerns in Christmas messages",
@@ -480,6 +491,17 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html"
     },
     {
+      "id": "b6379e54d4cf6691",
+      "title": "ID & passport kiosk services expand",
+      "excerpt": "The Immigration Department today announced that the service scope of the Personal Documentation Submission Kiosks (PDSKs) and Personal Documentation Collection…",
+      "fullText": "The Immigration Department today announced that the service scope of the Personal Documentation Submission Kiosks (PDSKs) and Personal Documentation Collection Kiosks (PDCKs) will be further expanded starting December 24, allowing more people to apply for and collect Hong Kong identity cards (HKICs) and travel documents using the self-service kiosks.\n\nThe kiosks are located at the Immigration Headquarters in Tseung Kwan O.\n\nStarting December 24, eligible individuals aged 11 or above may use the PDSKs to submit applications to replace a lost identity card, or to replace an identity card with a permanent identity card once their eligibility has been verified.\n\nThey may also use the PDSKs to apply to replace their latest Hong Kong Special Administrative Region passport if it has been lost or damaged.\n\nEffective the same day, a replacement service for the Hong Kong SAR Document of Identity for Visa Purposes (Doc/I) will be introduced at the PDSKs. Holders of a valid Doc/I, regardless of age, may also apply to replace an expiring Doc/I via the PDSKs without making an appointment.\n\nExcept for married individuals aged 16 to 17, travel document applicants under 18 must be accompanied by a consenting parent or legal guardian to complete the application procedures.\n\nStarting December 24, parents who hold a valid HKIC and submitted an application for their child aged 11 to 17 may collect the identity card on behalf of the child via the PDCKs.\n\nMoreover, the minimum age to collect Hong Kong SAR passports at the self-service kiosks will be lowered from 18 to 16. Self-service collection for Doc/Is will also be introduced at the PDCKs for applicants aged 16 or above.\n\nParents who hold a valid HKIC and submitted or consented to an application for a Hong Kong SAR passport or Doc/I for their child aged 11 to 17 may collect the relevant travel document on behalf of the child at the kiosks.\n\nCall 2824 6111 for enquiries.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_201049_250/images/20261223204455327.jpg",
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_201049_250.html"
+    },
+    {
       "id": "b9c2ed5a1a07df38",
       "title": "HK details Christmas traffic control",
       "excerpt": "To facilitate Christmas celebrations, Police today announced that special traffic arrangements will be implemented on Hong Kong Island and in…",
@@ -505,7 +527,7 @@
       "id": "d87d5bd84ce8f90c",
       "title": "Serbia factory blast death toll rises to 20",
       "excerpt": "The death toll from a blast at an explosives factory near Belgrade that devastated a small town has risen to…",
-      "fullText": "The death toll from a blast at an explosives factory near Belgrade that devastated a small town has risen to at least 20, Serbia's interior minister said on Tuesday.\n\nThe new toll came amid intense speculation over the cause of the December 12 pre-dawn explosions at the Prva Iskra factory at Baric.\n\nThe blast has placed Belgrade at the centre of tensions between Moscow and the West after the New York Times reported over the weekend that US intelligence believes Russia's military spy agency was responsible.\n\nRussia has dismissed the \"insinuations\" of its involvement, accusing Western media of an \"information attack\" on Russia-Serbia relations.\n\nCaretaker Interior Minister Ivica Dacic said the official death toll had risen from 16 to 20 following new reports.\n\n\"One person has since died in hospital, while the Institute of Forensic Medicine has confirmed three others as victims of the explosion,\" Dacic told private television channel K1.\n\nExperts have so far found that nearly 200 homes were completely destroyed and more than 2,200 buildings damaged.\n\nSome 100 civil engineers in more than 30 teams are still assessing buildings in Baric.\n\nSerbian authorities have yet to announce the cause of the blast. Prosecutors opened an investigation last week after the last fires were extinguished.\n\nSerbia has sought international help and EU judicial cooperation agency Eurojust organised a mission that arrived on Monday. The United States and Britain have also offered help.\n\nRussia said Monday it wanted to be involved in any international probe amid the arrival of the EU experts and the allegations made by the New York Times.\n\nDuring a surprise visit to Belgrade on Monday, Russia's Economic Development Minister Maxim Reshetnikov dismissed the \"insinuations\" of Moscow's involvement.\n\n\"We expect an objective investigation to be conducted to establish all the circumstances of what happened,\" Reshetnikov told a press conference. (AFP)\n\nEdited by Aaron Tam",
+      "fullText": "The death toll from a blast at an explosives factory near Belgrade that devastated a small town has risen to at least 20, Serbia's interior minister said on Tuesday.\n\nThe new toll came amid intense speculation over the cause of the December 12 pre-dawn explosions at the Prva Iskra factory at Baric.\n\nThe blast has placed Belgrade at the centre of tensions between Moscow and the West after the New York Times reported over the weekend that US intelligence believes Russia's military spy agency was responsible.\n\nRussia has dismissed the \"insinuations\" of its involvement, accusing Western media of an \"information attack\" on Russia-Serbia relations.\n\nCaretaker Interior Minister Ivica Dacic said the official death toll had risen from 16 to 20 following new reports.\n\n\"One person has since died in hospital, while the Institute of Forensic Medicine has confirmed three others as victims of the explosion,\" Dacic told private television channel K1.\n\nExperts have so far found that nearly 200 homes were completely destroyed and more than 2,200 buildings damaged.\n\nSome 100 civil engineers in more than 30 teams are still assessing buildings in Baric.\n\nSerbian authorities have yet to announce the cause of the blast. Prosecutors opened an investigation last week after the last fires were extinguished.\n\nSerbia has sought international help and EU judicial cooperation agency Eurojust organised a mission that arrived on Monday. The United States and Britain have also offered help.\n\nRussia said on Monday it wanted to be involved in any international probe amid the arrival of the EU experts and the allegations made by the New York Times.\n\nDuring a surprise visit to Belgrade on Monday, Russia's Economic Development Minister Maxim Reshetnikov dismissed the \"insinuations\" of Moscow's involvement.\n\n\"We expect an objective investigation to be conducted to establish all the circumstances of what happened,\" Reshetnikov told a press conference. (AFP)\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-22T14:42:50.000Z",
       "source": "RTHK English — World",
@@ -514,9 +536,9 @@
     },
     {
       "id": "2234c18390cf2b75",
-      "title": "Trump and Eisenkot to discuss Iran, Gaza, and Syria",
+      "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria",
       "excerpt": "US President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran…",
-      "fullText": "US President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza , Syria and Lebanon when the leaders meet face to face for the first time on Tuesday.\n\nEisenkot, who took office on December 10, is looking to get on solid footing with Trump during the sit-down at the president's Mar-a-Lago residence. The US leader had endorsed former Prime Minister Benjamin Netanyahu in Israel's October election but has said he's on the “same wavelength” with Eisenkot when it comes to their approach to Iran.\n\nEisenkot, who leads the centre-right Yashar party, said he expected Tuesday's meeting to be short and focused.\n\n“We will discuss aspects of Israel’s national security, regional relations, and the significance of joint action by the United States and Israel in order to advance our shared interests and strengthen the security of the State of Israel,” Eisenkot said before boarding the plane for Florida.\n\nThe prime minister has signaled a less hard-line tone than Netanyahu, a longtime ally of Trump who nevertheless at times frustrated the Republican president.\n\nStill, Trump plans to use the moment to get a better understanding of Eisenkot's vision – particularly on preventing Iran from obtaining a nuclear weapon – and to gauge the new Israeli government's willingness to accept Trump’s 20-point peace plan for Gaza, according to a White House official familiar with the administration's planning for the meeting. Netanyahu had delayed for months decisions on establishing a new governance mechanism in Gaza.\n\nTrump will also look to press Eisenkot on how he'll follow through on campaign promises to stabilize the Israeli-occupied West Bank, which has been on edge due to surging Israeli settler violence targeting Palestinians, said the White House official, who was not authorised to comment publicly and spoke on the condition of anonymity.\n\n“I think the optics will be good,” said David Schenker, a senior State Department official during Trump’s first term who is now with the Washington Institute for Near East Policy. “Trump is looking for a strong working relationship with Eisenkot and vice versa.” (AP)\n\nEdited by Aaron Tam",
+      "fullText": "US President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza, Syria and Lebanon when the leaders meet face to face for the first time on Tuesday.\n\nEisenkot, who took office on December 10, is looking to get on solid footing with Trump during the sit-down at the president's Mar-a-Lago residence. The US leader had endorsed former prime minister Benjamin Netanyahu in Israel's October election but has said he's on the “same wavelength” with Eisenkot when it comes to their approach to Iran.\n\nEisenkot, who leads the centre-right Yashar party, said he expected Tuesday's meeting to be short and focused.\n\n“We will discuss aspects of Israel’s national security, regional relations, and the significance of joint action by the United States and Israel in order to advance our shared interests and strengthen the security of the State of Israel,” Eisenkot said before boarding the plane for Florida.\n\nThe prime minister has signalled a less hard-line tone than Netanyahu, a longtime ally of Trump who nevertheless at times frustrated the Republican president.\n\nStill, Trump plans to use the moment to get a better understanding of Eisenkot's vision – particularly on preventing Iran from obtaining a nuclear weapon – and to gauge the new Israeli government's willingness to accept Trump’s 20-point peace plan for Gaza, according to a White House official familiar with the administration's planning for the meeting. Netanyahu had delayed for months decisions on establishing a new governance mechanism in Gaza.\n\nTrump will also look to press Eisenkot on how he'll follow through on campaign promises to stabilise the Israeli-occupied West Bank, which has been on edge due to surging Israeli settler violence targeting Palestinians, said the White House official, who was not authorised to comment publicly and spoke on the condition of anonymity.\n\n“I think the optics will be good,” said David Schenker, a senior State Department official during Trump’s first term who is now with the Washington Institute for Near East Policy. “Trump is looking for a strong working relationship with Eisenkot and vice versa.” (AP)\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-22T14:25:46.000Z",
       "source": "RTHK English — World",
@@ -896,17 +918,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882369-20261221.htm"
-    },
-    {
-      "id": "aed715eb4bd58eda",
-      "title": "Evening News on TV32 - Dec 21",
-      "excerpt": "Top stories for Monday, Dec 21, 2026 - President Xi Jinping says the central government fully affirms the work of…",
-      "fullText": "Top stories for Monday, Dec 21, 2026\n\n- President Xi Jinping says the central government fully affirms the work of Chief Executive John Lee and his administration.\n\n- A cold snap triggers concerns about a potential surge in seasonal flu infections.\n\n- Hong Kong Exchanges and Clearing says it's aware of a suspected cybersecurity incident.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T12:36:43.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882364-20261221.htm"
     },
     {
       "id": "f3d033906e884dba",
@@ -1380,17 +1391,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_114044_403.html"
-    },
-    {
-      "id": "c3de27ff1e5b8e74",
-      "title": "Research fund system breached",
-      "excerpt": "The Health Bureau today reported that a security incident occurred this month, involving the Research Fund Secretariat’s research project management…",
-      "fullText": "The Health Bureau today reported that a security incident occurred this month, involving the Research Fund Secretariat’s research project management system. The incident entailed unauthorised access being gained to personal data in around 5,000 accounts and to payment details for about 2,600 non-local reviewers.\n\nThe bureau said it took immediate actions on discovering the incident. This included engaging an external consultant to conduct comprehensive scanning, remediation and verification on the system. The system’s external services resumed on December 14 after the security threats were eliminated. No further system security incidents have been recorded since then.\n\nMaintained by an outsourced contractor, the system handles electronic documentation for projects funded by the Health & Medical Research Fund (HMRF), including grant applications, reviews and report submissions. Its users are mainly grant applicants and reviewers, most of these university researchers.\n\nThe external consultant submitted a report to the bureau yesterday, confirming that around 5,000 accounts were affected. The incident affected personal data stored in the system, mainly comprising names, office addresses, office email addresses, office telephone numbers and some personal mobile telephone numbers. It did not include identity card numbers.\n\nIn addition, payment information relating to around 2,600 non-local reviewers who reviewed HMRF grant applications/project reports was accessed without authorisation. Around 1,000 of these records contained bank account numbers.\n\nThe bureau has notified the affected individuals. As a precautionary measure, it is also making arrangements to notify all other system users, numbering around 27,000.\n\nThe bureau said that, upon detecting suspected unauthorised login activities on December 2, the secretariat immediately disconnected the system from the Internet to prevent further intrusion.\n\nIt reported the incident to the Digital Policy Office, the Security Bureau and the Hong Kong Police Force’s Cyber Security & Technology Crime Bureau (CSTCB) the same day, and notified the Office of the Privacy Commissioner for Personal Data (PCPD) the following day.\n\nAt the onset of the incident, the system's application logs indicated that only five accounts experienced unauthorised logins, and the secretariat notified the affected users the same day.\n\nOn December 4, the bureau engaged the external consultant to conduct comprehensive host scanning and log analysis, enact data clean-up and remediation procedures, verify the remediation results, and analyse the possibility of data leakage.\n\nThe bureau has implemented various security enhancement measures according to the external consultant’s recommendations. These include strengthening password management functions, enhancing security checks on user requests, and isolating administrator login access from the Internet.\n\nThe bureau reiterated that it attaches paramount importance to cybersecurity and personal data protection, and has conducted a comprehensive review of the incident to proactively strengthen monitoring and protective measures.\n\nIt said it will continue to co-operate fully with the CSTCB and the PCPD in their follow-up work.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_215102_774/images/20261218230259904.JPG",
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_215102_774.html"
     },
     {
       "id": "8d6377761e211270",
