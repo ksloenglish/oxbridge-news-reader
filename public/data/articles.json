@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T05:15:19.496Z",
-  "checkedAt": "2026-12-23T05:30:25.308Z",
+  "generatedAt": "2026-12-23T05:45:23.390Z",
+  "checkedAt": "2026-12-23T05:45:23.390Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -357,6 +357,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/laos/2026/12/22/sombath-somphone-laos-abduction-14-years/"
+    },
+    {
+      "id": "07736f31641d4be5",
+      "title": "10.4m festive travellers expected",
+      "excerpt": "The Immigration Department anticipates that around 10.38 million passengers, including both Hong Kong residents and visitors, will pass through the…",
+      "fullText": "The Immigration Department anticipates that around 10.38 million passengers, including both Hong Kong residents and visitors, will pass through the city’s sea, land and air control points during the upcoming Christmas and New Year festive periods.\n\nSharing the estimate today, the interdepartmental working group on festival arrangements, led by the Chief Secretary, clarified that the two holiday periods are from December 24 to 27, and December 31 to January 3.\n\nThe department, in consultation with the Shenzhen General Station of Exit & Entry Frontier Inspection and other Mainland authorities, anticipates that around 8.83 million passengers will pass through land boundary control points (BCPs).\n\nThe number of outbound and inbound passengers using land BCPs is expected to peak this coming Friday and Sunday, with around 769,000 passengers and 744,000 passengers on those days respectively.\n\nThe department expects passenger traffic at the Lo Wu Control Point, the Lok Ma Chau Spur Line Control Point and the Shenzhen Bay Control Point to be heavy, with a forecast daily average of about 230,000, 200,000 and 170,000 passengers at these three land crossings respectively.\n\nResidents and visitors can visit Easy Boundary , the Security Bureau’s one-stop information platform on immigration clearance. Data provided on the site includes average waiting times for passengers and private cars at land BCPs, and for the Hong Kong-Zhuhai-Macao Bridge cross-boundary shuttle bus.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_121216_480/images/20261223125830970.jpg",
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_121216_480.html"
     },
     {
       "id": "a0b3638c1152b55e",
@@ -1336,17 +1347,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_114044_403.html"
-    },
-    {
-      "id": "6fd56b6a6b3354ca",
-      "title": "Cyber-terror drill held",
-      "excerpt": "More than 100 information technology and cybersecurity personnel from over 30 government departments, public and private organisations took part in…",
-      "fullText": "More than 100 information technology and cybersecurity personnel from over 30 government departments, public and private organisations took part in a cyber counter-terrorism table-top exercise at Police Headquarters today.\n\nThe exercise was jointly held by the Inter-departmental Counter-Terrorism Unit and the Police Force’s Cyber Security & Technology Crime Bureau to enhance the preparedness and response capabilities of different sectors in the face of cyber-attacks.\n\nAddressing the exercise, Under Secretary for Security Michael Cheuk said that a series of cyber attacks had affected organisations around the world in recent months, with Hong Kong being no exception. The exercise was organised in response to these real and imminent threats.\n\nHe added that it was imperative to reinforce cybersecurity defences, continuously review and enhance cybersecurity capabilities, and harness collective wisdom and efforts to strengthen Hong Kong’s overall cybersecurity resilience.\n\nPart of a large-scale interdepartmental exercise codenamed “BRAVELIGHT”, the table-top exercise simulated various types of cyber-attacks on government departments and public and private organisations.\n\nIn addition to traditional cyber-attacks, the exercise covered scenarios involving AI and attacks targeting screen and projection systems.\n\nIt sought to enhance participants' cybersecurity knowledge, technical analysis and incident response capabilities, with a view to strengthening the cyber resilience of their organisations.\n\nFollowing the first “BRAVELIGHT” exercise, held last year, a second iteration began in November. It will cover four phases over a three-month period. A large-scale interdepartmental exercise will take place early next year.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_191009_172/images/20261218201309430.jpg",
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261218/20261218_191009_172.html"
     },
     {
       "id": "a66206211c958bae",
