@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T11:15:26.676Z",
-  "checkedAt": "2026-12-23T11:15:26.676Z",
+  "generatedAt": "2026-12-23T11:30:24.772Z",
+  "checkedAt": "2026-12-23T11:30:24.772Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 17
     },
     {
       "id": "rthk-world",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "cba3a2b1a90c8d6b",
+      "title": "Church leaders voice AI concerns in Christmas messages",
+      "excerpt": "Hong Kong’s religious leaders have raised concerns over the rapid advancement of artificial intelligence (AI) in their Christmas messages. The…",
+      "fullText": "Hong Kong’s religious leaders have raised concerns over the rapid advancement of artificial intelligence (AI) in their Christmas messages.\n\nThe leader of the local Catholic Church, Cardinal Stephen Chow, said powerful AI risks making human frailty seem undesirable, adding that education must stay human.\n\n\"AI does not have and cannot have enlightenment because it lacks consciousness. It cannot have experience, for it does not have a body. It can only draw on data from others' experiences to make algorithmic projections,\" he said.\n\n\"Therefore, experiential learning is human and more important than algorithmic learning. So, how can it replace human learning? Our senses are far richer than any algorithmic descriptions. Education must remain human so we can celebrate the magnificence of humanity with our young people. We must not let AI lord over humanity and our future.\"\n\nMeanwhile, the Archbishop of the Hong Kong Anglican Church, Andrew Chan, warned that AI could make it harder for people to know what to trust.\n\n\"Rapid technological and AI developments are reshaping our lives and livelihoods, testing what we can trust, while underlying social anxieties increasingly trap us in a constant cycle of helplessness, anxiety, and division,\" he said.\n\nThe archbishop noted that distrust and cruelty persist around the world, with nations locked in bitter conflict and innocent lives continuing to suffer.\n\nHe urged people to care for themselves, reach out in love to those in need and be a blessing for others.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T11:13:24.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882610-20261223.htm"
+    },
     {
       "id": "571c88267e70f9c1",
       "title": "Christmas Eve road closures in Central, Kowloon West",
@@ -882,8 +893,8 @@
       "fullText": "President Xi Jinping on Monday said the central government fully affirmed the work of Chief Executive John Lee and his administration, including hosting the Apec Finance Ministers' Meeting in October.\n\nXi met Lee in Beijing during the CE's annual duty visit to the capital.\n\nAt the meeting, the president called on Lee and the SAR government to continue to uphold the principle of patriots administering Hong Kong to better coordinate security and development, ensure the city’s stability and implement its five-year plan.\n\nHe urged the SAR to consolidate its traditional advantages and enhance new development momentum to contribute to the great rejuvenation of the Chinese nation.\n\nXi also said Lee had been leading the SAR government in implementing the “One Country, Two Systems” principle, safeguarding the nation’s sovereignty, security, and development interests, and upholding the executive-led governance system.\n\nThe SAR had held the Election Committee election, formulated the city’s first five-year plan, made efforts to resolve issues concerning the economy and people’s livelihoods and continuously improved its international competitiveness, he noted.\n\nLee, for his part, thanked Xi and the central government for supporting the SAR.\n\nHe said the SAR authorities had been upholding the “One Country, Two Systems” principle, the executive-led governance system and the principle of patriots administering Hong Kong.\n\nThe government also safeguarded national security while boosting economic development and reforms to improve people’s livelihoods, Lee said.\n\nThe CE added that Hong Kong formulated its first five-year blueprint in September to proactively align with the national 15th Five-Year Plan and turn development opportunities into concrete plans.\n\nThe meeting at the central government's headquarters in Zhongnanhai was also attended by Premier Li Qiang, director of the General Office of the CPC Central Committee Cai Qi and Vice Premier Ding Xuexiang.\n\nAlso in attendance were the Hong Kong and Macao Affairs Office’s director Xia Baolong and executive deputy director Xu Qifang, director of Beijing's liaison office in Hong Kong Zhou Ji, as well as the director of the Chief Executive's Office Carol Yip.\n_____________________________\nLast updated: 2026-12-21 HKT 18:48\n\nEdited by Tony Sabine",
       "imageUrl": null,
       "publishedAt": "2026-12-21T09:47:25.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882344-20261221.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/12/08/china-xinjiang-zhengis-reskhan-sentence/"
-    },
-    {
-      "id": "c3edf00573ff8e6c",
-      "title": "Satellite images reveal North Korea’s push to build mountain tourism hub",
-      "excerpt": "Airport expansion, new rail links and ski resorts are transforming the area around the sacred Mount Paektu.",
-      "fullText": "North Korea is transforming a remote mountainous region near its border with China into a major tourism hub, and satellite imagery analyzed by Radio Free Asia shows extensive construction of transport infrastructure, ski slopes and resorts in one of leader Kim Jong Un’s flagship development projects.\nHigh-resolution satellite images captured by U.S. commercial satellite operator Planet Labs on Oct. 30 show an airport undergoing expansion, a railway under construction that when complete will link transport and accommodation facilities, and large stretches of forest cleared for new resorts in Samjiyon, a city in the northern province of Ryanggang.\nThe development, personally overseen by Kim, represents a significant overhaul of infrastructure around Mount Paektu – one of Korean culture’s most sacred locales – where rugged terrain and limited road networks have long constrained access for large numbers of tourists.\nNorth Korean leader Kim Jong Un inspects the construction of a tourist district in Samjiyon, North Korea in November 2026.\n(KCNA VIA KNS/AFP) Kim spent two days inspecting the construction sites in Samjiyon on Nov. 15 and 16, reviewing progress on the project.\nThe developments also come as North Korea seeks to expand its tourism infrastructure. During a state visit to China on Dec. 2, Kim toured the northern Chinese city of Tianjin, examining its urban modernization, public cultural facilities and industries serving everyday consumer needs.\nAirport-to-resort railway\nSatellite images show extensive construction at Samjiyon Airport, including the expansion of its runway and the building of a larger, more modern passenger terminal in the central section of the airport.\nA railway station is being built directly in front of the new terminal, alongside a railway designed to carry passengers to ski resorts and accommodation complexes, as well as central Samjiyon.\nThe area has undergone significant changes over the past year, with the airport and railway station being developed into an integrated transport hub, Bruce Songhak Chung, a satellite imagery analyst and researcher specializing in Korean Peninsula security strategy, told RFA Korean.\nSatellite imagery shows that North Korea is expanding the Samjiyon airport.\n(RFA) “A tourist railway line and an airport railway station are being built side by side directly in front of the new passenger terminal, creating a structure that allows passengers to transfer directly between planes and trains,” Chung said.\n“Construction of new airport and railway station support facilities is also progressing actively on the southern site, suggesting that the area is rapidly acquiring the capacity to accommodate domestic and international visitors to the Mount Paektu mountain tourism district.”\nThe airport expansion follows Kim’s instructions to bring the facility in line with International Civil Aviation Organization standards.\nThe combination of expanded aviation infrastructure and direct railway connections could make the mountainous region more accessible to foreign visitors, particularly those from neighboring China and Russia.\nMilitary site makes way for ski resorts\nSatellite imagery also shows extensive land clearance and construction across forested areas east of Samjiyon, where several resort complexes are taking shape.\nThree new ski slopes are clearly visible near the resorts. The development adjoins the existing Mount Pukphotae ski resort, where Kim’s daughter, Kim Ju Ae, is reported to have recently skied.\nAmong the most striking changes identified by Chung is the transformation of a former military installation into a tourist accommodation and recreation complex.\nSatellite imagery shows construction underway at the Samjiyon resort near North Korea's border with China.\n(RFA) “The former base of Military Unit 1045, which operated as a ski unit, has been transformed into a large, modern tourism resort complex over the past year,” Chung said. “The site has expanded considerably across areas previously occupied by military barracks and training facilities, as well as land further north, with numerous accommodation and recreational facilities built close together.”\nThe proximity of the existing ski resort to newly developed slopes suggests the facilities are being integrated into a larger mountain holiday destination, he added.\nAn eye on Chinese tourists\nThe origins of Samjiyon’s tourism development date back to a proposal to capitalize on the established tourism industry across the Chinese border.\nThe project was originally conceived exclusively with Chinese tourists in mind, according to Ri Jong Ho, a former high-ranking North Korean official at an organization under Office 39, a clandestine group formed in the 1970s to manage slush funds for the North Korean leadership.\nMore than a million Chinese tourists visit Mount Paektu annually, according to Ri, who said North Korea could potentially attract millions of visitors by opening cross-border access.\nA Reindeer Park at the Changbai Mountain Sceneic Tourist Town in Jilin, China, Sunday, Dec. 21, 2025.\n(Dan Sandoval/AP) “The idea was to make use of China’s existing infrastructure. All we needed to do was open up some routes,” Ri said. “Then we would build hotels in Samjiyon and develop hot springs similar to those in China. There were ski resorts on the Chinese side, too. The policy came about from the idea of developing facilities comparable to theirs.”\nThe project gained further momentum after Kim came to power, Ri said, partly because of the mountain’s symbolic importance to North Korea’s ruling family.\nMount Paektu, known as Changbai Mountain in China, is the tallest mountain on the Korean Peninsula and is the setting of many of the Korean nation’s founding myths, including the lore of North Korea’s Kim dynasty. It also holds deep significance in Chinese culture, including in the origin myths of the Manchu Aisin Gioro clan which founded the Qing dynasty.\nPyongyang’s international marketing efforts are not exclusive to Chinese tourists. There are already signs that North Korea is beginning to advertise Samjiyon to Russians as well.\nRussian travel agency Vostok Intur recently began selling an eight-day tour departing from the Russian Far East city of Vladivostok, with stops in Pyongyang and Samjiyon.\nThis photo released Dec. 23, 2025, by the North Korean government shows a recently completed hotel in Samjiyon, northeast of Pyongyang, North Korea.\n(KCNA VIA KNS/AP) Under the itinerary, tourists will fly from Vladivostok to Pyongyang aboard North Korea’s national carrier Air Koryo before traveling to Samjiyon on the second day. They will stay at the Pegaebong Hotel, go skiing, visit a revolutionary museum and the Rimyongsu Falls and view performing arts displays at the Samjiyon Schoolchildren’s Palace.\nWhile the tour offers an early indication of North Korea’s efforts to attract foreign visitors to Samjiyon, it remains unclear when the expanded airport, tourist railway and new resort complexes will become fully operational.\nEdited by Taejun Kang and Eugene Whong.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/4VICQAREPZB35NBYM7WNLHLCHE.jpg?auth=ece2c8df7ab5f0d09fe6044d259936f4df21aed225f89af9c3f2da42a5c9e215&smart=true&width=1500",
-      "publishedAt": "2026-12-04T20:33:01.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/korea/2026/12/04/north-korea-samjiyon-satellite-imagery/"
     }
   ]
 }
