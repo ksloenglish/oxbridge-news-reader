@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T03:45:22.719Z",
-  "checkedAt": "2026-12-23T04:15:17.326Z",
+  "generatedAt": "2026-12-23T04:30:22.557Z",
+  "checkedAt": "2026-12-23T04:30:22.557Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "bf2298134eb2ab8e",
+      "title": "Unregistered weight-loss injections seized in Tuen Mun",
+      "excerpt": "Health officials have seized a range of suspected unregistered pharmaceutical products from a pharmacy in Tuen Mun after carrying out…",
+      "fullText": "Health officials have seized a range of suspected unregistered pharmaceutical products from a pharmacy in Tuen Mun after carrying out a surprise inspection on Tuesday.\n\nThe haul included 28 vials of tirzepatide-based anti-obesity injections, which were being kept in a refrigerator used to store Chinese herbal medicines.\n\nOfficers also found 20 boxes of oral isotretinoin and 88 boxes of topical products containing ketoprofen or methyl salicylate.\n\nTirzepatide is prescribed for obesity and can cause hair loss, nausea and diarrhoea.\n\nOral isotretinoin is used for severe acne; its common side effects include dry, scaly and red skin, conjunctivitis, a dry sore mouth, visual disturbance, thinning hair and mood changes.\n\nTopical ketoprofen, meanwhile, is used to ease localised pain and inflammation in muscles, tendons and joints, and may cause redness and itching at the application site.\n\nUnder the Pharmacy and Poisons Ordinance, all three substances are classified as Part 1 poisons.\n\nThe inspection found that some of the products seized were not kept in locked receptacles, as the ordinance requires.\n\nProducts containing these medicines should be used under a doctor’s direction and supplied only under the supervision of a registered pharmacist and on a doctor’s prescription.\n\nThe Department of Health said the seized products carried labels only in Japanese or English, with no Chinese, and lacked a Hong Kong pharmaceutical registration number.\n\nEdited by Altis Wong\n\nThe department warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T04:12:12.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882565-20261223.htm"
+    },
     {
       "id": "92e976867f229b6f",
       "title": "Five injured in Tokyo train derailment",
@@ -907,17 +918,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882268-20261221.htm"
-    },
-    {
-      "id": "4babbcc295300fd6",
-      "title": "Frost warning as temperatures plunge again",
-      "excerpt": "Temperatures plunged again overnight across Hong Kong, with the mercury falling to 2.3 degrees Celsius at Tate's Cairn and 2.5…",
-      "fullText": "Temperatures plunged again overnight across Hong Kong, with the mercury falling to 2.3 degrees Celsius at Tate's Cairn and 2.5 degrees at Ngong Ping.\n\nThe Hong Kong Observatory warned the intense winter monsoon could even bring frost over inland areas of the New Territories, as well as icy conditions on high ground.\n\nClear skies over Hong Kong also meant more efficient cooling, it added, with temperatures falling to 7 degrees or below over parts of the New Territories.\n\nAt the Observatory, the mercury fell to 9.5 degrees early on Monday morning – the lowest so far this winter.\n\nIt urged members of the public to keep warm and take care of the elderly and people with chronic medical conditions.\n\nThe weather will remain cool in the morning for the Winter Solstice on Tuesday, though temperatures are forecast to rise during the day on Wednesday and Christmas Eve, before falling again on Christmas Day.\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T22:48:58.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882261-20261221.htm"
     },
     {
       "id": "445220ace6a283ed",
