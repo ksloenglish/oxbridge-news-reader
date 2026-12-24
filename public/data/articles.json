@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T10:00:32.742Z",
-  "checkedAt": "2026-12-24T10:30:28.394Z",
+  "generatedAt": "2026-12-24T10:45:28.694Z",
+  "checkedAt": "2026-12-24T10:45:28.694Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -423,6 +423,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261224/20261224_110537_841.html"
+    },
+    {
+      "id": "8e0bde8d605ca067",
+      "title": "6 Northern Metropolis laws published",
+      "excerpt": "The Government today published in the Gazette six pieces of subsidiary legislation made under the Northern Metropolis Development Ordinance, aiming…",
+      "fullText": "The Government today published in the Gazette six pieces of subsidiary legislation made under the Northern Metropolis Development Ordinance, aiming to expedite development and help enterprises establish a presence in the area.\n\nThe subsidiary legislation covers town planning, land compensation, building works approvals, noise control and the facilitation of cross-boundary personnel flows for the Loop.\n\nThey are the Northern Metropolis Development Ordinance (Commencement) Notice, the Northern Metropolis Development (Town Planning) Regulation, the Northern Metropolis Development (Compensation for Land Resumption) Regulation, the Northern Metropolis Development (Specification of Works and Circumstances) Notice, the Northern Metropolis Development (Noise Control) Regulation and the Northern Metropolis Development (Movement of Persons) (Hong Kong-Shenzhen Innovation & Technology Park) Regulation.\n\nAll six items will be tabled at the Legislative Council on January 6, 2027. Upon completion of the legislative procedures, the first five are proposed to commence on March 22, 2027, while the subsidiary legislation regarding the movement of persons will come into operation on a day to be appointed by the Secretary for Innovation, Technology & Industry by notice published in the Gazette to tie in with the actual arrangements of the Hong Kong-Shenzhen Innovation & Technology Park.\n\nTo dovetail with the implementation of the Northern Metropolis Development (Noise Control) Regulation, the Environment & Ecology Bureau also gazetted the Technical Memorandum on Noise from Specified Northern Metropolis Construction Work today. It will be tabled at the Legislative Council on January 6, 2027, and is proposed to take effect on March 22, 2027.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261224/20261224_173255_886/images/20261224181531082.jpg",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261224/20261224_173255_886.html"
     },
     {
       "id": "aba0c5e1f66f5aff",
@@ -1193,17 +1204,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261221/20261221_181214_937.html"
-    },
-    {
-      "id": "c9ef9891f5517def",
-      "title": "UN internship applications open",
-      "excerpt": "The Home & Youth Affairs Bureau (HYAB) today launched a new round of the HYAB - United Nations Volunteer Internship…",
-      "fullText": "The Home & Youth Affairs Bureau (HYAB) today launched a new round of the HYAB - United Nations Volunteer Internship Programme and invited local undergraduate students to apply.\n\nThe programme provides students with valuable six-month volunteer internships within various United Nations (UN) overseas field units.\n\nInterns will develop their personal skills and gain insights into global issues while contributing to the international community as Chinese youth volunteers.\n\nThe new round will offer a total of 20 internship placements at different UN agencies located across the Belt & Road region. Postings include Kazakhstan, Laos, Nepal, Thailand, Uzbekistan and Vietnam.\n\nRunning from July to December next year, the internships will cover specific areas such as health and education, the environment and innovation management.\n\nApplicants should be full-time undergraduate students at local universities.\n\nThe bureau will provide full funding, including round-trip air tickets and monthly living allowances, and offer suitable pre-departure training for participants in collaboration with the Agency for Volunteer Service.\n\nThe application deadline is noon on January 22.\n\nClick here for details.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261221/20261221_152854_664/images/20261221162227074.jpg",
-      "publishedAt": "2026-12-20T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261221/20261221_152854_664.html"
     },
     {
       "id": "fe86459d9b11cc94",
