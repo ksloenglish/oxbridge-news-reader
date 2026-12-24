@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T13:30:26.100Z",
-  "checkedAt": "2026-12-24T13:30:26.100Z",
+  "generatedAt": "2026-12-24T13:45:22.057Z",
+  "checkedAt": "2026-12-24T13:45:22.057Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "25148c63dff6277f",
+      "title": "Dutch court sees Meta glasses as eyesore",
+      "excerpt": "A Dutch court on Thursday ordered an immediate ban on the sale Meta glasses in the Netherlands, saying the use…",
+      "fullText": "A Dutch court on Thursday ordered an immediate ban on the sale Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.\n\nMeta said it fundamentally disagreed with the findings and would appeal.\n\nMeta Ray-Bans, smart glasses that were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7 million of the AI-powered devices being sold last year. Meta also makes smart glasses in partnership with Oakley.\n\nIn a written summary of its findings in the case brought by Dutch privacy and consumer groups, the Amsterdam court said that it is “sufficiently plausible that the glasses are also used to record others unnoticed and that the glasses can thereby lead to large-scale and structural unlawful infringement of personal privacy”.\n\nIt added that the choice of some people to wear Meta glasses means that others must consider the possibility “that any normal-looking pair of glasses might be Meta glasses”.\n\nThe court said that means “people can no longer be themselves without inhibition. The spontaneity that is central to protecting personal privacy is thereby struck at its core.”\n\nThe ruling banned Meta from selling the glasses in the Netherlands and also ordered it not to “process or use recordings of individuals residing in the Netherlands for the purpose of training AI models”.\n\nIf Meta fails to comply, it faces fines of 100,000 euros (US$107,000) per day, starting January 18, up to a maximum of 10 million euros (US$10.7 million).\n\nRobbert Hoving, executive director at Offlimits, one of the groups that brought the case, called the ruling “fantastic news for all of us. The court makes it very clear that tech companies are not above the law.\"\n\nIn a reaction emailed to The Associated Press, Meta vowed to appeal, saying the court's findings were “based on an incorrect assessment of how our products and privacy protections work”.\n\nIt added that the glasses “were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations”, including the European Union's General Data Protection Regulation.\n\nMeta, the company behind Facebook, WhatsApp and Instagram, says it encourages respect for privacy and advises customers on how to use the glasses responsibly.\n\nMeta's CEO Mark Zuckerberg believes that wearables such as glasses will eventually replace smartphones as the primary way people interact with technology.\n\nAt the company's annual Connect conference in September, Meta unveiled updates to its smart glasses and virtual reality goggles, which let people control their interfaces using their voice, eyes and hand and finger movements.\n\nIn October, Norway’s government proposed that the nation’s parliament enact a temporary ban on Meta’s glasses in places like healthcare facilities, or fitness centres with changing rooms and showers. A major focus for Norwegian authorities is spaces where children gather – such as schools, kindergartens, playgrounds and youth clubs.\n\nThe government, however, noted that it was not proposing a total ban such as the one imposed by the Dutch court and said such devices should still be allowed in some places and for private use.\n\nHans Anders, a prominent eyewear retailer in the Netherlands, suspended sales of the Ray-Ban Meta glasses earlier this year, well before Thursday's ruling.\n\n“This decision follows the ongoing public and political debate surrounding smart glasses and the questions being raised about the conditions under which this technology can be used,” Hans Anders said in a statement. (AP)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T13:34:19.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882760-20261224.htm"
+    },
     {
       "id": "61fcd4ec9b0ffe48",
       "title": "Russia-Ukraine truce appears to hold",
@@ -709,17 +720,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882562-20261223.htm"
-    },
-    {
-      "id": "2d340e06d1716606",
-      "title": "Hollywood icon Clint Eastwood dies at 96",
-      "excerpt": "Iconic tough-guy Hollywood actor and director Clint Eastwood has died at the age of 96. The lean, laconic film giant…",
-      "fullText": "Iconic tough-guy Hollywood actor and director Clint Eastwood has died at the age of 96.\n\nThe lean, laconic film giant evolved from playing such legendary outsiders as the rule-breaking lawman “Dirty” Harry Callahan to an Oscar-winning run as the director of \"Unforgiven,” \"Million Dollar Baby” and other anguished portraits of a violent and unfathomable world.\n\nEastwood's death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement.\n\nIt said the actor died on his ranch in Carmel, California, the seaside town where he once served as mayor.\n\nA television actor in the 1950s, a movie star since the 1960s, Eastwood was among an elite group who left indelible legacies on both sides of the camera.\n\nAs a performer, Eastwood was heir to John Wayne as the embodiment of charismatic ruggedness, muttered straight talk and frontier justice.\n\nAs a filmmaker, he mastered an understated, thoughtful style that appealed to actors, critics and audiences and served him well whether the setting was the Old West (“Unforgiven”), the streets of Boston (“Mystic River”) or the island of Iwo Jima (“Flags of Our Fathers”). (AP)\n\nEdited by Altis Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T02:33:34.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882555-20261223.htm"
     },
     {
       "id": "8a0dde4967e9b51a",
