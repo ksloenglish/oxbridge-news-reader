@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T07:15:38.233Z",
-  "checkedAt": "2026-12-24T07:30:25.554Z",
+  "generatedAt": "2026-12-24T07:45:20.109Z",
+  "checkedAt": "2026-12-24T07:45:20.109Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "rthk-world",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 14
     },
     {
       "id": "rthk-sport",
@@ -95,6 +95,17 @@
   ],
   "articles": [
     {
+      "id": "a3828774ab47c560",
+      "title": "HKJC rescues horses stranded in riding school closure",
+      "excerpt": "The Hong Kong Jockey Club said on Thursday it would step in to safeguard the welfare of Elmo (Ah Mo)…",
+      "fullText": "The Hong Kong Jockey Club said on Thursday it would step in to safeguard the welfare of Elmo (Ah Mo) and Doodle, two horses still left stranded as a result of the International Riding Centre going out of business, despite neither being former racehorses.\n\nThe club said it has been closely monitoring the situation since being notified of the closure of the privately operated riding school, taken in several of its horses and ponies, providing veterinary assistance and actively working with \"relevant parties\" to secure suitable arrangements for the horses.\n\nOwners and the centre operator should be responsible for making appropriate arrangements for the horses, it stressed, while pointing out that options that it had proposed for the future care of the remaining horses had been declined by the school's operator.\n\nGiven the urgency of the situation, the club has decided to take ownership of Doodle and provide temporary accommodation and appropriate care for Elmo, while his new owner secures long-term stabling arrangements.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T07:24:24.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882702-20261224.htm"
+    },
+    {
       "id": "cac293b376bf9317",
       "title": "21 injured in Singapore expressway rampage",
       "excerpt": "Singapore police fatally shot a driver who ploughed his employer's empty bus into multiple vehicles on expressways across the city-state…",
@@ -112,8 +123,8 @@
       "fullText": "China and the United States have agreed to extend their trade truce by six months to July 2027.\n\nThe Commerce Ministry said on Thursday that the Kuala Lumpur economic and trade arrangement will be extended to July 10.\n\nUnder the strategic guidance of the important consensus reached by the two heads of state at their meeting in Miami earlier this month, the economic and trade teams of the two sides agreed on the extension through consultations, the ministry said.\n\nThe two sides will continue to maintain constructive communication through the China-US economic and trade consultation mechanism and jointly promote the steady development of bilateral economic and trade relations, it added.\n\nIn a statement, a ministry spokesperson said the extension meets the expectations of the two peoples and will inject greater certainty and stability into China-US economic and trade cooperation and the world economy.\n\nIt also fully demonstrates that, in the spirit of equality, respect and mutual benefit, the two sides can constructively manage differences and find solutions to problems through dialogue and cooperation, the spokesperson added.\n\nThe trade truce was due to expire on January 10. (Agencies)\n_____________________________\nLast updated: 2026-12-24 HKT 15:04\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-24T04:57:25.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882707-20261224.htm"
     },
     {
@@ -186,7 +197,7 @@
       "id": "ae99c6ed41856292",
       "title": "Claw machine licensing plan balanced: lawmaker",
       "excerpt": "Bringing claw machine and pachinko-style shops under a licensing regime is a key step that will lay out rules for…",
-      "fullText": "Bringing claw machine and pachinko-style shops under a licensing regime is a key step that will lay out rules for businesses and consumers, and give users a way to report problems, lawmaker Bill Tang said on Thursday.\n\nTang, who's the chairman of the Legislative Council's home affairs, culture and sports panel, said the government's proposed amendment represents a balanced plan.\n\n\"Bringing them under regulation, with rules, a contact and a reporting channel – this is already a very key step,\" he said.\n\n\"The plan is relatively balanced – not to make this game disappear from Hong Kong, but simply to bring it under regulation.\"\n\nTang said gambling elements were found in some machines.\n\n\"Some even stated the odds, like payout rates, and there were dice, and cash too,\" he said, \"these things should not have appeared.\"\n\nHe added that the licensing regime is expected to encourage the industry to be more cautious.\n\nIt could also lead to a slight decrease in the number of such shops as operators reassess whether the machines bring real footfall and income under compliance requirements.\n\n\"I think it'll lead to a bit of a reshuffle, they'll have to rethink the layout. So, in my opinion, it's bound to lead to a slight reduction in numbers,\" he said.\n\nEdited by Aaron Tam",
+      "fullText": "Bringing claw machine and pachinko-style shops under a licensing regime is a key step that will lay out rules for businesses and consumers, and give users a way to report problems, lawmaker Bill Tang said on Thursday.\n\nTang, who's the chairman of the Legislative Council's home affairs, culture and sports panel, said the government's proposed amendment represents a balanced plan.\n\n\"Bringing them under regulation, with rules, a contact and a reporting channel – this is already a very key step,\" he said.\n\n\"The plan is relatively balanced – not to make this game disappear from Hong Kong, but simply to bring it under regulation.\"\n\nTang said gambling elements were found in some machines.\n\n\"Some even stated the odds, like payout rates, and there were dice, and cash too,\" he said. \"These things should not have appeared.\"\n\nHe added that the licensing regime is expected to encourage the industry to be more cautious.\n\nIt could also lead to a slight decrease in the number of such shops as operators reassess whether the machines bring real footfall and income under compliance requirements.\n\n\"I think it'll lead to a bit of a reshuffle, they'll have to rethink the layout. So, in my opinion, it's bound to lead to a slight reduction in numbers,\" he said.\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-24T03:02:36.000Z",
       "source": "RTHK English — Local",
@@ -885,17 +896,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882463-20261222.htm"
-    },
-    {
-      "id": "e06fe966673bf662",
-      "title": "Winter solstice warms up business at wet market",
-      "excerpt": "Wet-market stalls have seen an uptick in business with people shopping around for family meals to celebrate the winter solstice…",
-      "fullText": "Wet-market stalls have seen an uptick in business with people shopping around for family meals to celebrate the winter solstice.\n\nAt Kowloon City Market, a person managing a vegetable stall said vegetable prices had risen due to the recent cold.\n\nShe said business was up by 10 to 20 percent on Tuesday but not as good as the winter solstice in previous years.\n\nMore people, she added, were opting to dine out instead of cooking by themselves.\n\nA person in charge of a poultry stall also said she noticed that business had risen slightly by 10 percent.\n\n“Things are different now – fewer people are ordering chicken,” she said.\n\n“With Christmas approaching, people are taking their children out to play and take photos,\" she added. \"It’s completely different now.”\n\nSome people are set on hot pot at home for the family meal even though things have warmed up since the big chill on Monday.\n\nOne such person said he planned to spend around HK$1,000 on hot-pot ingredients for a family meal of around 10 people.\n\nAnother, a woman, said she spent more than HK$3,000, buying beef and seafood for her gathering.\n\nThe first vice chairman of the Institute of Dining Professionals, Chris Chung, said the catering sector saw a slight business bump of one to two percent, which was similar to last year.\n\nHowever, he noted people were more willing to dine out this year.\n\nChung added he expects a five to eight percent rise in business on New Year’s Eve.\n_____________________________\nLast updated: 2026-12-22 HKT 17:23\n\nEdited by Altis Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T07:01:46.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882449-20261222.htm"
     },
     {
       "id": "cd70a03e1cf73e23",
