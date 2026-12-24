@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T09:15:20.712Z",
-  "checkedAt": "2026-12-24T09:15:20.712Z",
+  "generatedAt": "2026-12-24T09:30:25.788Z",
+  "checkedAt": "2026-12-24T09:30:25.788Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -95,6 +95,17 @@
   ],
   "articles": [
     {
+      "id": "ab3fd921cdb6fe3c",
+      "title": "'US chip legislation disrupts global trade order'",
+      "excerpt": "China on Thursday urged the United States not to implement new legislation to tighten export controls on chips crucial to…",
+      "fullText": "China on Thursday urged the United States not to implement new legislation to tighten export controls on chips crucial to artificial intelligence, saying it \"severely damages\" relations and repeating threats of countermeasures.\n\n\"The legislation in question represents a serious deviation from the important consensus reached by the two heads of state and the arrangements made during bilateral economic and trade consultations, and it severely damages the relationship between the two countries,\" Foreign Ministry spokesman Guo Jiakun said in a regular news briefing.\n\n\"If implemented, it would gravely disrupt the international economic and trade order, deal a major blow to the stability of global semiconductor production and supply chains, and significantly hinder the positive and constructive development of international cooperation in artificial intelligence.\n\n\"Such actions, which run against the tide of the times, harm others and oneself, and are deeply unpopular.\"\n\nUS President Donald Trump can choose to veto the legislation passed by lawmakers on Monday, which has also alarmed Washington's allies, including the European Union.\n\nBeijing's comments came after China and the US agreed to extend by six months until July 10 a truce in their trade war first agreed in 2025. (AFP)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T09:11:29.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882733-20261224.htm"
+    },
+    {
       "id": "3420b640444a9d4f",
       "title": "Ikea says delivery service hacking led to HK$1.5m scam",
       "excerpt": "Ikea confirmed on Thursday a data breach had occurred at a third-party logistic service provider, potentially affecting more than 16,000…",
@@ -109,7 +120,7 @@
       "id": "43574a4e0c232092",
       "title": "Cheer for HK, mainland markets after truce extension",
       "excerpt": "Mainland and Hong Kong stocks ended higher on Thursday as an extension of the trade truce between China and the…",
-      "fullText": "Mainland and Hong Kong stocks ended higher on Thursday as an extension of the trade truce between China and the US eased some tensions between the world's two largest economies.\n\nIn Hong Kong, the benchmark Hang Seng Index ended trading for the day up 103 points, or 0.46 percent, at 22,697 on turnover of HK$93.4 billion.\n\nThe tech index rose 29 points, or 0.81 percent, to 3,621 while the China Enterprises Index closed 42 points, or 0.55 percent, higher at 7,748.\n\nOn the mainland, the Shanghai Composite Index inched up five points, or 0.14 percent, to end at 3,583 on turnover of 540.37 billion yuan.\n\nThe Shenzhen Component Index rose 40 points, or 0.39 percent, to 10,478 on turnover of 657.9 billion yuan while the ChiNext Index edged up 10 points, or 0.48 percent, to 2,238 on turnover of 297.55 billion yuan.\n\nChina and the United States had agreed to a six-month extension of their trade truce.\n\nIn Tokyo, the Nikkei snapped a two-day losing streak to end up 418 points, or 0.7 percent, at 60,615 amid substantial gains for Nissan Motor and Mitsubishi Motors on tie-up talks with Toyota and Honda as well as for AI-focused startup investor SoftBank Group. The broader Topix added 25 points, or 0.7 percent, to 3,925.\n\nIn Seoul, the Kospi climbed almost 23 points, or 0.44 percent, up to 5,246, putting its gains for the week at 1.86 percent, as index heavyweight chipmaker Samsung Electronics rose 1.6 percent, and tracking a rally in US tech shares. (Agencies)\n\nEdited by Aaron Tam",
+      "fullText": "Mainland and Hong Kong stocks ended higher on Thursday as an extension of the trade truce between China and the US eased some tensions between the world's two largest economies.\n\nIn Hong Kong, the benchmark Hang Seng Index ended a half-day session up 103 points, or 0.46 percent, at 22,697 on turnover of HK$93.4 billion.\n\nThe tech index rose 29 points, or 0.81 percent, to 3,621 while the China Enterprises Index closed 42 points, or 0.55 percent, higher at 7,748.\n\nOn the mainland, the Shanghai Composite Index inched up five points, or 0.14 percent, to end at 3,583 on turnover of 540.37 billion yuan.\n\nThe Shenzhen Component Index rose 40 points, or 0.39 percent, to 10,478 on turnover of 657.9 billion yuan while the ChiNext Index edged up 10 points, or 0.48 percent, to 2,238 on turnover of 297.55 billion yuan.\n\nChina and the United States had agreed to a six-month extension of their trade truce.\n\nIn Tokyo, the Nikkei snapped a two-day losing streak to end up 418 points, or 0.7 percent, at 60,615 amid substantial gains for Nissan Motor and Mitsubishi Motors on tie-up talks with Toyota and Honda as well as for AI-focused startup investor SoftBank Group. The broader Topix added 25 points, or 0.7 percent, to 3,925.\n\nIn Seoul, the Kospi climbed almost 23 points, or 0.44 percent, up to 5,246, putting its gains for the week at 1.86 percent, as index heavyweight chipmaker Samsung Electronics rose 1.6 percent, and tracking a rally in US tech shares. (Agencies)\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-24T08:57:40.000Z",
       "source": "RTHK English — Finance",
@@ -676,17 +687,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882551-20261223.htm"
-    },
-    {
-      "id": "f227be92789feca6",
-      "title": "No new Iran plan, Trump says after meeting Eisenkot",
-      "excerpt": "US President Donald Trump said Tuesday after meeting Israel's new prime minister Gadi Eisenkot that they had \"no immediate plan\"…",
-      "fullText": "US President Donald Trump said Tuesday after meeting Israel's new prime minister Gadi Eisenkot that they had \"no immediate plan\" for dealing with Iran following their joint offensive earlier this year.\n\n\"We'll see what happens. There's no immediate plan. we're not looking for anything immediate. Iran is doing very poorly,\" Trump told reporters after meeting Eisenkot for the first time at his Mar-a-Lago resort.\n\nTrump said Iran is on its heels militarily and economically and that new action was not needed at the moment. His comments came after former Israeli prime minister Benjamin Netanyahu, who was replaced by Eisenkot, earlier on Tuesday called for new strikes on Iran.\n\nSpeaking on Gaza, Trump said it'll be up to Eisenkot to decide how to handle Hamas, but that he would support his decision to go in to disarm the Palestinian militant group if it came to that.\n\nOn Syria, Trump said he expected the new Israeli leader to have good relations with Damascus.\n\n\"We dropped the (US) sanctions, and that gave them a chance to breathe, and Syria is doing very well right now. Yeah, they would like to see Israel get off their land,\" Trump told reporters.\n\nThe US leader also said he expected protests drummed up by Netanyahu against Eisenkot to \"settle down.\"\n\n\"We discussed it (the protests) for a minute and I don't think the prime minister felt very strongly about it. Look, he had a race, a very powerful race. Bibi is a respected man. And I would imagine that would all settle down,\" Trump said.\n\nEisenkot in turn hailed Trump as Israel's \"best friend\" following the talks.\n\n\"It is a true honour to be here with President Trump, the best friend of Israel. I would like to thank you for your contribution to our national security and to our prosperity. We had a very good meeting,\" Eisenkot told reporters.\n\nEisenkot, who took office this month, is the first Israeli prime minister Trump has worked with other than Netanyahu.\n\nTrump greeted Eisenkot at an entrance to his Mar-a-Lago estate in Florida, telling reporters the new Israeli leader \"looks like a nice man to me.\"\n\n\"I hear he's plenty tough, too,\" Trump added of the former Israeli military chief.\n\nFor Trump, the change in Israeli leadership offers a chance to work with a prime minister who may be more willing than Netanyahu to advance his priorities, including Trump's peace plan for Gaza. Although Netanyahu was a close ally, the two men sometimes clashed over Gaza and other issues.\n\nAmericans' favourable views of Israel have fallen significantly in recent years, with 42 percent expressing a favourable view in May, down from 66 percent in mid-2018, according to Reuters/Ipsos polling.\n\nEisenkot will face the challenge of reversing that trend, said Jonathan Rynhold, a political scientist at Bar-Ilan University in greater Tel Aviv.\n\n\"Netanyahu was extremely unpopular with the American public, including the American Jewish public. Eisenkot is an unknown quantity,\" Rynhold said.\n\n\"And so he will start in a better place than Netanyahu, but he will still have to work hard to improve Israel's standing.\" (Agencies)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T00:15:44.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882540-20261223.htm"
     },
     {
       "id": "21119947db543c44",
@@ -1393,17 +1393,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1881982-20261218.htm"
     },
     {
-      "id": "5fb2d51af9fb0653",
-      "title": "'Au Revoir': France-born pandas head to China",
-      "excerpt": "The last two giant pandas in France departed for China on Thursday, marking the first time there have been none…",
-      "fullText": "The last two giant pandas in France departed for China on Thursday, marking the first time there have been none on French soil since 2012, with a new pair not due to arrive until January.\n\nAround a dozen devoted fans of the pandas arrived at the ZooParc de Beauval in Saint-Aignan overnight to watch the twins, Yuan Dudu and Huan Lili, who were born there in 2021, loaded into crates marked with the message \"have a safe trip\".\n\n\"We're very sad; it really hits us hard, but we had to say goodbye,\" said 77-year-old fan Michel Julien, who was wearing a bucket hat featuring a panda.\n\nThe pandas were put onto a specialised truck that left the zoo at 5.40 am local time under police escort.\n\nThey took off from Paris-Charles de Gaulle Airport aboard an Air China plane shortly after 2 pm heading to the Chengdu Research Base of Giant Panda Breeding in southwestern China.\n\nNearly 180 kilogrammes of bamboo and supplies of water were provided for their journey. The animals are accompanied by French and Chinese keepers.\n\nRodolphe Delord, director of the Beauval zoo, described the moment as \"the end of a chapter\".\n\nHe also voiced his \"great pride\" that the two females were born in France – a milestone that has sparked significant public enthusiasm ever since.\n\n\"We knew from the moment they were born that they would eventually return\" to China, he added.\n\nTheir departure was planned as part of a French-Chinese cooperation programme for the conservation of the species.\n\nChen Li, minister at the Chinese Embassy in France, said messages and photos posted on social media showed how attached the French public had become to the twins.\n\nHe described the cooperation on giant panda conservation as \"a vivid illustration of the friendship between China and France.\"\n\nThe twins, who underwent medical checks with their keepers in preparation for the journey, are the latest offspring of the pair of giant pandas that arrived at Beauval in 2012 and departed in late 2025.\n\nTheir older brother Yuan Meng, the first panda born in France, in 2017, had already returned to China in 2023.\n\n\"It's going to feel strange to see the panda enclosure empty,\" remarked their keeper, Delphine Pouvreau. \"But we know it's only temporary.\"\n\nIn early December, Beauval announced a new pair would arrive from China in January: a four-year-old male, Ziyu, and a three-year-old female, Xingyun.\n\nThey are expected to be introduced to the public in early February and will be in France for 10 years. (AFP/Xinhua)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T00:21:07.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881989-20261218.htm"
-    },
-    {
       "id": "cef42dca986034b9",
       "title": "Brighton punch ticket to Conference League last 16",
       "excerpt": "Brighton secured automatic qualification for the last 16 of the Uefa Conference League on Thursday after a 1-1 draw away…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/12/08/china-xinjiang-zhengis-reskhan-sentence/"
+    },
+    {
+      "id": "c6d7375f097992af",
+      "title": "‘Study in HK’ drive eyes top talent",
+      "excerpt": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to…",
+      "fullText": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to develop the city into an international education hub.\n\n“Apart from advancing the development of the Northern Metropolis University Town to create fresh space for international academic and research collaboration, we are adopting a multipronged approach in building the city as a magnet for international talent of high calibre by stepping up both the scale and reach of our ‘Study in Hong Kong’ initiatives,” Ms Choi said at the event.\n\nHeld ahead of the Yidan Prize Awards Ceremony on the same day, the reception preceded an event that has celebrated leading contributors to educational research and development since its inception. Ms Choi said hosting the ceremony in Hong Kong caps a year of major international education gatherings that have drawn global attention and strengthened the city’s voice in international education dialogue.\n\nShe highlighted that under the Chief Executive’s 2026 Policy Address, the annual quota for the Belt & Road Scholarship will increase to 200 places to attract more outstanding talent to Hong Kong. Ms Choi said expanding the quota will open the city’s doors to even more top students, ensuring they can thrive in an open, diverse and supportive environment.\n\nShe added that the Government is tapping into the scholarship’s growing global alumni network so graduates returning home can serve as lifelong ambassadors, encouraging peers to study or conduct research in Hong Kong.\n\nThe reception also featured a panel discussion in which Belt & Road Scholarship Student Ambassadors shared their experiences of studying in the city.\n\nSince its launch in the 2016-17 academic year, the scholarship has supported more than 980 students from 58 Belt & Road countries and regions up to the 2026-27 academic year. All awardees receive full tuition coverage for full-time, publicly funded university studies in Hong Kong.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119/images/20261205220955013.jpeg",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
     }
   ]
 }
