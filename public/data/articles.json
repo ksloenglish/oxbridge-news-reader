@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T08:15:44.898Z",
-  "checkedAt": "2026-12-24T09:00:32.494Z",
+  "generatedAt": "2026-12-24T09:15:20.712Z",
+  "checkedAt": "2026-12-24T09:15:20.712Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "3420b640444a9d4f",
+      "title": "Ikea says delivery service hacking led to HK$1.5m scam",
+      "excerpt": "Ikea confirmed on Thursday a data breach had occurred at a third-party logistic service provider, potentially affecting more than 16,000…",
+      "fullText": "Ikea confirmed on Thursday a data breach had occurred at a third-party logistic service provider, potentially affecting more than 16,000 customers.\n\nIts confirmation came after a Hong Kong YouTuber, Chan 22, lost HK$1.5 million to scammers who, after purchasing a piece of furniture online from the Swedish giant, accurately cited his personal and order details to get him to lower his guard.\n\nIkea said there was no evidence, following an investigation, of unauthorised access to, or data leakage from, its own system but confirmed the unauthorised access to the logistics provider's delivery and fleet management system on December 15, potentially involving customer names, phone numbers, order numbers and delivery addresses.\n\nMore than 16,000 customers who placed delivery orders between November 30 and December 15 were affected.\n\nIkea said it has immediately suspended the service upon identifying security issues at the third-party provider and been proactively notifying customers who may have been affected.\n\n\"Since taking these measures, we have received no further reports of suspected scams involving new orders,\" it said.\n\nIkea said it would continue to monitor the situation closely, apologised for the inconvenience caused and promised to strengthen protection of customer's personal information.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T09:04:57.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882723-20261224.htm"
+    },
+    {
+      "id": "43574a4e0c232092",
+      "title": "Cheer for HK, mainland markets after truce extension",
+      "excerpt": "Mainland and Hong Kong stocks ended higher on Thursday as an extension of the trade truce between China and the…",
+      "fullText": "Mainland and Hong Kong stocks ended higher on Thursday as an extension of the trade truce between China and the US eased some tensions between the world's two largest economies.\n\nIn Hong Kong, the benchmark Hang Seng Index ended trading for the day up 103 points, or 0.46 percent, at 22,697 on turnover of HK$93.4 billion.\n\nThe tech index rose 29 points, or 0.81 percent, to 3,621 while the China Enterprises Index closed 42 points, or 0.55 percent, higher at 7,748.\n\nOn the mainland, the Shanghai Composite Index inched up five points, or 0.14 percent, to end at 3,583 on turnover of 540.37 billion yuan.\n\nThe Shenzhen Component Index rose 40 points, or 0.39 percent, to 10,478 on turnover of 657.9 billion yuan while the ChiNext Index edged up 10 points, or 0.48 percent, to 2,238 on turnover of 297.55 billion yuan.\n\nChina and the United States had agreed to a six-month extension of their trade truce.\n\nIn Tokyo, the Nikkei snapped a two-day losing streak to end up 418 points, or 0.7 percent, at 60,615 amid substantial gains for Nissan Motor and Mitsubishi Motors on tie-up talks with Toyota and Honda as well as for AI-focused startup investor SoftBank Group. The broader Topix added 25 points, or 0.7 percent, to 3,925.\n\nIn Seoul, the Kospi climbed almost 23 points, or 0.44 percent, up to 5,246, putting its gains for the week at 1.86 percent, as index heavyweight chipmaker Samsung Electronics rose 1.6 percent, and tracking a rally in US tech shares. (Agencies)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:57:40.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882731-20261224.htm"
+    },
     {
       "id": "a3828774ab47c560",
       "title": "HKJC rescues horses stranded in riding school closure",
@@ -876,17 +898,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882460-20261222.htm"
     },
     {
-      "id": "182f557dd4ff739c",
-      "title": "'New privacy law penalties will be fairly levied'",
-      "excerpt": "Privacy Commissioner Ada Chung said on Tuesday that administrative fines under a proposed overhaul of Hong Kong's privacy law would…",
-      "fullText": "Privacy Commissioner Ada Chung said on Tuesday that administrative fines under a proposed overhaul of Hong Kong's privacy law would not be applied across the board, but would instead be decided by weighing a basket of factors.\n\nAccording to the amendment bill, institutions that violate the mandatory reporting mechanism may be fined up to HK$8 million or, for institutions whose local annual turnover in the previous fiscal year was higher than HK$80 million, up to 10 percent of that turnover.\n\n\"In setting an administrative fine, we will consider a basket of factors, including the scale of the data breach, the number of people affected, how much data was leaked and its nature,\" Chung said on an RTHK programme.\n\n\"We will also consider the size of the organisation – whether it is a large enterprise or an SME – and the measures it had taken previously.\"\n\nChung stressed that a data breach does not automatically amount to a violation or mean a fine will be levied.\n\nThe ordinance requires organisations to take practicable measures, and \"if everyone has done their best to safeguard their information security, this may not constitute a breach of the Privacy Ordinance\" even if hackers still got in, she said.\n\nBut where genuine negligence is found and the responsibility is heavy, that will be reflected in the fine, Chung stressed.\n\nAsked why there is only a maximum penalty and no minimum, she said the commissioner will judge each case on its merits – in some cases there may be no breach at all, while in others \"a fine of a few thousand dollars\" may be imposed, as happens in some other places.\n\nChung stressed the process will be fair: the commission will first issue a notice of intended administrative fine, giving the organisation a chance to make representations, before a final notice confirming the penalty is issued.\n\nThe proposed amendments also cover a 48-hour mandatory breach notification period.\n\n\"The idea behind 48 hours is to protect the data subject as soon as possible and reduce their losses,\" Chung said, adding that it also lets the privacy watchdog know quickly so it can help the organisation cut its losses and stop the scope of the leak from expanding further.\n\nShe said the proposal was necessary as Hong Kong has already seen cases of \"targeted fraud\".\n\n\"Victims who have just shopped online basically receive scam calls the same day, or the next day they get a call saying their flight has been cancelled,\" she pointed out.\n\nChung said the clock starts when an organisation becomes aware of a breach or has a reasonable suspicion of one.\n\nIf a company's customer or staff databases are suspected to have been hacked, or records have been accessed, she stressed, that should trigger reporting.\n\nThe commission, Chung said, will issue comprehensive guidelines and provide support including seminars, a hotline and a dedicated website to help small and medium enterprises comply with the proposed requirements.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T07:37:55.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882446-20261222.htm"
-    },
-    {
       "id": "64ff3ef0e8f972d8",
       "title": "Party calls for all-out effort in quake-hit Gansu",
       "excerpt": "Xi Jinping, general secretary of the Communist Party of China Central Committee, on Tuesday chaired a meeting of the Standing…",
@@ -1116,17 +1127,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882331-20261221.htm"
-    },
-    {
-      "id": "2b269a7e0bbb1cbc",
-      "title": "HKEX monitoring hack, rogue trades at brokerage",
-      "excerpt": "Hong Kong Exchanges and Clearing (HKEX) on Monday said it was aware of a suspected cybersecurity incident and that suspected…",
-      "fullText": "Hong Kong Exchanges and Clearing (HKEX) on Monday said it was aware of a suspected cybersecurity incident and that suspected unauthorised trades had affected the system of one of its exchange participants, which subsequently suspended trading voluntarily.\n\nHung Sing Securities said on Thursday its trading system had suffered an unauthorised third-party intrusion and that it had implemented temporary trading arrangements, including suspending online account operations and all online trading platforms and mobile app functions for its clients.\n\nA spokesman said the HKEX was committed to ensuring market resilience and continued sound operations, and was closely monitoring developments.\n\nThe exchange also understands individual exchange participants have likewise reported cybersecurity problems, and it was continuing to maintain communication with all participants.\n\nIt urged the industry to be well prepared to handle cybersecurity threats.\n\nThe Securities and Futures Commission (SFC) said that, in relation to unauthorised trades involving individual brokers last Thursday, 13 brokerages handled a total of about HK$35.82 million of Global Strategic Group shares.\n\nTwo of them, with the consent of both trading parties, cancelled about HK$7.65 million of trades.\n\nIt said the other 11 brokerages that did not cancel trades have all agreed to submit suspicious transaction reports to the police, and have temporarily frozen a total of about HK$28.15 million in proceeds from the suspected trades, accounting for 99.9 percent of the total value of the uncancelled trades.\n\nThe SFC said it is working closely with the police on the matter.\n\nGlobal Strategic Group suspended trading before the market opened on Monday morning.\n\nThe company announced on Sunday that its auditor had raised questions over three prepayments made by the company, involving about 113 million yuan.\n\nThe company said it had set up an independent board committee to conduct an investigation, and may delay the publication of its annual results for the financial year 2026.\n\n_____________________________\nLast updated: 2026-12-21 HKT 16:36\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T05:29:54.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882312-20261221.htm"
     },
     {
       "id": "ec931ec6ac5136e1",
