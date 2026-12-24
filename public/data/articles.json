@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T11:30:25.767Z",
-  "checkedAt": "2026-12-24T12:45:24.959Z",
+  "generatedAt": "2026-12-24T13:00:29.183Z",
+  "checkedAt": "2026-12-24T13:00:29.183Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "894ba16030d2cb1d",
+      "title": "Evening News on TV32 - Dec 24",
+      "excerpt": "Top stories for Thursday, Dec 24, 2026 - China and the United States agree to extend their trade truce. -…",
+      "fullText": "Top stories for Thursday, Dec 24, 2026\n\n- China and the United States agree to extend their trade truce.\n\n- Tourists are flocking to Hong Kong to ring in Christmas.\n\n- Ikea says a data breach has occurred at a third-party logistics service provider, potentially affecting over 16,000 customers.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T12:46:46.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882754-20261224.htm"
+    },
     {
       "id": "6460eea972ad48ce",
       "title": "119 arrested over 'scams worth HK$120m'",
@@ -852,17 +863,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882504-20261222.htm"
-    },
-    {
-      "id": "341edbcd052aeb2b",
-      "title": "Evening News on TV32 - Dec 22",
-      "excerpt": "Top stories for Tuesday, Dec 22, 2026 - A driver dies after his car crashes through the wall of a…",
-      "fullText": "Top stories for Tuesday, Dec 22, 2026\n\n- A driver dies after his car crashes through the wall of a Mid-levels car park and plunges down a slope.\n\n- Restaurants and wet markets enjoy a boost in business as Hong Kong families celebrate winter solstice.\n\n- China warns of countermeasures if the US restricts the export of semi-conductor chips.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T12:31:56.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882495-20261222.htm"
     },
     {
       "id": "4a9abaf54bd5b67d",
