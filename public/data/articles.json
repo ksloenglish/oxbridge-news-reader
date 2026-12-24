@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T13:45:22.057Z",
-  "checkedAt": "2026-12-24T14:00:29.301Z",
+  "generatedAt": "2026-12-24T14:15:21.231Z",
+  "checkedAt": "2026-12-24T14:15:21.231Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -78,8 +78,8 @@
       "url": "https://www.rfa.org/english/rss",
       "category": "international",
       "enabled": true,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "fetch failed",
       "articleCount": 20
     },
     {
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "3ba08f0fe0c83198",
+      "title": "Holiday spirit in the air on Christmas Eve",
+      "excerpt": "Both locals and tourists were out and about on Christmas Eve, soaking up the festive atmosphere at various party hotspots…",
+      "fullText": "Both locals and tourists were out and about on Christmas Eve, soaking up the festive atmosphere at various party hotspots around town.\n\nA tourist from Guangxi, who visited the Tsim Sha Tsui harbourfront, said she opted to celebrate Christmas in Hong Kong because of the strong holiday spirit here.\n\nShe said she was impressed by decorations in the city, such as Christmas trees, bells and ribbons.\n\nLocal residents were also among those soaking up the festive atmosphere.\n\nA mother of two said her daughters were excited to celebrate the holiday season.\n\n“The Christmas lights in Tsim Sha Tsui are famous, and the views of Victoria Harbour are beautiful too, so we came to soak up the atmosphere,” she said.\n\n“The kids are having fun, and we adults are happy too.\n\n“Later we will go for a buffet, and then enjoy the lights before heading to The Peak.”\n\nA man who dressed up as Santa Claus said he hopes to create wonderful childhood memories for his son.\n\nAt West Kowloon Cultural District, crowd-control measures were in place.\n\nPeople were told to enter the area via Museum Drive through Exit E4 of MTR Kowloon Station, while those leaving may head to Kowloon or Austin station via the Artist Square Bridge or Museum Drive, or take a ferry to Hong Kong Island.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T13:52:28.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882758-20261224.htm"
+    },
     {
       "id": "25148c63dff6277f",
       "title": "Dutch court sees Meta glasses as eyesore",
@@ -676,17 +687,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882566-20261223.htm"
-    },
-    {
-      "id": "bf2298134eb2ab8e",
-      "title": "Unregistered weight-loss injections seized in Tuen Mun",
-      "excerpt": "Health officials have seized a range of suspected unregistered pharmaceutical products from a pharmacy in Tuen Mun after carrying out…",
-      "fullText": "Health officials have seized a range of suspected unregistered pharmaceutical products from a pharmacy in Tuen Mun after carrying out a surprise inspection on Tuesday.\n\nThe haul included 28 vials of tirzepatide-based anti-obesity injections, which were being kept in a refrigerator used to store Chinese herbal medicines.\n\nOfficers also found 20 boxes of oral isotretinoin and 88 boxes of topical products containing ketoprofen or methyl salicylate.\n\nTirzepatide is prescribed for obesity and can cause hair loss, nausea and diarrhoea.\n\nOral isotretinoin is used for severe acne; its common side effects include dry, scaly and red skin, conjunctivitis, a dry sore mouth, visual disturbance, thinning hair and mood changes.\n\nTopical ketoprofen, meanwhile, is used to ease localised pain and inflammation in muscles, tendons and joints, and may cause redness and itching at the application site.\n\nUnder the Pharmacy and Poisons Ordinance, all three substances are classified as Part 1 poisons.\n\nThe inspection found that some of the products seized were not kept in locked receptacles, as the ordinance requires.\n\nProducts containing these medicines should be used under a doctor’s direction and supplied only under the supervision of a registered pharmacist and on a doctor’s prescription.\n\nThe Department of Health said the seized products carried labels only in Japanese or English, with no Chinese, and lacked a Hong Kong pharmaceutical registration number.\n\nThe department warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy.\n\nEdited by Altis Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T04:12:12.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882565-20261223.htm"
     },
     {
       "id": "92e976867f229b6f",
