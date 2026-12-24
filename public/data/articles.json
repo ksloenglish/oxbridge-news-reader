@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T07:00:28.452Z",
-  "checkedAt": "2026-12-24T07:00:28.452Z",
+  "generatedAt": "2026-12-24T07:15:38.233Z",
+  "checkedAt": "2026-12-24T07:15:38.233Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-world",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 14
+      "articleCount": 15
     },
     {
       "id": "rthk-sport",
@@ -95,14 +95,25 @@
   ],
   "articles": [
     {
+      "id": "cac293b376bf9317",
+      "title": "21 injured in Singapore expressway rampage",
+      "excerpt": "Singapore police fatally shot a driver who ploughed his employer's empty bus into multiple vehicles on expressways across the city-state…",
+      "fullText": "Singapore police fatally shot a driver who ploughed his employer's empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45 vehicles, authorities said on Thursday.\n\nThe 40-year-old Indian national, who police said had a history of mental illness, died in hospital from gunshot wounds following the incident late on Wednesday.\n\n\"There is currently no evidence to suggest that the incident was terror related,\" police said in a Facebook post early on Thursday.\n\nOfficers said the man had exhibited signs of an \"altered state of mind\" and posed a serious threat to public safety.\n\nThe incident sparked a two-hour chase across the city-state, known for its strict enforcement laws and high levels of public safety.\n\nThe 21 injured were taken to hospital with non-life-threatening injuries.\n\nHome Affairs Minister K. Shanmugam defended the police action, saying it was necessary to prevent further injuries.\n\n\"I have told the police that public safety comes first – and if anyone threatens public safety, police should use lethal force as necessary and justified under the law,\" he said on Facebook.\n\nThe driver was \"warned several times to stop, but he ignored the warnings\", prompting the police to open fire, Shanmugam said. (AFP)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T06:54:09.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882709-20261224.htm"
+    },
+    {
       "id": "9dedf2e8ef2dec8a",
       "title": "Beijing confirms China-US trade truce extension",
       "excerpt": "China and the United States have agreed to extend their trade truce by six months to July 2027. The Commerce…",
-      "fullText": "China and the United States have agreed to extend their trade truce by six months to July 2027.\n\nThe Commerce Ministry said on Thursday that the Kuala Lumpur economic and trade arrangement will be extended to July 10.\n\nIt was due to expire on January 10. (Agencies)\n\nEdited by Aaron Tam",
+      "fullText": "China and the United States have agreed to extend their trade truce by six months to July 2027.\n\nThe Commerce Ministry said on Thursday that the Kuala Lumpur economic and trade arrangement will be extended to July 10.\n\nUnder the strategic guidance of the important consensus reached by the two heads of state at their meeting in Miami earlier this month, the economic and trade teams of the two sides agreed on the extension through consultations, the ministry said.\n\nThe two sides will continue to maintain constructive communication through the China-US economic and trade consultation mechanism and jointly promote the steady development of bilateral economic and trade relations, it added.\n\nIn a statement, a ministry spokesperson said the extension meets the expectations of the two peoples and will inject greater certainty and stability into China-US economic and trade cooperation and the world economy.\n\nIt also fully demonstrates that, in the spirit of equality, respect and mutual benefit, the two sides can constructively manage differences and find solutions to problems through dialogue and cooperation, the spokesperson added.\n\nThe trade truce was due to expire on January 10. (Agencies)\n_____________________________\nLast updated: 2026-12-24 HKT 15:04\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-24T04:57:25.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882707-20261224.htm"
     },
     {
@@ -643,17 +654,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882540-20261223.htm"
-    },
-    {
-      "id": "ad4e4652c2681c3d",
-      "title": "US airports brace for major holiday storm",
-      "excerpt": "US airlines promised on Tuesday to waive change fees across major travel markets through Christmas in anticipation of a winter…",
-      "fullText": "US airlines promised on Tuesday to waive change fees across major travel markets through Christmas in anticipation of a winter storm expected to hit much of the country.\n\nDelta's website described its action as a response to \"severe weather in Southeast and Midwest Regions,\" while American Airlines cited severe weather at its Dallas hub and throughout the North-east.\n\nUnited Airlines' online post referenced severe weather on the East Coast and thunderstorms in the South-eastern United States.\n\nForecasters have outlined a rough weather stretch beginning on Tuesday, when there will be a band of snow through the Central Plains area.\n\nA current advisory from the US National Weather Service forecasts heavy snow over the upper Midwest on Wednesday and excessive rainfall in the Gulf Coast through Wednesday morning leading to localised flooding.\n\nRain will move into the North-east and South-east by Wednesday night, leading to \"excessive rainfall\" over parts of the North-east and mid-Atlantic on Thursday, the NWS said.\n\nThe agency has faced questions after being caught off guard this week in the Pacific North-west where it had predicted only a one percent chance of snow in Seattle.\n\nInstead, the city saw an accumulation of about three inches of snow as part of a storm that also led to nearly 500 flight cancellations on Sunday and Monday and resulted in power outages affecting nearly 150,000 customers, according to local media.\n\nA Christmas storm would mark the second straight US holiday disrupted by weather after a bad winter storm led to the postponement of New York's Macy's parade for the first time in history.\n\nThe Thanksgiving storm led to the cancellation of some 400 flights and downed power for more than 900,000 homes and businesses. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T23:52:52.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882517-20261223.htm"
     },
     {
       "id": "21119947db543c44",
