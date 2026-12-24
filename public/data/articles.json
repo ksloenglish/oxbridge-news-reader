@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T20:45:22.588Z",
-  "checkedAt": "2026-12-24T22:15:20.232Z",
+  "generatedAt": "2026-12-24T22:30:24.171Z",
+  "checkedAt": "2026-12-24T22:30:24.171Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "ae1fbba4ebaed249",
+      "title": "Trump says he will not veto chip export control bill",
+      "excerpt": "US President Donald Trump on Thursday said he would not veto a bill passed by Congress imposing strict new export…",
+      "fullText": "US President Donald Trump on Thursday said he would not veto a bill passed by Congress imposing strict new export controls on semiconductor chips, despite having reservations about a measure that could invite retaliation from Beijing.\n\n\"I think it's a bill that can cause lots of problems but I'm going to sign it,\" Trump told US broadcaster NBC News. \"I'm not going to do a veto.\"\n\nCongress this week passed the comprehensive bill, which tightens export controls for semiconductor chips that are vital to the development of artificial intelligence technology.\n\nThe bill passed with broad bipartisan support in both the House and the Senate, and any veto by Trump – which he had earlier hinted he might use – would likely not have stood for long.\n\nChina has strongly opposed the new curbs, with foreign ministry spokesman Guo Jiakun saying on Thursday that the new bill \"severely damages\" relations. (AFP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T22:10:40.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882782-20261225.htm"
+    },
     {
       "id": "fd7b944766903325",
       "title": "Chinese rights lawyer freed after detention amid Christmas church restrictions",
@@ -742,17 +753,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882566-20261223.htm"
-    },
-    {
-      "id": "92e976867f229b6f",
-      "title": "Five injured in Tokyo train derailment",
-      "excerpt": "A train derailed in Tokyo on Wednesday, local media said, with rescue workers helping passengers clamber from carriages. Aerial footage…",
-      "fullText": "A train derailed in Tokyo on Wednesday, local media said, with rescue workers helping passengers clamber from carriages.\n\nAerial footage from Japan's public broadcaster NHK showed a red train derailed.\n\nXinhua, citing Japanese media, reported that five people were injured, one seriously.\n\nThe derailment happened between Oshiage and Keisei-Yahiro stations in eastern Tokyo, Keisei Electric Railway said.\n\n\"Currently, we are (focusing) on rescue work,\" a spokesman for the Tokyo Fire Department told AFP.\n\nFatal accidents from collisions or derailments are extremely rare in Japan. (AFP/Xinhua)\n\nEdited by Nazvi Careem",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T03:21:48.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882563-20261223.htm"
     },
     {
       "id": "d74f333ff6681d62",
