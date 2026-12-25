@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T08:30:25.031Z",
-  "checkedAt": "2026-12-25T08:30:25.031Z",
+  "generatedAt": "2026-12-25T08:45:18.966Z",
+  "checkedAt": "2026-12-25T08:45:18.966Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "rthk-world",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "2846d2c42e4015ad",
+      "title": "Mainland markets, Nikkei retreat as chip hit looks set",
+      "excerpt": "Chinese mainland blue chips fell on Friday and lost 2.2 percent for the week – their worst week in two…",
+      "fullText": "Chinese mainland blue chips fell on Friday and lost 2.2 percent for the week – their worst week in two months – as the prospect of tighter US curbs on China's access to advanced AI chips and chipmaking equipment dampened risk appetite.\n\nChina's blue-chip CSI300 index finished down 0.7 percent, near an 18-month low. The Shanghai Composite Index also ended almost 26 points, or 0.7 percent lower, at 3,557.\n\nThe Shenzhen Component Index was 168 points, or 1.6 percent, off the mark at 10,310 while the ChiNext was 48 points, or 2.18 percent, down at 2,189.\n\nUS President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips, prompting Beijing to warn of countermeasures and raising the prospect of renewed trade tensions between the world's two biggest economies.\n\nThe target of the US curbs has extended from chips to chipmaking equipment, which could make the use of computing power more costly in China and hamper growth in the country's chipmaking capacity, Huatai Securities said in a note.\n\n\"Although the curbs could create long-term opportunities for domestic makers of semiconductor equipments, we're cautious in the short term,\" the brokerage said, advising investors to closely watch for changes in local chipmaking capital spending and orders.\n\nAn index tracking China's listed chipmaking material and equipment makers slumped five percent, while China's chip and AI stocks also tumbled.\n\nBucking the trend, stocks in China's rare earth sector gained. Sources have said Beijing is considering broad new rare earth export restrictions in retaliation for sweeping US chip restrictions.\n\nChina's media, IT and consumer electronics stocks were also among the biggest losers on Friday.\n\nIn Tokyo, the Nikkei ended the day down 370 points, or 0.6 percent, at 60,245 while the broader Topix fell 14 points, or 0.4 percent, to 3,910.96.\n\nAI heavyweights Advantest, Tokyo Electron and SoftBank Group together shaved 265 points off the Nikkei, accounting for the bulk of the index's decline.\n\nOf the Nikkei's 225 components, 134 declined, 88 advanced and three were unchanged.\n\nFor the week, the Nikkei declined 0.4 percent while the Topix added 1.7 percent. (Agencies)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T08:30:37.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882835-20261225.htm"
+    },
+    {
+      "id": "f5f0cf2e13c9a61e",
+      "title": "CE pledges stronger childcare and youth support",
+      "excerpt": "To mark Christmas, Chief Executive John Lee said on Friday that the government will continue to work with all sectors…",
+      "fullText": "To mark Christmas, Chief Executive John Lee said on Friday that the government will continue to work with all sectors of society to build a better childcare and youth support network.\n\nIn a Facebook post, Lee mentioned that he had earlier invited families from a childcare centre, alongside Strive and Rise Alumni Club mentees and mentors, to celebrate the holiday at Government House.\n\nAs they made decorations together, parents told Lee that the government-funded daycare centre helps to look after their children during work hours, giving them peace of mind.\n\nLee said that as Chief Executive, a father and grandfather, he understands the challenges of balancing work and parenting.\n\nHe pledged stronger childcare and youth support, citing Policy Address plans to expand childcare places, regularise after-school care, and to launch a global youth talent exchange base.\n\nLee encouraged people to take a break from their busy schedules to enjoy the holiday with family.\n\n“It’s Christmas – everyone wants to have a warm and happy holiday, and it’s wonderful seeing the children,” he said.\n\n“Children are our future, and I’m glad to see they are all so energetic.”\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T08:25:52.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882834-20261225.htm"
+    },
     {
       "id": "aa6dbc6a5709bcfa",
       "title": "China urges US to cease threats of force against Cuba",
@@ -783,8 +805,8 @@
       "fullText": "Hong Kong’s first astronaut Lai Ka-ying on Wednesday said she had met the expectations of the people by completing the Shenzhou-23 mission, and hoped to share the experience she had in space with more young people.\n\nSpeaking at a press conference for the first time since returning to Earth on November 30, she used three words: gratitude, worthiness and responsibility, to sum up her 189-day stay at the Tiangong space station.\n\nLai noted that she felt the heavy burden of expectations placed upon her.\n\n“I can now say to my fellow countrymen, in particular people in Hong Kong, that I have fulfilled the mission entrusted upon me by the motherland and the people,” she said.\n\n“I have achieved the dream on behalf of people in Hong Kong. I have not failed your trust.”\n\nEven though Lai said she was still in the recovery phase after returning to the planet 24 days ago, she said that she was feeling very well.\n\nWhen asked about the most memorable experience she had in space, the payload specialist said hosting the live educational lecture across Hong Kong and Macao back in September was one of the highlights.\n\n“I hope with my own journey and experience, I can inspire more young people to pursue their space dreams,” Lai said, adding that she already has plans for the future.\n\n“After returning to Hong Kong, I hope to go into more schools and the community to share my training experience and what I experienced in space with more young people,” she said.\n\n“I will also collect their creative ideas and share it with the scientific research team.”\n\nWhen she was going through students’ letters the night before the session, Lai said she teared up when she found out that some of them had started to trust themselves due to Lai’s experience.\n\n“At that moment, I realised that a lesson from hundreds of kilometres above Earth can actually plant the seed of a space dream and give children the strength to keep working hard, and this kind of lesson gave my flight special meaning and made my hard work worthwhile.”\n\nShe also said that she missed her parents and family, including her three children, and Hong Kong while she was away from Earth, adding that receiving her youngest daughter’s letter on her birthday touched her the most.\n\nWhile she and her daughter, who share the same birthday, were unable to celebrate together this time like in past years, Lai said her daughter wrote in the letter that she was not sad at all as she knew that her mum was working for the sake of the country.\n\nLai said she had mixed feelings when reading it.\n\n“Although I regretted not being by her side, I felt a deeper sense of gratification. Young as she is, she may not fully understand the deep meaning of family and country, but she knows that travelling so far, her mother is not only pursuing her dream, but also fulfilling the mission entrusted by our motherland,” she said.\n\nLai went on to say that family support and understanding has allowed aerospace workers and astronauts like her to work relentlessly and make dedicated contributions.\n\nSpeaking at the same press conference, Pakistani astronaut Muhammad Zeeshan Ali - who took part in the Shenzhou-24 mission - hailed the first joint China-Pakistan spaceflight as a sign of deepening ties.\n\nAli, who returned to Earth along with two Shenzhou-23 crew members including Lai, noted that mastering technical Chinese terminology was a challenge, but that hard work and collaboration made the mission a success.\n\n\"We practised it every day throughout our training until that 100 technical Chinese words and their actions became our natural instinct, and I’m glad to announce that by the time we were ending our training and getting ready for the actual mission those 100 technical Chinese terms grew up to 1,000 words,\" he said.\n\n\"We mastered them all and we were so fluent that it became our natural instinct. Likewise, my Chinese crewmates also polished their English skills as well and we carried this on throughout the mission.\"\n\nAli described China as his second home, adding that it was an honour to live, work and learn from one another during the experience.\n\nReturn mission commander Zhang Zhiyuan offered high praise to Lai and Ali, saying that Lai was meticulous and performed every key operation with great precision, while Ali had strong execution capabilities.\n\nChief Executive John Lee has hailed Lai as the \"daughter of Hong Kong\", saying her achievements showcased the persevering and hardworking spirit of Hong Kong people.\n\nWriting in a Facebook post, Lee said he was just as proud and inspired as the public to see Lai sharing her stories with foreign and Chinese journalists on participating in the Shenzhou-23 mission.\n\nHe said Lai's achievements prove that the impossible can become reality through the courage to accept challenges and tireless work.\n_____________________________\nLast updated: 2026-12-23 HKT 22:29\n\nEdited by Tony Sabine",
       "imageUrl": null,
       "publishedAt": "2026-12-23T09:48:48.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882611-20261223.htm"
     },
     {
@@ -1149,17 +1171,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882405-20261222.htm"
-    },
-    {
-      "id": "5234ebe269d1fa8f",
-      "title": "Wall Street bounces on renewed appetite for AI stocks",
-      "excerpt": "Stock markets rose on Monday at the start of a holiday-shortened week as AI sentiment recovered after recent volatility. A…",
-      "fullText": "Stock markets rose on Monday at the start of a holiday-shortened week as AI sentiment recovered after recent volatility.\n\nA series of spending announcements from tech giants including Apple, Samsung, Anthropic and Nvidia provided some much-needed support to traders who had grown worried about the outlook for the AI boom, sparking a bout of selling in December.\n\n\"AI-focused stocks have crept back onto Christmas lists, as investors pounce on perceived bargains after weeks of selling,\" noted Susannah Streeter, chief investment strategist at Wealth Club.\n\n\"With some of the biggest names still raking in eye-watering revenues, the sharp falls in valuations have brought buyers back in,\" she added.\n\nAlphabet and Meta were up 2.7 percent and 1.4 percent respectively, driving the S&P 500 communication services index 1.95 percent higher.\n\nClaude maker Anthropic closed 4.2 percent lower in its first session as a Nasdaq 100 index component.\n\nThe Dow Jones Industrial Average closed up 225.20 points, or 0.5 percent, at 49,799.83, the S&P 500 gained 47.83 points, or 0.7 percent, to 7,349.16 and the Nasdaq Composite gained 129.10 points, or 0.5 percent, to 25,017.28.\n\nMarkets are betting on a year-end rally after two months of volatility in AI stocks, driven by concerns over debt-funded investment and fears of a potential slowdown in AI infrastructure spending.\n\n\"For stock pickers, there's good news,\" said Andrew Slimmon, senior portfolio manager at Morgan Stanley Investment Management.\n\n\"This year the market has not rewarded fundamental strength, which is highly unusual,\" he said. \"Many companies across a range of industries have consistently beaten earnings expectations, yet their stocks have gone nowhere. That disconnect creates a wealth of opportunity for investors willing to do the work.\"\n\nDespite the recent recovery, the S&P 500 is eyeing a fourth consecutive monthly decline, which would mark its first such streak at year-end since 1941.\n\nThe Personal Consumption Expenditures report for November, scheduled for release later this week, will be the rally's next test.\n\nOther economic data this month reinforced assumptions of interest rate hikes in 2027, with markets widely pricing in a quarter-point increase in January. (Agencies)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T22:44:18.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882396-20261222.htm"
     },
     {
       "id": "97028844251082eb",
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/12/11/north-korea-russia-moscow-pyongyang-direct-flight/"
-    },
-    {
-      "id": "821f22609f235f0a",
-      "title": "Bougainville independence backers vow to push on after PNG Parliament vote fails",
-      "excerpt": "Though some find the outcome disappointing, they urge other supporters to continue to work towards their goal peace",
-      "fullText": "PORT MORESBY, Papua New Guinea – After Papua New Guinea’s Parliament voted down independence for the island region of Bougainville, politicians and residents from the island told Radio Free Asia that they will continue their fight.\nOn Dec. 2, the Parliament in Port Moresby voted 81-25 against a motion to ratify the outcome of the 2019 referendum in which 97.7% of Bougainvilleans voted for independence. Under a parliamentary procedure adopted in June, ratification would have required an absolute three-quarters majority, or 89 votes in the 118-member Parliament.\nIn a public statement, PNG Prime Minister James Marape said Bougainville was not yet ready to completely split off from PNG, and stressed that the island must be economically independent before it becomes politically independent. Currently the island’s internal revenue is just 5.5% of its budget .\nA map showing the location of Bougainville within Papua New Guinea.\n(RFA) Former Bougainville President James Tanis took particular issue with Marape voting alongside 80 others to oppose independence. He told RFA that Marape had betrayed Bougainvilleans, but the vote did not settle the island’s future.\n“It is a failed vote and not a rejection,” Tanis said. “We will not give up.”\nDemocratic aspirations\nCurrent Bougainville President Ishmael Toroama said in an official statement that the decision by Parliament rejects the will of Bougainvilleans but it is not the answer to Bougainville’s destiny.\n“We all worked hard to restore peace on Bougainville and have a responsibility to protect it,” Toroama said. “Let politics run its course. Do not fear it. Do not give in emotionally. Continue to work hard and trust God.”\nBougainville's President Ishmael Toroama speaks during the Papua New Guinea Investment Week conference in Sydney, Australia on Dec. 11, 2024.\n(David Gray/AFP) Despite the result, the PNG government should grant substantially greater powers to the Bougainville government, Clemence Kanau, general secretary of the Papua New Guinea Trade Union Congress (PNGTUC), told RFA.\n“This must not be viewed through the prism of winners and losers but as a decision taken in the interest of preserving unity of our 51-year-old nation,” Kanau said. PNG was part of Australia before the Parliament in Canberra voted in favor of its independence in 1975.\nJust days before that vote, the leaders of Bougainville declared their own independence, calling their would-be new nation the Republic of the North Solomons, but their bid failed.\nOver the ensuing years, the separatist movement in the island region grew and the dispute intensified in the late 1980s over the Panguna copper and gold mine, once among the world’s largest, as grievances over environmental destruction and the distribution of mining revenues fueled an armed rebellion.\nThe conflict between separatists and PNG security forces, compounded by internal fighting, killed thousands of people and devastated infrastructure before a 1998 ceasefire agreement brought the fighting to an end.\nSince then, the movement for independence continued to gain traction and the people overwhelmingly voted for a split from PNG in the 2019 nonbinding referendum.\nPeople queue to vote at a polling station in Buka, the capital of Bougainville, in an historical independence vote on Nov. 25, 2019.\n(Ness Kerton/AFP) Kanau also acknowledged the 25 leaders who voted in favor of Bougainville independence, describing their position as a profound statement of respect for the democratic aspirations of the people of Bougainville.\n“National unity must not come at the expense of Bougainville’s dignity, identity and right to shape its own future,” he said. “A nation is not held together by the force of its constitution alone but by the strength of its peoples’ willingness to belong.”\nThe democratic process behind the vote was fair, Roselyne Kenneth, a human rights advocate from Bougainville, told RFA, adding that future efforts to break away should remain nonviolent.\n“I am at peace knowing that we Bougainvilleans and our Leaders have followed every step of the process through peaceful means since the Ceasefire Agreement in 1998. Let’s continue the journey through peaceful means.”\nEdited by Eugene Whong and Charlie Dharapak.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/SGTE4C3PCVESBKNI2LMPKR353U.jpg?auth=3a5e9054851c7ae416978a3e8f2fe57d8fafa099b8e634ab48ed7db4b1c77bc8&smart=true&width=1500",
-      "publishedAt": "2026-12-10T21:16:28.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/pacific/2026/12/10/bougainville-independence-papua-new-guinea/"
     }
   ]
 }
