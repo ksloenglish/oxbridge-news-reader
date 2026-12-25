@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T09:45:21.508Z",
-  "checkedAt": "2026-12-25T10:00:30.574Z",
+  "generatedAt": "2026-12-25T10:15:23.363Z",
+  "checkedAt": "2026-12-25T10:15:23.363Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "5b2cfe69173b6ed9",
+      "title": "Data risk looms for 300k Japanese after hack",
+      "excerpt": "Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on…",
+      "fullText": "Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on an online portal for government services.\n\nThe latest global wave of cyberattacks has hit Japan hard, fuelling concerns that artificial intelligence tools are making hacks quicker and easier to execute.\n\nThe \"Mynaportal\" service – used by millions to file taxes and other official paperwork – was taken offline after abnormalities linked to unauthorised access, according to Japan's digital agency.\n\nMost of the leaked data consists of people's names and addresses, the agency said.\n\nHowever, 9,000 unique identification numbers as well as 11,000 bank account numbers may have also been compromised, it added.\n\nThose affected represent a fraction of the roughly 87 million people registered on the system, according to Digital Transformation Minister Toshiharu Furukawa.\n\n\"We sincerely apologise to the public for the considerable inconvenience and concern we have caused,\" Furukawa said.\n\nMynaportal has been offline for nearly a week, with the agency aiming to restore service next month.\n\nTokyo has heavily invested in promoting the use of online public services to reduce administrative costs and boost efficiency.\n\nJapan has struggled in recent months with a wave of cyber incidents, as a range of entities – from banks to supermarkets to municipal governments – reported system breaches. (AFP)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T10:01:26.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882841-20261225.htm"
+    },
     {
       "id": "95ad61d16e72418e",
       "title": "Chilly Christmas as HK sees third cold spell of year",
@@ -632,17 +643,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882647-20261224.htm"
-    },
-    {
-      "id": "89f7a4e3ae3b7523",
-      "title": "Ukraine truce starts after day of Russian attacks",
-      "excerpt": "A rare and fragile Christmas truce between Russia and Ukraine took hold late on Wednesday, following almost 24 hours of…",
-      "fullText": "A rare and fragile Christmas truce between Russia and Ukraine took hold late on Wednesday, following almost 24 hours of Russian missile and drone attacks that killed at least a dozen people across Ukraine.\n\nThe first of three 48-hour ceasefires over the next two weeks, the pause came into effect at 23.01 Kyiv time and will run until the end of Friday, December 25.\n\nHours before it started, both Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement.\n\nOn the streets of both capitals, expectations were low as to whether the two days would pass without incident.\n\nUkrainian President Volodymyr Zelensky had earlier called Russia \"evil\" with a \"desire to destroy lives\" after a barrage of more than 80 missiles and 200 drones.\n\nSix people were killed in Kyiv, four in the southern city of Zaporizhzhia – including a mother and her two daughters, aged 11 and 13, in their apartment – and two people in Dnipro.\n\nThe Russian strikes set the Kyiv headquarters of the International Committee of the Red Cross (ICRC) ablaze, damaged a building housing Canadian diplomats and cut power to hundreds of thousands of families as temperatures hovered around freezing.\n\n\"I don't believe in anything anymore... only in God,\" Ukrainian pensioner Sergiy Alchynsky told AFP, laughing when asked if he believed the truce would hold.\n\nIn Moscow, Kremlin spokesman Dmitry Peskov threatened a \"massive\" and \"immediate\" response should Kyiv violate the agreement.\n\nZelensky pledged Ukraine would \"respond in kind if there are any violations by Russia.\"\n\nPrevious deals to halt fighting have had mixed success.\n\nShort ceasefires around Orthodox Easter have seen a pause in long-range attacks but allegations by both sides of hundreds of violations at the front line.\n\nUkrainian officials have this time urged families with children to take the opportunity of a pause to leave frontline towns.\n\nDespite the agreements for three festive truces, there has been no progress in US-led negotiations on bringing about a permanent end to Europe's worst conflict since World War II.\n\nHundreds of thousands have been killed since Russia launched a full-scale assault in February 2022.\n\nMillions more have been forced from their homes in eastern and southern Ukraine, which has been decimated by the fighting.\n\nPutin has lately doubled down on his demands for sweeping territorial and political concessions from Ukraine.\n\nAsked during an end-of-year TV conference earlier in December when the war would end, he did not say.\n\nKyiv has called for the truces to be rolled over into a lasting ceasefire.\n\nIt pointed to Russia's attack on Wednesday as evidence that Moscow does not want an end to the fighting.\n\nThe European Union's top diplomat said the \"world will be watching how Russia respects\" the agreement.\n\n\"The Kremlin's brutality is on full display, even on the eve of Christmas,\" Kaja Kallas said on X. \"There must be no impunity for Russia's crimes.\"\n\nOn the streets of Moscow, some Russians who spoke to AFP did not want their army to let up attacking Ukraine.\n\nAlexei, 68, hoped \"the war will end in 2027 as Ukraine's human and financial reserves will run out\".\n\nBut Viktor was more subdued. \"The conditions that our country is putting forward are, I fear, unacceptable to Ukraine. This means that agreements are unlikely,\" said the 67-year-old. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T23:27:44.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882665-20261224.htm"
     },
     {
       "id": "a63a9175600e67a9",
