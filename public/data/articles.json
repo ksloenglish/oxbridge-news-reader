@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T00:00:30.874Z",
-  "checkedAt": "2026-12-25T00:00:30.874Z",
+  "generatedAt": "2026-12-25T00:15:22.125Z",
+  "checkedAt": "2026-12-25T00:15:22.125Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "a203800143a4b482",
+      "title": "Wretched weather in US causes holiday travel chaos",
+      "excerpt": "A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and…",
+      "fullText": "A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and winds prompting Christmas Eve flight disruptions in New York and elsewhere.\n\nSome airports in the US Midwest saw another day of meaningful delays after a difficult Wednesday, but the storm's shifting trajectory steered much of the worst weather to the East Coast.\n\nA woeful forecast prompted New Jersey Governor Mikie Sherrill to declare a pre-emptive state of emergency on Wednesday night.\n\n\"Heavy rain will continue across New Jersey throughout the day, with the risk of flash, river, and coastal flooding,\" Sherrill, who has urged travellers to wait until Friday, said on X.\n\nJenny Sullivan, who was originally supposed to travel from Salt Lake City on Thursday morning, flew to the East Coast overnight instead.\n\nWe \"were supposed to leave Salt Lake City this morning, but we moved our flight to a red-eye last night to try to make it before the storm hit,\" Sullivan said after landing in Boston.\n\nNear 1715 GMT, there were about 3,300 flights delayed nationwide and more than 490 cancellations, according to FlightAware.\n\nFlights bound for Newark, New Jersey, were delayed an average of nearly four hours due to wind, while departures were averaging a 30-minute pushback, according to a US Federal Aviation Administration (FAA) website.\n\nHeavy winds were also delaying flights to New York's JFK Airport. New York's third major airport, LaGuardia, so far had seen the cancellation of more than one-quarter of its flights and the delay of nearly 40 percent.\n\nFlights were suspended on Thursday morning for a few hours at both JFK and LaGuardia due to heavy wind, the FAA said.\n\nThe National Weather Service's latest forecast points to heavy snow over the Great Lakes and mountains in the Great Plains, the Pacific Northwest and California.\n\nThe weather service signalled it expects heavy rains in the North-east and the mid-Atlantic, while the agency flagged a risk of \"extreme cold\" in southern Arizona.\n\nTransportation Secretary Sean Duffy has said US air travel was set to experience its busiest holiday season in 20 years, with a record of nearly 50,000 flights scheduled for Wednesday alone. In total, more than 305,000 flights are scheduled between December 21 and 27, he said.\n\nUS airlines were waiving change fees due to the storm, which forecasters see building through Christmas Eve, with Christmas Day looking clearer.\n\nCurrently almost 275,000 customers have lost power, with New York the most impacted state, followed by Connecticut and Michigan, according to Electric Choice. (AFP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T23:54:23.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882778-20261225.htm"
+    },
+    {
+      "id": "31a51006f22087a5",
+      "title": "Yemen's Houthis seize peak overlooking besieged city",
+      "excerpt": "Yemen's Iran-backed Houthis have captured a strategic peak overlooking Taiz, seizing a key advantage in their long-running siege of the…",
+      "fullText": "Yemen's Iran-backed Houthis have captured a strategic peak overlooking Taiz, seizing a key advantage in their long-running siege of the city and raising fresh humanitarian concerns for its residents.\n\nSince October, the Iran-backed group has redoubled its efforts to topple the holdout city – one of Yemen's largest and perched in rugged highlands – as hostilities intensified following the collapse of a years-long truce over the summer.\n\nThe Houthis' latest advance gives them control of the high ground overlooking Taiz, raising fears that they might now push into the city itself.\n\n\"Taiz will never surrender,\" said Noha, a 42-year-old mother of two living in the city, where she heard strikes all morning.\n\nBut she worried what might happen if the Houthis brought the fighting into its streets, saying: \"We won't even be able to find basic necessities because we won't be able to leave our homes.\"\n\nLate Wednesday, the Houthi-run Saba news agency cited a military source as saying the group \"secured the summit of Mount Al-Arous and its surroundings.\"\n\nFour officials from Yemen's Saudi-backed government also said the Houthis had taken Al-Arous, the highest point in Taiz governorate.\n\n\"The fall of the mountain is a heavy loss for us,\" one official said, adding: \"The fighting against the Houthis will now move towards the city centre.\"\n\nThe development will give the Houthis \"military and firepower superiority over central Taiz and facilitate their advance toward the heart of the city,\" another official said.\n\nSince July, fighting has displaced more than 400,000 people in Yemen, over half of them from Taiz governorate, the International Organisation for Migration says.\n\nThe Houthis have also regularly attacked Saudi Arabia, hitting skyscrapers, energy facilities and airports, while reporting deadly Saudi airstrikes on areas they control in Yemen. (AFP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T23:51:22.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882768-20261225.htm"
+    },
     {
       "id": "bf3f9d4e0d8d6c7d",
       "title": "Ukraine ceasefire being observed 'on the whole'",
@@ -709,17 +731,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882602-20261223.htm"
-    },
-    {
-      "id": "8e0ec31b32692d2e",
-      "title": "Philippines Congress confirms Sotto as new VP",
-      "excerpt": "The Philippine Senate and House of Representatives on Wednesday confirmed President Ferdinand Marcos Jr.’s vice presidential nominee to replace Sara…",
-      "fullText": "The Philippine Senate and House of Representatives on Wednesday confirmed President Ferdinand Marcos Jr.’s vice presidential nominee to replace Sara Duterte after an impeachment court expelled her on a charge of amassing unexplained wealth.\n\nThe two chambers of Congress, which is dominated by Marcos’ allies, swiftly confirmed the nomination of senator Vicente Sotto III.\n\nSeveral legislators cited the new vice president’s extensive political experience and image as a consensus-builder.\n\nThe choice of a political ally by Marcos, who has less than two years left in office, allows him to consolidate power after his stormy ties with Duterte, who was removed from office on December 17 and permanently banned from holding a government position.\n\nPhilippine Senate President Sherwin Gatchalian hailed the 78-year-old Sotto as “one of our most experienced, one of our most hard-working and a unifier here in the Senate.”\n\nSotto, who thanked his congressional colleagues ahead of taking the oath of office Thursday, is the longest-serving senator in Philippine history and once served as president of the 24-member Senate.\n\nSotto was a former TV comedy host and actor before entering politics.\n\nHe was elected vice mayor of suburban Quezon City in the capital region in 1988.\n\nHe was later elected to a seat in the 24-member Senate, where he served five terms.\n\nIn 2022, he ran for vice president but lost to Duterte.\n\nSotto was one of 15 senators who, sitting as an impeachment court, found Duterte guilty of amassing unexplained wealth and falsely declaring her assets and net worth in recent years.\n\nShe became the highest-ranking official in the Philippines to lose her post through impeachment.\n\nThe House of Representatives impeached Duterte in May on charges of unexplained wealth, misuse of confidential state funds, bribery and a public threat to have Marcos, his wife and a former House speaker assassinated if she herself were killed.\n\nShe has denied any wrongdoing.\n\nDuterte said on Friday she would comply with the ruling and asked her followers not to protest to avoid violence.\n\nDuterte, however, said the vice presidency was stolen from her as part of what she regarded as political attacks, but she would wait for her lawyers’ recommendations on what to do next.\n\nThe 48-year-old lawyer and daughter of former president Rodrigo Duterte said she would focus on fighting corrupt politicians.\n\nThe verdict against Sara Duterte dealt a crushing blow to her plan to run for president in 2028, when Marcos’ six-year term ends.\n\nShe had been regarded as a front-runner to replace Marcos, her running mate in the 2022 election before their alliance fell apart and gave way to a bitter rivalry between two of the country’s most influential political clans.\n\nDuterte and her father still command considerable public support despite his arrest last year and handover to the International Criminal Court, which has put him on trial in The Hague for alleged crimes against humanity over his bloody anti-drug crackdown while in office. (AP)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T07:59:16.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882595-20261223.htm"
     },
     {
       "id": "82d4c2c528108eec",
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_172903_839.html"
-    },
-    {
-      "id": "ab38d49557b69be9",
-      "title": "Mining in Myanmar and Laos likely caused Mekong arsenic contamination: experts",
-      "excerpt": "Laos says arsenic levels are only slightly higher, and tap water is safe, but environmentalists want a solution.",
-      "fullText": "After authorities in Laos detected arsenic in Mekong River water, experts told Radio Free Asia that pollution from upstream gold mining operations was the likely cause and an environmental advocacy group urged regional leaders to address the problem.\nMining in Laos linked to arsenic contamination in Mekong River\nLaos’ Ministry of Agriculture and Environment conducted two weeks of testing on the water in four spots in the capital Vientiane.\nThe results showed that arsenic levels slightly exceeded environmental standard limits, Oudomsack Philavong, director general of the Lao Department of Water Resources, told reporters Dec. 1. Four other basic water quality measurements—pH level, electrical conductivity, dissolved oxygen, and turbidity—were all within standard limits.\nHealth and water safety officials confirmed that treated tap water in Laos is safe, and does not contain dangerous levels of arsenic and other harmful substances.\nThe testing came after the public expressed concern over water quality amid broader regional concerns – Thai authorities earlier this year detected dangerous levels of arsenic in the Mekong, even warning residents to avoid eating river fish, or avoid untreated river water completely in some areas, the U.S.-based environmental news outlet Mongabay reported.\nThe most likely culprit is mining along the Mekong and its tributaries, not only in far-flung upstream areas, but also in Laos itself, Brian Eyler, a senior fellow and director of the Southeast Asia energy, water, and sustainability programs at the Washington-based Stimson Center, told RFA Lao.\n“There are more than 260 mines mining different types of minerals along 12 Mekong tributaries within Laos and this also flows into the Mekong mainstream,” said Eyler. “We suspect these mines are polluting because the satellite imagery does not show collection pools for mitigation and for remediation and cleaning up the mining discharge.”\nThe Mekong mainstream forms most of the Lao-Thai border before flowing through Cambodia and Vietnam, and the river system has tributaries in Myanmar.\nMyanmar mining\nThe Stimson Center last year launched an interactive dashboard that uses data from satellite imagery to track thousands of unregulated mines along 43 rivers in Myanmar, Laos and Cambodia.\nAs of December 2026, there are 2,905 unregulated mines in the region, about 43% of which are leach mines – the type which use chemicals to extract gold and other valuable minerals from crushed rock or rock formations. The process also releases naturally occurring arsenic in the rock.\n🌏Check out the full interactive dashboard from our Southeast Asia Program team, which visualizes and analyzes the impact of mining operations on rivers in mainland Southeast Asia.\n\nTry out the dashboard today 🗺️ https://t.co/J7g5zZeu39\n— Stimson Center (@StimsonCenter) November 24, 2025\nThe remaining 57% of the unregulated mines are alluvial, meaning they filter sediment to find loose bits of valuable minerals deposited by the river. Alluvial mines carry low risk of arsenic contamination, but disturbing the sediment on a massive scale still damages the environment.\nAll except one of the 1,240 leach mines on the dashboard are located in Myanmar or Laos, while more than 1,000 were located in Myanmar.\nBut the Stimson Center was not able to explain who was responsible for higher arsenic levels in the Mekong River, Reagan Kwan, a research analyst from Eyler’s team at Stimson, told RFA Lao.\n“We don’t know who is responsible for it in terms of where they are coming from,” said Kwan. “We do believe that it’s the mines that are obviously contributing to the water pollution that we are seeing. It really depends on who is involved.”\nRegional response needed\nEven though the Lao authorities assured people that their drinking water is safe, the impact is clear that the mines are affecting water quality in the Mekong, Niwat Roykaew, an environmentalist with the Chiang Khong Conservation Group, a northern Thailand-based grassroots environmental advocacy group, told RFA Lao.\n“Right now, at present, it is already clear. It’s already in the Mekong River,” he said. “Testing shows that sometimes the arsenic levels may be high, and sometimes they may be low; it depends on how the mines release it.”\nRegardless of pollution levels, the mines will continue to operate, he said.\n“What is frightening is that these mines haven’t stopped,” said Roykaew. “They are still operating, so they keep releasing these toxic substances into the river continuously.”\nRoykaew called on regional leaders to join forces to address the issue.\n“I think every relevant country should realize this is harmful to the lives of all the people,” he said. “We have to think beyond local politics and cooperate with one another, because it will save our peoples’ lives.”\nEdited by Eugene Whong and Charlie Dharapak.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/LSJZFBWDIBHCJC6PTNQEBA3LXI.jpg?auth=c8b85af6344ee1d50389489a7a6d69e48a56b55103b01d38395ec2ceb59c9963&smart=true&width=1500",
-      "publishedAt": "2026-12-09T19:00:33.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/laos/2026/12/09/laos-mekong-arsenic-water-safety/"
     }
   ]
 }
