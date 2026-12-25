@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T08:00:30.559Z",
-  "checkedAt": "2026-12-25T08:15:36.117Z",
+  "generatedAt": "2026-12-25T08:30:25.031Z",
+  "checkedAt": "2026-12-25T08:30:25.031Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "aa6dbc6a5709bcfa",
+      "title": "China urges US to cease threats of force against Cuba",
+      "excerpt": "Beijing said on Friday that Washington should cease all threats of force against Cuba, after US President Donald Trump said…",
+      "fullText": "Beijing said on Friday that Washington should cease all threats of force against Cuba, after US President Donald Trump said he would decide in the \"next couple of weeks\" whether launching military operations was necessary.\n\n\"The US side should heed the calls of the international community and immediately cease its threats of force against Cuba, as well as all forms of blockades and sanctions,\" Ministry of Foreign Affairs spokesman Guo Jiakun said in a regular briefing.\n\n\"China will continue to firmly support Cuba in safeguarding its national sovereignty and opposing external interference.\"\n\nTrump's remarks suggested he did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration might be considering.\n\nWashington has launched devastating new sanctions and an oil blockade against Cuba since January, crippling its economy and leading to widespread blackouts and shortages of necessities.\n\nA new wave of US sanctions on Cuba in November included for the first time Chinese companies accused of supplying the island's military with electronics and other security equipment.\n\nChina at the time called the sanctions illegal and accused Washington of seeking to \"sabotage\" its relations with Havana. (AFP)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T08:15:33.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882833-20261225.htm"
+    },
     {
       "id": "cfa15509a057d178",
       "title": "CityU move 'not bad sign for continuing education'",
@@ -599,17 +610,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882665-20261224.htm"
-    },
-    {
-      "id": "698bbb3e0b77cb28",
-      "title": "SpaceX says Ukraine's Starlink slowed over drone use",
-      "excerpt": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of…",
-      "fullText": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use.\n\nThe company said it took action after learning that satellite connections supplied under a US Air Force contract for Ukraine were being used for drone warfare, an activity it said was not authorised under the agreement. Ukrainian officials have said the restrictions disrupted military operations against Russia.\n\nUntil now, neither Musk nor US President Donald Trump's administration had acknowledged responsibility for the slowdown, which sparked a dispute involving Ukrainian President Volodymyr Zelensky, the White House and Musk. Both Musk and Trump previously said only the other could have imposed the slowdown.\n\nMusk faces growing scrutiny over Starlink from Democratic lawmakers, who will control both chambers of Congress starting in January and have signalled they may investigate disruptions to the service in Ukraine. SpaceX said it had fully briefed lawmakers in both chambers and relevant congressional committees on a bipartisan basis.\n\nStarlink has transformed modern warfare since its deployment in Ukraine following Russia's launched a full-scale war in 2022, providing communications that are resistant to Russian jamming and allowing Ukrainian forces to remotely guide drones against enemy targets.\n\nAt the heart of the confusion is the distinction between Starlink, SpaceX's commercial internet service, which Musk says cannot be used for offensive military attacks, and Starshield, a military service provided to the US government.\n\nSpaceX's latest statement outlined how the two services overlap.\n\nWhile a separate US government-owned satellite network called the Space Data Network (SDN), built around Starshield satellites, is being finished, SpaceX said it had allowed the US government to use Starlink for military purposes \"in discrete, limited cases\" through a service called Starshield Roaming.\n\nThe US Air Force contracted for about 3,500 Starshield Roaming connections for Ukraine under the Ukraine Group Service Plan, which restricts their use to land and sea operations and explicitly excludes aircraft, SpaceX said.\n\n\"To prevent misuse, SpaceX changed the speed of all Starlink-based communications in Ukraine, setting the default at 80 mph, Ukraine's highest road speed limit,\" the company said.\n\nSpaceX said the US Air Force had confirmed the restrictions were consistent with its contract and that they did not affect the separate government-controlled SDN.\n\n\"Following these changes, SpaceX discovered that unauthorised drone use on the lines had been extensive,\" the company said.\n\nMuch of that activity involved commercial Starlink \"mini\" terminals purchased at retail stores rather than military terminals authorised under the Air Force contract, it said.\n\nSpaceX said it subsequently lifted the 80-mph restriction on the contracted connections in Ukrainian-controlled territory to protect civilians, despite having no contractual obligation to support drone operations. The restriction remains in Russian-controlled Ukraine to prevent offensive drone operations, it said.\n\nThe company did not specify when it lifted the restrictions or whether they had subsequently been reinstated in Ukrainian-controlled territory. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T23:20:09.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882652-20261224.htm"
     },
     {
       "id": "a63a9175600e67a9",
@@ -1481,17 +1481,6 @@
       "link": "https://www.foxnews.com/tech/amazons-drone-delivery-service-offers-relief-last-minute-shoppers-select-areas"
     },
     {
-      "id": "8f358f7f0e47b797",
-      "title": "AI fear as Tsinghua postdoc beats encryption puzzle",
-      "excerpt": "A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption that underpins…",
-      "fullText": "A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption that underpins everything from online banking to bitcoin.\n\nZhang Kaiyi's findings are theoretical and do not pose an immediate threat – but the computer scientist said he is \"genuinely worried\" that cutting-edge AI may have the power to wreak online havoc.\n\n\"What concerns me most is how little it took to obtain my result,\" said Zhang, a postdoctoral researcher at Tsinghua University in Beijing.\n\n\"I used only publicly available AI models and consumed the equivalent of roughly nine weekly usage quotas,\" he said, at a cost in US dollar terms of \"probably less than $1,000\".\n\nThe US National Security Agency in early December urged organisations to switch more quickly to encryption designed to withstand increasingly substantial threats from AI and, further down the line, quantum computing.\n\nBitcoin has shed around 30 percent of its value in the past month as fears grow that AI could break encryption protecting online data and communications, including cryptocurrencies.\n\nZhang said he deployed the mathematics skills of 6.3 Astra, the latest model from ChatGPT-maker OpenAI, to target an algebra puzzle behind elliptic curve cryptography, a widely used encryption method.\n\nIn just 10 hours, Astra had come up with a \"completely new algorithm\" for the problem, taking him by surprise, Zhang said in a blog post this week detailing his findings.\n\nThe results \"give me good reason to believe that frontier AI companies such as OpenAI and Anthropic have long since found more efficient ways to attack cryptographic schemes in use today\" but are keeping them secret, Zhang wrote.\n\nEncryption experts raced to dissect Zhang's work, which Eike Kiltz, a computer science professor at Germany's Ruhr University Bochum, described as a \"major breakthrough\".\n\n\"Actually breaking cryptography is still a long way off,\" but Zhang has slashed \"the theoretical running time with entirely new mathematical methods\", Kiltz said.\n\nCompanies should take the US government's recent warning very seriously, said Kiltz, who has built on Zhang's work this week with his own new algorithm.\n\n\"We may have considerably less time than we thought.\"\n\nAlfred Menezes, a distinguished professor emeritus at Canada's University of Waterloo who has authored books on cryptography, said Zhang's work had been verified using computers, but not yet manually.\n\nThe programming language Lean \"can check mathematical proofs with an extremely high degree of accuracy\", he said.\n\n\"It will take longer for humans to verify and understand the paper.\"\n\nElliptic curve cryptography encryption works because known methods to solve the maths problem behind it \"take an extraordinary amount of computing resources and time\", said Steve Kerrison, senior lecturer in cybersecurity at the Singapore campus of James Cook University.\n\n\"Any new method that reduces those resources and time is very interesting to the cryptography and cybersecurity communities, because it means solving elliptic curve cryptography is not as hard as we thought,\" he said. (AFP)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T05:01:32.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882022-20261218.htm"
-    },
-    {
       "id": "81f9958e250e9030",
       "title": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales",
       "excerpt": "Taipei rejects Beijing’s portrayal of the talks and awaits approval of a delayed US$14 billion arms package.",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/12/11/north-korea-russia-moscow-pyongyang-direct-flight/"
+    },
+    {
+      "id": "821f22609f235f0a",
+      "title": "Bougainville independence backers vow to push on after PNG Parliament vote fails",
+      "excerpt": "Though some find the outcome disappointing, they urge other supporters to continue to work towards their goal peace",
+      "fullText": "PORT MORESBY, Papua New Guinea – After Papua New Guinea’s Parliament voted down independence for the island region of Bougainville, politicians and residents from the island told Radio Free Asia that they will continue their fight.\nOn Dec. 2, the Parliament in Port Moresby voted 81-25 against a motion to ratify the outcome of the 2019 referendum in which 97.7% of Bougainvilleans voted for independence. Under a parliamentary procedure adopted in June, ratification would have required an absolute three-quarters majority, or 89 votes in the 118-member Parliament.\nIn a public statement, PNG Prime Minister James Marape said Bougainville was not yet ready to completely split off from PNG, and stressed that the island must be economically independent before it becomes politically independent. Currently the island’s internal revenue is just 5.5% of its budget .\nA map showing the location of Bougainville within Papua New Guinea.\n(RFA) Former Bougainville President James Tanis took particular issue with Marape voting alongside 80 others to oppose independence. He told RFA that Marape had betrayed Bougainvilleans, but the vote did not settle the island’s future.\n“It is a failed vote and not a rejection,” Tanis said. “We will not give up.”\nDemocratic aspirations\nCurrent Bougainville President Ishmael Toroama said in an official statement that the decision by Parliament rejects the will of Bougainvilleans but it is not the answer to Bougainville’s destiny.\n“We all worked hard to restore peace on Bougainville and have a responsibility to protect it,” Toroama said. “Let politics run its course. Do not fear it. Do not give in emotionally. Continue to work hard and trust God.”\nBougainville's President Ishmael Toroama speaks during the Papua New Guinea Investment Week conference in Sydney, Australia on Dec. 11, 2024.\n(David Gray/AFP) Despite the result, the PNG government should grant substantially greater powers to the Bougainville government, Clemence Kanau, general secretary of the Papua New Guinea Trade Union Congress (PNGTUC), told RFA.\n“This must not be viewed through the prism of winners and losers but as a decision taken in the interest of preserving unity of our 51-year-old nation,” Kanau said. PNG was part of Australia before the Parliament in Canberra voted in favor of its independence in 1975.\nJust days before that vote, the leaders of Bougainville declared their own independence, calling their would-be new nation the Republic of the North Solomons, but their bid failed.\nOver the ensuing years, the separatist movement in the island region grew and the dispute intensified in the late 1980s over the Panguna copper and gold mine, once among the world’s largest, as grievances over environmental destruction and the distribution of mining revenues fueled an armed rebellion.\nThe conflict between separatists and PNG security forces, compounded by internal fighting, killed thousands of people and devastated infrastructure before a 1998 ceasefire agreement brought the fighting to an end.\nSince then, the movement for independence continued to gain traction and the people overwhelmingly voted for a split from PNG in the 2019 nonbinding referendum.\nPeople queue to vote at a polling station in Buka, the capital of Bougainville, in an historical independence vote on Nov. 25, 2019.\n(Ness Kerton/AFP) Kanau also acknowledged the 25 leaders who voted in favor of Bougainville independence, describing their position as a profound statement of respect for the democratic aspirations of the people of Bougainville.\n“National unity must not come at the expense of Bougainville’s dignity, identity and right to shape its own future,” he said. “A nation is not held together by the force of its constitution alone but by the strength of its peoples’ willingness to belong.”\nThe democratic process behind the vote was fair, Roselyne Kenneth, a human rights advocate from Bougainville, told RFA, adding that future efforts to break away should remain nonviolent.\n“I am at peace knowing that we Bougainvilleans and our Leaders have followed every step of the process through peaceful means since the Ceasefire Agreement in 1998. Let’s continue the journey through peaceful means.”\nEdited by Eugene Whong and Charlie Dharapak.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/SGTE4C3PCVESBKNI2LMPKR353U.jpg?auth=3a5e9054851c7ae416978a3e8f2fe57d8fafa099b8e634ab48ed7db4b1c77bc8&smart=true&width=1500",
+      "publishedAt": "2026-12-10T21:16:28.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/pacific/2026/12/10/bougainville-independence-papua-new-guinea/"
     }
   ]
 }
