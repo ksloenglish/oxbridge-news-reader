@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T12:45:25.913Z",
-  "checkedAt": "2026-12-25T12:45:25.913Z",
+  "generatedAt": "2026-12-25T13:00:31.573Z",
+  "checkedAt": "2026-12-25T13:00:31.573Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "58482acce85f2523",
+      "title": "Pope prays for peace in Christmas blessing",
+      "excerpt": "Pope Leo XIV prayed for civilian victims in Gaza, Sudan, Ukraine and conflicts around the world in his traditional Christmas…",
+      "fullText": "Pope Leo XIV prayed for civilian victims in Gaza, Sudan, Ukraine and conflicts around the world in his traditional Christmas blessing on Friday, calling for an end to the \"darkness of humanity\".\n\nThe pope spoke in St Peter's Square as a two-day Christmas truce in Ukraine began to fray, with Moscow and Kyiv accusing each other of multiple violations.\n\nSpeaking in front of a crowd of thousands, the pope said civilian victims in Ukraine were becoming \"ever more numerous\" and spoke of \"insufficient humanitarian aid\" in Gaza and the \"seemingly endless war\" in Sudan.\n\nAt a Christmas mass earlier, the pope also spoke of the \"increasingly complex and urgent\" challenges of artificial intelligence and called for a more humane form of technological progress.\n\nIn Bethlehem, the Palestinian town venerated as the birthplace of Jesus Christ, Jerusalem's Latin patriarch held mass in the Church of Saint Catherine where every pew was occupied and worshippers spilled into the aisles.\n\nThe patriarch, Cardinal Pierbattista Pizzaballa, who days ago visited Palestinian Christians in war-ravaged Gaza, said \"we live in a constant state of uncertainty, precariousness\".\n\n\"We don't know when the wars will end, what the future holds for our young people,\" he said.\n\nBut, he insisted, \"we can't let fear, exhaustion, and the wounds of the past years be the only thing that determine our future\".\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T12:48:58.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882860-20261225.htm"
+    },
     {
       "id": "c6b48b664f5565f6",
       "title": "Evening News on TV32 - Dec 25",
@@ -665,17 +676,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882659-20261224.htm"
-    },
-    {
-      "id": "2ab7c09fc25a1bab",
-      "title": "Death toll now 54 in Peru mudslide linked to El Nino",
-      "excerpt": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 54 on Wednesday, following the…",
-      "fullText": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 54 on Wednesday, following the disaster triggered by rains linked to the El Nino weather phenomenon.\n\nThere are now 54 confirmed deaths and 60 people missing, John Ccama, head of the Regional Emergency Operations Center in Puno, told television station Canal N.\n\nCrushed vehicles lay overturned in a riverbed filled with rocks and mud, while relatives of the missing assisted in search efforts using picks and shovels, AFP reporters witnessed.\n\n\"The situation is very critical. Several rescue units are being mobilised,\" Ccama said. \"We have information that bodies have been swept away by the river.\"\n\nAccording to the National Institute of Civil Defense, the vehicles struck by the avalanche included two buses carrying dozens of passengers.\n\nThe disaster, about 1,400 km southeast of Lima, knocked out a two-kilometre stretch of highway and destroyed 19 homes.\n\nJuan Vasquez, a 54-year-old vendor, was aboard one of the affected buses.\n\n\"I jumped out a window into the mud and started looking for a place to take cover,\" he told AFP at a medical center in San Gaban, where he was being treated for facial injuries.\n\n\"Everything was dark. I didn't have a flashlight or a cell phone,\" he added. \"All I need is to be reunited with my family. My family is far away.\"\n\nGabriela Pari Gomez, a 39-year-old shopkeeper, was searching for three relatives who were going to spend Christmas in a nearby town.\n\n\"This isn't a minor accident. It's a story for the world because there are so many people missing,\" she said through tears.\n\nSome of the injured, covered in mud and suffering broken limbs, remain hospitalised in San Gaban.\n\nMore than 50 military personnel have been deployed to reinforce the search operations, according to the defense ministry.\n\nPeruvian President Keiko Fujimori said she was scrapping a scheduled trip to the United States on December 29 to address the crisis.\n\n\"Unfortunately, the emergency situation our country is facing as a result of the El Nino phenomenon... requires me to remain in Peru to directly lead the response and relief efforts for our people,\" she wrote in a letter to US President Donald Trump posted on X.\n\nParts of Peru are experiencing the usual rainy season, which runs from November to April. But others have been battered by the most intense El Nino on record, which has caused deadly floods.\n\nMonday night's incident came five days after a landslide buried dozens of homes on a hillside in the central city of Huancavelica, killing 25 people. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T23:38:28.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882648-20261224.htm"
     },
     {
       "id": "a63a9175600e67a9",
