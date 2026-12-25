@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T10:15:23.363Z",
-  "checkedAt": "2026-12-25T11:00:34.048Z",
+  "generatedAt": "2026-12-25T11:15:19.405Z",
+  "checkedAt": "2026-12-25T11:15:19.405Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "c5c68ba0227a44d6",
+      "title": "Hack on S Korean customs exposes 860k travellers' data",
+      "excerpt": "South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers…",
+      "fullText": "South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated 860,000 people.\n\nThe suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry.\n\nThe Korea Customs Service said it detected abnormal access on Tuesday and immediately took emergency security measures to block it. It is still investigating the exact scale of the breach and how it occurred.\n\nThe potentially exposed data includes names, dates of birth, the first three characters of passport numbers, customs declaration details, the number of accompanying family members and crew member status.\n\nThe agency plans to notify everyone suspected to have been affected by the leak and seek a joint security inspection by South Korea's spy agency and cybersecurity agency.\n\nIt did not identify any suspects or explain why it believed AI had been used in the attack.\n\nExperts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. (Reuters)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T10:55:50.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882848-20261225.htm"
+    },
+    {
+      "id": "01d604124edcb0bd",
+      "title": "China launches deep-sea expedition in Indian Ocean",
+      "excerpt": "A Chinese research vessel carrying an international team of scientists set sail from Shenzhen on Friday to explore little-studied deep-sea…",
+      "fullText": "A Chinese research vessel carrying an international team of scientists set sail from Shenzhen on Friday to explore little-studied deep-sea habitats in a central Indian Ocean region, where marine species from different regions meet.\n\nOrganised by the Ministry of Natural Resources, the expedition is made up of around 20 scientists from seven countries and regions, and is expected to last about 50 days.\n\nThe research vessel, Deep Sea No 1, is carrying Jiaolong, China's first manned submersible capable of operating at depths exceeding 7,000 metres.\n\nThe area stretching from the Central Indian Ridge to the Saya de Malha Bank is a biogeographical crossroads. Previous research, however, has focused largely on a handful of hydrothermal zones, leaving virtually no data on habitats beyond these sites.\n\n\"This expedition focuses on this data-scarce region, broadening the scope of investigation from hydrothermal zones alone to include seamounts and fracture zones,\" Zhou Yadong, chief scientist of the expedition said.\n\n\"This will help us gain a more systematic understanding of how different seafloor habitats shape biodiversity.\"\n\nSeamounts are underwater mountains, while fracture zones are long, narrow features on the ocean floor formed by the movement of tectonic plates.\n\nScientists will collect environmental data, water and seabed samples, and high-resolution imagery across these habitats.\n\nZhou said the expedition also aims to help strengthen the deep-sea research capabilities of Indian Ocean coastal states and developing countries.\n\nJiaolong, the manned submersible, has so far explored waters in the Pacific Ocean, Indian Ocean and Atlantic Ocean. (Xinhua)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T10:32:28.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882847-20261225.htm"
+    },
     {
       "id": "5b2cfe69173b6ed9",
       "title": "Data risk looms for 300k Japanese after hack",
@@ -632,17 +654,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882648-20261224.htm"
-    },
-    {
-      "id": "de31089a3d21662c",
-      "title": "Myanmar leader declares two-day Christmas ceasefire",
-      "excerpt": "Myanmar's military-backed leader, Min Aung Hlaing, said on Wednesday that the country's military will stop all offensive operations in its…",
-      "fullText": "Myanmar's military-backed leader, Min Aung Hlaing, said on Wednesday that the country's military will stop all offensive operations in its civil war with a range of rebel groups for two days starting on December 24.\n\nThe halt in offensives will last from December 24 to 26 to allow Christian ethnic groups to celebrate Christmas, he said, adding that the truce would not include actions of \"self-defence\".\n\n\"May all concerned be able to celebrate the Christmas festival in peace and happiness during this period,\" Min Aung Hlaing said in a televised speech on state media.\n\nChristmas is not a widely observed holiday in Myanmar, a predominantly Buddhist country, though several of the major groups that the military is battling have Christian members.\n\nMyanmar's civil war intensified after the military overthrew the elected government in February 2021 by arresting Nobel laureate Aung San Suu Kyi.\n\nThe military is battling groups including long-established ethnic armies and anti-junta outfits formed since the coup.\n\nThe military-backed government has announced that it plans to hold a peace conference from February 5 to 9 in the capital, Naypyidaw.\n\nThe conflict has killed over 100,000 people and displaced 3.8 million, prompting Asean and neighbouring countries to call for an immediate ceasefire.\n\nPrevious attempts to broker peace have had limited success. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T23:32:23.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882647-20261224.htm"
     },
     {
       "id": "a63a9175600e67a9",
@@ -1468,17 +1479,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882071-20261218.htm"
-    },
-    {
-      "id": "ffce0cc41757efba",
-      "title": "China speaks out against new Japan military strategy",
-      "excerpt": "The Foreign Ministry has reminded Japan of its obligations under the nuclear non-proliferation treaty after Tokyo unveiled a new national…",
-      "fullText": "The Foreign Ministry has reminded Japan of its obligations under the nuclear non-proliferation treaty after Tokyo unveiled a new national security strategy and a surge in defence spending over the next five years.\n\n\"China has reiterated many times that Japan, as a non-nuclear-weapon state party to the Treaty on the Non-Proliferation of Nuclear Weapons, has an indisputable and inescapable obligation under international law not to receive, manufacture, possess or proliferate nuclear weapons,\" Foreign Ministry spokesman Guo Jiakun told a regular briefing on Friday.\n\n\"The international community will closely monitor Japan's subsequent actions.\"\n\nGuo's comments came after Prime Minister Sanae Takaichi's government announced the country's biggest military buildup since the Second World War, in a further retreat from postwar pacifism.\n\nTokyo outlined measures to switch civilian production lines to military use in wartime, stockpile munitions and mass-produce drones.\n\nIt also earmarked a record US$410 billion in military budget to fund the new initiatives in the next five years.\n\nJapan said ensuring national security is a task for the entire nation. (Agencies)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T11:35:05.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882075-20261218.htm"
     },
     {
       "id": "debcde38c591afb6",
