@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T12:15:21.984Z",
-  "checkedAt": "2026-12-26T12:30:29.086Z",
+  "generatedAt": "2026-12-26T12:45:22.256Z",
+  "checkedAt": "2026-12-26T12:45:22.256Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "95f5e69d6d7006e8",
+      "title": "Evening News on TV32 - Dec 26",
+      "excerpt": "Top stories for Saturday, Dec 26, 2026 - A lawmaker warns IT security specialists need help to combat a wave…",
+      "fullText": "Top stories for Saturday, Dec 26, 2026\n\n- A lawmaker warns IT security specialists need help to combat a wave of cyberattacks.\n\n- The government's urged to provide more support for SMEs as consumers remain cautious.\n\n- China, Myanmar and Thailand arrest hundreds over suspected scam farms.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-26T12:26:01.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882936-20261226.htm"
+    },
     {
       "id": "828bb72671b0a7d6",
       "title": "BMW design team helps develop stair-climbing AI wheelchair",
@@ -742,17 +753,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882707-20261224.htm"
-    },
-    {
-      "id": "45094a31f47ea285",
-      "title": "Seven arrested over 'smuggled' slimming jabs",
-      "excerpt": "Customs officers arrested seven people and seized around 1,124 suspected controlled slimming injections, worth more than HK$2.3 million, being smuggled…",
-      "fullText": "Customs officers arrested seven people and seized around 1,124 suspected controlled slimming injections, worth more than HK$2.3 million, being smuggled into the SAR in a series of operations earlier this month.\n\nThe suspects, aged between 31 and 57, were arrested across five separate cases involving illicit online sales as well as smuggling via air and land.\n\nIn two cases, investigators uncovered suspects illegally importing and selling the injections through social media platforms and raided a flat in Ma On Shan believed to be used as a storage centre.\n\nA man and a woman suspected of running the online shop, alongside a male and a female customer, were arrested.\n\nIn three other import cases, officers intercepted incoming air and land consignments declared as ballpoint pens, glass bottles, and health supplements. They found the smuggled injections hidden inside the shipments.\n\nA truck driver and two consignees were subsequently arrested.\n\nInvestigator Woo Suet-yi, from the Syndicate Crimes Investigation Bureau on Thursday said these unknown goods had not been stored properly, posing serious health threats to users.\n\n“During the investigation, we found that the goods were not stored at the required temperature, raising questions about their transit and storage conditions,” she said, citing serious doubts about the quality and safety of these products.\n\n“Therefore, we urge the public not to buy slimming injections of unknown origin online.\"\n\nWoo said all seven suspects have been released on bail pending further investigation and did not rule out the possibility of more arrests.\n\nSenior pharmacist Chan Hon-wah from the Department of Health warned that the public could face health risks if they purchase drugs from unknown sources or through illegal means.\n\nHe reminded residents that pharmaceutical products that contain Part 1 poisons and prescription drugs can only be taken under a doctor’s supervision.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T04:47:12.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882705-20261224.htm"
     },
     {
       "id": "9979be165311cf5c",
