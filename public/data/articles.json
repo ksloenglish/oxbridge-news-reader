@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:30:26.634Z",
-  "checkedAt": "2026-12-26T09:30:26.634Z",
+  "generatedAt": "2026-12-26T09:45:40.636Z",
+  "checkedAt": "2026-12-26T09:45:40.636Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "8d3d25d21905c7aa",
+      "title": "Kyiv attacked after truce ends",
+      "excerpt": "Ukraine's capital, Kyiv, was attacked by missiles and drones after a 48-hour Christmas ceasefire ended, killing one person, wounding 13…",
+      "fullText": "Ukraine's capital, Kyiv, was attacked by missiles and drones after a 48-hour Christmas ceasefire ended, killing one person, wounding 13 and cutting power to parts of the capital, officials said.\n\nThe first of three planned holiday pauses in fighting in the Russia-Ukraine war ended at 2101 GMT on Friday, just over an hour before Kyiv Mayor Vitali Klitschko reported the attack. Russia had also pounded the capital with missiles shortly before the first of three ceasefires began on Wednesday.\n\nUkraine's state grid operator said Russia's overnight attack cut power to parts of Kyiv, as well as to users in Volyn, Zhytomyr and Zaporizhzhia regions.\n\nIt said engineers were working to restore damage where the safety situation allowed.\n\nThe latest attack piles more misery on residents of Ukraine's capital, who spent much of the two-day ceasefire without power.\n\nUkraine's air force said on Saturday morning Russia attacked with an unspecified number of ballistic missiles and 73 drones, of which 56 were downed. More drones continued flying into Ukraine after that statement.\n\nAuthorities in the central Ukrainian city of Vinnytsia said two people had been wounded there.\n\nThroughout the ceasefire, both sides reported battlefield clashes and drone attacks in areas close to the front. However, no long-range attacks on cities far from the battlefield were reported.\n\nPrevious ceasefires in the war Russia launched in February 2022 had mixed success, with each side accusing the other of violations. A US-backed peace effort has so far produced few concrete results apart from exchanges of prisoners.\n\nRussia's defence ministry accused Ukraine of violating the ceasefire 3,210 times over the previous 24 hours, including thousands of drone strikes as well as an attack and six attempts to advance towards Russian positions.\n\nUkraine's General Staff said Russian troops had broken the Christmas ceasefire 7,383 times since it started, killing and wounding civilians in frontline regions.\n\nSimilar ceasefires are due to be observed from December 31 to January 2 to mark the New Year, and from January 6 to January 8 for the Orthodox Christmas.\n\nThe US military said on Friday that both countries had halted major long-range attacks during the ceasefire.\n\nThe Kremlin on Thursday rebuffed a proposal by Ukrainian President Volodymyr Zelenskiy to extend the first holiday ceasefire through January 8.\n\nRussian President Vladimir Putin told a television interviewer that Moscow had received no proposal on observing the ceasefires other than during the three two-day periods. (Reuters)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-26T09:21:22.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882922-20261226.htm"
+    },
     {
       "id": "a1f33f961b964e1a",
       "title": "Over 100 flights axed in Japan amid severe blizzard",
@@ -687,17 +698,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882702-20261224.htm"
-    },
-    {
-      "id": "cac293b376bf9317",
-      "title": "21 injured in Singapore expressway rampage",
-      "excerpt": "Singapore police fatally shot a driver who ploughed his employer's empty bus into multiple vehicles on expressways across the city-state…",
-      "fullText": "Singapore police fatally shot a driver who ploughed his employer's empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45 vehicles, authorities said on Thursday.\n\nThe 40-year-old Indian national, who police said had a history of mental illness, died in hospital from gunshot wounds following the incident late on Wednesday.\n\n\"There is currently no evidence to suggest that the incident was terror related,\" police said in a Facebook post early on Thursday.\n\nOfficers said the man had exhibited signs of an \"altered state of mind\" and posed a serious threat to public safety.\n\nThe incident sparked a two-hour chase across the city-state, known for its strict enforcement laws and high levels of public safety.\n\nThe 21 injured were taken to hospital with non-life-threatening injuries.\n\nHome Affairs Minister K. Shanmugam defended the police action, saying it was necessary to prevent further injuries.\n\n\"I have told the police that public safety comes first – and if anyone threatens public safety, police should use lethal force as necessary and justified under the law,\" he said on Facebook.\n\nThe driver was \"warned several times to stop, but he ignored the warnings\", prompting the police to open fire, Shanmugam said. (AFP)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T06:54:09.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882709-20261224.htm"
     },
     {
       "id": "9dedf2e8ef2dec8a",
