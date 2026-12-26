@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:58:45.352Z",
-  "checkedAt": "2026-12-26T09:00:25.577Z",
+  "generatedAt": "2026-12-26T09:15:19.384Z",
+  "checkedAt": "2026-12-26T09:15:19.384Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "26c0c572bfb080ea",
+      "title": "Observatory issues frost warning",
+      "excerpt": "The observatory has issued a frost warning amid a cold snap that grips Hong Kong. The forecasters warned that ground…",
+      "fullText": "The observatory has issued a frost warning amid a cold snap that grips Hong Kong.\n\nThe forecasters warned that ground frost is likely on Sunday morning on high ground or inland in the New Territories.\n\nTemperatures dropped to 10 to 12 degrees Celsius in the early hours of Saturday, with Tai Mo Shan recording a low of 1.1 degrees, according to the observatory.\n\nThe cold weather warning, the third this winter, was issued on Friday.\n\nThe strong monsoon signal has also been issued, with strong northerly winds expected.\n\nThe minimum temperature on Saturday evening and Sunday morning will be about 9 degrees in the urban areas, and it'll be very cold in the New Territories, the observatory said.\n\nAnd it will remain cold on Monday morning before the mercury rebounds.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-26T09:01:37.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882909-20261226.htm"
+    },
     {
       "id": "0d369eaab51870cb",
       "title": "Public transport to get up to speed for Sunday influx",
@@ -709,17 +720,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882698-20261224.htm"
-    },
-    {
-      "id": "bd66c77df61fb9bc",
-      "title": "Visitors flock to HK to soak up festive atmosphere",
-      "excerpt": "Visitors from the mainland are heading to Hong Kong on Christmas Eve to soak up the festive atmosphere. At West…",
-      "fullText": "Visitors from the mainland are heading to Hong Kong on Christmas Eve to soak up the festive atmosphere.\n\nAt West Kowloon High-Speed Rail Station, one visitor, Sun, from Shenzhen said that, with Christmas not being a public holiday across the border, he had planned a day trip to the SAR.\n\n“Hong Kong has great Christmas vibes, better than on the mainland. I’m planning a city walk through Mong Kok, Tsim Sha Tsui and Central,” he said.\n\n“I’m not planning to go shopping. I might grab a bite at some local eateries and visit sightseeing spots to take in the harbour view. I expect to spend around HK$500 for the day.”\n\nAnother visitor, a woman surnamed Li, is travelling with two friends from Guangzhou and plans to spend about HK$3,000 on cosmetics.\n\n“We travel to Hong Kong very often because it feels so familiar. It’s mainly Cantonese-speaking, so we feel right at home here,” she said.\n\n“I feel warmly welcomed, and the festive atmosphere feels different from other places. There are lots of Christmas trees, such as at China Hong Kong City and on Hong Kong Island – they look great, and I plan to take photos there.”\n\nMeanwhile, a couple from Shanghai said they expected to spend around 40,000 to 50,000 yuan during their three-day stay, with plans to buy new phones, toys and souvenirs.\n\nFurther afield, a couple from Singapore turned to artificial intelligence to help plan their itinerary in Hong Kong.\n\n“We used AI to do a search and put together a guide,” the husband said. “It recommended WinterFest at the Peak, walking around Tsim Sha Tsui to see the parks and Christmas lights.”\n\nLong queues were also seen at the station on Thursday morning as people headed out of Hong Kong for the Christmas break.\n\nA traveller, who gave her name as Wong, is heading to Jiangxi for its wintry climate and arrived early to beat the crowds.\n\n“The tour leader said we need an hour and a half to get through immigration and clearance,” she said. “I hope to see snow, and mostly just take in the beautiful natural scenery.”\n\nWong said she and her friends chose to spend Christmas on the mainland because taking the high-speed rail was more convenient than a long-haul flight, and she had never visited Jiangxi before.\n\nThe Travel Industry Council said around 1,900 tour groups are expected to depart Hong Kong between December 20 and 29, similar to last year's figure.\n\nThe council's executive director, Fanny Yeung, said short-haul tours account for the bulk of the bookings.\n\n\"Because this year's Christmas holiday, counting weekends, only has three days, short-haul tour groups account for more. The most popular destinations are in the Greater Bay Area, within Guangdong. Some themed tours are the most popular, such as those including concert tickets or celebrity galas,\" she said.\n\nYeung added that more than 65 percent of tour groups are taking the high-speed rail instead of flights due to high fuel surcharges.\n_____________________________\nLast updated: 2026-12-24 HKT 12:36\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T04:31:00.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882700-20261224.htm"
     },
     {
       "id": "ae350cbf56645c95",
