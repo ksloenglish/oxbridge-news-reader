@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:00:29.616Z",
-  "checkedAt": "2026-12-26T08:00:29.616Z",
+  "generatedAt": "2026-12-26T08:15:23.797Z",
+  "checkedAt": "2026-12-26T08:15:23.797Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "b28c918589aaa07e",
+      "title": "Lawmakers set out stances on data-breach defence fix",
+      "excerpt": "Amid a spate of cyber attacks and data breaches, lawmakers said tougher penalties could push companies to strengthen defences and…",
+      "fullText": "Amid a spate of cyber attacks and data breaches, lawmakers said tougher penalties could push companies to strengthen defences and deter attacks.\n\nThe government has proposed amendments to the Personal Data (Privacy) Ordinance, which include requirements for firms to report breaches within 48 hours or face fines of up to HK$8 million or 10 percent of local annual turnover for organisations whose revenue was more than HK$80 million.\n\nSpeaking on an RTHK programme on Saturday, Duncan Chiu, who represents the technology and innovation functional constituency in the Legislative Council, called the 48-hour requirement \"a middle ground\" that warrants further discussion in the legislature.\n\n\"Ideally, reporting should be immediate, while balancing operational pressures,\" Chiu said.\n\n\"The 48-hour suggestion is a middle ground though we need to give weight to proportionality and fairness when a company has already done its due diligence.\"\n\nChiu also urged government-backed training and certification, so IT and cyber security staff can keep pace with evolving attacks.\n\n\"I suggest that in addition to the current IT scanning and AI scanning, the government provides some free courses or subsidise courses for cybersecurity staff or IT professionals to upskill,\" he said.\n\n\"Because even people who have been doing this work may be using the previous generation of defences against today's generation of attack capabilities, so even they can fall behind.\"\n\nAlso speaking on the programme, fellow lawmaker Lee Kwong-yu, who represents the labour sector, noted that currently security spending still lags in parts of the market.\n\n\"Many e-commerce firms spend far less than a tenth of [the proposed 10-percent turnover penalty they could incur for notification failures over privacy breaches] on security, so a steep headline penalty acts as a warning,\" Li said.\n\nAs AI attacks increase, companies that haven't invested much in security need to rethink their approach, he stressed.\n\nAlso joining in the discussion, wholesale and retail representative Peter Shiu cautioned against over-penalising firms that have been targeted.\n\n\"I support amending the Privacy Ordinance to make breach reporting mandatory with penalties, though we should carefully consider whether a flat 10 percent of revenue penalty makes sense for every organisation, and 48 hours to notify both the commissioner and all customers can be challenging when investigating third-party vendors,\" he said.\n\nChiu also pointed out gaps around companies using third-party vendors and the need for clearer rulings.\n\n\"Under the Personal Data (Privacy) Ordinance, accountability and penalties for third-party processors for such matters as billing, invoicing, payments and e-learning vendors aren't clear enough yet, future rules should set standards and verification for them,\" he said.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-26T08:04:07.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882903-20261226.htm"
+    },
     {
       "id": "3c201dc1215e6932",
       "title": "Firms urged to innovate amid wary consumer spending",
@@ -709,17 +720,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882694-20261224.htm"
-    },
-    {
-      "id": "ae99c6ed41856292",
-      "title": "Claw machine licensing plan balanced: lawmaker",
-      "excerpt": "Bringing claw machine and pachinko-style shops under a licensing regime is a key step that will lay out rules for…",
-      "fullText": "Bringing claw machine and pachinko-style shops under a licensing regime is a key step that will lay out rules for businesses and consumers, and give users a way to report problems, lawmaker Bill Tang said on Thursday.\n\nTang, who's the chairman of the Legislative Council's home affairs, culture and sports panel, said the government's proposed amendment represents a balanced plan.\n\n\"Bringing them under regulation, with rules, a contact and a reporting channel – this is already a very key step,\" he said.\n\n\"The plan is relatively balanced – not to make this game disappear from Hong Kong, but simply to bring it under regulation.\"\n\nTang said gambling elements were found in some machines.\n\n\"Some even stated the odds, like payout rates, and there were dice, and cash too,\" he said. \"These things should not have appeared.\"\n\nHe added that the licensing regime is expected to encourage the industry to be more cautious.\n\nIt could also lead to a slight decrease in the number of such shops as operators reassess whether the machines bring real footfall and income under compliance requirements.\n\n\"I think it'll lead to a bit of a reshuffle, they'll have to rethink the layout. So, in my opinion, it's bound to lead to a slight reduction in numbers,\" he said.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T03:02:36.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882689-20261224.htm"
     },
     {
       "id": "ae350cbf56645c95",
