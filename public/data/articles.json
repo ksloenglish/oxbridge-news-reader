@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T01:15:20.699Z",
-  "checkedAt": "2026-12-26T03:00:43.036Z",
+  "generatedAt": "2026-12-26T03:15:22.057Z",
+  "checkedAt": "2026-12-26T03:15:22.057Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "83b34eeaea17aa15",
+      "title": "Man dies after car hits kerb in Tsuen Wan",
+      "excerpt": "Police said a man died on Christmas night after he reportedly lost control of his car and hit a kerb…",
+      "fullText": "Police said a man died on Christmas night after he reportedly lost control of his car and hit a kerb in Tsuen Wan.\n\nOfficers said the 52-year-old was driving the car along Tsing Long Highway towards Yuen Long at 8.22pm on Friday when the vehicle reportedly veered out of control and struck the kerb.\n\nHe was taken unconscious to Yan Chai Hospital, where he was pronounced dead at 9.33pm.\n\nThe New Territories South traffic special investigation team is investigating the accident.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-26T02:48:15.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882891-20261226.htm"
+    },
     {
       "id": "6f49efc01a5aecd9",
       "title": "King Charles warns on new technology's dangers",
@@ -852,17 +863,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/teacher-hides-airtags-stuffed-animals-catch-thieves"
-    },
-    {
-      "id": "d8fd1f254d2f0182",
-      "title": "Evening News on TV32 - Dec 23",
-      "excerpt": "Top stories for Wednesday, Dec 23, 2026 - Hong Kong's first astronaut Lai Ka-ying calls on young people to dream…",
-      "fullText": "Top stories for Wednesday, Dec 23, 2026\n\n- Hong Kong's first astronaut Lai Ka-ying calls on young people to dream big and work hard.\n\n- Officials propose bringing prize games with gambling elements, such as claw machines, under a licensing regime.\n\n- Hollywood icon Clint Eastwood dies at the age of 96.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T12:45:13.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882625-20261223.htm"
     },
     {
       "id": "c9550b7315721728",
