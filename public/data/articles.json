@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:45:22.517Z",
-  "checkedAt": "2026-12-26T08:49:25.039Z",
+  "generatedAt": "2026-12-26T08:58:45.352Z",
+  "checkedAt": "2026-12-26T08:58:45.352Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "0d369eaab51870cb",
+      "title": "Public transport to get up to speed for Sunday influx",
+      "excerpt": "Public transport operators have been instructed to scale up their services and clear the queues more quickly ahead of Sunday’s…",
+      "fullText": "Public transport operators have been instructed to scale up their services and clear the queues more quickly ahead of Sunday’s expected peak in people returning to Hong Kong with the Christmas break drawing to a close.\n\nIn line with the call by the Transport Department, the MTR will strengthen services on the East Rail line between Admiralty and Lo Wu and Lok Ma Chau stations, while the High Speed Rail will add short-haul trips.\n\nThe Hong Kong-Zhuhai-Macao Bridge shuttle bus, commonly known as the Golden Bus, as well as cross-boundary buses will also run more frequently.\n\nDrivers using the mega bridge to travel to and from Zhuhai are reminded that traffic around the Zhuhai port will be very busy.\n\nThose driving to and from Shenzhen should note that special traffic arrangements may be implemented at Shenzhen Bay and Huanggang ports depending on circumstances to allow public transport vehicles to enter smoothly.\n\nWaiting times for cross-boundary vehicles may therefore be longer.\n\nThe department also advised people to plan their journeys as early as possible, allow ample travel time, avoid travelling during peak hours where possible, choose suitable boundary control points as needed and pay attention to the latest traffic information.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-26T08:45:04.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882908-20261226.htm"
+    },
     {
       "id": "a8e15d7d6ceef73e",
       "title": "China, Myanmar, Thailand join hands in fraud crackdown",
@@ -709,17 +720,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882700-20261224.htm"
-    },
-    {
-      "id": "774d440c2ddc4ff5",
-      "title": "'No mechanical faults found in Ocean Park Tower'",
-      "excerpt": "Ocean Park Tower will resume operations on Thursday after a technical investigation confirmed the ride's operational suspension in November involved…",
-      "fullText": "Ocean Park Tower will resume operations on Thursday after a technical investigation confirmed the ride's operational suspension in November involved no mechanical faults or operational issues, the park said.\n\nDozens of visitors had been stranded mid-air on November 9 with park staff escorting 40 passengers down an emergency stairwell while firemen assisted another passenger with reduced mobility. No injuries were reported.\n\nThe park said it has completed the probe and submitted a detailed report to the authorities.\n\nFollowing thorough checks and repeated testing, it said the attraction has been verified to meet all safety requirements.\n\nThe investigation revealed that a sharp gust of wind that afternoon triggered the tower's automatic safety system, bringing the cabin to a controlled halt as designed – meaning the suspension showed the safety system had activated as intended during high winds.\n\n\"Under the ride's default manufacturer safety design, once the safety mechanism is activated the cabin must remain stationary until all passengers have disembarked before lowering to ground level,\" the park said in a statement.\n\nFollowing a review of the incident, the park said it has decided to adopt more prudent criteria for suspending rides, with a view to minimising uncertainties caused by sudden gusts to ride operations in the park.\n\nIt said the wind-speed suspension alert for park tower has been lowered from 64 km/h to 41 km/h, referencing the lower threshold of the Strong Wind Signal No 3.\n\nIn addition, suspension arrangements for five wind-sensitive rides – the Ocean Park Tower, Ferris Wheel, Flying Swing, Whirly Bird and Hair Raiser – will now be linked with its cable car system.\n\nAlongside individual limits based on local wind readings, it said, a precautionary closure of all five rides will follow any wind-related suspension of the cable car across its wider footprint, even if local gusts have not reached their respective thresholds.\n\nThe park said that once winds subside and safety checks are complete, service will resume promptly.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T04:24:13.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882704-20261224.htm"
     },
     {
       "id": "ae350cbf56645c95",
