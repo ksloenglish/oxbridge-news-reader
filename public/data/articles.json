@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T00:45:22.002Z",
-  "checkedAt": "2026-12-26T01:00:29.291Z",
+  "generatedAt": "2026-12-26T01:15:20.699Z",
+  "checkedAt": "2026-12-26T01:15:20.699Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "6f49efc01a5aecd9",
+      "title": "King Charles warns on new technology's dangers",
+      "excerpt": "New technology should not be allowed to \"eclipse\" the \"light of humanity within us\", King Charles III said in his…",
+      "fullText": "New technology should not be allowed to \"eclipse\" the \"light of humanity within us\", King Charles III said in his annual Christmas Day message broadcast on Friday, amid growing concerns about the rapid development of artificial intelligence.\n\nWithout explicitly referencing AI, the king said new technologies had the power to revolutionise the world as never before.\n\nThey were developing faster than ever but could never replicate the \"fundamental force of compassion and selflessness\" taught by all the great religions, said the monarch, who is also head of the Church of England.\n\n\"As the white heat of technology burns ever brighter, we must therefore never allow it to eclipse the brightest flame of all: that light of humanity within us,\" he said in the pre-recorded message.\n\nThe monarch in September hosted a conference bringing together tech leaders including senior representatives from Nvidia, Google DeepMind, OpenAI and Anthropic.\n\nHe had warned tech giants of the \"existential dangers\" posed by AI falling into the wrong hands at the summit.\n\nNew technologies had an almost \"limitless\" potential \"both for tremendous good and also for great harm\", Charles said in the Christmas message.\n\nBut they could never be a substitute for the virtues of the people he met who worked tirelessly in their communities \"to shape a better future\", the king added.\n\n\"It continues to give me great hope because the one quality they all share is something that cannot be written in computer code or embedded in a microchip,\" he said.\n\n\"It is their selfless humanity, the desire to reach out to help others in need. It is the very essence, I believe, of what it means to be human,\" he added.\n\nThe speech was broadcast hours after the royal family attended their annual Christmas service at a church in the king's Sandringham estate in eastern England.\n\nBuckingham Palace said his wife, Queen Camilla, missed the traditional service as she was recovering from a bout of flu. (AFP)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-26T00:33:19.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882883-20261226.htm"
+    },
     {
       "id": "2e136018ee92c6ae",
       "title": "Jake Paul re-thinks retirement after clash with rival",
@@ -698,17 +709,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882675-20261224.htm"
-    },
-    {
-      "id": "5411129b231a0fca",
-      "title": "Catherine Pollard sworn in as UN interim leader",
-      "excerpt": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader on Wednesday after the Security Council was…",
-      "fullText": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader on Wednesday after the Security Council was unable to select a new secretary-general for the regular five-year term.\n\nThe world body's General Assembly ratified Pollard, a senior UN insider, to fill in as secretary-general from January 1 to February 28.\n\n\"I am mindful of the distinctive nature of my appointment. While this is a period of transition for the leadership of our organisation, it cannot be a period of interruption in our work,\" she said following her swearing-in.\n\nThe council has been engaged since July in a complex selection process to replace Portugal's Antonio Guterres, whose term ends on December 31.\n\nBut appears to be at an impasse for lack of agreement among the major powers with vetoes – China, France, Russia, the United Kingdom and the United States.\n\nAn 11th vote last week again failed to produce a winner.\n\nAmong the leading candidates are former Costa Rican vice president Rebeca Grynspan; the head of the International Atomic Energy Agency (IAEA), Argentina's Rafael Grossi; and Emirati diplomat Lana Nusseibeh.\n\nGrynspan, who temporarily left the United Nations Conference on Trade and Development to campaign, has topped the majority of the ballots but has been unable to avoid potential vetoes.\n\nNusseibeh, who entered the race later and was initially presented as a potential consensus candidate, would reportedly face a British veto because of Abu Dhabi's alleged role in the conflict in Sudan.\n\nThe date of the next vote is not known.\n\nBorn in Guyana in 1960, Pollard will not be eligible to seek the permanent secretary-general post under the terms of the deal inked by the Security Council.\n\nUnder the convention of geographical rotation customarily observed for the UN's top job, it would be the turn of a Latin American candidate to lead the world body.\n\nSeveral council members have also expressed a wish for a woman to be elevated for the first time.\n\nThe United Nations is currently facing financial difficulties and a crisis of legitimacy, and has come under criticism from the Trump administration. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T23:59:36.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882668-20261224.htm"
     },
     {
       "id": "92ecfd3c61124251",
