@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:15:23.797Z",
-  "checkedAt": "2026-12-26T08:30:24.974Z",
+  "generatedAt": "2026-12-26T08:45:22.517Z",
+  "checkedAt": "2026-12-26T08:45:22.517Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 16
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a8e15d7d6ceef73e",
+      "title": "China, Myanmar, Thailand join hands in fraud crackdown",
+      "excerpt": "Police from China, Myanmar and Thailand have arrested 478 suspects linked to telecom fraud in Myanmar's Myawaddy region through recent…",
+      "fullText": "Police from China, Myanmar and Thailand have arrested 478 suspects linked to telecom fraud in Myanmar's Myawaddy region through recent joint law enforcement operations, the Ministry of Public Security in Beijing said on Friday.\n\nThe operations were conducted under the framework of the International Alliance Combating Telecom and Cyber Fraud, as the three countries stepped up efforts to crack down on scam compounds in the region, the ministry said.\n\nSince the beginning of 2025, police from the three countries have carried out multiple rounds of coordinated operations in Myawaddy, apprehending numerous suspects and demolishing hundreds of buildings in major fraud compounds.\n\nHowever, driven by illicit profits, telecom fraud activities in the region have shown signs of resurgence in recent months, according to the ministry.\n\nLaw enforcement authorities from the three countries have responded with intensified joint crackdowns, apprehending more suspects and rescuing people who had gone missing. Earlier this month, the ministry organised public security authorities from Jiangxi and Guangxi to escort relevant suspects back to China.\n\nChina is willing to work with other countries to strengthen intelligence sharing and practical cooperation, dismantle fraud dens, apprehend suspects involved in fraud and recover money lost to fraud, to jointly address cross-border telecom and cyber fraud as a global public security challenge, a ministry official said.\n\nInitiated by China, the International Alliance Combating Telecom and Cyber Fraud was established in September with 46 founding members, as an intergovernmental organisation designed to promote cooperation among law enforcement agencies in tackling transnational telecom and cyber fraud and related crimes. (Xinhua)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-26T08:38:04.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882914-20261226.htm"
+    },
     {
       "id": "b28c918589aaa07e",
       "title": "Lawmakers set out stances on data-breach defence fix",
@@ -711,17 +722,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882704-20261224.htm"
     },
     {
-      "id": "f7c7453617e4a9ee",
-      "title": "SK boss loses top court appeal against divorce payment",
-      "excerpt": "South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to pay 944…",
-      "fullText": "South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to pay 944 billion won, or US$706 million, to his former wife, Roh Soh-yeong, bringing a years-long legal battle to a close.\n\nThe ruling, which is final, dismissed Chey's appeal against a July decision by the Seoul high court, which ordered him to pay the sum in cash and allowed him to keep his shares in SK Inc, the holding company of South Korea's second-largest conglomerate.\n\nThe divorce proceedings began in 2017 and have engrossed the South Korean public due to the stature of both parties. Roh, the daughter of a former South Korean president, married Chey in 1988. In 2015, Chey publicly disclosed an extramarital affair and said he had fathered a child outside his marriage.\n\nThe case had also drawn investor attention because of Chey's 17.9 percent stake in SK Inc, the main source of his wealth.\n\nSK Inc holds a stake of about 32 percent in the top shareholder of chipmaker SK Hynix, which is a key supplier of high-bandwidth memory chips for AI processors for Nvidia and whose shares have soared due to the AI boom.\n\nAnalysts have said Chey may need to sell shares or use them as collateral to fund a payout, but that this is unlikely to affect management control of the group.\n\n\"Chairman Chey Tae-won respects the supreme court's judgment and will faithfully fulfill his obligation to divide the assets as determined by the final ruling,\" Chey's legal counsel said in front of the court building.\n\nRoh's legal counsel said they respect the Supreme Court's decision. (Reuters)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T03:52:01.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882694-20261224.htm"
-    },
-    {
       "id": "ae350cbf56645c95",
       "title": "HK stocks inch lower amid extension of trade truce",
       "excerpt": "Asian stocks were mixed on Christmas Eve with the extension of a US-China trade truce, while sticky US inflation and…",
@@ -1327,17 +1327,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882375-20261221.htm"
     },
     {
-      "id": "f3d033906e884dba",
-      "title": "President Xi fully affirms Hong Kong's work",
-      "excerpt": "President Xi Jinping on Monday said the central government fully affirmed the work of Chief Executive John Lee and his…",
-      "fullText": "President Xi Jinping on Monday said the central government fully affirmed the work of Chief Executive John Lee and his administration, including hosting the Apec Finance Ministers' Meeting in October.\n\nXi met Lee in Beijing during the CE's annual duty visit to the capital.\n\nAt the meeting, the president called on Lee and the SAR government to continue to uphold the principle of patriots administering Hong Kong to better coordinate security and development, ensure the city’s stability and implement its five-year plan.\n\nHe urged the SAR to consolidate its traditional advantages and enhance new development momentum to contribute to the great rejuvenation of the Chinese nation.\n\nXi also said Lee had been leading the SAR government in implementing the “One Country, Two Systems” principle, safeguarding the nation’s sovereignty, security, and development interests, and upholding the executive-led governance system.\n\nThe SAR had held the Election Committee election, formulated the city’s first five-year plan, made efforts to resolve issues concerning the economy and people’s livelihoods and continuously improved its international competitiveness, he noted.\n\nLee, for his part, thanked Xi and the central government for supporting the SAR.\n\nHe said the SAR authorities had been upholding the “One Country, Two Systems” principle, the executive-led governance system and the principle of patriots administering Hong Kong.\n\nThe government also safeguarded national security while boosting economic development and reforms to improve people’s livelihoods, Lee said.\n\nThe CE added that Hong Kong formulated its first five-year blueprint in September to proactively align with the national 15th Five-Year Plan and turn development opportunities into concrete plans.\n\nThe meeting at the central government's headquarters in Zhongnanhai was also attended by Premier Li Qiang, director of the General Office of the CPC Central Committee Cai Qi and Vice Premier Ding Xuexiang.\n\nAlso in attendance were the Hong Kong and Macao Affairs Office’s director Xia Baolong and executive deputy director Xu Qifang, director of Beijing's liaison office in Hong Kong Zhou Ji, as well as the director of the Chief Executive's Office Carol Yip.\n_____________________________\nLast updated: 2026-12-21 HKT 18:48\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T09:47:25.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882344-20261221.htm"
-    },
-    {
       "id": "ec931ec6ac5136e1",
       "title": "Panthers, Jaguars clinch NFL playoff berths with wins",
       "excerpt": "The Carolina Panthers and Jacksonville Jaguars clinched NFL playoff berths with impressive victories on Sunday while the New York Giants…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/12/11/north-korea-russia-moscow-pyongyang-direct-flight/"
+    },
+    {
+      "id": "821f22609f235f0a",
+      "title": "Bougainville independence backers vow to push on after PNG Parliament vote fails",
+      "excerpt": "Though some find the outcome disappointing, they urge other supporters to continue to work towards their goal peace",
+      "fullText": "PORT MORESBY, Papua New Guinea – After Papua New Guinea’s Parliament voted down independence for the island region of Bougainville, politicians and residents from the island told Radio Free Asia that they will continue their fight.\nOn Dec. 2, the Parliament in Port Moresby voted 81-25 against a motion to ratify the outcome of the 2019 referendum in which 97.7% of Bougainvilleans voted for independence. Under a parliamentary procedure adopted in June, ratification would have required an absolute three-quarters majority, or 89 votes in the 118-member Parliament.\nIn a public statement, PNG Prime Minister James Marape said Bougainville was not yet ready to completely split off from PNG, and stressed that the island must be economically independent before it becomes politically independent. Currently the island’s internal revenue is just 5.5% of its budget .\nA map showing the location of Bougainville within Papua New Guinea.\n(RFA) Former Bougainville President James Tanis took particular issue with Marape voting alongside 80 others to oppose independence. He told RFA that Marape had betrayed Bougainvilleans, but the vote did not settle the island’s future.\n“It is a failed vote and not a rejection,” Tanis said. “We will not give up.”\nDemocratic aspirations\nCurrent Bougainville President Ishmael Toroama said in an official statement that the decision by Parliament rejects the will of Bougainvilleans but it is not the answer to Bougainville’s destiny.\n“We all worked hard to restore peace on Bougainville and have a responsibility to protect it,” Toroama said. “Let politics run its course. Do not fear it. Do not give in emotionally. Continue to work hard and trust God.”\nBougainville's President Ishmael Toroama speaks during the Papua New Guinea Investment Week conference in Sydney, Australia on Dec. 11, 2024.\n(David Gray/AFP) Despite the result, the PNG government should grant substantially greater powers to the Bougainville government, Clemence Kanau, general secretary of the Papua New Guinea Trade Union Congress (PNGTUC), told RFA.\n“This must not be viewed through the prism of winners and losers but as a decision taken in the interest of preserving unity of our 51-year-old nation,” Kanau said. PNG was part of Australia before the Parliament in Canberra voted in favor of its independence in 1975.\nJust days before that vote, the leaders of Bougainville declared their own independence, calling their would-be new nation the Republic of the North Solomons, but their bid failed.\nOver the ensuing years, the separatist movement in the island region grew and the dispute intensified in the late 1980s over the Panguna copper and gold mine, once among the world’s largest, as grievances over environmental destruction and the distribution of mining revenues fueled an armed rebellion.\nThe conflict between separatists and PNG security forces, compounded by internal fighting, killed thousands of people and devastated infrastructure before a 1998 ceasefire agreement brought the fighting to an end.\nSince then, the movement for independence continued to gain traction and the people overwhelmingly voted for a split from PNG in the 2019 nonbinding referendum.\nPeople queue to vote at a polling station in Buka, the capital of Bougainville, in an historical independence vote on Nov. 25, 2019.\n(Ness Kerton/AFP) Kanau also acknowledged the 25 leaders who voted in favor of Bougainville independence, describing their position as a profound statement of respect for the democratic aspirations of the people of Bougainville.\n“National unity must not come at the expense of Bougainville’s dignity, identity and right to shape its own future,” he said. “A nation is not held together by the force of its constitution alone but by the strength of its peoples’ willingness to belong.”\nThe democratic process behind the vote was fair, Roselyne Kenneth, a human rights advocate from Bougainville, told RFA, adding that future efforts to break away should remain nonviolent.\n“I am at peace knowing that we Bougainvilleans and our Leaders have followed every step of the process through peaceful means since the Ceasefire Agreement in 1998. Let’s continue the journey through peaceful means.”\nEdited by Eugene Whong and Charlie Dharapak.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/SGTE4C3PCVESBKNI2LMPKR353U.jpg?auth=3a5e9054851c7ae416978a3e8f2fe57d8fafa099b8e634ab48ed7db4b1c77bc8&smart=true&width=1500",
+      "publishedAt": "2026-12-10T21:16:28.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/pacific/2026/12/10/bougainville-independence-papua-new-guinea/"
     }
   ]
 }
