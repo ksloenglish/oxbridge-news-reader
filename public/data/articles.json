@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:15:19.384Z",
-  "checkedAt": "2026-12-26T09:15:19.384Z",
+  "generatedAt": "2026-12-26T09:30:26.634Z",
+  "checkedAt": "2026-12-26T09:30:26.634Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 17
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a1f33f961b964e1a",
+      "title": "Over 100 flights axed in Japan amid severe blizzard",
+      "excerpt": "Heavy snow forced airlines to cancel more than 100 flights in Japan on Saturday as officials issued a severe blizzard…",
+      "fullText": "Heavy snow forced airlines to cancel more than 100 flights in Japan on Saturday as officials issued a severe blizzard alert in the north.\n\nThe landscape was blanketed in white in the northern Hokkaido region, local television images showed, with traffic signs barely visible and people shovelling snow to dig their cars out of parking spaces.\n\nPeople in Hokkaido should be alert for heavy snow, severe blizzards, and transport disruptions caused by snowdrifts, strong winds and high waves through Saturday, the local meteorological office said.\n\nJapan Airlines said it scrapped more than 80 flights flying to and from the northern Hokkaido and western Tottori prefectures, while All Nippon Airways cancelled around 30 flights.\n\nAirports were crowded with travellers in the holiday period, according to local media reports.\n\nIn western Japan, the Tottori meteorological office issued a heavy snowfall alert on Saturday after 40 centimetres of precipitation was recorded over a period of six hours in the town of Daisen.\n\nForecasters warned of further heavy snow in Japan through Saturday and Sunday. (AFP)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-26T09:10:39.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882915-20261226.htm"
+    },
     {
       "id": "26c0c572bfb080ea",
       "title": "Observatory issues frost warning",
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/12/11/north-korea-russia-moscow-pyongyang-direct-flight/"
-    },
-    {
-      "id": "821f22609f235f0a",
-      "title": "Bougainville independence backers vow to push on after PNG Parliament vote fails",
-      "excerpt": "Though some find the outcome disappointing, they urge other supporters to continue to work towards their goal peace",
-      "fullText": "PORT MORESBY, Papua New Guinea – After Papua New Guinea’s Parliament voted down independence for the island region of Bougainville, politicians and residents from the island told Radio Free Asia that they will continue their fight.\nOn Dec. 2, the Parliament in Port Moresby voted 81-25 against a motion to ratify the outcome of the 2019 referendum in which 97.7% of Bougainvilleans voted for independence. Under a parliamentary procedure adopted in June, ratification would have required an absolute three-quarters majority, or 89 votes in the 118-member Parliament.\nIn a public statement, PNG Prime Minister James Marape said Bougainville was not yet ready to completely split off from PNG, and stressed that the island must be economically independent before it becomes politically independent. Currently the island’s internal revenue is just 5.5% of its budget .\nA map showing the location of Bougainville within Papua New Guinea.\n(RFA) Former Bougainville President James Tanis took particular issue with Marape voting alongside 80 others to oppose independence. He told RFA that Marape had betrayed Bougainvilleans, but the vote did not settle the island’s future.\n“It is a failed vote and not a rejection,” Tanis said. “We will not give up.”\nDemocratic aspirations\nCurrent Bougainville President Ishmael Toroama said in an official statement that the decision by Parliament rejects the will of Bougainvilleans but it is not the answer to Bougainville’s destiny.\n“We all worked hard to restore peace on Bougainville and have a responsibility to protect it,” Toroama said. “Let politics run its course. Do not fear it. Do not give in emotionally. Continue to work hard and trust God.”\nBougainville's President Ishmael Toroama speaks during the Papua New Guinea Investment Week conference in Sydney, Australia on Dec. 11, 2024.\n(David Gray/AFP) Despite the result, the PNG government should grant substantially greater powers to the Bougainville government, Clemence Kanau, general secretary of the Papua New Guinea Trade Union Congress (PNGTUC), told RFA.\n“This must not be viewed through the prism of winners and losers but as a decision taken in the interest of preserving unity of our 51-year-old nation,” Kanau said. PNG was part of Australia before the Parliament in Canberra voted in favor of its independence in 1975.\nJust days before that vote, the leaders of Bougainville declared their own independence, calling their would-be new nation the Republic of the North Solomons, but their bid failed.\nOver the ensuing years, the separatist movement in the island region grew and the dispute intensified in the late 1980s over the Panguna copper and gold mine, once among the world’s largest, as grievances over environmental destruction and the distribution of mining revenues fueled an armed rebellion.\nThe conflict between separatists and PNG security forces, compounded by internal fighting, killed thousands of people and devastated infrastructure before a 1998 ceasefire agreement brought the fighting to an end.\nSince then, the movement for independence continued to gain traction and the people overwhelmingly voted for a split from PNG in the 2019 nonbinding referendum.\nPeople queue to vote at a polling station in Buka, the capital of Bougainville, in an historical independence vote on Nov. 25, 2019.\n(Ness Kerton/AFP) Kanau also acknowledged the 25 leaders who voted in favor of Bougainville independence, describing their position as a profound statement of respect for the democratic aspirations of the people of Bougainville.\n“National unity must not come at the expense of Bougainville’s dignity, identity and right to shape its own future,” he said. “A nation is not held together by the force of its constitution alone but by the strength of its peoples’ willingness to belong.”\nThe democratic process behind the vote was fair, Roselyne Kenneth, a human rights advocate from Bougainville, told RFA, adding that future efforts to break away should remain nonviolent.\n“I am at peace knowing that we Bougainvilleans and our Leaders have followed every step of the process through peaceful means since the Ceasefire Agreement in 1998. Let’s continue the journey through peaceful means.”\nEdited by Eugene Whong and Charlie Dharapak.",
-      "imageUrl": "https://www.rfa.org/resizer/v2/SGTE4C3PCVESBKNI2LMPKR353U.jpg?auth=3a5e9054851c7ae416978a3e8f2fe57d8fafa099b8e634ab48ed7db4b1c77bc8&smart=true&width=1500",
-      "publishedAt": "2026-12-10T21:16:28.000Z",
-      "source": "Radio Free Asia English",
-      "sourceFeed": "rfa-english",
-      "link": "https://rfa.org/english/pacific/2026/12/10/bougainville-independence-papua-new-guinea/"
     }
   ]
 }
