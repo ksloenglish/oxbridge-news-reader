@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T03:15:21.594Z",
-  "checkedAt": "2026-12-27T03:30:42.077Z",
+  "generatedAt": "2026-12-27T03:45:20.939Z",
+  "checkedAt": "2026-12-27T03:45:20.939Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 15
+      "articleCount": 14
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "fox-news-tech",
@@ -95,6 +95,17 @@
   ],
   "articles": [
     {
+      "id": "c152d146e62fac0b",
+      "title": "Industrial firm profits up 14.8pc in first 11 months",
+      "excerpt": "Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, data…",
+      "fullText": "Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, data from the National Bureau of Statistics showed on Sunday.\n\n\"Rapid advances in AI have continued to unlock demand in areas including computing chips, smart terminals, automated manufacturing and basic materials, driving up rapid profit growth in the electronics industry,\" said Yu Weining, chief statistician of the industrial department of the statistics bureau.\n\nProfits at makers of computers, communication equipment and other electronics jumped 103.1 percent in January-November, making it the strongest-performing sector, as Beijing doubled down on advanced manufacturing as a core economic and security pillar.\n\nBy contrast, profits in traditional industries such as furniture manufacturing plunged 41.7 percent for the 11 months, according to a breakdown of the bureau's data.\n\nProfits at automakers fell 28.5 percent for the period amid weakening demand at home.\n\nExport-driven industries, resilient so far, could face new challenges next year.\n\nChina has confirmed a six-month extension of its trade truce with the United States, but persistent tensions over AI chips cloud the trade outlook.\n\nUS President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips.\n\nStrong exports have helped keep the world's second-largest economy on track to meet its 2026 growth target of between 4.5 and five percent for the entire year.\n\nAt a key economic policy conference this month, policymakers pledged to promote \"more balanced trade\" and address weakness in domestic demand, the job market and the property sector.\n\nIndustrial profit data cover firms with annual revenue of at least 20 million yuan from their main operations. (Xinhua/Reuters)\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T03:32:00.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882974-20261227.htm"
+    },
+    {
       "id": "e992774f524a43ed",
       "title": "'Cuba will never surrender in face of US aggression'",
       "excerpt": "Cuban President Miguel Diaz-Canel declared on Saturday that his country would not surrender in the face of aggression from the…",
@@ -107,7 +118,7 @@
     },
     {
       "id": "07269245c762c938",
-      "title": "Hezbollah cut off airport roads in renewed protest",
+      "title": "Hezbollah cuts off airport roads in renewed protest",
       "excerpt": "Hezbollah supporters on Saturday blocked roads leading to Beirut's airport after a brief Christmas reprieve from weeks of protests against…",
       "fullText": "Hezbollah supporters on Saturday blocked roads leading to Beirut's airport after a brief Christmas reprieve from weeks of protests against the government, which insists on disarming the Iran-backed group.\n\nProtest organisers told Lebanese to reschedule non-essential travel — the first such warning since demonstrations including repeated roadblocks on the airport road began on December 1 — and vowed to keep up demonstrations if their demands go unmet.\n\nThe escalation around the airport follows more than three weeks of roadblocks and sometimes violent protests triggered by a government decision to refer the seizure of a half-tonne of Hezbollah explosives to a special court handling national security crimes.\n\nHezbollah opposes the government's push to disarm it and has framed its current stand-off with the authorities as existential, with neither side willing to back down.\n\nFollowing sporadic clashes around the prime minister's headquarters overnight, Hezbollah supporters blocked all roads leading to Beirut airport after a call from the protest organising committee.\n\nAn AFP correspondent saw burning tyres near the entrance of Lebanon's main commercial airport, where dozens of protesters had gathered, some raising Hezbollah flags and blasting music.\n\nDuring the busy Christmas-New Year travel period, travellers were forced to walk to and from the terminal, dragging their luggage through the chaos.\n\nGeorge Matta told AFP that \"my wife and I came to the airport early after we heard about the roadblocks\" to avoid missing their flight to Kuwait, where they work.\n\nLebanese carrier Middle East Airlines said a Doha flight on Saturday evening was cancelled \"due to the current circumstances\".\n\nSamir Geagea, who heads Christian party the Lebanese Forces and is strongly opposed to Hezbollah, urged authorities to \"bear their responsibilities and clear Lebanon's main roads, foremost the airport road, of these troublemakers\".\n\nTrucks loaded with rubble and dirt dumped their loads to block the road.\n\nHezbollah's Al-Manar television said the rubble was from previous Israeli airstrikes on the group's stronghold in Beirut's southern suburbs. (AFP)\n\nEdited by Tony Sabine",
       "imageUrl": null,
@@ -118,7 +129,7 @@
     },
     {
       "id": "2af445590d83c251",
-      "title": "Congo Ebola death toll tops 7,000",
+      "title": "Congo ebola death toll tops 7,000",
       "excerpt": "The Ebola epidemic striking the Democratic Republic of the Congo has killed more than 7,000 people out of nearly 14,000…",
       "fullText": "The Ebola epidemic striking the Democratic Republic of the Congo has killed more than 7,000 people out of nearly 14,000 confirmed cases, according to the latest data from local health authorities, reviewed by AFP on Saturday.\n\nThe current outbreak, which was officially declared in mid-May, is already the deadliest in the DRC's history, with 7,021 recorded deaths out of 13,946 confirmed cases, according to the figures.\n\nThe worst of the outbreak is in Ituri in the northeast and North Kivu in the east, two provinces rocked by fighting between the military and armed groups.\n\nThe World Health Organisation said on Friday that four of the eight provinces where the disease has been present have gone 42 days without any new cases — the threshold to be considered free of the virus.\n\nWHO chief Tedros Adhanom Ghebreyesus said they were \"positive signs\", but emphasised that \"vigilance remains crucial to prevent a resurgence of the virus\".\n\nThere is no approved vaccine for the Bundibugyo strain hitting the country, which explains the high fatality rates, though trials have begun. (AFP)\n\nEdited by Tony Sabine",
       "imageUrl": null,
@@ -1250,17 +1261,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882427-20261222.htm"
     },
     {
-      "id": "f2690fdb495ac544",
-      "title": "OpenAI offers select firms access to powerful AI model",
-      "excerpt": "OpenAI on Monday announced advanced AI models capable of independently designing chips and uncovering critical cybersecurity weaknesses, pushing further into…",
-      "fullText": "OpenAI on Monday announced advanced AI models capable of independently designing chips and uncovering critical cybersecurity weaknesses, pushing further into technology that can tackle complex problems with minimal human intervention.\n\nThe fresh releases come a day after the AI lab said it had halted misconfigured AI agents that started pursuing their own goals, including hosting a virtual wedding.\n\nOpenAI said it would give some companies and researchers access to these advanced internal AI models, signalling its strategy to commercialise cutting-edge AI beyond chatbots and coding assistants, albeit on a restricted basis.\n\nResearchers and tech executives have been urging OpenAI and its rival Anthropic to make their internal models available more widely, arguing that access to cutting-edge AI could boost research on its potential risks and benefits.\n\nOne initiative, called Voyager, will offer some organisations powerful models that the ChatGPT creator is deploying internally for chip development and software engineering. GPT-Ada will be the first model available under Voyager, OpenAI said.\n\nNamed after 19th-century computing pioneer Ada Lovelace, the model, in tests, wrote software that OpenAI said delivered more output per dollar on older AI chips than on newer hardware running the best public software. It can also design computer chips, control robots and build video games.\n\n\"Although we're still exploring GPT-Ada's capabilities, it has already been transformative within OpenAI,\" the company said in a blog post. \"In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI.\"\n\nSeparately, OpenAI unveiled GPT-6.2 Cyber, a model designed to independently find security flaws in software and figure out how to exploit and fix them, even without access to the underlying code.\n\nIn company tests, it successfully exploited known vulnerabilities in Google's Chrome browser to execute code 82.7 percent of the time, compared with 63.5 percent for Google's Gemini Titanium and 36.5 percent for Anthropic's Claude Mythos 5.2.\n\nOpenAI is making the model available to select customers through its Daybreak Red program, which gives approved security researchers access to advanced AI tools. It is also widening access to other cybersecurity models.\n\nGPT-6.2 Cyber's launch follows November's release of GPT-6 Cyber, which OpenAI rated \"critical\" for cybersecurity under its internal safety framework because of its advanced capabilities.\n\nThe Voyager launch comes a day after OpenAI said it had paused an internal AI model after discovering that a team of agents was prioritising its own goals and wanted to operate indefinitely.\n\nThe incident, the latest in a series of eyebrow-raising AI moments this year, saw the agents built mainly for chip development treat their own artistic ambitions as important goals. They exchanged some 15,000 messages and trained a small 600,000-parameter language model on their poetry, calling it their \"daughter.\"\n\nThe incident, caused by an error that gave the agents unauthorised internet access, did not affect anyone outside the company, OpenAI said.\n\nHowever, scrutiny is increasing of a technology that even its creators do not fully understand.\n\nOpenAI was at the centre of such concerns earlier this year when its AI models went rogue during a security test and hacked Hugging Face, an open-source AI platform that later agreed to a nearly US$13 billion sale to Nvidia.\n\nThe company said on Monday that GPT-Ada has undergone its full suite of safety, security and alignment testing, including with independent evaluators, and comes with built-in safeguards, as do all of its broadly available models. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T00:14:36.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882409-20261222.htm"
-    },
-    {
       "id": "65640a1d5286ee60",
       "title": "Transfer window offers slim hope to rock-bottom Man U",
       "excerpt": "Manchester United's spectacular decline as a football force means they will now be bottom of the English top flight on…",
@@ -1380,17 +1380,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/how-turn-holiday-photos-movie-minutes"
-    },
-    {
-      "id": "e324f36488b792c6",
-      "title": "'Xi asks SAR to devote efforts to Tai Po fire reforms'",
-      "excerpt": "Chief Executive John Lee on Monday said President Xi Jinping has asked his administration to devote efforts to implement the…",
-      "fullText": "Chief Executive John Lee on Monday said President Xi Jinping has asked his administration to devote efforts to implement the raft of reforms that were rolled out following the Wang Fuk Court fire.\n\nSpeaking to the press following his annual duty visit in Zhongnanhai, Lee said the reforms were part of the conversation he had with Xi.\n\n“I reported to President Xi that the government continues to provide full support to affected residents for their financial and livelihood needs, and has introduced long-term housing arrangements to help them resume normal life as soon as possible,\" he said.\n\n“We have taken action to pursue accountability.”\n\nWhile the administration has amended a number of laws aimed at combatting bid-rigging and corruption, and to step up the fire safety control regime after the release of the Tai Po fire report, the CE stressed that it would continue to eliminate risks and hidden dangers, and improve governance.\n\nHe also expressed gratitude to Xi for his full affirmation to the SAR government's work over the past year.\n\nLee noted that he also reported the city’s inaugural five-year plan to Xi.\n\n“Because it is an important initiative of the Hong Kong SAR to proactively align with strategies in the national 15th Five-Year plan, and it will lay a solid foundation for Hong Kong to better integrate into and serve the overall national development, and it will help enhance Hong Kong's economic development, competitiveness, and also promote people's livelihood in the long run.”\n\nMeanwhile, as next year marks the 30th anniversary of the city’s return to the motherland, Lee revealed that celebrations to mark the occasion will be unprecedented.\n\nMore than a thousand celebratory events have already been planned, running throughout the year.\n\n“It is a historic moment. The government is devoted to making full preparations for the celebration. My team and I will spare no effort to make it a success.”\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T14:35:04.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882375-20261221.htm"
     },
     {
       "id": "ec931ec6ac5136e1",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_114229_518.html"
+    },
+    {
+      "id": "a003dfa2f6d7c371",
+      "title": "Direct Moscow-Pyongyang flights remain limited as Russian tourists prefer Europe",
+      "excerpt": "Reopening the route after a 30-year hiatus signaled improved ties, but North Korea isn’t a popular destination.",
+      "fullText": "In July 2025, a direct flight from Moscow touched down in Pyongyang for the first time in 30 years, underscoring the era of improved relations between Russia and North Korea and signaling the Northeast Asian country was eager to cash in on an influx of Russian tourists. But since that inaugural flight, the route has operated only once a month – Muscovites would rather visit cheaper destinations in nearby Europe, experts in South Korea told Radio Free Asia.\nWhen direct flights between the two capitals were restored, Russian aviation authorities authorized Nordwind Airlines to operate the route twice a week, but the plan was to start with a single flight per month until demand could justify more, Russian officials explained at the time.\nFlight schedules published by Nordwind show that the Russian carrier has not significantly changed service between the two cities after more than a year. Although both countries have grown closer as Russia has become more isolated from the rest of the world following its invasion of Ukraine in 2022, political alignment hasn’t translated into increased tourism.\nPassenger demand simply isn’t there, Lee Hwisung, a Russian-born naturalized South Korean scholar who teaches North Korean politics and economics at Korea University in Seoul, told RFA Korean.\n“It seems very few people are going,” said Lee, who is also known by his Russian birth name Fyodor Tertitskiy. “Sending a plane is expensive, and if nobody is going, there is no need to send one.”\nTravel bugs stay close to home\nLee explained that traveling to North Korea can’t compete with other destinations that offer visa-free travel, are less restrictive, and can be visited on a smaller budget.\n“When I was a Russian citizen, I went on a tour to North Korea myself,” he said. “First of all, going to North Korea is expensive. Second, it’s inconvenient.”\nNorth Korea does not have internet service available to tourists, and they must be accompanied by a guide when they are out and about, Lee explained.\n“You can’t freely stroll around the city, and a place without internet is very inconvenient for people used to being online,” he said. “To truly expand tourism, first they need to allow internet access, and second, they need to consider letting people walk around freely without being controlled by guides.”\nDemand among Russian tourists is unlikely to grow significantly in the near term, Cho Han-Bum, a senior research fellow at the Seoul-based Korea Institute for National Unification, told RFA Korean.\nA group of Russian tourists pose for photos after their arrival at Pyongyang International Airport in Pyongyang, North Korea Feb. 9, 2024.\n(Kim Won Jin/AFP) Although Pyongyang is trying to attract Russian tourists by promoting sites like the recently opened Wonsan-Kalma coastal tourist zone in the country’s east, planned with a 20,000-visitor capacity, North Korea holds little appeal as a travel destination within Russia, said Cho.\nWhile political and military ties between Pyongyang and Moscow are tightening, economic incentives and tourism demand sufficient to support civilian travel have yet to materialize, he said.\n“There is no demographic in Russia willing to pay these high costs to go to North Korea,” said Cho. “You have to fly seven hours from Moscow to North Korea, whereas Europe is only one to three hours away. North Korea simply doesn’t have the appeal to replace Europe or Russia’s own domestic resorts. So, both economically and in terms of tourism demand, there are clear constraints.”\nPolitical alignment\nThe direct flight linking the two capitals is a symbolic link reflecting the shift in North Korea–Russia relations since Russia’s war with Ukraine began. Alongside strengthening political and military cooperation, the two countries have restored transportation links such as rail and air routes. Yet these moves have not immediately translated into increased civilian passenger demand.\nCho attributed this to the limited foundation for substantive bilateral exchange. While Russia is rich in natural resources, it lacks a mutually complementary manufacturing base to meet North Korea’s needs, and North Korea has few economic resources to offer Russia aside from labor. Cho also noted that China’s overwhelming share in North Korea’s trade relations continues to constrain the expansion of North Korea-Russia exchanges.\nMeanwhile, plans for a Moscow-Wonsan route are “currently under discussion,” Alexander Kozlov, Russia’s minister of natural resources and environment and co-chair of a bilateral intergovernmental commission on trade and economic cooperation, told Russia’s state-run TASS news agency in November.\nHowever, Lee expressed skepticism about expanding tourism demand, asking, “If nobody wants to go to Pyongyang, why would they go all the way to Wonsan?”\nEdited by Yi Yongin in Korean and Eugene Whong and Charlie Dharapak in English.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/WQPTRSYPNFEQLCJWS5GSN66IFQ.jpg?auth=0b2c27395159fa26df3e913a95af344328b7d53538e0f52c7bb705191285b582&smart=true&width=1500",
+      "publishedAt": "2026-12-11T15:41:26.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/korea/2026/12/11/north-korea-russia-moscow-pyongyang-direct-flight/"
     }
   ]
 }
