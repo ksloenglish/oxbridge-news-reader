@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T23:01:18.532Z",
-  "checkedAt": "2026-12-27T23:11:46.708Z",
+  "generatedAt": "2026-12-27T23:15:21.758Z",
+  "checkedAt": "2026-12-27T23:15:21.758Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "f83337db610d8163",
+      "title": "Serbia's Radomir Saicic wins presidential vote",
+      "excerpt": "Serbia's Radomir Saicic won a presidential race boycotted by the main opposition party and overshadowed by a deadly munitions plant…",
+      "fullText": "Serbia's Radomir Saicic won a presidential race boycotted by the main opposition party and overshadowed by a deadly munitions plant explosion earlier in December, a State Election Commission vote count showed.\n\nSaicic, a 65-year-old chemistry professor backed by the student-led Student List movement that won an overwhelming majority in an October 25 parliamentary election, won 82.9 percent of the votes after 56 percent of the polling stations were counted.\n\nThe president has few powers in Serbia as executive authority rests mainly with the government and prime minister.\n\nWith the previously dominant Serbian Progressive Party (SNS) boycotting the presidential vote and public attention focused on the investigation into the munitions plant blast, turnout came to 33.2 percent, Crta said, well below the record 69 percent in the parliamentary vote.\n\nThe presidential election took place in a power vacuum: The new majority grouping in parliament has yet to form a government, leaving control in the hands of a caretaker administration that does not have parliament's support. Parliament's speaker is currently also the acting president.\n\nFormer President Aleksandar Vucic, who dominated Serbian politics for 12 years as prime minister and president, resigned in September to seek a return to the premiership, but his SNS lost the October vote and is now the second-largest party in parliament.\n\nSerbia, a candidate for EU membership with historically close ties to Russia, has been rocked since the deadly December 12 blast at a munitions plant that destroyed much of the town of Baric, not far from Belgrade.\n\nThe US intelligence community believes that Russian military intelligence was behind the blast, according to a New York Times report, but Moscow has denied any involvement.\n\n\"Proceedings in the Barič case will be an opportunity to demonstrate the effectiveness of the new state apparatus in action in remediating the consequences and determining responsibility,\" Saicic said.\n\nSerbia's progress towards EU membership has stalled over a perceived lack of rule of law, unresolved issues regarding its former province Kosovo and its refusal to introduce sanctions against Russia.\n\n\"As president, I will cooperate with the government within my constitutional powers,\" he said.\n\n\"I expect the future prime minister and every minister to clearly tell citizens what they will do, in what time frame and how the public will be able to check the results.\"\n\nSaicic also said he would cooperate with the countries in the region to resolve all outstanding issues.\n\nSaicic was running against outgoing Interior Minister Ivica Dacic, a longtime Vucic ally, and businessman Bogoljub Karic, who amassed a fortune in the 1990s when Serbia was under international sanctions.\n\nIn an interview with Reuters on Friday, Saicic said that he expected Serbia would make significant progress towards EU membership during his five-year term, and that he would regard his mandate as a failure if it did not.\n\n\"This (election result) is proof of our people’s commitment to vote for a candidate that will ensure to bring our country back to the road towards democracy, human rights, and respect for the constitution and laws,\" prime minister designate Dejan Soskic said. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T23:05:18.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883035-20261228.htm"
+    },
     {
       "id": "e1f00aa3eb82a5f4",
       "title": "Trump says he won't sign chip export control bill",
@@ -621,17 +632,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/android-phones-share-photos-simple-tap"
-    },
-    {
-      "id": "c5c68ba0227a44d6",
-      "title": "Hack on S Korean customs exposes 860k travellers' data",
-      "excerpt": "South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers…",
-      "fullText": "South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated 860,000 people.\n\nThe suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry.\n\nThe Korea Customs Service said it detected abnormal access on Tuesday and immediately took emergency security measures to block it. It is still investigating the exact scale of the breach and how it occurred.\n\nThe potentially exposed data includes names, dates of birth, the first three characters of passport numbers, customs declaration details, the number of accompanying family members and crew member status.\n\nThe agency plans to notify everyone suspected to have been affected by the leak and seek a joint security inspection by South Korea's spy agency and cybersecurity agency.\n\nIt did not identify any suspects or explain why it believed AI had been used in the attack.\n\nExperts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. (Reuters)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T10:55:50.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882848-20261225.htm"
     },
     {
       "id": "01d604124edcb0bd",
