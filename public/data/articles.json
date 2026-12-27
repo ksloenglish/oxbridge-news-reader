@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T04:45:18.480Z",
-  "checkedAt": "2026-12-27T05:15:27.833Z",
+  "generatedAt": "2026-12-27T05:30:25.465Z",
+  "checkedAt": "2026-12-27T05:30:25.465Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "487a26c4b9cd6b6c",
+      "title": "Flu outbreak may last till CNY, says expert",
+      "excerpt": "Respiratory health expert David Hui on Sunday said the flu outbreak in the city had yet to reach its peak…",
+      "fullText": "Respiratory health expert David Hui on Sunday said the flu outbreak in the city had yet to reach its peak and might last until the Lunar New Year holiday.\n\nThis came as health authorities said Hong Kong had recorded 33 cases of severe paediatric influenza infections since it entered the influenza season in late June.\n\nSpeaking after a TV programme, Hui said the city recorded more serious cases among children because the current outbreak is lasting longer.\n\n“For four consecutive weeks, the flu positive rate among respiratory tract samples has been on the rise,” he said.\n\n“And with other data – such as hospital admissions, outpatient consultations, outbreaks in care homes and schools, sewage surveillance – all of them are rising, so the outbreak has not yet peaked.\n\n“The outbreak may continue for several more weeks, and even last until the Lunar New Year holiday.”\n\nHui said the pattern of flu seasons had changed after the Covid-19 pandemic, meaning the winter influenza season may not fall between January and March.\n\nHe said people should get vaccinated as soon as possible if surveillance indicators for flu go up.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T05:15:09.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882981-20261227.htm"
+    },
     {
       "id": "5fc2e86da0b379cc",
       "title": "Observatory logs min temperature of 8.8 degrees",
@@ -742,17 +753,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882754-20261224.htm"
-    },
-    {
-      "id": "6460eea972ad48ce",
-      "title": "119 arrested over 'scams worth HK$120m'",
-      "excerpt": "The police on Thursday said 119 people were arrested as officers cracked 117 scam cases involving a total of HK$120…",
-      "fullText": "The police on Thursday said 119 people were arrested as officers cracked 117 scam cases involving a total of HK$120 million in a recent operation.\n\nThe cases included phone scams, as well as investment, job and shopping scams perpetrated through the use of social media and messaging apps.\n\nElaborating on one of the scams, senior inspector Ng Tsz-wing said the syndicate defrauded victims using highly convincing forged concert tickets.\n\nTwo suspects allegedly sold the fake tickets to eight victims, netting around HK$45,000.\n\n\"To lower the victims’ guard, the scammers offered to provide ticket verification services when they met, to try to show they're genuine,\" Ng said.\n\n\"They then asked the victims to pay in cash. During the transaction, the scammers attempted to create an impression of authority and professionalism, taking out a UV lamp to show the victims anti-counterfeiting watermarks on the back of the tickets, convincing them the tickets were genuine.\"\n\nNg said officers seized 17 forged tickets, but that typographical errors and blurred watermarks could still be seen following careful observation.\n\nThe senior inspector urged the public to only buy tickets for mega events through official channels.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T11:09:22.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882740-20261224.htm"
     },
     {
       "id": "ab3fd921cdb6fe3c",
