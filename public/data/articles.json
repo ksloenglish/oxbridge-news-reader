@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T03:45:20.939Z",
-  "checkedAt": "2026-12-27T04:30:24.477Z",
+  "generatedAt": "2026-12-27T04:45:18.480Z",
+  "checkedAt": "2026-12-27T04:45:18.480Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "5fc2e86da0b379cc",
+      "title": "Observatory logs min temperature of 8.8 degrees",
+      "excerpt": "The Observatory said it recorded a minimum temperature of 8.8 degrees on Sunday morning, the lowest so far this winter…",
+      "fullText": "The Observatory said it recorded a minimum temperature of 8.8 degrees on Sunday morning, the lowest so far this winter.\n\nThe weather forecaster said it was cold in the morning, with temperatures over most parts of the city falling to around nine degrees, as an intense winter monsoon affected the coast of Guangdong.\n\nIt added that temperatures on high ground were significantly lower, and it was very cold over parts of the New Territories.\n\nThe Observatory reminded the public to stay warm and take care of the elderly and chronically ill patients.\n\nThose with plans of outdoor activities should also be prepared for the cold weather, it added.\n\nAt Tai Mo Shan, where temperatures dipped to minus 0.8 degrees at around 5am, some hikers still decided to embrace the cold.\n\nOne man said he was well prepared for the cold weather.\n\n“I had planned to see the sunrise, but it was a bit cloudy so I decided to head down early,” he said.\n\n“It was quite cold, so I had a look to see if there was any frost up there, but there was none.”\n\nAnother woman, who wore a hat and gloves to stay warm, said it was not too cold for her, and hiking was a way to exercise.\n\nThe Observatory also said the weather was expected to remain cold on Monday morning.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T04:24:59.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882976-20261227.htm"
+    },
+    {
+      "id": "c20544e75c9124e2",
+      "title": "Bottom-line mentality to cope with uncertainties: FS",
+      "excerpt": "The government will adopt a bottom-line mindset in the coming year to manage risks as the external environment remains uncertain…",
+      "fullText": "The government will adopt a bottom-line mindset in the coming year to manage risks as the external environment remains uncertain, according to Financial Secretary Paul Chan.\n\nWriting on his weekly blog on Sunday, which looked back at the past year, he noted Hong Kong's economy faced a number of challenges at the beginning of the year due to a mix of turbulence and changes in the external environment, but its economic performance exceeded expectations thanks to the staunch support of the central government and the concerted efforts of the government and society.\n\nFor instance, real GDP grew by 5.1 percent in the first three quarters of 2026, marking the fastest growth for the period in five years.\n\nThe city's full-year economic growth forecast was also upgraded to 4.8 percent.\n\nHong Kong also staged the Apec Finance Ministers’ Meeting for the first time, Chan added.\n\nHe noted the city’s IPO fundraising had reached HK$410 billion in the first 11 months to rank second globally, saying that many of the firms were from the hard-tech sector such as AI and semi-conductors.\n\nAll these achievements, Chan said, were hard-won, and have to be consolidated continuously and enhanced.\n\nLooking ahead, as the city marks the 30th anniversary of its return to the motherland, the minister said the government would work with all sectors within society to seize opportunities, open up bigger markets for firms so as to open a new chapter for the SAR while actively integrating into and serving the nation's development.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T04:21:50.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1882975-20261227.htm"
+    },
     {
       "id": "c152d146e62fac0b",
       "title": "Industrial firm profits up 14.8pc in first 11 months",
@@ -744,17 +766,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882733-20261224.htm"
     },
     {
-      "id": "3420b640444a9d4f",
-      "title": "Ikea says delivery service hacking led to HK$1.5m scam",
-      "excerpt": "Ikea confirmed on Thursday a data breach had occurred at a third-party logistic service provider, potentially affecting more than 16,000…",
-      "fullText": "Ikea confirmed on Thursday a data breach had occurred at a third-party logistic service provider, potentially affecting more than 16,000 customers.\n\nIts confirmation came after scammers bilked a Hong Kong YouTuber, Chan 22, out of HK$1.5 million after he purchased a piece of furniture online from the Swedish giant, by accurately citing his personal and order details to get him to lower his guard.\n\nIkea said there was no evidence, following an investigation, of unauthorised access to, or data leakage from, its own system but confirmed the unauthorised access to the logistics provider's delivery and fleet management system on December 15, potentially involving customer names, phone numbers, order numbers and delivery addresses.\n\nMore than 16,000 customers who placed delivery orders between November 30 and December 15 were affected.\n\nIkea said it has immediately suspended the service upon identifying security issues at the third-party provider and been proactively notifying customers who may have been affected.\n\n\"Since taking these measures, we have received no further reports of suspected scams involving new orders,\" it said.\n\nIkea said it would continue to monitor the situation closely, apologised for the inconvenience caused and promised to strengthen protection of customer's personal information.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T09:04:57.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882723-20261224.htm"
-    },
-    {
       "id": "43574a4e0c232092",
       "title": "Cheer for HK, mainland markets after truce extension",
       "excerpt": "Mainland and Hong Kong stocks ended higher on Thursday as an extension of the trade truce between China and the…",
@@ -764,17 +775,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882731-20261224.htm"
-    },
-    {
-      "id": "a3828774ab47c560",
-      "title": "HKJC rescues horses stranded in riding school closure",
-      "excerpt": "The Hong Kong Jockey Club said on Thursday it would step in to safeguard the welfare of Elmo (Ah Mo)…",
-      "fullText": "The Hong Kong Jockey Club said on Thursday it would step in to safeguard the welfare of Elmo (Ah Mo) and Doodle, two horses still left stranded as a result of the International Riding Centre going out of business, despite neither being former racehorses.\n\nThe club said it has been closely monitoring the situation since being notified of the closure of the privately operated riding school, taken in several of its horses and ponies, providing veterinary assistance and actively working with \"relevant parties\" to secure suitable arrangements for the horses.\n\nOwners and the centre operator should be responsible for making appropriate arrangements for the horses, it stressed, while pointing out that options that it had proposed for the future care of the remaining horses had been declined by the school's operator.\n\nGiven the urgency of the situation, the club has decided to take ownership of Doodle and provide temporary accommodation and appropriate care for Elmo, while his new owner secures long-term stabling arrangements.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T07:24:24.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882702-20261224.htm"
     },
     {
       "id": "9dedf2e8ef2dec8a",
