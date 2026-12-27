@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T12:30:24.167Z",
-  "checkedAt": "2026-12-27T12:30:24.167Z",
+  "generatedAt": "2026-12-27T12:45:26.644Z",
+  "checkedAt": "2026-12-27T12:45:26.644Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "6103c25b869b0224",
+      "title": "Evening News on TV32 - Dec 27",
+      "excerpt": "Top stories for Sunday, Dec 27, 2026 - A health expert warns the flu outbreak may last until the Lunar…",
+      "fullText": "Top stories for Sunday, Dec 27, 2026\n\n- A health expert warns the flu outbreak may last until the Lunar New Year.\n\n- Financial Secretary Paul Chan embraces a bottom-line mentality to cope with uncertainties.\n\n- Cuba warns it won't surrender in the face of US aggression.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T12:31:04.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883013-20261227.htm"
+    },
     {
       "id": "7124e9904ac85b1b",
       "title": "Blood test giant's data breach exposes 2.45 million patients",
@@ -698,17 +709,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882813-20261225.htm"
-    },
-    {
-      "id": "f2188e69868594f4",
-      "title": "Christmas cheer arrives for hotels and restaurants",
-      "excerpt": "Hong Kong’s hotels and restaurants are seeing a brisk trade over the Christmas festive season, according to industry representatives. The…",
-      "fullText": "Hong Kong’s hotels and restaurants are seeing a brisk trade over the Christmas festive season, according to industry representatives.\n\nThe chairman of the Hong Kong Feast and Retreat Association, Edward Leung, said hotel occupancy rates had risen from last year, with bookings expected to top 90 percent over Christmas and New Year’s Day.\n\nRoom rates have also surged by 10 to 15 percent year on year, he added, with rates on New Year’s Eve double those over Christmas, showing how much of a draw the Victoria Harbour fireworks are for revellers.\n\nSpeaking on RTHK, Leung noted that five-star hotel buffets on both sides of Victoria Harbour were fully booked for two sittings, while more prominent Western restaurants in Central and Tsim Sha Tsui saw bookings rise by 10 to 15 percent.\n\nHe said even Chinese restaurants – not traditionally associated with the Christmas atmosphere – have seen a boost in business.\n\nA large influx of mainland visitors is expected this weekend, he said, even though Christmas isn't a holiday across the border.\n\n“If we look back at Halloween not long ago, it fell on a weekend so the atmosphere was much richer,” Leung said.\n\n“This year, Christmas fell on a Friday. During the weekend that follows it, travellers from the mainland can come to Hong Kong after work without needing to take leave, so there will be more of them.”\n\nVarious large-scale concerts running between Christmas and New Year’s Day will also be a big draw for travellers, Leung added.\n\nSimon Wong, president of the Hong Kong Federation of Restaurants and Related Trades, estimated that catering revenue on Christmas Eve had reached HK$350 million.\n\n“While this number is not a record – because during peak periods before the pandemic, we saw HK$430 million in revenue at one stage – HK$350 million is a relatively high figure since the end of the pandemic,” he said.\n\n“As for Christmas Day, the level of business done normally differs by around 10 percent from Christmas Eve, meaning revenue could reach around HK$320 million.\n\n\"This is still an increase compared to last year.”\n\nWong said locals accounted for around 88 percent of recent revenue for the catering sector and were more willing to spend towards the end of the year, partly thanks to government-held festive events across different districts.\n\nWith cooler weather expected between Christmas and the New Year, he said hotpot and poon choi eateries will fare well.\n\nFor the year as a whole, Wong said the catering sector saw a 10 percent boost in business compared to last year, with Western and themed restaurants performing better than Chinese eateries.\n\nEdited by Robert Kemp",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T02:57:37.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882804-20261225.htm"
     },
     {
       "id": "5402653c037aee2c",
