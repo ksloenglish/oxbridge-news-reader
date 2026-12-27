@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T22:30:26.590Z",
-  "checkedAt": "2026-12-27T22:45:19.997Z",
+  "generatedAt": "2026-12-27T22:59:32.560Z",
+  "checkedAt": "2026-12-27T22:59:32.560Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 5
+      "articleCount": 6
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "e1f00aa3eb82a5f4",
+      "title": "Trump says he won't sign chip export control bill",
+      "excerpt": "US President Donald Trump on Sunday said he would not sign a bill that would tighten chip export rules, citing…",
+      "fullText": "US President Donald Trump on Sunday said he would not sign a bill that would tighten chip export rules, citing risks to US ties with China, but will allow the Congress-passed legislation to become law.\n\n\"I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China,\" Trump wrote on Truth Social.\n\n\"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,\" he added.\n\nTrump had previously said he would sign the bill, which is designed to strengthen US export controls on advanced chips and chipmaking equipment amid heightened scrutiny of Chinese access to advanced semiconductors made by AI chip leader Nvidia.\n\nTrump blamed the measure for what he said was China ending its pledge to buy American agriculture exports, including wheat and soybeans. Trump has touted that for months but has provided few details about the purchases.\n\n“Now, all of that is DEAD – And this, in order to show false bravado, and how ‘tough’ certain Senators are,” Trump wrote. “We already have Legislation that gives us the powers necessary to do what has to be done to protect Chips, etc.”\n\nAs he did last week, Trump also acknowledged that Taiwan was part of China.\n\n“Remember, almost all Chips are made in China (Taiwan!),” he wrote.\n\nTrump also said the measure is “ridiculous”, but added “somehow, I’ll find a way for America to get through it – I always do! Therefore, I will allow this misguided Legislation to move forward.”\n\nDespite Trump's refusal to sign the bill, a move known as a \"pocket veto,\" the legislation is set to become law on January 2 as Congressional lawmakers intend to hold brief sessions through the end of 2026.\n\nChina had already protested the legislation, warning of retaliation in response. A spokesperson for the Ministry of Commerce said last week that the US move overstretches the concept of national security and seriously undermines the international economic and trade order.\n\nThe European Union has expressed regret over the legislation and warned against its extraterritorial implications.\n\nTrump earlier had told NBC News in a phone interview that he was going to sign it, but also said, “I think it’s a bill that can cause lots of problems.”\n\nThe legislation, which swiftly passed Congress after it was broken off from a broader defence policy bill, requires exported chips to include location verification technology or other ways to ensure they are not improperly diverted.\n\nThe measure also increases penalties for violations of export controls while requiring federal agencies to work more closely with US allies to ensure semiconductor manufacturing equipment and other hardware are not being exported to certain countries.\n\nIt requires the administration to notify Congress whenever certain chips are approved for sale to China, while banning the sale of Nvidia’s more advanced Blackwell chips to China. (Agencies)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T22:43:22.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883033-20261228.htm"
+    },
     {
       "id": "bc97df3db4ea0004",
       "title": "Man Utd move out of relegation zone as Arsenal stumble",
@@ -632,17 +643,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882847-20261225.htm"
-    },
-    {
-      "id": "5b2cfe69173b6ed9",
-      "title": "Data risk looms for 300k Japanese after hack",
-      "excerpt": "Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on…",
-      "fullText": "Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on an online portal for government services.\n\nThe latest global wave of cyberattacks has hit Japan hard, fuelling concerns that artificial intelligence tools are making hacks quicker and easier to execute.\n\nThe \"Mynaportal\" service – used by millions to file taxes and other official paperwork – was taken offline after abnormalities linked to unauthorised access, according to Japan's digital agency.\n\nMost of the leaked data consists of people's names and addresses, the agency said.\n\nHowever, 9,000 unique identification numbers as well as 11,000 bank account numbers may have also been compromised, it added.\n\nThose affected represent a fraction of the roughly 87 million people registered on the system, according to Digital Transformation Minister Toshiharu Furukawa.\n\n\"We sincerely apologise to the public for the considerable inconvenience and concern we have caused,\" Furukawa said.\n\nMynaportal has been offline for nearly a week, with the agency aiming to restore service next month.\n\nTokyo has heavily invested in promoting the use of online public services to reduce administrative costs and boost efficiency.\n\nJapan has struggled in recent months with a wave of cyber incidents, as a range of entities – from banks to supermarkets to municipal governments – reported system breaches. (AFP)\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T10:01:26.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882841-20261225.htm"
     },
     {
       "id": "95ad61d16e72418e",
@@ -1283,17 +1283,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882463-20261222.htm"
     },
     {
-      "id": "cd70a03e1cf73e23",
-      "title": "Moonshot AI chips in with home run as US curbs deepen",
-      "excerpt": "Chinese mainland startup Moonshot AI launched its first lightweight model on Tuesday and said it can run on domestic chips…",
-      "fullText": "Chinese mainland startup Moonshot AI launched its first lightweight model on Tuesday and said it can run on domestic chips, just as US lawmakers seek to further restrict the country's access to semiconductors.\n\nMoonshot AI said \"Kimi K3.2 Flash\" is designed for everyday use with a \"focus on speed and cost efficiency\".\n\nLarge language models underpin chatbots and other AI tools by crunching digital data.\n\n\"Kimi K3.2 Flash has been adapted and optimised on a variety of chips,\" so it can be powered by data centres using advanced silicon made by the likes of Chinese giants Huawei and Alibaba, the company said in a statement.\n\nThe United States, citing national security concerns, restricts sales to China of its industry-leading chips used to train and run AI.\n\nMoonshot AI said its new model can \"fully leverage\" select domestic chips' computing capacity to run efficiently, \"without any loss in model quality\".\n\nThe Beijing-based startup rattled the US tech industry in the summer with the much-hyped release of \"Kimi K3\".\n\nThat bigger, more powerful model sparked fresh discussion over the China-US rivalry to dominate the sensitive field of artificial intelligence.\n\nUS lawmakers on Monday unanimously passed a major bill aimed at tightening export controls on semiconductors crucial to AI technology, with Beijing vowing to take \"resolute measures\" if the legislation becomes law.\n\nIt comes in the wake of a scandal at AI chip giant Nvidia, after its chief executive had an affair with a woman who is alleged to have ties to Chinese intelligence and circumvented existing export bans. Beijing denies the allegations that she is an intelligence asset.\n\nLawmakers said passing the new measure – a combination of three bills – was crucial to maintaining Washington's lead in the tech race.\n\nBefore the scandal erupted, Nvidia boss Jensen Huang had lobbied US President Donald Trump to allow advanced chip sales to China – warning that the restrictions were fuelling the rise of competitive homegrown alternatives. (AFP)\n\nEdited by Nazvi Careem",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T04:31:42.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882441-20261222.htm"
-    },
-    {
       "id": "271639b82b04f5e6",
       "title": "Neymar renews Santos contract through 2027",
       "excerpt": "Brazilian star Neymar has extended his contract with Santos until the end of 2027, the club announced on Monday. The…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/pacific/2026/12/10/bougainville-independence-papua-new-guinea/"
+    },
+    {
+      "id": "220e4c54418461f4",
+      "title": "ERB rebrands as Upskill Hong Kong",
+      "excerpt": "The Government published the Employees Retraining (Amendment) Ordinance 2026 in the Gazette today, which will take effect on April 1…",
+      "fullText": "The Government published the Employees Retraining (Amendment) Ordinance 2026 in the Gazette today, which will take effect on April 1, 2027, when the Employees Retraining Board (ERB) will be renamed Upskill Hong Kong.\n\nUpskill Hong Kong will launch an 18-month AI Skills+ Scheme featuring a free online training course for all, focusing on workplace AI applications. Participants who complete the course may enrol in advanced courses for free.\n\nSecretary for Labour & Welfare Chris Sun said Upskill Hong Kong will take on the important role of promoting continuous upskilling for all while extending its mission of serving local grassroots workers.\n\nMr Sun added that the organisation will take the lead as a central platform in continuously identifying gaps in skills and course offerings through market trend research and the development of a skill-based training framework to meet Hong Kong's current and future development needs. It will also guide training bodies in developing and providing industry-recognised skills training.\n\nApart from the name change, the ordinance expands the statutory functions and powers of the ERB upon its upgrade to Upskill Hong Kong, enhances its financial flexibility and composition, streamlines the procedure for appointing training bodies and introduces other technical amendments.\n\nThe labour chief said the Government will continue to fully support Upskill Hong Kong in strengthening local training. Upskill Hong Kong will partner with training bodies, Industry Consultative Networks and enterprises to provide training and career services for the local workforce. It will also support career planning for local workers and develop continuous learning pathways.\n\nMr Sun noted that these efforts will enhance the local workforce’s competitiveness and unlock potential labour supply to meet the manpower needs of Hong Kong's economic development.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_104817_540/images/20261211115131270.jpg",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_104817_540.html"
     }
   ]
 }
