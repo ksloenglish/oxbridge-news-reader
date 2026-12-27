@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T13:41:36.266Z",
-  "checkedAt": "2026-12-27T13:41:36.266Z",
+  "generatedAt": "2026-12-27T13:45:23.362Z",
+  "checkedAt": "2026-12-27T13:45:23.362Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "fox-news-tech",
@@ -112,8 +112,8 @@
       "fullText": "China has completed two trade barrier investigations into US actions that undermine global production and supply chains and impede trading of green products, and will release the final findings at an appropriate time, the Ministry of Commerce said on Sunday.\n\nA spokesperson said the ministry has conducted the investigations in a fair, impartial and transparent manner and drawn conclusions in accordance with relevant laws and regulations.\n\nThe two investigations were launched on March 27 as a reciprocal move after Washington launched two Section 301 investigations targeting China earlier that month, into claims of excess industrial capacity and forced labour.\n\nBeijing extended the probes by three months on September 27 to Sunday.\n\nThe announcement by the Ministry of Commerce came days after the two countries agreed to extend their trade truce by six months to July 2027 and Beijing criticised legislation passed by US lawmakers to tighten export controls on chips crucial to artificial intelligence, saying it would disrupt the global trade order. (Xinhua & agencies)\n\nEdited by Edmond Fong",
       "imageUrl": null,
       "publishedAt": "2026-12-27T13:30:25.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883016-20261227.htm"
     },
     {
@@ -1327,17 +1327,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882399-20261222.htm"
     },
     {
-      "id": "7847d4a795a77731",
-      "title": "US lawmakers approve chips export-control legislation",
-      "excerpt": "US lawmakers on Monday unanimously passed a major bill aimed at tightening export controls on semiconductor chips crucial to artificial…",
-      "fullText": "US lawmakers on Monday unanimously passed a major bill aimed at tightening export controls on semiconductor chips crucial to artificial intelligence (AI) technology, as Beijing slammed Washington's abuse of export controls.\n\nOn the floor of the House of Representatives, lawmakers said passing the new measure – a combination of three bills – was crucial to maintaining Washington's lead in the tech race.\n\n\"I personally believe that this decade and this century will be framed as the United States of America versus China. That is the stakes of what's going on,\" said Brian Mast, chair of the House foreign affairs committee.\n\nThe legislation, which could lead to a fresh flare-up in trade tensions between the world's top two economies, has also raised concerns among Washington's allies who could be affected by the proposed restrictions.\n\nThe vote sends the bill to President Donald Trump. The White House did not immediately answer if Trump plans to sign it.\n\nBeijing opposes the United States \"overstretching the concept of national security, its abuse of export controls and its arbitrary imposition of unlawful sanctions,\" foreign ministry spokesman Guo Jiakun said before the House voted on the legislation.\n\n\"China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises,\" Guo told a regular briefing in Beijing.\n\nHe urged Washington to \"cease politicising and weaponising economic and trade issues, and to create a favourable environment for economic and trade cooperation between China and the US.\"\n\nThe legislation would impact Dutch tech giant ASML, Europe's most valuable company, and chip-equipment makers in Japan.\n\nThe legislation would pressure US allies to restrict sales and maintenance of advanced chipmaking equipment, including ASML's immersion deep ultraviolet lithography tools.\n\nOne of the bills, the CHIP Security Act, would establish a mechanism to verify the location of chips intended for export. It would also require authorised chip exporters to report any suspected diversion.\n\nA second bill, the AI Overwatch Act, would give Congress greater oversight of US Commerce Department decisions on chip exports.\n\nThe third, the MATCH Act, seeks to impose similar export restrictions on US allies, particularly on shipments to China. If those allies fail to comply, they could themselves face difficulties importing US chips.\n\nThe European Union, and the Netherlands in particular, strongly oppose the measure.\n\nShortly after Monday's vote, EU chief Ursula von der Leyen criticised the legislation, saying the move \"would introduce extraterritorial export control measures. Even on its (the United States') closest partners.\"\n\n\"Before the Act enters into force, there is a window of opportunity for the EU and the US to find common ground. We call on our US partners to seize this opportunity.\"\n\nPrime Minister Rob Jetten of the Netherlands called the MATCH Act \"unnecessary\" in a statement on X late on Monday, warning it risks financial harm to consumers and the industry by \"disrupting global value chains, leading to unnecessary price increases.\" (Agencies)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T23:00:56.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882405-20261222.htm"
-    },
-    {
       "id": "97028844251082eb",
       "title": "Assaults on Tibetan activists at G20 raise concerns over China’s global reach",
       "excerpt": "Rights advocates warn that economic interests overshadow rights concerns, weakening collective response to Beijing.",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/korea/2026/12/11/north-korea-russia-moscow-pyongyang-direct-flight/"
+    },
+    {
+      "id": "821f22609f235f0a",
+      "title": "Bougainville independence backers vow to push on after PNG Parliament vote fails",
+      "excerpt": "Though some find the outcome disappointing, they urge other supporters to continue to work towards their goal peace",
+      "fullText": "PORT MORESBY, Papua New Guinea – After Papua New Guinea’s Parliament voted down independence for the island region of Bougainville, politicians and residents from the island told Radio Free Asia that they will continue their fight.\nOn Dec. 2, the Parliament in Port Moresby voted 81-25 against a motion to ratify the outcome of the 2019 referendum in which 97.7% of Bougainvilleans voted for independence. Under a parliamentary procedure adopted in June, ratification would have required an absolute three-quarters majority, or 89 votes in the 118-member Parliament.\nIn a public statement, PNG Prime Minister James Marape said Bougainville was not yet ready to completely split off from PNG, and stressed that the island must be economically independent before it becomes politically independent. Currently the island’s internal revenue is just 5.5% of its budget .\nA map showing the location of Bougainville within Papua New Guinea.\n(RFA) Former Bougainville President James Tanis took particular issue with Marape voting alongside 80 others to oppose independence. He told RFA that Marape had betrayed Bougainvilleans, but the vote did not settle the island’s future.\n“It is a failed vote and not a rejection,” Tanis said. “We will not give up.”\nDemocratic aspirations\nCurrent Bougainville President Ishmael Toroama said in an official statement that the decision by Parliament rejects the will of Bougainvilleans but it is not the answer to Bougainville’s destiny.\n“We all worked hard to restore peace on Bougainville and have a responsibility to protect it,” Toroama said. “Let politics run its course. Do not fear it. Do not give in emotionally. Continue to work hard and trust God.”\nBougainville's President Ishmael Toroama speaks during the Papua New Guinea Investment Week conference in Sydney, Australia on Dec. 11, 2024.\n(David Gray/AFP) Despite the result, the PNG government should grant substantially greater powers to the Bougainville government, Clemence Kanau, general secretary of the Papua New Guinea Trade Union Congress (PNGTUC), told RFA.\n“This must not be viewed through the prism of winners and losers but as a decision taken in the interest of preserving unity of our 51-year-old nation,” Kanau said. PNG was part of Australia before the Parliament in Canberra voted in favor of its independence in 1975.\nJust days before that vote, the leaders of Bougainville declared their own independence, calling their would-be new nation the Republic of the North Solomons, but their bid failed.\nOver the ensuing years, the separatist movement in the island region grew and the dispute intensified in the late 1980s over the Panguna copper and gold mine, once among the world’s largest, as grievances over environmental destruction and the distribution of mining revenues fueled an armed rebellion.\nThe conflict between separatists and PNG security forces, compounded by internal fighting, killed thousands of people and devastated infrastructure before a 1998 ceasefire agreement brought the fighting to an end.\nSince then, the movement for independence continued to gain traction and the people overwhelmingly voted for a split from PNG in the 2019 nonbinding referendum.\nPeople queue to vote at a polling station in Buka, the capital of Bougainville, in an historical independence vote on Nov. 25, 2019.\n(Ness Kerton/AFP) Kanau also acknowledged the 25 leaders who voted in favor of Bougainville independence, describing their position as a profound statement of respect for the democratic aspirations of the people of Bougainville.\n“National unity must not come at the expense of Bougainville’s dignity, identity and right to shape its own future,” he said. “A nation is not held together by the force of its constitution alone but by the strength of its peoples’ willingness to belong.”\nThe democratic process behind the vote was fair, Roselyne Kenneth, a human rights advocate from Bougainville, told RFA, adding that future efforts to break away should remain nonviolent.\n“I am at peace knowing that we Bougainvilleans and our Leaders have followed every step of the process through peaceful means since the Ceasefire Agreement in 1998. Let’s continue the journey through peaceful means.”\nEdited by Eugene Whong and Charlie Dharapak.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/SGTE4C3PCVESBKNI2LMPKR353U.jpg?auth=3a5e9054851c7ae416978a3e8f2fe57d8fafa099b8e634ab48ed7db4b1c77bc8&smart=true&width=1500",
+      "publishedAt": "2026-12-10T21:16:28.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/pacific/2026/12/10/bougainville-independence-papua-new-guinea/"
     }
   ]
 }
