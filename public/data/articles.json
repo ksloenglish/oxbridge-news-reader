@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T14:30:23.049Z",
-  "checkedAt": "2026-12-28T14:30:23.049Z",
+  "generatedAt": "2026-12-28T14:45:24.897Z",
+  "checkedAt": "2026-12-28T14:45:24.897Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "3d29226d321413b9",
+      "title": "Coleman Wong secures direct Australian Open entry",
+      "excerpt": "Hong Kong’s top-ranked men’s tennis player Coleman Wong has earned direct entry into the main draw of the upcoming Australian…",
+      "fullText": "Hong Kong’s top-ranked men’s tennis player Coleman Wong has earned direct entry into the main draw of the upcoming Australian Open.\n\nIn doing so, he becomes the first man from the SAR in the Open Era to reach a Grand Slam singles main draw by world ranking.\n\nThe 22-year-old, currently ranked 85th by the ATP, has been competing at senior Grand Slam level since 2024.\n\nHis standout run came at the 2025 US Open, where he reached the third round before losing to Andrey Rublev in five sets.\n\nWong is scheduled to play in the 2027 Clearwater Bay Champions Cup – Men’s Doubles Invitational on January 2, followed by the ATP 250 Hong Kong Tennis Open which begins on January 3 at Victoria Park Tennis Court, before heading to Melbourne.\n\nThe Australian Open main draw starts on January 17.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T14:38:18.000Z",
+      "source": "RTHK English — Sport",
+      "sourceFeed": "rthk-sport",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883169-20261228.htm"
+    },
     {
       "id": "8a00058f00f3246e",
       "title": "Worker dies after retaining wall collapse in Sha Tin",
@@ -445,6 +456,17 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883031-20261228.htm"
+    },
+    {
+      "id": "17bce58fff8faea9",
+      "title": "Smart Tender owners urged to act",
+      "excerpt": "The Building Maintenance Support and Services Council is reaching out to owners involved in roughly 1,800 maintenance projects under the…",
+      "fullText": "The Building Maintenance Support and Services Council is reaching out to owners involved in roughly 1,800 maintenance projects under the original “Smart Tender” scheme that have not yet appointed contractors.\n\nThe council has established case management teams comprising about 70 staff to serve as a communication bridge between the council and owners. More than 60 of them are case officers who will act as dedicated points of contact, sharing updates throughout the process for their assigned projects.\n\nLast Wednesday, the council began sending out invitation letters in batches, formally inviting these owners to join the new support services.\n\nStarting today, the case officers will proactively call owners’ representatives over the next two weeks to follow up on the letters. They will arrange meetings as soon as possible to clearly explain the workflow of the new support services and the proposed transition arrangements.\n\nThe case officers will also verify project details with owners so the council can tailor its support to each project’s latest status.\n\nAbout 90% of these projects have applied for maintenance subsidies from the government or the Urban Renewal Authority and participating in the new support services is mandatory to continue receiving that funding.\n\nRoughly 600 uninspected projects will be assigned inspection consultants as early as next month, once the Standing Term Contracts for Inspection Consultant Services are awarded.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_193058_056/images/20261228222437954.jpg",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_193058_056.html"
     },
     {
       "id": "1a30cf3d3df56118",
@@ -1162,17 +1184,6 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261224/20261224_173255_886.html"
     },
     {
-      "id": "aba0c5e1f66f5aff",
-      "title": "3 sites open for brownfield bids",
-      "excerpt": "The Lands Department announced today that three pieces of government land in North District, Yuen Long and Tuen Mun will…",
-      "fullText": "The Lands Department announced today that three pieces of government land in North District, Yuen Long and Tuen Mun will be leased under short-term tenancies through a tender to eligible brownfield operators.\n\nFrom now until January 25, 2027, brownfield operators affected by the land resumption and clearance exercises scheduled for or before the fourth quarter of 2029 under relevant government development projects may submit their tenders.\n\nThe sites are suitable for open storage, godowns, workshops, recovery, recycling or reprocessing businesses and fee-paying public carparks.\n\nThe department added that brownfield operators who have already been invited to participate in two or more previous relevant tenders following the completion of clearance exercises are excluded from this tender.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261224/20261224_112752_078/images/20261224121719752.jpg",
-      "publishedAt": "2026-12-23T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261224/20261224_112752_078.html"
-    },
-    {
       "id": "c00dc950a37eccc4",
       "title": "Teacher hides AirTags in stuffed animals to catch thieves",
       "excerpt": "Retired Texas teacher Kelvin Dilks hid Apple AirTags in stuffed animals to catch thieves stealing school donations in the Dallas…",
@@ -1545,17 +1556,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/"
-    },
-    {
-      "id": "ad0ca3a9783c3e15",
-      "title": "Netflix wins US$4bn rights to 2030, 2034 World Cups",
-      "excerpt": "Netflix confirmed on Thursday it had won the US broadcasting rights for the next two Fifa World Cup tournaments in…",
-      "fullText": "Netflix confirmed on Thursday it had won the US broadcasting rights for the next two Fifa World Cup tournaments in a deal reportedly worth up to US$4 billion.\n\nThe streaming giant said the deal covered English and Spanish-language US rights to both the 2030 and 2034 World Cups, with all 104 matches from each tournament broadcast live.\n\nNews of the agreement first emerged last Friday, with US reports saying Netflix was paying between US$3.5 to US$4 billion for the rights.\n\nIt followed a bidding war with US broadcaster Fox, who held the rights for both the 2022 and 2026 World Cups.\n\nFox has expressed dismay at losing out to Netflix, saying the deal would result in the World Cup being hidden \"behind an exclusive paywall.\"\n\nNetflix, which already has the US rights to the next two editions of the Fifa Women's World Cup, said Thursday it plans to make the tournament broadcasts freely available for watch parties in \"tens of thousands of bars, restaurants, and other local venues across the United States.\"\n\n\"These initiatives will give fans even more ways to watch matches together, cheer on their favourite teams and share in the excitement,\" the company said in a statement.\n\nMatches would be available across all of the platform's different subscription tiers, the company added.\n\nThe 2030 World Cup will be co-hosted by Morocco, Portugal, and Spain, with three special matches celebrating the tournament's 100th anniversary in Argentina, Paraguay, and Uruguay. Saudi Arabia will host the 2034 tournament.\n\nConfirmation of the deal comes amid surging interest in soccer in the United States, where viewership of the 2026 World Cup on Fox jumped 116 percent compared with 2022.\n\nNearly 40 million viewers, a record, watched this year's final between Spain and Argentina in July.\n\nLike other streaming platforms, Netflix is increasingly involved in live sports broadcasting, striking deals with the National Football League (NFL) and the leading professional wrestling company WWE. (AFP)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T03:19:11.000Z",
-      "source": "RTHK English — Sport",
-      "sourceFeed": "rthk-sport",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1881982-20261218.htm"
     },
     {
       "id": "6fa644ef7811b7d6",
