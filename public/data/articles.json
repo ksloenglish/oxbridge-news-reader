@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T09:15:39.667Z",
-  "checkedAt": "2026-12-28T09:15:39.667Z",
+  "generatedAt": "2026-12-28T09:30:23.813Z",
+  "checkedAt": "2026-12-28T09:30:23.813Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 13
+      "articleCount": 12
     },
     {
       "id": "rthk-sport",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 19
+      "articleCount": 20
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "a32b19f085a6c369",
+      "title": "EXCLUSIVE: Chinese military university seeks Nvidia chips despite US export curbs",
+      "excerpt": "Procurement records show Washington’s struggle to curb Beijing’s access to advanced chips with military uses.",
+      "fullText": "Read a version of this story in Mandarin .\nA Chinese military university placed on a U.S. trade blacklist nearly 12 years ago has provisionally selected a supplier for a workstation equipped with an export-restricted Nvidia graphics card, according to public procurement records reviewed by Radio Free Asia.\nThe procurement by the People’s Liberation Army’s National University of Defense Technology (NUDT) highlights the continued demand for advanced U.S. semiconductors among Chinese military research institutions despite Washington’s efforts to curb Beijing’s access to technology that could accelerate its military modernization.\nSemiconductors have emerged as a major point of contention in the technological rivalry between the United States and China, the world’s two largest economies, as advances in artificial intelligence (AI) increasingly reshape industries ranging from telecommunications to defense.\nWashington introduced sweeping export controls in October 2022 to restrict China’s access to advanced computing chips and semiconductor manufacturing equipment, citing concerns over their potential use in military modernization, nuclear weapons development and human rights abuses. The restrictions were tightened in 2023 to cover additional products.\nNvidia, a California-based chip designer whose graphics processing units, or GPUs, underpin much of the global AI industry, has been among the companies most directly affected by the restrictions.\nPublic procurement\nNUDT first issued a tender on Nov. 17 seeking a workstation equipped with an Nvidia RTX 4090 graphics card, setting a maximum budget of 50,000 yuan (US$7,450). The tender was canceled on Nov. 30 because of an insufficient number of bidders.\nThe university reissued the tender on Dec. 3 without changing the graphics card specifications. Nine suppliers submitted bids, six of which met the procurement requirements.\nA tender notice issued by China’s National University of Defense Technology for the purchase of “NVIDIA RTX 4090 48G” graphics cards, obtained by Radio Free Asia from a Chinese government procurement website.\n(RFA Mandarin) Beijing-based Zhongrui Boxin Project Management Group, registered as a government procurement agency in 2020, was subsequently named the provisional winning supplier with a bid of 48,000 yuan (US$7,150).\nPublic records reviewed by RFA Mandarin do not establish whether the equipment has been delivered, how the supplier intends to source the graphics card or whether any specific U.S. export regulations have been violated.\nA contract award notice issued by China’s National University of Defense Technology for the purchase of “NVIDIA RTX 4090 48G” graphics cards, obtained by Radio Free Asia from a Chinese government procurement website.\n(RFA Mandarin) Both procurement notices specified an “NVIDIA RTX4090 48G” graphics card. However, Nvidia’s official product specifications list the standard GeForce RTX 4090 as having 24 gigabytes of memory. It remains unclear what configuration the university intends to purchase.\nNvidia said in an October 2023 filing with the U.S. Securities and Exchange Commission that the RTX 4090 was among the products subject to new U.S. export licensing requirements for China.\nAdditional restrictions apply to NUDT under the U.S. Commerce Department’s Entity List, a trade blacklist covering foreign organizations and individuals deemed to pose risks to U.S. national security or foreign policy interests.\nThe restrictions require suppliers to obtain U.S. government authorization to export, reexport or transfer within China items subject to U.S. export regulations to the university. Such license applications are generally presumed to be denied.\nThe restrictions are therefore not limited to direct shipments from the United States but can also apply to transactions between companies within China.\nThe findings follow RFA Madarin’s examination of Chinese government procurement records in November, which showed that the National Supercomputing Center in Jinan, another institution on the U.S. Entity List, had continued to seek Nvidia equipment.\nThe New York Times separately reported on Nov. 18 that Chinese technology giant Alibaba had remotely accessed computing power provided by advanced Nvidia chips through Southeast Asian data centers operated by Singapore-based Megaspeed.\nThe newspaper also found that Zhejiang Lab, which Alibaba helped establish, had conducted research in collaboration with the Chinese military and had used Nvidia chips in some of its research.\nMilitary research and nuclear capabilities\nHeadquartered in Changsha, the capital of central China’s Hunan province, NUDT operates under the country’s Central Military Commission, its highest military decision-making body.\nUnlike conventional civilian universities, NUDT is directly integrated into China’s military establishment, training military personnel and conducting research into technologies considered strategically important to national defense.\nIts researchers have contributed to the development of China’s Tianhe supercomputers and BeiDou satellite navigation system, China’s alternative to the U.S.-developed Global Positioning System, or GPS.\nA Long March 3B rocket carrying the Beidou-3GEO3 satellite lifts off from the Xichang Satellite Launch Center in Xichang in China's southwestern Sichuan province on June 23, 2020.\n(AFP) The U.S. Commerce Department added the university to its Entity List in February 2015 over its use of U.S.-origin processors and electronic components to develop the Tianhe-1A and Tianhe-2 supercomputers, which U.S. authorities believed were used for nuclear explosive simulations.\nNUDT has previously been at the center of U.S. export control enforcement actions.\nIn July 2025, California-based semiconductor design software company Cadence Design Systems agreed to plead guilty and pay more than US$140 million in combined penalties and forfeitures over the unauthorized provision of semiconductor design technology to the Chinese military university.\nGrowing demand for AI computing power\nOriginally developed to process graphics for video games, GPUs have become increasingly important to AI because of their ability to perform large numbers of calculations simultaneously.\nAlthough consumer-grade graphics cards such as the RTX 4090 are distinct from more powerful processors designed specifically for large-scale AI data centers, they can provide relatively inexpensive computing power for smaller research projects.\nCathy Fang, deputy director of the national security program at Taiwan’s Research Institute for Democracy, Society and Emerging Technology (DSET), said such graphics cards could support AI model testing, image analysis and computer simulations.\nChina has made the integration of artificial intelligence into its armed forces a central component of its military modernization efforts, alongside its broader strategy of military-civil fusion, which seeks to harness civilian scientific and technological advances for military development.\nK. Tristan Tang, a fellow at the Washington-based Jamestown Foundation, told RFA Mandarin that the increasing importance of software and coordination between military systems was changing the nature of China’s defense research.\nWhile conventional weapons development had traditionally been concentrated within specialized research institutes, an increasing number of Chinese military organizations were developing their own AI systems, he said, driving demand for computing power.\nNvidia CEO Jensen Huang holds one of the company's new RTX 4090 chips for computer gaming in this undated handout photo provided Sept. 20, 2022.\n(Nvidia/Reuters) Implications for Taiwan\nThe development of China’s military AI capabilities is of particular concern to Taiwan, a self-governing democracy that Beijing claims as its territory and has not ruled out using force to bring under its control.\nLilly Min-Chen Lee, a nonresident fellow at DSET, said military reforms implemented in 2017 had expanded NUDT’s research and training responsibilities to encompass areas including electronic warfare, communications and military intelligence.\nThe university’s research into unmanned systems, image analysis and satellite navigation could strengthen the Chinese military’s reconnaissance and operational coordination capabilities around Taiwan, she said.\nSuch developments could also increase the need for Taiwan to protect critical infrastructure, including military installations, energy facilities and communications networks, from surveillance.\nThe procurement documents, however, did not specify what research the workstation would support.\nNvidia did not respond to RFA Mandarin’s requests for comment on the procurement, the product specifications or the applicable export licensing requirements.\nThe Chinese research institutions contacted by RFA Mandarin also did not respond to requests for comment.\nEdited by Chih Te Lee in Mandarin and by Taejun Kang in English.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/RY45BTJFIBEEVLYP5QEH4X4C6Q.png?auth=a2b3c0094b3a11e54f25f1d4fece6e16c0732234149990049379b878681c470e&smart=true&width=1500",
+      "publishedAt": "2026-12-28T09:23:44.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/china/2026/12/28/china-military-university-nvidia-chips/"
+    },
+    {
+      "id": "c04cec07d16d4d23",
+      "title": "AI demand drives Hong Kong's export growth",
+      "excerpt": "Hong Kong’s external merchandise trade posted another month of strong year-on-year growth in November, with both exports and imports climbing…",
+      "fullText": "Hong Kong’s external merchandise trade posted another month of strong year-on-year growth in November, with both exports and imports climbing, government data showed on Monday.\n\nAccording to the Census and Statistics Department, exports rose 43.3 percent from a year earlier to HK$672.1 billion, slowing from October’s 65.6 percent increase.\n\nImports increased 36.9 percent to HK$708.5 billion, after a 56.2 percent gain in October.\n\nThe gap left a visible trade deficit of HK$36.4 billion, equivalent to 5.1 percent of the value of imports.\n\nFor the first 11 months of the year as a whole, exports were up 47 percent from the same period in 2025, while imports rose 45.3 percent.\n\nThe cumulative visible trade deficit stood at HK$475 billion, or 6.4 percent of imports.\n\nOn a seasonally adjusted basis, exports rose seven percent in the three months ending November from the preceding three months, while imports increased 4.3 percent.\n\nGrowth was broad-based, with November exports to Asia rising 44.1 percent.\n\nExports to Mexico and the United States also surged, by 230.5 percent and 83.5 percent, respectively.\n\nKey export drivers included electrical machinery and parts, up 41.3 percent; office and automatic data processing machines, up 108.5 percent; and telecommunications equipment, up 56.8 percent.\n\nA government spokesman attributed the strength to sustained demand for AI-related electronic products and said robust global AI demand should continue to support trade.\n\nHowever, growth may ease due to high-base effects, and external uncertainties warrant close monitoring.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T09:14:15.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883131-20261228.htm"
+    },
     {
       "id": "6bcb6ef17eff5c86",
       "title": "Four hurt, one dead as blast collapses German building",
@@ -368,6 +390,17 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883031-20261228.htm"
+    },
+    {
+      "id": "1a30cf3d3df56118",
+      "title": "One-stop Labour e-Portal launches",
+      "excerpt": "​The Labour Department today launched the Labour Services e-Portal (LSEP), an integrated electronic services portal that provides a one-stop platform…",
+      "fullText": "​The Labour Department today launched the Labour Services e-Portal (LSEP), an integrated electronic services portal that provides a one-stop platform for employers and trade unions to handle various applications and submit documents related to the Enhanced Supplementary Labour Scheme (ESLS) and trade union administration.\n\nThe LSEP is integrated with the “iAM Smart” app. When users log into “iAM Smart”, the system can auto-fill their basic personal particulars. Furthermore, registered users of “iAM Smart+” can complete legally binding digital signatures.\n\nThe new platform also optimises electronic information management and data integration, enabling the department to organise and analyse relevant records more systematically while enhancing the effectiveness of case follow-ups and monitoring.\n\nWhile encouraging employers and trade unions to utilise the LSEP's electronic services, the department will continue to accept applications, notifications, and documents in person or by post.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_162053_026/images/20261228170305277.jpg",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_162053_026.html"
     },
     {
       "id": "66127c9ccde6be2a",
@@ -720,17 +753,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882914-20261226.htm"
-    },
-    {
-      "id": "b28c918589aaa07e",
-      "title": "Lawmakers set out stances on data-breach defence fix",
-      "excerpt": "Amid a spate of cyber attacks and data breaches, lawmakers said tougher penalties could push companies to strengthen defences and…",
-      "fullText": "Amid a spate of cyber attacks and data breaches, lawmakers said tougher penalties could push companies to strengthen defences and deter attacks.\n\nThe government has proposed amendments to the Personal Data (Privacy) Ordinance, which include requirements for firms to report breaches within 48 hours or face fines of up to HK$8 million or 10 percent of local annual turnover for organisations whose revenue was more than HK$80 million.\n\nSpeaking on an RTHK programme on Saturday, Duncan Chiu, who represents the technology and innovation functional constituency in the Legislative Council, called the 48-hour requirement \"a middle ground\" that warrants further discussion in the legislature.\n\n\"Ideally, reporting should be immediate, while balancing operational pressures,\" Chiu said.\n\n\"The 48-hour suggestion is a middle ground though we need to give weight to proportionality and fairness when a company has already done its due diligence.\"\n\nChiu also urged government-backed training and certification, so IT and cyber security staff can keep pace with evolving attacks.\n\n\"I suggest that in addition to the current IT scanning and AI scanning, the government provides some free courses or subsidise courses for cybersecurity staff or IT professionals to upskill,\" he said.\n\n\"Because even people who have been doing this work may be using the previous generation of defences against today's generation of attack capabilities, so even they can fall behind.\"\n\nAlso speaking on the programme, fellow lawmaker Lee Kwong-yu, who represents the labour sector, noted that currently security spending still lags in parts of the market.\n\n\"Many e-commerce firms spend far less than a tenth of [the proposed 10-percent turnover penalty they could incur for notification failures over privacy breaches] on security, so a steep headline penalty acts as a warning,\" Li said.\n\nAs AI attacks increase, companies that haven't invested much in security need to rethink their approach, he stressed.\n\nAlso joining in the discussion, wholesale and retail representative Peter Shiu cautioned against over-penalising firms that have been targeted.\n\n\"I support amending the Privacy Ordinance to make breach reporting mandatory with penalties, though we should carefully consider whether a flat 10 percent of revenue penalty makes sense for every organisation, and 48 hours to notify both the commissioner and all customers can be challenging when investigating third-party vendors,\" he said.\n\nChiu also pointed out gaps around companies using third-party vendors and the need for clearer rulings.\n\n\"Under the Personal Data (Privacy) Ordinance, accountability and penalties for third-party processors for such matters as billing, invoicing, payments and e-learning vendors aren't clear enough yet, future rules should set standards and verification for them,\" he said.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-26T08:04:07.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882903-20261226.htm"
     },
     {
       "id": "2e136018ee92c6ae",
@@ -1217,17 +1239,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882507-20261223.htm"
     },
     {
-      "id": "d2a2edca3b11d13a",
-      "title": "US consumer confidence takes a dive in December",
-      "excerpt": "US consumer confidence dipped sharply in December, according to a key indicator published on Tuesday, driven by equity market losses…",
-      "fullText": "US consumer confidence dipped sharply in December, according to a key indicator published on Tuesday, driven by equity market losses, interest rate hikes, inflation and perceptions of a stagnant labour market.\n\nThe Conference Board's Consumer Confidence Index dropped by 10.2 points to 92.2 in December, the organisation said in a statement.\n\nEconomists polled by the Wall Street Journal and Dow Jones Newswires expected that figure to come in at 103.3, a modest increase from the previous month.\n\nInstead, consumer confidence went in the opposite direction, dipping to around the level seen in October.\n\n\"Consumer confidence nearly reversed the upswing seen in November,\" said Fergus McCormick of The Conference Board.\n\n\"This probably reflected equity market losses, higher interest rates signalled by the Fed, persistent inflation, and perceptions of weakening employment growth.\"\n\nMcCormick attributed November's unexpected rise in consumer confidence to optimism among supporters of Democrats and independents following the rout of the Republican Party in mid-term elections.\n\n\"In December, the headline index adjusted back towards the previous trend, especially among independents,\" he said.\n\nUS households and businesses have been battered by years of high prices since the pandemic, with the US Federal Reserve failing to tame inflation back to its long-term two-percent target for almost six years.\n\nAmong respondents' write-in responses to The Conference Board's survey, \"consumers continued to indicate frustration with high prices and rising costs, and commonly mentioned war and geopolitical conflict,\" the organisation said. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T22:42:13.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882508-20261223.htm"
-    },
-    {
       "id": "b43c601bb4c437d3",
       "title": "China tightens grip on Muslim Uyghurs with mandatory atheist education",
       "excerpt": "New education and language rules threaten the transmission of ethnic minorities’ cultural and religious traditions.",
@@ -1391,17 +1402,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/china/2026/12/21/china-dissidents-g20-protest/"
-    },
-    {
-      "id": "55fda6214952fcbf",
-      "title": "HK waste disposal down for 4th year",
-      "excerpt": "The total quantity of Hong Kong’s municipal solid waste (MSW) disposal has dropped for four consecutive years, while the overall…",
-      "fullText": "The total quantity of Hong Kong’s municipal solid waste (MSW) disposal has dropped for four consecutive years, while the overall MSW recovery rate has risen for five years straight, according to a report issued by the Environmental Protection Department today.\n\nIn 2025, total MSW disposal was 3.77 million tonnes, down 1.8% from the previous year, with an average daily quantity of 10,326 tonnes.\n\nSince the Integrated Waste Management Facilities Phase 1 (I·PARK1) entered its first phase of operation at the end of 2025, 0.03 million tonnes of MSW were processed there that year. The remaining 3.74 million tonnes were disposed of at landfills.\n\nWithin MSW, disposal of waste paper dropped by 7.2% and food waste by 5.1%, while waste plastic decreased by 3.1%.\n\nThe daily per capita MSW disposal rate was 1.38kg, down 1.4% from 1.4kg in 2024.\n\nWith the implementation of various Government measures to promote food waste recycling, the share of food waste disposed of has decreased continuously since 2021, from 30.3% to 27.6%.\n\nThe disposal of waste plastics also declined, reflecting growing global awareness of plastic-free living and the effectiveness of related Government measures. The amount of plastic shopping bags disposed of continued to drop, falling 12% from 2024 to 49,412 tonnes in 2025.\n\nAs for the overall MSW recovery rate, it rose further from 34% in 2024 to 35% in 2025, reflecting the Government’s persistent efforts in promoting waste reduction and recovery.\n\nRegarding construction waste, the overall quantity generated in 2025 increased marginally by 0.6% compared to 2024, to an average of about 50,826 tonnes per day. The quantity disposed of at landfills increased by 3.6% year-on-year to an average of about 4,862 tonnes per day, slightly lower than the approximately 6% increase recorded in 2024.\n\nThe department explained that the increase in construction waste was primarily due to the progressive commencement of works projects in new development areas, as well as active transactions in the secondary residential property market, which drove demand for small-scale renovation works and increased the overall flow of construction materials.\n\nThe overall construction waste recovery rate remained high at over 90%.\n\nLooking ahead, the Government will upgrade the GREEN@COMMUNITY recycling infrastructure, leveraging technology to enhance efficiency and build a smart recycling network logistics system to further facilitate public participation in waste reduction and recycling.\n\nIn the meantime, the Government is pressing ahead with building an advanced and efficient network of modern waste-to-energy facilities, alongside public efforts to practise waste reduction at source and clean recycling to achieve the goal of zero landfill.\n\nIn response to the increase in construction waste, the department will strengthen publicity, education and enforcement, as well as assist in implementing a pilot scheme to collect and recycle construction waste from small-scale renovation works to encourage the trade to dispose of it properly. It will also promote the upcycling of construction waste and offer support to the industry.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261222/20261222_123401_708/images/20261222144702162.jpg",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261222/20261222_123401_708.html"
     },
     {
       "id": "6c25cf2212bdd9f1",
