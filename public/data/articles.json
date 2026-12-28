@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T07:00:25.608Z",
-  "checkedAt": "2026-12-28T07:00:25.608Z",
+  "generatedAt": "2026-12-28T07:15:45.160Z",
+  "checkedAt": "2026-12-28T07:15:45.160Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "d30627b07df67a30",
+      "title": "NPC pushes ahead with law draft on AI",
+      "excerpt": "A draft law on artificial intelligence was submitted to the nation's top legislature for its first reading on Monday. Designed…",
+      "fullText": "A draft law on artificial intelligence was submitted to the nation's top legislature for its first reading on Monday.\n\nDesigned as a foundational and comprehensive piece of legislation in the area, the draft sets out provisions on AI development, governance and international cooperation, while leaving room for the technology's application and development across various industries.\n\nThe draft was submitted at the 26th session of the 14th National People's Congress Standing Committee, which runs from Monday to Thursday.\n\nIn response to rapid advances in AI and the growing need for AI governance at home and globally, the draft outlines a development path with Chinese characteristics, built on independent innovation, application-driven growth, ecosystem collaboration, openness and mutually beneficial cooperation, and safety and controllability.\n\nIt also aims to ensure that AI development remains people-centered, serves the common good and brings benefits to humanity.\n\nConsisting of six chapters and 81 articles, it calls for balancing AI development with security safeguards, establishing a national coordination mechanism to guide the sector's development, and building an efficient and coordinated innovation system.\n\nIt also calls for building a comprehensive system to prevent and address safety risks throughout the entire life cycle of AI.\n\nTo promote AI development, the draft seeks to strengthen innovation capacity across the industrial chain and foster a supportive ecosystem.\n\nIt also emphasises the need to assess AI's social impact and respond proactively, while promoting research and development, wider application and industrial growth.\n\nAnd the draft law sets out rules for AI governance, including establishing a tiered and categorised governance mechanism and an effective and dynamically adaptable regulatory system, laying out basic principles for AI ethics and safety governance, and setting specific rules for the governance of key AI technologies. (Xinhua)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T07:07:23.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883107-20261228.htm"
+    },
+    {
+      "id": "f783e8f4d65177b4",
+      "title": "HK, Macao talent reach extended to entire country",
+      "excerpt": "The National Immigration Administration announced on Monday that, with immediate effect, it is expanding the scope of the talent endorsement…",
+      "fullText": "The National Immigration Administration announced on Monday that, with immediate effect, it is expanding the scope of the talent endorsement policy for travel to Hong Kong and Macao from earlier pilot areas to the whole country.\n\nThe move aims to facilitate personnel exchanges between the mainland and the two SARs, support their economic and social development and their integration into the country's overall development, it said, adding it will help them build hubs for high-end international talent.\n\nMainland residents working in technology, healthcare, legal services, culture and education may, when travelling to Hong Kong and Macao for exchange activities, apply for multiple-entry visas for travel to the two SARs that will be valid for 12 months or three and five years.\n\nWithin the validity period, holders may travel to Hong Kong and Macao an unlimited number of times, staying no more than 30 days per visit.\n\nThe administration noted that people in these categories may, according to their actual needs, apply separately or simultaneously for travel to Hong Kong and Macao.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T06:58:38.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883097-20261228.htm"
+    },
     {
       "id": "91c574c506bdef77",
       "title": "Nation's top legislature mulls amendment to price law",
@@ -744,17 +766,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882847-20261225.htm"
     },
     {
-      "id": "95ad61d16e72418e",
-      "title": "Chilly Christmas as HK sees third cold spell of year",
-      "excerpt": "The observatory issued a cold-weather warning at 4.20pm on Friday as a strong winter monsoon held sway over the coast…",
-      "fullText": "The observatory issued a cold-weather warning at 4.20pm on Friday as a strong winter monsoon held sway over the coast of Guangdong and temperatures dropped by eight to 10 degrees Celsius lower than the day before.\n\nPeople have been advised to brace for stronger winds from the north as the weather turns colder.\n\nMinimum temperatures over urban areas in the morning and at night on Saturday will be around 11 degrees with severe cold over parts of the New Territories and on high ground.\n\nOn Sunday, the urban minimum is forecast to fall to about nine degrees.\n\nThe warning marks the city's third cold-weather alert this winter with the weather agency urging the public to prepare for the chill ahead.\n\n\"People are advised to put on warm clothes and ensure adequate indoor ventilation,\" the weather forecaster said.\n\nTemperatures are expected to rebound by the middle of next week, with highs forecast to reach 23 degrees.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T09:23:09.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882843-20261225.htm"
-    },
-    {
       "id": "2846d2c42e4015ad",
       "title": "Mainland markets, Nikkei retreat as chip hit looks set",
       "excerpt": "Chinese mainland blue chips fell on Friday and lost 2.2 percent for the week – their worst week in two…",
@@ -1303,17 +1314,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882452-20261222.htm"
-    },
-    {
-      "id": "5a7dfefbf0cad94c",
-      "title": "China vows countermoves if US chip curbs take effect",
-      "excerpt": "China said on Tuesday that new chip export restrictions approved by US lawmakers were \"egregious in nature\" and vowed to…",
-      "fullText": "China said on Tuesday that new chip export restrictions approved by US lawmakers were \"egregious in nature\" and vowed to take countermeasures.\n\nUS lawmakers unanimously passed legislation on Monday aimed at tightening restrictions on semiconductor chips, following a scandal at AI giant Nvidia after its chief executive had an affair with a woman alleged to have ties to Chinese intelligence who circumvented existing export bans.\n\nBeijing denies the allegations that the woman is an intelligence asset.\n\nThe legislation has also raised concerns among Washington's allies who could be affected by the proposed restrictions.\n\nBeijing said the new bill \"overstretches the concept of 'national security' and seriously undermines the international economic and trade order\".\n\n\"The US actions disregard international rules and are egregious in nature,\" a Commerce Ministry spokesperson said in a statement.\n\nThe new measures from Washington \"forcibly rewrite the consensus reached by multiple parties and place US domestic law above international economic and trade rules, seriously undermining the sovereignty of other countries\", the spokesperson added.\n\nThe push for tighter restrictions on advanced chips, backed by many Democratic and Republican lawmakers, runs counter to US President Donald Trump's position.\n\nTrump – who could veto the new legislation – has cast himself as a staunch defender of Nvidia and its boss Jensen Huang, who has long advocated opening up chip exports to China.\n\nBeijing's Commerce Ministry warned Washington that it will \"resolutely take countermeasures\" if \"the United States insists on going its own way\". (AFP)\n\nEdited by Altis Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T07:45:56.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882460-20261222.htm"
     },
     {
       "id": "271639b82b04f5e6",
