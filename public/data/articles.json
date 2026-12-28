@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T14:45:24.897Z",
-  "checkedAt": "2026-12-28T15:15:24.893Z",
+  "generatedAt": "2026-12-28T15:30:28.317Z",
+  "checkedAt": "2026-12-28T15:30:28.317Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "0b005abf45d33843",
+      "title": "Cuba cuts ties with US; Trump seeks to justify strike",
+      "excerpt": "Cuba announced on Monday that it was breaking off diplomatic ties with the United States after a US strike on…",
+      "fullText": "Cuba announced on Monday that it was breaking off diplomatic ties with the United States after a US strike on a military facility in Havana, which Cuba said injured one person.\n\n\"On behalf of the government of the Republic of Cuba, I declare diplomatic relations with the United States of America to be severed,\" Foreign Minister Bruno Rodriguez told a press conference in Havana.\n\nHe also rejected claims by the Trump administration that the naval shipyard in Havana attacked by US jets housed offensive weapons.\n\n\"Cuba has neither acquired nor developed offensive weapons to attack US territory, and it will not do so in the future.\"\n\nAt a press conference from his Mar-a-Lago resort in Florida, US President Donald Trump sought to justify the attack, alleging Cuba was being used a base by \"foreign powers\".\n\n\"They've allowed their territory to be used as a base for espionage and other menacing activities by foreign powers against America,\" Trump said.\n\nHe also warned Havana against any retaliation. (AFP, additional reporting by Reuters)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T15:13:58.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883174-20261228.htm"
+    },
     {
       "id": "3d29226d321413b9",
       "title": "Coleman Wong secures direct Australian Open entry",
@@ -764,17 +775,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882964-20261227.htm"
-    },
-    {
-      "id": "1ae24cd879065860",
-      "title": "Another round of anti-govt protests rock Israel",
-      "excerpt": "Thousands gathered in Tel Aviv on Saturday evening at the call of former Israeli premier Benjamin Netanyahu, a week after…",
-      "fullText": "Thousands gathered in Tel Aviv on Saturday evening at the call of former Israeli premier Benjamin Netanyahu, a week after another rally against his successor Gadi Eisenkot's new government turned violent.\n\nShortly after the protest began, crowds stormed past security barriers and blocked one of the city's main roads.\n\nPolice, who deployed more than 2,000 personnel, said 31 officers were injured in clashes with protesters, adding 29 \"rioters\" had been arrested.\n\nAFP journalists saw demonstrators setting debris alight on a major road and throwing firecrackers.\n\nNetanyahu, turfed out of office this month following elections late October, has spent the weeks since denouncing his rival's governing coalition as illegitimate because of its reliance on parties from Israel's Arab minority.\n\nHe has painted those parties as supporters of terrorism, and at the protest he instigated last week, which also drew thousands of people, demonstrators chanted \"death to Arabs\" and attacked Arab Israelis and journalists.\n\nThe rally began around 8.30pm, with thousands waving Israeli flags and holding signs reading: \"Shame on you, Gadi Eisenkot. Liar, crook, fraud.\"\n\nNetanyahu, who had urged supporters to turn out \"en masse\", addressed the crowd in a live video speech.\n\n\"We will not let you destroy our one and only country. We will keep fighting,\" he declared.\n\nOn Friday, Eisenkot took aim at his predecessor, saying \"hollow calls to end the violence have no value if they are immediately followed by the spreading of hateful, false and vile statements\".\n\nMore than 8,000 people attended last Saturday's rally, according to AFP journalists' estimates.\n\nThat protest descended into riots, leaving 43 people injured and 45 arrested, police said.\n\nThe crowd also blocked a major thoroughfare in Tel Aviv, Israel's commercial hub.\n\nDemonstrators threw rocks and metal barriers at security forces, torched police vehicles and lobbed pyrotechnics, while police responded with water cannons and tear gas.\n\nProtesters also made it onto nearby railway tracks, blocking services for several hours.\n\nNetanyahu has condemned violence at previous anti-government protests, while continuing to allege that the new government is \"controlled by supporters of terrorism who want to bring an end to the Jewish state\".\n\nIn his speech on Saturday, he called for peaceful protests, saying: \"Do not raise a hand against a police officer. Do not raise a hand against anyone. Do not chant 'Death to Arabs' or call for anyone's death.\"\n\nEisenkot said on Saturday that political leaders had a duty to distinguish between real protest and dangerous incitement.\n\n\"It is the duty of leaders to draw a clear line between legitimate and appropriate protest and dangerous, false incitement intended to inflame the streets and fuel strife and discord,\" he wrote on X.\n\nAmong the Arab politicians that Netanyahu and his Likud Party have accused of supporting Palestinian militant group Hamas is Mansour Abbas, head of Raam, who has condemned the October 7, 2023 attack against Israel and indirectly labelled the group terrorists.\n\nThe other major Arab party, the Joint List, has not labelled Hamas a terror group.\n\nIt abstained in the vote that installed Eisenkot as premier, and he has enough votes for his government to survive without its support.\n\nEisenkot has announced a special meeting on Sunday of the National Security Council on \"violence and the incitement of hatred in Israeli society\". (AFP)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-26T23:48:39.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882962-20261227.htm"
     },
     {
       "id": "67c4d0d9bfb63f02",
