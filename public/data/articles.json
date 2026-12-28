@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T11:30:25.728Z",
-  "checkedAt": "2026-12-28T11:45:22.087Z",
+  "generatedAt": "2026-12-28T11:56:42.163Z",
+  "checkedAt": "2026-12-28T11:56:42.163Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 8
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "5b3b3c7bbdb6cb7e",
+      "title": "US military action against Cuba denounced",
+      "excerpt": "Cuban President Miguel Diaz-Canel has rejected Washington's justification for a military strike on the island, saying Cuba had no offensive…",
+      "fullText": "Cuban President Miguel Diaz-Canel has rejected Washington's justification for a military strike on the island, saying Cuba had no offensive weapons intended to strike US territory.\n\nHe wrote on X that Havana would do everything possible to avoid military escalation while reserving its right to defend itself.\n\nDiaz-Canel said Cuba's armed forces were \"fully combat-ready and prepared to repel any aggression,\" adding that the US strike had been limited and left one person injured.\n\nThe Trump administration launched what it described as a precision strike against Cuba to eliminate its offensive drone and missile programme in the early hours of Monday.\n\nChina and various countries have spoken out against the US military action.\n\nBeijing said it \"strongly condemns\" US strikes on Cuba, pledging firm support for Havana in safeguarding its sovereignty.\n\n\"The United States has once again resorted to the use of force against a sovereign state... China strongly condemns these actions,\" the Foreign Ministry said in a statement.\n\nBrazil condemned \"foreign intervention\" against Cuba.\n\n\"Attacking Cuba is an attack on the sovereignty of all of Latin America,\" Jose Guimaraes, Brazil's minister for government relations, said in a post on X, condemning \"any form of foreign intervention against Cuba\".\n\nIran, which was attacked by the US and Israel earlier this year, denounced what it described as US \"military aggression\" against Cuba.\n\n\"We condemn this crime, this military aggression, in the strongest terms,\" Iranian foreign ministry spokesman Esmaeil Baqaei said during his weekly press conference.\n\nRussian President Vladimir Putin’s foreign affairs adviser Yuri Ushakov described the attack as an “unprovoked strike, an unprovoked aggression”.\n\n“We condemn it, we resolutely condemn it,” Ushakov told reporters in the Kremlin. “We need to clarify details, relevant agencies are dealing with it, and after that we will decide what to do next.”\n\nThe acting health minister of Spain, Monica Garcia, called it \"an extremely serious violation of international law that will only bring more suffering to the civilian population\".\n\nShe added, \"In the face of Trump’s imperialist agenda, we defend peace, dialogue, human rights, and the sovereignty of peoples.\"\n\nA number of US Democratic lawmakers also criticised the strike.\n\nOregon congresswoman Maxine Dexter called the action “absolutely unconstitutional, unprovoked and 100 percent predicted”, and suggested Congress should take action.\n\nArizona senator Ruben Gallego responded: “The American people were clear: no more foreign wars.” (Agencies)\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T11:41:32.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883155-20261228.htm"
+    },
     {
       "id": "781da55511728fe3",
       "title": "Hasina barred from returning to Bangladesh",
@@ -711,17 +722,6 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261227/20261227_121904_148.html"
     },
     {
-      "id": "20a5840cbe2800cf",
-      "title": "Chad says Boko Haram killed 56 of its soldiers",
-      "excerpt": "The president of Chad, Mahamat Idriss Deby, said on Saturday that Boko Haram militants who killed 56 Chadian soldiers and…",
-      "fullText": "The president of Chad, Mahamat Idriss Deby, said on Saturday that Boko Haram militants who killed 56 Chadian soldiers and wounded 145 others had fled to Niger.\n\nThe attack, one of the deadliest recent cross-border attacks by the Nigeria-based jihadist group, occurred on Thursday in the Lake Chad region near the border with Niger.\n\nDeby commended his defence forces in a statement released on Saturday, adding that operations to find the militants were ongoing.\n\n\"We know that they came from Niger and have fled back toward Niger,\" Deby said in the statement.\n\n\"We are pursuing them – the blood of our martyrs and our wounded shall not have been shed in vain.\"\n\nThe Chadian army said that the fighting began on Thursday and lasted for five hours, killing some soldiers and wounding General Baradine Souleymane Ahmat, the commander in the area.\n\nA separate statement, read on state television on Friday by an army spokesperson, said 200 insurgents were killed in the fighting and 79 wounded.\n\n\"On our side, we mourn the loss of 56 martyrs who fell on the field of honour, and 145 wounded, three of whom are in serious condition,\" said the spokesperson, General Chanane Issakha Acheikh.\n\n\"The General Staff of the Armed Forces pays tribute to the memory of these martyrs and wishes a speedy recovery to the wounded.\"\n\nNiger announced in March 2025 that it was quitting the Multinational Joint Task Force, which was created in 2015 to fight Boko Haram and other armed groups in the Lake Chad region and also includes soldiers from Nigeria, Chad and Cameroon.\n\nAttacks by Islamist groups, including Boko Haram and Islamic State West Africa Province, have intensified in recent months in Nigeria despite years of military operations aimed at containing the insurgency in the northeast of the country.\n\nChad's military-led government said it was seeking to shore up security around oil assets at home.\n\nFrench President Emmanuel Macron condemned the latest attack on X and said the former colonial power stood in solidarity with bereaved families and the Chadian people.\n\nChad abruptly ended its military partnership with France in 2024, but N'Djamena and Paris have recently revived military cooperation, and French forces participated in military exercises in Chad earlier this month. (Reuters)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-26T14:27:14.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882943-20261226.htm"
-    },
-    {
       "id": "95f5e69d6d7006e8",
       "title": "Evening News on TV32 - Dec 26",
       "excerpt": "Top stories for Saturday, Dec 26, 2026 - A lawmaker warns IT security specialists need help to combat a wave…",
@@ -1228,17 +1228,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882562-20261223.htm"
     },
     {
-      "id": "8a0dde4967e9b51a",
-      "title": "Trump ponders veto on bill to curb chip exports",
-      "excerpt": "US President Donald Trump said on Tuesday he was still deciding whether to veto new export curbs on AI chips…",
-      "fullText": "US President Donald Trump said on Tuesday he was still deciding whether to veto new export curbs on AI chips, a day after Congress passed legislation for tighter restrictions that prompted a rebuke from Beijing.\n\n\"We'll see,\" Trump told reporters at his Mar-a-Lago estate in Florida when asked if he would sign the legislation approved by lawmakers on Monday. \"We're looking at it now. I just got it.\"\n\nChina and the European Union both hit out at the proposed curbs, which come weeks after it was revealed that the CEO of artificial intelligence giant Nvidia, Jensen Huang, had affair with a woman who some in the US said was linked to Chinese intelligence.\n\nBeijing has strongly denied she was an intelligence asset.\n\nChina on Tuesday accused the US of undermining international rules and threatened \"countermeasures\" after Congress passed the tighter export controls.\n\nThe measures, which Congress passed unanimously this week, could endanger a fragile trade truce between the world's top two economies.\n\nEU Commission President Ursula von der Leyen also expressed concern and called for talks with Washington.\n\nNetherlands-based chips maker ASML also criticised the legislation and said it was \"concerned\" the restrictions could exacerbate global semiconductor shortages, \"affecting companies and industries across the United States, Europe and other economies\".\n\nOn Tuesday, a report from The New York Times also claimed that Iran illegally accessed American chips through intermediaries in Southeast Asia.\n\nIranian drones inspected by US intelligence contained chips made by Nvidia, the Times reported.\n\nAmong the equipment identified were Jetson Thor chips, which contain Blackwell processors, some of Nvidia's most advanced AI processors. (AFP)\n\nEdited by Altis Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T02:02:22.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882551-20261223.htm"
-    },
-    {
       "id": "21119947db543c44",
       "title": "Spanish Supreme Court confirms conviction of Rubiales",
       "excerpt": "The Spanish Supreme Court confirmed on Tuesday the conviction of former head of the football federation (RFEF) Luis Rubiales for…",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_172903_839.html"
+    },
+    {
+      "id": "c6d7375f097992af",
+      "title": "‘Study in HK’ drive eyes top talent",
+      "excerpt": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to…",
+      "fullText": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to develop the city into an international education hub.\n\n“Apart from advancing the development of the Northern Metropolis University Town to create fresh space for international academic and research collaboration, we are adopting a multipronged approach in building the city as a magnet for international talent of high calibre by stepping up both the scale and reach of our ‘Study in Hong Kong’ initiatives,” Ms Choi said at the event.\n\nHeld ahead of the Yidan Prize Awards Ceremony on the same day, the reception preceded an event that has celebrated leading contributors to educational research and development since its inception. Ms Choi said hosting the ceremony in Hong Kong caps a year of major international education gatherings that have drawn global attention and strengthened the city’s voice in international education dialogue.\n\nShe highlighted that under the Chief Executive’s 2026 Policy Address, the annual quota for the Belt & Road Scholarship will increase to 200 places to attract more outstanding talent to Hong Kong. Ms Choi said expanding the quota will open the city’s doors to even more top students, ensuring they can thrive in an open, diverse and supportive environment.\n\nShe added that the Government is tapping into the scholarship’s growing global alumni network so graduates returning home can serve as lifelong ambassadors, encouraging peers to study or conduct research in Hong Kong.\n\nThe reception also featured a panel discussion in which Belt & Road Scholarship Student Ambassadors shared their experiences of studying in the city.\n\nSince its launch in the 2016-17 academic year, the scholarship has supported more than 980 students from 58 Belt & Road countries and regions up to the 2026-27 academic year. All awardees receive full tuition coverage for full-time, publicly funded university studies in Hong Kong.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119/images/20261205220955013.jpeg",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
     }
   ]
 }
