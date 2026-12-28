@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T23:46:26.891Z",
-  "checkedAt": "2026-12-28T00:00:36.346Z",
+  "generatedAt": "2026-12-28T00:15:19.323Z",
+  "checkedAt": "2026-12-28T00:15:19.323Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 6
+      "articleCount": 5
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "7a61d21d44d6d0a2",
+      "title": "India vows security for Hasina's return to Bangladesh",
+      "excerpt": "India's West Bengal state promised to protect ousted former Bangladeshi Prime Minister Sheikh Hasina ahead of her planned return home…",
+      "fullText": "India's West Bengal state promised to protect ousted former Bangladeshi Prime Minister Sheikh Hasina ahead of her planned return home on Monday, but Dhaka vowed to arrest her if she crosses the border, setting up a confrontation that could further strain bilateral relations and fuel more violent unrest.\n\nHasina, 79, who fled to India in August 2024 after a deadly uprising, plans to return via a West Bengal land border crossing on Monday morning, despite Bangladesh's demand that New Delhi officially extradite her following a death sentence handed down by a Bangladeshi court.\n\nDhaka has also refused to renew her passport and other travel documents.\n\nIf she crosses into Bangladesh, Hasina will be detained immediately and authorities will take steps to carry out the sentence against her, a Bangladeshi official said after visiting the border. Clashes between her supporters and security forces have already killed nearly a dozen in Bangladesh this month.\n\nIn India, West Bengal Chief Minister Suvendu Adhikari said the state's police chief had received instructions from federal officials and would provide full security for Hasina until she reached the border.\n\n\"Ensuring her security and treating her with due respect until she reaches the zero point at the border will be the responsibility of the state police and administration,\" Adhikari told reporters.\n\n\"We will fulfil that responsibility. She is a highly respected person for us,\" he said, in the first explicit public assurance by a senior Indian official of security for Hasina ahead of her planned return.\n\nHasina, the daughter of Bangladeshi independence leader Sheikh Mujibur Rahman, told Reuters in an interview in July that she wanted to return home because she believed facing the court cases would allow her to challenge their legitimacy and boost the morale of her now-banned Awami League party workers who stayed behind after its leadership fled.\n\nSecurity has been stepped up at Petrapole on the Indian side of the border crossing, and shops have been ordered to close.\n\nBorder crossings there have been suspended for two days, said Sasanka Bhattacharya, a local customs clearing agent.\n\nIn Bangladesh, anti-Hasina rallies were held throughout Sunday, while security forces set up more checkpoints. Pro-Hasina slogans were heard on the streets of her Gopalganj district stronghold.\n\nRelations between India and Bangladesh have been strained since New Delhi took Hasina in following her ouster. Clashes between her supporters and security forces this month in Bangladesh have killed at least 10 people and injured nearly 100, underscoring the risks surrounding her return.\n\nA police sub-inspector was shot dead in a clash with Awami League activists in Jashore district near the border on Sunday, senior police officer Rezaul Karim said. An Awami League official did not immediately respond to a request for comment.\n\nDuring the 2024 uprising and its immediate aftermath as many as 1,400 people were killed, according to a UN Human Rights Office estimate. In November 2025, a Bangladeshi tribunal found Hasina guilty of ordering lethal force, sentencing her to death in absentia for crimes against humanity.\n\nShe denied ordering the crackdown and said the tribunal's verdict was politically motivated.\n\nHasina's Awami League party was barred from contesting February's election, won by the Bangladesh Nationalist Party of Prime Minister Tarique Rahman, whose family has long been at odds with Hasina's. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T23:50:09.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883040-20261228.htm"
+    },
     {
       "id": "9212f30b5d224a81",
       "title": "Houthis say 18 killed in Taiz strike",
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/pacific/2026/12/10/bougainville-independence-papua-new-guinea/"
-    },
-    {
-      "id": "220e4c54418461f4",
-      "title": "ERB rebrands as Upskill Hong Kong",
-      "excerpt": "The Government published the Employees Retraining (Amendment) Ordinance 2026 in the Gazette today, which will take effect on April 1…",
-      "fullText": "The Government published the Employees Retraining (Amendment) Ordinance 2026 in the Gazette today, which will take effect on April 1, 2027, when the Employees Retraining Board (ERB) will be renamed Upskill Hong Kong.\n\nUpskill Hong Kong will launch an 18-month AI Skills+ Scheme featuring a free online training course for all, focusing on workplace AI applications. Participants who complete the course may enrol in advanced courses for free.\n\nSecretary for Labour & Welfare Chris Sun said Upskill Hong Kong will take on the important role of promoting continuous upskilling for all while extending its mission of serving local grassroots workers.\n\nMr Sun added that the organisation will take the lead as a central platform in continuously identifying gaps in skills and course offerings through market trend research and the development of a skill-based training framework to meet Hong Kong's current and future development needs. It will also guide training bodies in developing and providing industry-recognised skills training.\n\nApart from the name change, the ordinance expands the statutory functions and powers of the ERB upon its upgrade to Upskill Hong Kong, enhances its financial flexibility and composition, streamlines the procedure for appointing training bodies and introduces other technical amendments.\n\nThe labour chief said the Government will continue to fully support Upskill Hong Kong in strengthening local training. Upskill Hong Kong will partner with training bodies, Industry Consultative Networks and enterprises to provide training and career services for the local workforce. It will also support career planning for local workers and develop continuous learning pathways.\n\nMr Sun noted that these efforts will enhance the local workforce’s competitiveness and unlock potential labour supply to meet the manpower needs of Hong Kong's economic development.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_104817_540/images/20261211115131270.jpg",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_104817_540.html"
     }
   ]
 }
