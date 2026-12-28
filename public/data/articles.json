@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T12:15:20.574Z",
-  "checkedAt": "2026-12-28T12:30:27.272Z",
+  "generatedAt": "2026-12-28T12:45:21.848Z",
+  "checkedAt": "2026-12-28T12:45:21.848Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "27cde0d67e026e6b",
+      "title": "Evening News on TV32 - Dec 28",
+      "excerpt": "Top stories for Monday, Dec 28, 2026 - The US launches strikes against Cuba and warns the country not to…",
+      "fullText": "Top stories for Monday, Dec 28, 2026\n\n- The US launches strikes against Cuba and warns the country not to retaliate.\n\n- Talent visas for Hong Kong and Macao trips now cover residents across the mainland.\n\n- A new automated immigration system is to be trialled on the Hong Kong-Zhuhai-Macao Bridge.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T12:33:46.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883163-20261228.htm"
+    },
     {
       "id": "5b3b3c7bbdb6cb7e",
       "title": "US military action against Cuba denounced",
@@ -775,17 +786,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882909-20261226.htm"
-    },
-    {
-      "id": "0d369eaab51870cb",
-      "title": "Public transport to get up to speed for Sunday influx",
-      "excerpt": "Public transport operators have been instructed to scale up their services and clear the queues more quickly ahead of Sunday’s…",
-      "fullText": "Public transport operators have been instructed to scale up their services and clear the queues more quickly ahead of Sunday’s expected peak in people returning to Hong Kong with the Christmas break drawing to a close.\n\nIn line with the call by the Transport Department, the MTR will strengthen services on the East Rail line between Admiralty and Lo Wu and Lok Ma Chau stations, while the High Speed Rail will add short-haul trips.\n\nThe Hong Kong-Zhuhai-Macao Bridge shuttle bus, commonly known as the Golden Bus, as well as cross-boundary buses will also run more frequently.\n\nDrivers using the mega bridge to travel to and from Zhuhai are reminded that traffic around the Zhuhai port will be very busy.\n\nThose driving to and from Shenzhen should note that special traffic arrangements may be implemented at Shenzhen Bay and Huanggang ports depending on circumstances to allow public transport vehicles to enter smoothly.\n\nWaiting times for cross-boundary vehicles may therefore be longer.\n\nThe department also advised people to plan their journeys as early as possible, allow ample travel time, avoid travelling during peak hours where possible, choose suitable boundary control points as needed and pay attention to the latest traffic information.\n\nMeanwhile, there had been 700,000 arrivals and departures by 4pm on the second day of the long weekend, according to government figures.\n_____________________________\nLast updated: 2026-12-26 HKT 22:03\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-26T08:45:04.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882908-20261226.htm"
     },
     {
       "id": "a8e15d7d6ceef73e",
