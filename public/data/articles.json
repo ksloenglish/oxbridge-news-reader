@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T11:56:42.163Z",
-  "checkedAt": "2026-12-28T12:00:29.395Z",
+  "generatedAt": "2026-12-28T12:15:20.574Z",
+  "checkedAt": "2026-12-28T12:15:20.574Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -445,6 +445,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_114247_252.html"
+    },
+    {
+      "id": "67dc7e7fa6bf6ca0",
+      "title": "HZMB AUTOS enrolment starts",
+      "excerpt": "The Immigration Department announced that eligible Hong Kong permanent residents may enrol in the Automated Transportation On-board Clearance System (AUTOS)…",
+      "fullText": "The Immigration Department announced that eligible Hong Kong permanent residents may enrol in the Automated Transportation On-board Clearance System (AUTOS) pilot scheme starting today via the HK e-Channel app.\n\nAs announced in the 2026 Policy Address, the Department is launching the AUTOS pilot scheme at the Hong Kong-Zhuhai-Macao Bridge Hong Kong Port (HZMB Hong Kong Port) this month. The system uses artificial intelligence (AI) and facial recognition technologies to automatically verify registered drivers and passengers in eligible cross-boundary private cars, allowing them to complete clearance without presenting identity documents.\n\nThose aged 11 or above holding a valid Hong Kong permanent identity card may enrol in AUTOS. The first phase applies to eligible cross-boundary private cars with up to five seats. From 9am on January 4 next year, registered drivers and passengers may use the dedicated AUTOS lane at inbound vehicular clearance kiosk No. 21 at the HZMB Hong Kong Port for arrival clearance.\n\nWhen a vehicle enters the dedicated lane, the driver simply makes a brief stop while everyone inside lowers their windows and faces the camera. The system then uses AI and facial recognition to automatically verify each person’s identity, enabling self-service arrival clearance without the need to present a Hong Kong identity card or an e-Channel QR code.\n\nEligible vehicle owners and passengers can use smartphones with biometric authentication to enrol via the HK e-Channel app. AUTOS adopts a “vehicle owner first, followed by passenger” enrolment approach: owners must register themselves and their vehicles first, after which they can invite passengers to enrol.\n\nTo enrol, eligible vehicle owners open the app, select AUTOS, verify their identity through iAM Smart, and follow the instructions to register themselves and their vehicles. They must upload a valid vehicle registration document issued by the Transport Department in their own name. Once enrolled, owners can send an exclusive invitation code through the app to invite eligible passengers.\n\nInvited passengers must also verify their identity through iAM Smart, enter the required information—including the invitation code and vehicle registration mark—in the app, and follow the instructions to complete enrolment. For eligible Hong Kong permanent residents aged 11 to 17, enrolment must be completed by a parent or legal guardian.\n\nThe Immigration Department reminds AUTOS users that they must still carry a valid Hong Kong identity card when using the dedicated lane.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_171143_471/images/20261228193750557.jpg",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_171143_471.html"
     },
     {
       "id": "92316dc8ebd75372",
@@ -1303,17 +1314,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_201049_250.html"
-    },
-    {
-      "id": "b9c2ed5a1a07df38",
-      "title": "HK details Christmas traffic control",
-      "excerpt": "To facilitate Christmas celebrations, Police today announced that special traffic arrangements will be implemented on Hong Kong Island and in…",
-      "fullText": "To facilitate Christmas celebrations, Police today announced that special traffic arrangements will be implemented on Hong Kong Island and in Kowloon on December 24 and 25.\n\nIn Kowloon, roads will be closed to all vehicular traffic from 6pm on December 24 in Tsim Sha Tsui, Tsim Sha Tsui East and the West Kowloon Cultural District. The closures will affect Canton Road, Kowloon Park Drive southbound, Nathan Road, Chatham Road South, Salisbury Road, Hung Hom Bypass and Museum Drive.\n\nOn Hong Kong Island, several roads in Central will close from 2pm on December 24 until 5am on December 25. These include D’Aguilar Street between Wellington Street and Wyndham Street; Lan Kwai Fong; Wing Wah Lane; Wo On Lane; Wellington Street between Wyndham Street and D’Aguilar Street; and On Lan Street.\n\nFurther road closures may be implemented depending on traffic and crowd conditions.\n\nPolice urge the public to plan their journeys in advance and use public transport wherever possible.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_161615_792/images/20261223194555232.jpg",
-      "publishedAt": "2026-12-22T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_161615_792.html"
     },
     {
       "id": "4a9abaf54bd5b67d",
