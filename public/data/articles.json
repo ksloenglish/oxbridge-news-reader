@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T10:30:21.807Z",
-  "checkedAt": "2026-12-28T10:30:21.807Z",
+  "generatedAt": "2026-12-28T10:45:44.249Z",
+  "checkedAt": "2026-12-28T10:45:44.249Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -401,6 +401,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_162053_026.html"
+    },
+    {
+      "id": "260767e2baddab7d",
+      "title": "WKCD to Tai Kok Tsui walkway opens",
+      "excerpt": "The harbourfront pedestrian walkway linking the West Kowloon Cultural District (WKCD) and Tai Kok Tsui opened to the public today…",
+      "fullText": "The harbourfront pedestrian walkway linking the West Kowloon Cultural District (WKCD) and Tai Kok Tsui opened to the public today, offering a 15-minute stroll along the route.\n\nRunning along the inland boundary of the New Yau Ma Tei Public Cargo Working Area (NYPCWA), the walkway spans approximately 950 metres, connecting the ends of the existing public footpaths from the Hoi Fai Road entrance of the NYPCWA to near the bus-bus interchange at the Western Harbour Crossing.\n\nHeading north, the walkway leads towards Hoi Fai Road in Tai Kok Tsui and MTR Olympic Station, while to the south, it connects to the WKCD and MTR Kowloon Station.\n\nThe Development Bureau noted that with the new walkway, members of the public can save about 20 minutes on a journey between MTR Olympic Station and the Pet Zone in the WKCD, making it more convenient to stroll or jog between both harbourfront areas.\n\nWith ocean waves as its visual theme, the corridor features aquatic-inspired patterns and colours on its walls, floor tiles and the fences of the NYPCWA. It also incorporates district characteristics such as the Temple Street Night Market, the Yau Ma Tei Fruit Market and the WKCD.\n\nIn addition, the design makes effective use of the space beneath the flyover, integrating landscaping and greenery to revitalise and beautify the harbourfront environment.\n\nThe pillars, walls and ceiling beneath the flyover are adorned with marine-themed murals that include artwork created by local primary school students, adding a touch of playfulness and fostering a sense of community.\n\nThe route is pet-friendly, welcoming visitors to bring their pets on leashes for a walk and relaxation.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_162732_874/images/20261228180554160.jpg",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_162732_874.html"
     },
     {
       "id": "66127c9ccde6be2a",
@@ -1292,17 +1303,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/laos/2026/12/22/sombath-somphone-laos-abduction-14-years/"
-    },
-    {
-      "id": "508fed3154a91de5",
-      "title": "AI governance meetings held",
-      "excerpt": "Secretary for Justice Paul Lam today convened interdepartmental meetings to advance the Government's work on artificial intelligence (AI) governance and…",
-      "fullText": "Secretary for Justice Paul Lam today convened interdepartmental meetings to advance the Government's work on artificial intelligence (AI) governance and the protection of minors using social media.\n\nTo better reflect its mandate, the “Inter-Departmental Working Group to Review Legislation to Support Wider Application of AI” has been restyled as the “Inter-Departmental Working Group on AI Law & Governance”.\n\nAt a meeting of the working group, Mr Lam gave directions on steps to be taken, and emphasised that the Government must strike a balance between promoting the development of AI and managing associated risks, while taking a candid and proactive approach to new challenges.\n\nHe added that the Government must formulate targeted solutions to establish a facilitative yet controlled legal environment for the development of AI in Hong Kong. He said the Department of Justice (DoJ) will continue to work closely with other bureaus and departments, helping them to review laws touching on their policy areas.\n\nA dedicated task force on minors' use of social media, newly established under the working group, also held its first meeting today.\n\nThe task force will co-ordinate with relevant bureaus and departments to review the risks associated with minors’ use of social media, including their interaction with AI. It will also assess whether more targeted solutions are required, including legislative or administrative measures.\n\nIn addition, the task force will study what has been implemented elsewhere in China and overseas. It will evaluate the effectiveness and feasibility, including possible enforcement difficulties, of any proposed measures, without copying any single model. It is felt that while protecting minors, regulation should allow them to cultivate an ability to use AI properly.\n\nBureaus and departments will take forward work within their respective areas of responsibility. This includes undertaking studies and engaging external stakeholders to gather the views of practitioners and experts from different sectors. The DoJ will maintain close liaison with them throughout this process.\n\nThe Secretary for Justice said the DoJ will continue to take the lead to keep the laws of Hong Kong up to date, ensuring that they promote safety, control and the use of AI technology for good, thereby enabling Hong Kong to fully seize development opportunities in the AI era.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539/images/20261223185539776.jpg",
-      "publishedAt": "2026-12-22T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html"
     },
     {
       "id": "b6379e54d4cf6691",
