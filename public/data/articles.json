@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T05:00:26.351Z",
-  "checkedAt": "2026-12-28T05:15:21.745Z",
+  "generatedAt": "2026-12-28T05:30:25.080Z",
+  "checkedAt": "2026-12-28T05:30:25.080Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "91c574c506bdef77",
+      "title": "Nation's top legislature mulls amendment to price law",
+      "excerpt": "A draft amendment to the Price Law was submitted on Monday to the 26th session of the Standing Committee of…",
+      "fullText": "A draft amendment to the Price Law was submitted on Monday to the 26th session of the Standing Committee of the 14th National People's Congress in Beijing for its first reading.\n\nConsisting of 11 articles, the draft amendment aims to further regulate pricing conduct, strengthen price oversight, and maintain normal price order.\n\nIn addition to supplementing the overall requirements, the draft amendment improves the price governance mechanism and resolutely rectifies disorderly low-price competition, refines government pricing procedures to ensure that government-set prices are scientific and reasonable, and supplements and improves legal liability.\n\nIn amending the law, the overarching principle is to coordinate the rule of law with reform, take a problem-oriented approach, and make targeted revisions to provisions that no longer meet current needs. (Xinhua)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T05:19:52.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883092-20261228.htm"
+    },
     {
       "id": "9b337fef43112422",
       "title": "Road closures set for Near Year's Eve fireworks",
@@ -1303,17 +1314,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882460-20261222.htm"
-    },
-    {
-      "id": "64ff3ef0e8f972d8",
-      "title": "Party calls for all-out effort in quake-hit Gansu",
-      "excerpt": "Xi Jinping, general secretary of the Communist Party of China Central Committee, on Tuesday chaired a meeting of the Standing…",
-      "fullText": "Xi Jinping, general secretary of the Communist Party of China Central Committee, on Tuesday chaired a meeting of the Standing Committee of the Political Bureau of the CPC Central Committee to discuss and plan earthquake relief efforts in northwest Gansu Province.\n\nThe meeting called for all-out efforts to treat every injured person and ensure the adequate supply of urgently needed medicines, medical equipment and other medical resources.\n\nEvery effort must be made to minimise deaths and disabilities resulting from injuries, it said.\n\nThe meeting urged proper arrangements for those affected by the earthquake and the delivery of sufficient relief supplies to meet their basic needs.\n\nIt also called for special care for the elderly and children to ensure that all those affected stay safe and warm through the winter.\n\nA 5.8-magnitude earthquake struck Huining county in Gansu on December 14, leaving 62 people dead. (Xinhua)\n\nEdited by Altis Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T07:32:31.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882463-20261222.htm"
     },
     {
       "id": "271639b82b04f5e6",
