@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T23:00:30.256Z",
-  "checkedAt": "2026-12-29T23:00:30.256Z",
+  "generatedAt": "2026-12-29T23:15:22.768Z",
+  "checkedAt": "2026-12-29T23:15:22.768Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 12
+      "articleCount": 11
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 10
+      "articleCount": 11
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "94fd244823007b7f",
+      "title": "Wall Street ends lower amid AI worries, rising yields",
+      "excerpt": "US stocks closed lower on Tuesday, as worries over the AI trade weighed on tech megacaps, while a rise in…",
+      "fullText": "US stocks closed lower on Tuesday, as worries over the AI trade weighed on tech megacaps, while a rise in Treasury yields and recent US military strikes in Cuba also held equities in check.\n\nGoogle said a hacker stole copies of code from two of its widely available Gemini AI models in a data breach, sending shares of parent company Alphabet down 1.6 percent as the biggest drag on the Dow.\n\nOther megacap stocks also fell, with Nvidia off 1.2 percent and Microsoft closing 0.4 percent lower. Chipmakers also declined, with Micron Technology dropping 4.5 percent and Broadcom falling 1.5 percent to pull down the S&P 500 information technology index by 0.7 percent.\n\n\"I suspect you're going to see the next couple of days just kind of drift, and then once a new year comes, and the slate is wiped clean again and you get to start over from zero in terms of performance, that's when I think you'll see a little bit more movement,\" said Ken Polcari, partner and chief market strategist at SlateStone Wealth in Jupiter, Florida.\n\n\"The hacking stuff is very real, but that's a consequence of the world we live in now, because all these hacks just prove that the technology is not fail-safe.\"\n\nThe Dow Jones Industrial Average fell 25.98 points, or 0.1 percent, to 50,455.94, the S&P 500 lost 25.57 points, or 0.3 percent, to 7,393.40 and the Nasdaq Composite lost 154.30 points, or 0.6 percent, to 24,936.33.\n\nThe latest overhang on the AI trade came after US President Donald Trump said on Sunday he would allow legislation imposing curbs on Chinese access to advanced US technology to become law without his signature.\n\nInvestors have been questioning whether the AI trade can last, given the debt-funded buildout of AI infrastructure and uncertain returns on the heavy spending, as interest rates rise on expectations of more Fed rate hikes.\n\nYields on US Treasuries climbed on Tuesday, with the yield on the benchmark 10-year Treasury reaching 5.105 percent, its highest level since December 4.\n\nCuba severed diplomatic ties with Washington on Monday after US warplanes bombed military facilities in Havana. However, the absence of military retaliation and Cuba's limited ties to global trade offered some reassurance that the confrontation might remain contained.\n\nThe majority of the 11 major S&P sectors were lower, but the S&P 500 energy index gained more than 1 percent to help curb declines even as oil prices fell despite fresh attacks on shipping in and near the Strait of Hormuz.\n\nWith the S&P 500 closing lower for a second straight session, prospects diminished for a \"Santa Claus rally,\" which typically involves the benchmark S&P index gaining over the final five trading sessions of the year and the first two of the new year, according to the Stock Trader's Almanac.\n\nThe Federal Reserve is due to release minutes from its latest meeting on Wednesday, which investors will assess for clues on the interest rate outlook. The Fed has raised rates twice this year by a quarter point each time.\n\nAmong individual stocks, IonQ jumped 8.4 percent, as the quantum computing company is scheduled to join the S&P MidCap 400 index before the opening of trading on January 4. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T23:04:43.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883324-20261230.htm"
+    },
+    {
+      "id": "e05ff9329c9f8217",
+      "title": "Cuba airspace restrictions eased for US airlines",
+      "excerpt": "The US Federal Aviation Administration scaled back its ban on US airlines flying over Cuba on Tuesday, allowing flights to…",
+      "fullText": "The US Federal Aviation Administration scaled back its ban on US airlines flying over Cuba on Tuesday, allowing flights to resume in parts of the country's airspace following Washington's military strikes a day earlier.\n\nIn the wake of Monday's early-morning attacks, the FAA and the European Union Aviation Safety Agency (Easa) had asked airlines under their oversight not to fly in the Havana region.\n\nThe FAA said flights would remain prohibited in part of the Havana flight information region until 2 pm ET on Wednesday, according to a Notice to Airmen. The original restrictions covered a wider area because of safety risks from military activity in Cuba.\n\nEasa has separately advised European airlines to avoid Cuban airspace until January 4.\n\nCuba's airspace is regularly used by US pilots flying to Caribbean countries such as Jamaica and to South America, raising concerns that prolonged US action could spill over and delay flights in the tourist-dependent region.\n\nAccording to Jamaica's tourism minister, 92 percent of aviation traffic into Jamaica passes over Cuba.\n\nSeveral carriers, including American Airlines and Southwest, have cancelled flights, adjusted routes or warned of potential delays.\n\nAmerican had a Boeing 737 jet stranded on the tarmac of an airport in Cuba, a source familiar with the matter told Reuters.\n\nThe Boeing 737-800 narrowbody jet with the registration N813NN was scheduled to depart on Monday morning from Santa Clara airport in Cuba to Miami, Florida, but the flight was cancelled, according to flight-tracking service Flightradar24.\n\nAmerican declined to comment.\n\nMiami International Airport, a major gateway for travel between the US, Latin America and the Caribbean, said on Tuesday that passengers travelling to or from the Caribbean may face flight delays or cancellations.\n\nThe airport operator said on social media platform X it was monitoring developments in Cuba.\n\nAmerican Airlines, which operates 22 to 24 daily flights between Miami and Cuba, said on Monday it would cancel flights to the country through January 1.\n\n\"While airspace closure remains the broader risk in the event Cuba retaliates, we see the more likely near-term risk as longer routings, higher fuel consumption and potential delays, with broader or prolonged restrictions creating greater risk to aircraft utilisation and connecting schedules,\" Raymond James analyst Savanthi Syth said.\n\nThe disruption comes during the peak holiday season when millions of travellers, especially from the US, fly to the region, stoking concerns over the potential hit to the tourism-dependent economies.\n\nShares of cruise operators have also come under pressure following the attacks. Norwegian Cruise Line Holdings closed down 1.6 percent while Carnival Corp ended flat.\n\n\"Current visibility points to limited earnings impact, though close-in Caribbean bookings could experience temporary softness as Wave Season begins,\" analysts at Goldman Sachs said.\n\n\"Wave Season\" refers to the cruise industry's peak first-quarter booking period, when demand is particularly sensitive to headlines.\n\nThe latest interruptions add to an already difficult year for air travel to Cuba.\n\nThe Trump administration has allowed only relatively small shipments of fuel to reach the island's private sector in a program aimed at undercutting the Cuban government. (Reuters)\n\nEdited by Cecil Wong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T22:57:23.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883330-20261230.htm"
+    },
     {
       "id": "b550791785da685f",
       "title": "US takes heat at UN Security Council over Cuba",
@@ -821,17 +843,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883040-20261228.htm"
     },
     {
-      "id": "9212f30b5d224a81",
-      "title": "Houthis say 18 killed in Taiz strike",
-      "excerpt": "Yemen's Houthis said Saudi strikes killed 18 people at a market in Taiz province on Sunday, while government forces instead…",
-      "fullText": "Yemen's Houthis said Saudi strikes killed 18 people at a market in Taiz province on Sunday, while government forces instead said a missile fired by the Iran-backed group had hit the site.\n\nThe Houthis' Al-Masirah TV station had reported that \"a Saudi airstrike targeted the Mafraq market\" southeast of Taiz city, later saying \"18 people are dead and 21 others wounded\", including children, according to preliminary figures.\n\nBut the armed forces of Yemen's internationally recognised government said that \"one of the missiles fired by the Houthi militia fell on the market\", without giving a toll.\n\nThe Saudi-led military coalition supporting the government rarely comments on its strikes in Yemen, but released images on X on Sunday purporting to show destruction from \"military and terrorist operations\" carried out by the Houthis.\n\nThe Yemeni army accused the group of having fired \"14 ballistic missiles and some kamikaze drones at Taiz city over the last 24 hours\".\n\nThe Houthis have been besieging the city since October after Yemen's civil war flared back to life earlier this year.\n\nThis week they captured the summit of Mount Al-Arous, giving them a strategic vantage point overlooking Taiz, Yemen's third-largest city.\n\nThe Houthis had already managed to surround Taiz, severing its link to Aden, the interim seat of the government since it was driven out of the capital Sanaa in 2014.\n\nThe International Committee of the Red Cross said on Sunday that it was negotiating with the warring parties about delivering medical supplies to respond to \"urgent humanitarian needs\" in the city, where UN chief Antonio Guterres has said \"one million people are trapped\".\n\nSince the conflict resumed this summer, Saudi Arabia has regularly bombed positions controlled by the Houthis, who have stepped up retaliatory attacks on Saudi soil.\n\nOn Saturday, two women were killed in Riyadh by debris from the interception of a Houthi missile.\n\nOn Sunday, the Saudi coalition announced that a Houthi attack had targeted an electrical transformer in Jeddah, promising a \"firm response\".\n\nThe Houthis in a later statement claimed a series of attacks on Jeddah port, including targeting \"a power plant, a storage depot, an oil tank, and another target at the container terminal\".\n\nThey also claimed attacks on a power station and an unspecified \"critical site\" in the capital Riyadh, as well as a military headquarters in Jizan, according to the statement. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T23:39:08.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883039-20261228.htm"
-    },
-    {
       "id": "e1f00aa3eb82a5f4",
       "title": "Trump says he won't sign chip export control bill",
       "excerpt": "US President Donald Trump on Sunday said he would not sign a bill that would tighten chip export rules, citing…",
@@ -1283,28 +1294,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882659-20261224.htm"
     },
     {
-      "id": "a63a9175600e67a9",
-      "title": "US Fed's preferred inflation gauge remains elevated",
-      "excerpt": "The US Federal Reserve's preferred inflation gauge remained at close to a three-year high in November, official data showed on…",
-      "fullText": "The US Federal Reserve's preferred inflation gauge remained at close to a three-year high in November, official data showed on Wednesday, with the world's largest economy grappling with persistently high prices.\n\nPersonal Consumption Expenditures (PCE) Price Index inflation came in at 3.8 percent year-on-year in November, the Bureau of Economic Analysis said.\n\nCore inflation, which strips out volatile energy and food prices, was at a three-year high of 3.4 percent, suggesting that price increases are broader than the energy price spike seen since the Iran war.\n\nThe reading was slightly higher than market expectations, and comes as the US central bank is in an interest-rate hiking cycle to tame the runaway prices.\n\nThe Fed has a long-term target of two-percent for PCE inflation, but it has missed that goal for almost six years.\n\nPCE inflation has fallen from its pandemic-era peak of 7.2 percent, but has quickened again since US President Donald Trump took office, fuelled by his tariff policies and the war on Iran, which has sent global energy prices skyrocketing.\n\nInflation has also been fuelled by the boom in investments in artificial intelligence technology, which has driven up the prices of computer hardware, software and construction as companies race to build the infrastructure needed to run AI.\n\nEarlier this month, the Fed voted to raise interest rates by 0.25 percentage-points to a target range between 4.00 and 4.25 percent.\n\nThe central bank has a dual mandate to keep inflation to its long-term target while also ensuring maximum employment.\n\nIts main tool to achieve those goals is setting interest rates – raising rates tends to cool prices and economic activity, while lowering them can spur growth but also fuel higher inflation.\n\nTrump has often clashed with the Fed since coming to power for his second term, demanding that the central bank lower rates despite the persistent inflation.\n\nOverall, US consumer prices are up by more than 30 percent compared to just before the pandemic, according to official data. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T22:52:16.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882637-20261224.htm"
-    },
-    {
-      "id": "52a204558f5645bc",
-      "title": "US stocks rise, stoking 'Santa Claus rally' hopes",
-      "excerpt": "Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market was…",
-      "fullText": "Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market was choppy as the latest inflation reading reinforced bets that the US Federal Reserve will tighten monetary policy further next year.\n\nTech stocks on the S&P 500 rose 1.4 percent after bearing the brunt of the previous session's selloff.\n\nNvidia climbed 4.4 percent and Broadcom gained 2.8 percent, pushing the broader chips index 1.7 percent higher.\n\nNvidia's gains came a day after S&P Global Ratings downgraded its long-term issuer credit rating by a notch to \"AA-\".\n\nWhile Nvidia shares surged, the other megacaps were steady to lower. Apple rose 0.3 percent, while Meta and Alphabet ended lower.\n\n\"The uncertainty remains. All we know is that AI is obviously growing exponentially here and we don't know whether it's going to be good or bad for the stock market. The biggest worry is cybersecurity attacks. All those just equal choppiness,\" said Dennis Dick, chief strategist at Stock Trader Network.\n\nDick also noted that liquidity generally drops as markets head into the holidays, which can amplify stock moves.\n\nThe S&P 500 gained 60.37 points, or 0.8 percent, to 7,378.44 points and the Nasdaq Composite gained 282.98 points, or 1.1 percent, to 25,028.96.\n\nThe Dow Jones Industrial Average rose 325.23 points, or 0.7 percent, to 50,106.46.\n\nOn Tuesday, Wall Street fell after a four-session rally that had marked the S&P 500's biggest such gain since April 2025. AI trade jitters returned after the US House of Representatives passed chip export-control legislation.\n\nUS President Donald Trump told the Wall Street Journal the US should curb sales to China only of Nvidia's Blackwell and future elite chips.\n\nThe tech sector had already been under pressure due to mounting concerns over debt-funded AI infrastructure investments, rising interest rates and uncertainty surrounding chip exports.\n\nStill, markets are betting on a \"Santa Claus rally,\" in which the S&P 500 has often posted gains in the last five trading days of the year and the first two in January, according to the Stock Trader's Almanac.\n\nHealthcare and industrials also helped boost the benchmark index. A 1.5 percent rise in Amgen lifted the Dow.\n\nBanking stocks also climbed, with Wells Fargo rising 1.4 percent.\n\n\"We remain neutral on the tech sector and favourable on healthcare, financials, industrials, and energy – a combination that provides exposure to cyclicals and defensives, rather than relying overwhelmingly on one investment theme,\" said Kevin Gordon, head of macro research and strategy at Schwab Center for Financial Research.\n\n\"Healthcare offers relatively defensive characteristics and opportunities tied to longer-term AI demand trends, while financials and industrials provide exposure to an economy that we expect to continue expanding.\"\n\nMeanwhile, monthly US inflation slowed in November amid lower energy costs, but underlying price pressures persisted. Separately, data showed the US economy grew 4.3 percent in the third quarter, matching expectations.\n\nThe reports together reinforced the view that the economy remained resilient despite persistent inflation, with traders adding slightly to rate-hike bets. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T22:48:23.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882656-20261224.htm"
-    },
-    {
       "id": "6086a6619c45c02f",
       "title": "Insurance giant confirms data breach; is your info at risk?",
       "excerpt": "MetLife says a cyberattack exposed information in its U.S. group benefits portals, potentially touching Social Security numbers and claims data.",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
+    },
+    {
+      "id": "eda13f9223186183",
+      "title": "School national security quiz opens",
+      "excerpt": "The launch ceremony for the Territory-wide Inter-school National Security Knowledge Challenge for this academic year was held today. Jointly organised…",
+      "fullText": "The launch ceremony for the Territory-wide Inter-school National Security Knowledge Challenge for this academic year was held today.\n\nJointly organised by the Department of Justice, the Security Bureau, the Education Bureau and the Hong Kong Shine Tak Foundation, the competition aims to enhance students' understanding of the Constitution, the Basic Law, the Hong Kong National Security Law and the Safeguarding National Security Ordinance, as well as other relevant aspects of national security.\n\nIn a video speech, Chief Executive John Lee said that Hong Kong's First Five-Year Plan clearly sets out the need to strengthen national security education. He noted that the challenge is a flagship initiative for national security education in schools, helping students nurture patriotism and national security awareness from an early age while consolidating the efforts within the education sector to safeguard national security.\n\nHe encouraged the participants to grasp the national security knowledge they acquire in the competition, share it with their families and peers, become active advocates for national security, and strive to be active builders of \"one country, two systems\".\n\nOfficiating at the ceremony, Secretary for Justice Paul Lam said that the Constitution is the root and origin of the HKSAR and carries the vital function of safeguarding national security. As Hong Kong proactively aligns with the nation's 15th Five-Year Plan, the city must continuously improve its legal system and enforcement mechanisms for safeguarding national security, ensuring that a high standard of security underpins high-quality development.\n\nMr Lam expressed hope that participants would learn from one another and make progress together during the competition, and contribute to upholding national security and the rule of law.\n\nSecretary for Security Tang Ping-keung, also officiating at the ceremony, said that national security is rooted in people's hearts, and its most crucial line of defence lies in everyday life. Participants of previous competitions have demonstrated increasingly in-depth mastery of national security knowledge, alongside a growing understanding of the country and stronger national pride.\n\nHe added that the Security Bureau will continue to promote national security education in an all-encompassing manner through a multipronged approach.\n\nSecretary for Education Choi Yuk-lin noted that this year's challenge boasts a rich scope of content. It covers not only national security laws and the holistic approach to national security, but also includes the National 15th Five-Year Plan Outline and the white paper titled \"Hong Kong: Safeguarding China's National Security Under the Framework of One Country, Two Systems\".\n\nShe said the competition seeks to further deepen teachers' and students' understanding of national security and nurture their sense of national pride. She was pleased to see the education sector's active participation in the challenge, which shows that national security education has taken root on campus.\n\nThis year’s event attracted a record 145,000 participants from 675 primary and secondary schools. A total of 54 secondary and primary schools, as well as 12 teams of non-Chinese speaking secondary school students, have advanced to the finals scheduled for National Security Education Day on April 15 next year.\n\nHighlights of today’s launch ceremony and the challenge will be broadcast on Sundays at 10 pm, starting from December 6 until mid-April next year, on the \"Our Home Our Country\" programme on HOY Infotainment.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_143848_625/images/20261204183250614.jpeg",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_143848_625.html"
     }
   ]
 }
