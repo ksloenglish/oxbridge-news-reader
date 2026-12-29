@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T11:00:33.908Z",
-  "checkedAt": "2026-12-29T11:15:36.204Z",
+  "generatedAt": "2026-12-29T11:30:25.745Z",
+  "checkedAt": "2026-12-29T11:30:25.745Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -412,6 +412,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_122341_295.html"
+    },
+    {
+      "id": "550ab7aefb1c484b",
+      "title": "Health dept eyes hospital data leak",
+      "excerpt": "The Department of Health announced today that it is following up on an internet security incident reported by Matilda and…",
+      "fullText": "The Department of Health announced today that it is following up on an internet security incident reported by Matilda and War Memorial Hospital on the afternoon of December 28 involving unauthorised access to personal data on the hospital’s website.\n\nExpressing deep concern over the breach, the department immediately launched an investigation. According to information from Matilda and War Memorial Hospital, its internal review revealed that personal data – including names, identity card numbers and telephone numbers – was accessed without authorisation on December 27. The hospital has notified relevant law enforcement agencies, regulatory authorities and affected patients.\n\nThe department has urged Matilda and War Memorial Hospital to take appropriate measures to ensure the incident does not disrupt its operations and clinical services. It has also requested that the hospital to submit a detailed investigation report within four weeks.\n\nThe department said its investigation is ongoing. Depending on its findings, it will assess whether Matilda and War Memorial Hospital has contravened the Private Healthcare Facilities Ordinance or the Code of Practice for Private Hospitals, and take appropriate regulatory action if necessary.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_172937_639/images/20261229190134352.jpg",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_172937_639.html"
     },
     {
       "id": "587facc5547e4696",
@@ -830,17 +841,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_171143_471.html"
-    },
-    {
-      "id": "92316dc8ebd75372",
-      "title": "Myanmar president to visit HK",
-      "excerpt": "Myanmar President Min Aung Hlaing will arrive in Hong Kong tomorrow for a two-day official visit. Chief Executive John Lee…",
-      "fullText": "Myanmar President Min Aung Hlaing will arrive in Hong Kong tomorrow for a two-day official visit.\n\nChief Executive John Lee will meet with him on December 30 at Government House.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_141656_670/images/20261228150001929.jpg",
-      "publishedAt": "2026-12-27T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_141656_670.html"
     },
     {
       "id": "bb0cec1cb1f9f5bb",
