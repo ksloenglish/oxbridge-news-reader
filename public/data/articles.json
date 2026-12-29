@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T04:45:41.267Z",
-  "checkedAt": "2026-12-29T04:52:59.662Z",
+  "generatedAt": "2026-12-29T05:00:28.630Z",
+  "checkedAt": "2026-12-29T05:00:28.630Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 13
+      "articleCount": 12
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 6
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a78d232236247da9",
+      "title": "Hong Kong home prices fall again, rents hit record",
+      "excerpt": "Hong Kong’s private residential property prices fell for a second straight month in November, government data showed on Tuesday, while…",
+      "fullText": "Hong Kong’s private residential property prices fell for a second straight month in November, government data showed on Tuesday, while rents continued to climb to record highs.\n\nThe Rating and Valuation Department’s private residential price index fell to 315.9 last month, down more than 0.7 percent from October.\n\nDespite the monthly decline, prices were nearly 5.8 percent higher than a year earlier and have gained 5.4 percent over the first 11 months of the year.\n\nSmall and medium-sized units led the monthly softening, with prices down nearly 0.8 percent from October, while large-unit prices edged down about 0.2 percent.\n\nOn an annual basis, small and medium-sized units rose 5.6 percent and large units rose 7.9 percent.\n\nTheir cumulative gains over the first 11 months were 5.3 percent and 7.6 percent, respectively.\n\nRents, by contrast, remained on an upward trajectory.\n\nThe rental index reached 213.8 in November – a record high and its 13th consecutive monthly increase.\n\nIt was up 0.09 percent from October and nearly 6.7 percent from a year earlier, bringing its cumulative gain for the first 11 months to 6.6 percent.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T04:36:53.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883229-20261229.htm"
+    },
     {
       "id": "1eac9f008f43437a",
       "title": "Motorists hail auto-clearance scheme at HZMB",
@@ -854,17 +865,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882990-20261227.htm"
     },
     {
-      "id": "487a26c4b9cd6b6c",
-      "title": "Flu outbreak may last till CNY, says expert",
-      "excerpt": "Respiratory health expert David Hui on Sunday said the flu outbreak in the city had yet to reach its peak…",
-      "fullText": "Respiratory health expert David Hui on Sunday said the flu outbreak in the city had yet to reach its peak and might last until the Lunar New Year holiday.\n\nThis came as health authorities said Hong Kong had recorded 33 cases of severe paediatric influenza infections since it entered the influenza season in late June.\n\nSpeaking after a TV programme, Hui said the city recorded more serious cases among children because the current outbreak is lasting longer.\n\n“For four consecutive weeks, the flu positive rate among respiratory tract samples has been on the rise,” he said.\n\n“And with other data – such as hospital admissions, outpatient consultations, outbreaks in care homes and schools, sewage surveillance – all of them are rising, so the outbreak has not yet peaked.\n\n“The outbreak may continue for several more weeks, and even last until the Lunar New Year holiday.”\n\nHui said the pattern of flu seasons had changed after the Covid-19 pandemic, meaning the winter influenza season may not fall between January and March.\n\nHe said people should get vaccinated as soon as possible if surveillance indicators for flu go up.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T05:15:09.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882981-20261227.htm"
-    },
-    {
       "id": "c152d146e62fac0b",
       "title": "Industrial firm profits up 14.8pc in first 11 months",
       "excerpt": "Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, data…",
@@ -1292,17 +1292,6 @@
       "source": "RTHK English — Finance",
       "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882615-20261223.htm"
-    },
-    {
-      "id": "f9aa2139b6c15917",
-      "title": "Cathay to cut fuel surcharges by up to 18pc",
-      "excerpt": "Hong Kong’s flagship carrier Cathay Pacific announced on Wednesday that it would reduce fuel surcharges across much of its network…",
-      "fullText": "Hong Kong’s flagship carrier Cathay Pacific announced on Wednesday that it would reduce fuel surcharges across much of its network by up to 18 percent, starting from next Friday.\n\nUnder the revised rates announced on Wednesday, fuel surcharges on long-haul fights from Hong Kong to destinations in the South West Pacific, North America, Europe, the Middle East and Africa will fall by 18.1 percent, from HK$1,191 to HK$975.\n\nFor flights from Hong Kong to South Asia and Kazakhstan, fuel surcharges were cut by HK$80 to HK$361 from HK$441, also effective from January 1.\n\nRates for other flights will be cut to HK$210 from HK$257, while those for flights between Hong Kong and the mainland will remain unchanged.\n\nFuel surcharges on cargo departing Hong Kong with Cathay Pacific will also be adjusted, with charges for short-haul, medium-haul and long-haul freight falling by around 15 percent.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T09:00:20.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882602-20261223.htm"
     },
     {
       "id": "82d4c2c528108eec",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_104817_540.html"
+    },
+    {
+      "id": "e8949d691a534234",
+      "title": "Youth scheme draws 8,900 entries",
+      "excerpt": "Chief Secretary Chan Kwok-ki convened a meeting of the fourth-term Partners' Board under the Strive & Rise Programme today, noting…",
+      "fullText": "Chief Secretary Chan Kwok-ki convened a meeting of the fourth-term Partners' Board under the Strive & Rise Programme today, noting that the programme received around 8,900 applications for the 4,000 places in its fifth cohort, bringing the total number of beneficiaries across the first four cohorts to more than 14,000 students.\n\nHe noted that the fourth cohort attracted comprehensive support from over 250 enterprises and organisations, including donations, mentor nominations, and diversified activities.\n\nAbout 50 star mentors from various professional fields also came together to share their valuable life experiences with the mentees, inspiring them to explore multiple pathways and pursue their goals.\n\nMr Chan thanked the enterprises and organisations serving as strategic partners on the board, expressing hope that members would draw on their collective wisdom to continuously enhance the programme, thereby benefiting more underprivileged youths.\n\nMembers were pleased to note that additional experiential activities and training programmes on innovation, technology, and artificial intelligence will be organised for mentees and graduates in the coming year to help them acquire essential skills for future growth and development.\n\nThey were also encouraged to learn that programme graduates have actively participated in alumni club activities, served on district youth committees, and joined various representative teams to further develop their strengths and pursue personal growth. The graduates also took part in a series of training sessions and experiential activities integrating Hong Kong pop culture with traditional Chinese arts.\n\nMr Chan called on all sectors of the community to continue supporting the programme to enable more underprivileged youths to broaden their horizons and build self-confidence. He expressed his hope that the community will continue to pool its strengths and work together to build Hong Kong into a more caring and inclusive society.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_172903_839/images/20261211181834254.jpg",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_172903_839.html"
     }
   ]
 }
