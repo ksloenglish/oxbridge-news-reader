@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T08:15:53.781Z",
-  "checkedAt": "2026-12-29T08:30:27.039Z",
+  "generatedAt": "2026-12-29T08:45:18.912Z",
+  "checkedAt": "2026-12-29T08:45:18.912Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "986d90d07d244aa6",
+      "title": "Quantum chip network goes online to aid in cyber fight",
+      "excerpt": "Hong Kong Polytechnic University announced on Tuesday it has set up a 150-kilometre-long, high-speed quantum chip network, spanning eastern and…",
+      "fullText": "Hong Kong Polytechnic University announced on Tuesday it has set up a 150-kilometre-long, high-speed quantum chip network, spanning eastern and western Hong Kong, to help battle growing cybersecurity challenges faced by the city.\n\nThe move comes at a time when artificial intelligence advances have accelerated the growth in cybersecurity threats that Hong Kong faces, as seen in an increase in high-profile cases of data breaches that have led to more and more \"precision scams\".\n\nSet up by chair professor Liu Ai-Qun and his research team at The Research Institute for Quantum Technology, the network connects PolyU's Hung Hom campus to data centres in locations such as Tseung Kwan O and Tuen Mun.\n\nThe network can counter AI-related cybersecurity threats and operates concurrently with traditional encryption methods, providing an additional layer of protection alongside existing cybersecurity defence systems.\n\nIt is the world's first chip-based quantum key distribution network to achieve a tested distance of 150 kilometres in a real-world commercial environment, and Liu hopes the network can be put to work soon.\n\n\"We are working very hard... We want to look for ... the real solution for industry, the bank, for the infrastructure company,\" Liu said.\n\nThe high-speed quantum chip network is being deployed in a testing phase to validate its security capabilities across different scenarios.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T08:32:38.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883250-20261229.htm"
+    },
+    {
+      "id": "42270f1d633e086c",
+      "title": "New committee 'a milestone for university town growth'",
+      "excerpt": "The government on Tuesday announced the establishment of a committee on the development of the university town in the Northern…",
+      "fullText": "The government on Tuesday announced the establishment of a committee on the development of the university town in the Northern Metropolis.\n\nThe Committee on Construction and Development of the University Town, chaired by Chief Secretary Eric Chan, was upgraded from a working group.\n\nIn a statement, the government said the committee comprises officials from relevant bureaus and departments, as well as ex-officio members representing the Hong Kong-Shenzhen Innovation and Technology Park Limited, the Hung Shui Kiu Industry Park Company Limited and the San Tin Technopole Company Limited – the three organisations related to the Northern Metropolis development.\n\nThe government said the inclusion of members from the three organisations would further enhance the coordinated development of the university town and surrounding technology and industry projects.\n\nThis would also promote the integration of education, research and industry, while ensuring that the development strategy of the university town closely aligns with the industrial layout and innovation and technology ecosystem of the Northern Metropolis, it added.\n\nThe government went on to say that an expert group would be set up under the committee, with participants including academics, representatives of the University Grants Committee-funded universities, as well as industry leaders and experts from the legal, financial, engineering and innovation and technology sectors.\n\n\"With members from diverse backgrounds, the expert group will provide independent, professional and forward-looking advice from multiple perspectives on key issues such as the long-term positioning, development strategy, land use layout, attraction of institutions and research organisations, deep industry-academia-research integration, and sustainable operating models of the [university town],\" it said.\n\nChan said the establishment of the committee marks a new milestone for the university town in the Northern Metropolis, as the work has advanced from planning to construction and development.\n\nHe said the committee would coordinate resources from all parties and accelerate the implementation of key projects.\n\nThe government said the committee would hold meetings, and continue to report work progress to a committee on Northern Metropolis development led by the Chief Executive.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T08:27:06.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883252-20261229.htm"
+    },
     {
       "id": "a397cd1773485df1",
       "title": "StanChart restores online services after latest outage",
@@ -810,17 +832,6 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_182532_638.html"
     },
     {
-      "id": "85cf8ae804917332",
-      "title": "Large crowds return to HK as holiday ends",
-      "excerpt": "Various land boundary checkpoints have been busy handling an influx of people at the end of the long Christmas weekend…",
-      "fullText": "Various land boundary checkpoints have been busy handling an influx of people at the end of the long Christmas weekend.\n\nThe Immigration Department has said inbound travel is expected to peak on Sunday with arrivals reaching 744,000.\n\nAs of 9pm, the number of arrivals had topped 664,000, with more than 75 percent of them Hong Kong residents.\n\nThere were crowds at various crossings, such as Lo Wu, Shenzhen Bay and the West Kowloon express rail terminus.\n\nSome travellers opted to return in the afternoon, hoping to avoid the peak evening period.\n\nOne of them, a man surnamed Tong, said he spent his five-day vacation with his family in Heshan, Guangdong province.\n\n“I am worried that there would be long queues and I would have to wait three to four hours before I can get back,\" he said.\n\n\"Our child does not need to go to school the next day, but for us adults, we have to go to work.”\n\nA woman who returned from Xinhui said she wrapped up her three-day trip shortly after lunch.\n\n“I am afraid of the crowds and traffic jams, and I think there would be a lot of people crossing the checkpoint,\" she said. \"Therefore, I came back earlier.”\n_____________________________\nLast updated: 2026-12-27 HKT 22:47\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T14:14:13.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882994-20261227.htm"
-    },
-    {
       "id": "19059c5402c29ad5",
       "title": "Your iPhone just got smarter with 5 new Siri tricks",
       "excerpt": "Apple's iOS 27.3 lets Siri organize trip photos, move up to 1,000 emails at once and reschedule a meeting, but…",
@@ -841,17 +852,6 @@
       "source": "RTHK English — Greater China",
       "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883016-20261227.htm"
-    },
-    {
-      "id": "6103c25b869b0224",
-      "title": "Evening News on TV32 - Dec 27",
-      "excerpt": "Top stories for Sunday, Dec 27, 2026 - A health expert warns the flu outbreak may last until the Lunar…",
-      "fullText": "Top stories for Sunday, Dec 27, 2026\n\n- A health expert warns the flu outbreak may last until the Lunar New Year.\n\n- Financial Secretary Paul Chan embraces a bottom-line mentality to cope with uncertainties.\n\n- Cuba warns it won't surrender in the face of US aggression.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T12:31:04.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883013-20261227.htm"
     },
     {
       "id": "7124e9904ac85b1b",
