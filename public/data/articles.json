@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T06:15:19.592Z",
-  "checkedAt": "2026-12-29T07:15:22.720Z",
+  "generatedAt": "2026-12-29T07:30:24.868Z",
+  "checkedAt": "2026-12-29T07:30:24.868Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 12
+      "articleCount": 11
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 9
+      "articleCount": 10
     },
     {
       "id": "rfa-english",
@@ -1272,17 +1272,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882611-20261223.htm"
     },
     {
-      "id": "fbd3f25b4281a9e1",
-      "title": "HSI ends higher despite fears over chip restrictions",
-      "excerpt": "Hong Kong stocks their extended gains amid thin holiday trade on Wednesday as internet companies rallied, while mainland shares dipped…",
-      "fullText": "Hong Kong stocks their extended gains amid thin holiday trade on Wednesday as internet companies rallied, while mainland shares dipped on concerns about US chip curbs.\n\nThe Hang Seng Index finished up 1.6 percent by the close of trade, rising for the fourth straight day to 22,593.\n\nOn the mainland, stocks closed lower, with the benchmark Shanghai Composite Index down 0.68 percent while the Shenzhen Component Index closed 1.73 percent lower.\n\nThe combined turnover of the Shanghai and Shenzhen stock markets totalled about 1.3 trillion yuan, lower than the 1.4 trillion yuan the previous trading day.\n\nBanking and insurance stocks led the gains, while those related to education, electronic components and co-packaged optics were among the biggest losers.\n\nIn Japan, the benchmark Nikkei 225 fell 1.34 percent to close at 60,196.63.\n\nThe broader Topix slipped 0.56 percent.\n\nTraders in Asia were mulling the prospect of the US imposing sweeping new restrictions on high-end chip exports and how that might affect the crucial AI trade.\n\n\"US legislation to curb chip exports to China... has raised concerns about a tit-for-tat dynamic in the tech trade and tighter curbs in future,\" said Kyle Rodda, senior financial market analyst at Capital.com.\n\nThe Commerce Ministry in Beijing warned it would defend the country's sovereignty and security and take countermeasures if Washington pressed ahead with the chip restrictions. (Agencies)\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T09:29:07.000Z",
-      "source": "RTHK English — Finance",
-      "sourceFeed": "rthk-finance",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882615-20261223.htm"
-    },
-    {
       "id": "c70bf597ebba9ce6",
       "title": "INTERVIEW: Unlike propaganda, ‘North Korea was not paradise on Earth’ for Zainichi",
       "excerpt": "Oh Mun-ja’s family 'hounded' by pro-Pyongyang Korean resident group in Japan after her father opposed repatriation.",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_143848_625.html"
+    },
+    {
+      "id": "01e8a563134618f1",
+      "title": "S1 discretionary applications to open",
+      "excerpt": "The Education Bureau announced today that parents of Primary 6 (P6) students taking part in the 2027 Secondary School Places…",
+      "fullText": "The Education Bureau announced today that parents of Primary 6 (P6) students taking part in the 2027 Secondary School Places Allocation (SSPA) system must submit Secondary 1 Discretionary Places (DPs) applications directly to their chosen secondary schools between January 4 and 18, 2027. Parents who have registered for the SSPA e-platform (eSSPA) and bound their accounts to “iAM Smart+” can now browse school information, submit applications and check their results online.\n\nPaper application forms will remain available, with P6 parents receiving two copies from their child’s primary school. Parents whose children do not attend a primary school in the SSPA system can collect forms from the bureau’s School Places Allocation Section.\n\nThe bureau stressed that parents must not apply to more than two participating secondary schools, or all their applications will be voided. Applicants must also avoid submitting duplicate applications for the same child through both the eSSPA and paper forms.\n\nSchools are barred from asking students or parents to reveal their order of preference and families must not disclose such information either. The bureau urged parents to assess all aspects of each school – including consulting the Secondary School Profiles – before making their choices.\n\nBecause successful DP applicants will not receive another place through central allocation, parents should only apply to preferred schools. The bureau will match student preferences against schools’ Successful/Reserve Lists for DPs, awarding the higher-ranked choice if a student is accepted by both schools.\n\nSchools will notify parents of students on their Successful Lists on March 31 next year, and e-platform users can also view these notifications online from 10am that day. Parents do not need to reply to the schools to confirm whether they accept a DP offer, as both DP and central allocation results will be released on July 6 next year.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_160457_533/images/20261203175703828.jpg",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_160457_533.html"
     }
   ]
 }
