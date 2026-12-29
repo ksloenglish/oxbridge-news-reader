@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T12:15:19.865Z",
-  "checkedAt": "2026-12-29T12:30:24.193Z",
+  "generatedAt": "2026-12-29T12:45:18.830Z",
+  "checkedAt": "2026-12-29T12:45:18.830Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 17
     },
     {
       "id": "rthk-world",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 11
+      "articleCount": 10
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "7918fc9e0dd738a0",
+      "title": "Evening News on TV32 - Dec 29",
+      "excerpt": "Top stories for Tuesday, Dec 29, 2026 - A company director's arrested after an illegal worker was killed by falling…",
+      "fullText": "Top stories for Tuesday, Dec 29, 2026\n\n- A company director's arrested after an illegal worker was killed by falling mud and rocks.\n\n- Queen Mary Hospital says it's fixed the faulty lifts in its new clinical building.\n\n- China denounces America's military strikes on Cuba.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T12:32:48.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883292-20261229.htm"
+    },
     {
       "id": "64903879408082aa",
       "title": "Company director arrested over Sha Tin slope collapse",
@@ -673,8 +684,8 @@
       "fullText": "The National Immigration Administration announced on Monday that, with immediate effect, it is expanding the scope of the talent endorsement policy for travel to Hong Kong and Macao from earlier pilot areas to the whole country.\n\nThe move aims to facilitate personnel exchanges between the mainland and the two SARs, support their economic and social development and their integration into the country's overall development, it said, adding it will help them build hubs for high-end international talent.\n\nMainland residents working in technology, healthcare, legal services, culture and education may, when travelling to Hong Kong and Macao for exchange activities, apply for multiple-entry visas for travel to the two SARs that will be valid for 12 months or three and five years.\n\nWithin the validity period, holders may travel to Hong Kong and Macao an unlimited number of times, staying no more than 30 days per visit.\n\nThe administration noted that people in these categories may, according to their actual needs, apply separately or simultaneously for travel to Hong Kong and Macao.\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-28T06:58:38.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883097-20261228.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261204/20261204_143848_625.html"
-    },
-    {
-      "id": "01e8a563134618f1",
-      "title": "S1 discretionary applications to open",
-      "excerpt": "The Education Bureau announced today that parents of Primary 6 (P6) students taking part in the 2027 Secondary School Places…",
-      "fullText": "The Education Bureau announced today that parents of Primary 6 (P6) students taking part in the 2027 Secondary School Places Allocation (SSPA) system must submit Secondary 1 Discretionary Places (DPs) applications directly to their chosen secondary schools between January 4 and 18, 2027. Parents who have registered for the SSPA e-platform (eSSPA) and bound their accounts to “iAM Smart+” can now browse school information, submit applications and check their results online.\n\nPaper application forms will remain available, with P6 parents receiving two copies from their child’s primary school. Parents whose children do not attend a primary school in the SSPA system can collect forms from the bureau’s School Places Allocation Section.\n\nThe bureau stressed that parents must not apply to more than two participating secondary schools, or all their applications will be voided. Applicants must also avoid submitting duplicate applications for the same child through both the eSSPA and paper forms.\n\nSchools are barred from asking students or parents to reveal their order of preference and families must not disclose such information either. The bureau urged parents to assess all aspects of each school – including consulting the Secondary School Profiles – before making their choices.\n\nBecause successful DP applicants will not receive another place through central allocation, parents should only apply to preferred schools. The bureau will match student preferences against schools’ Successful/Reserve Lists for DPs, awarding the higher-ranked choice if a student is accepted by both schools.\n\nSchools will notify parents of students on their Successful Lists on March 31 next year, and e-platform users can also view these notifications online from 10am that day. Parents do not need to reply to the schools to confirm whether they accept a DP offer, as both DP and central allocation results will be released on July 6 next year.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_160457_533/images/20261203175703828.jpg",
-      "publishedAt": "2026-12-02T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_160457_533.html"
     }
   ]
 }
