@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T13:00:46.730Z",
-  "checkedAt": "2026-12-29T13:15:20.992Z",
+  "generatedAt": "2026-12-29T13:30:29.055Z",
+  "checkedAt": "2026-12-29T13:30:29.055Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -469,6 +469,17 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_172622_365.html"
     },
     {
+      "id": "7398905ac8c0eb6b",
+      "title": "Fee reforms yield positive results",
+      "excerpt": "The Hospital Authority said today that reforms to public healthcare fees and charges, introduced on January 1 this year, have…",
+      "fullText": "The Hospital Authority said today that reforms to public healthcare fees and charges, introduced on January 1 this year, have strengthened protections for poorer patients and those with acute, serious or critical conditions, while reducing wastage and abuse.\n\nIn the first 11 months of the year, the additional amount incurred by enhancing the medical fee waiver mechanism was approximately $1 billion. As of November 30, the HA had received 354,291 medical fee waiver applications. Of these, 322,070 had been approved, representing an approval rate of over 90%.\n\nOver the same 11 months, the authority's 18 accident and emergency departments recorded over 1.7 million visits, down 1.1% compared with the corresponding period last year. Semi-urgent and non-urgent visits fell by 7.1%, with non-urgent cases dropping by a more pronounced 16.9%.\n\nFurthermore, the average waiting time for urgent cases was shortened from 22 minutes to approximately 20 minutes. About 89% of urgent cases were treated within 30 minutes, compared with 82.6% in the same period last year.\n\nTo address serious illnesses, the reform introduced an annual spending cap of $10,000 per patient without financial assessment. As of November 30, applications had been approved for nearly 30,000 patients, with an average reduction in fees paid of $10,200 per person. Total waived fees amounted to approximately $300 million.\n\nTo tackle critical illnesses, the reform also provided enhanced subsidies for the use of innovative drugs and medical devices for critically ill patients. In the first 11 months of the reforms being implemented, additional spending on innovative drugs and medical devices newly introduced by the authority totaled approximately $300 million.\n\nIn mid-April, the authority introduced an advance payment arrangement for examination appointments. Default rates, during the period from April to November, for computed tomography (CT), magnetic resonance imaging (MRI), and ultrasonography appointments then fell by approximately 31%, 42%, and 37%, respectively, compared with the same period in 2025.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_193740_856/images/20261229205032995.jpg",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_193740_856.html"
+    },
+    {
       "id": "84c689374b08ff37",
       "title": "Medical research applications open",
       "excerpt": "Applications for grants from the Health & Medical Research Fund opened today. The fund, administered by the Health Bureau, aims…",
@@ -874,17 +885,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_171143_471.html"
-    },
-    {
-      "id": "bb0cec1cb1f9f5bb",
-      "title": "Patent agency rules views sought",
-      "excerpt": "The Government today launched a three-month public consultation on the regulatory regime for patent agency services. The Commerce & Economic…",
-      "fullText": "The Government today launched a three-month public consultation on the regulatory regime for patent agency services.\n\nThe Commerce & Economic Development Bureau explained that patent agency services play an important role in fostering Hong Kong’s economic development by assisting innovators and businesses in transforming inventions into valuable assets through patent protection.\n\nAs key service providers, patent practitioners are pivotal to this effort, and demand for their expertise continues to rise, the bureau added.\n\nThe consultation document examines the key regulatory issues identified and discussed during the industry engagement process, including the qualification requirements for registration and the protected titles that may be used exclusively by registered patent practitioners.\n\nThe document also covers the duty of confidence and privilege in client communications, the institutional arrangements for the proposed regulatory framework, and whether grandfathering arrangements are needed for existing patent practitioners seeking registration.\n\nMembers of the public and stakeholders may submit their views on or before March 30 by email , by fax to 2147 3065, or by mail to Division 3, Commerce & Economic Development Bureau, 23/F, West Wing, Central Government Offices, 2 Tim Mei Avenue, Tamar, Hong Kong. The Government will also organise engagement sessions to gather feedback.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_171209_424/images/20261228175413603.jpg",
-      "publishedAt": "2026-12-27T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_171209_424.html"
     },
     {
       "id": "ccd16461130ad8f8",
