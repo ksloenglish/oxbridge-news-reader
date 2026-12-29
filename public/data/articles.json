@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T00:00:28.797Z",
-  "checkedAt": "2026-12-29T03:10:23.892Z",
+  "generatedAt": "2026-12-29T03:15:40.047Z",
+  "checkedAt": "2026-12-29T03:15:40.047Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 12
+      "articleCount": 13
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 6
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "2ed8310f2e9a548d",
+      "title": "HK stocks rise amid hopes of end to latest US attacks",
+      "excerpt": "Asian share markets edged higher on Tuesday on relief a US military strike on Cuba had not drawn any retaliation…",
+      "fullText": "Asian share markets edged higher on Tuesday on relief a US military strike on Cuba had not drawn any retaliation, holding out the hope the incident would be contained.\n\nIn Hong Kong, the benchmark Hang Seng Index started trading for the day 168 points, or 0.75 percent, higher at 22,552 and was 236 points up at one stage in early trading.\n\nThe tech index was 36 points, or 1.03 percent, up at 3,531 while the China Enterprises Index was 59 points, or 0.78 percent, up at 7,669.\n\nUp north, the Shanghai Composite Index inched up less than one point to open at 3,554.\n\nThe Shenzhen Component Index was 15 points, or 0.15 percent, higher at 10,290 while the ChiNext Index was six points, or 0.3 percent, up at 2,201.\n\nIn Tokyo, the Nikkei started close to 348 points, or 0.58 percent, higher at 60,295 and was 532 points up at one stage before noon, with all of the 223 benchmark's top five performers being tech shares and the sector being by far the best performer with a 0.9 percent advance.\n\nIn Seoul, the Kospi started 42 points, or 0.82 percent, up at 5,181and was 59 points higher at one stage before lunch as Samsung Electronics rose 1.18 percent while SK Hynix gained 2.91 percent.\n\nThe gains came as sentiment in the tech sector was cautious after US President Donald Trump said he would allow a bill intended to restrict China's access to advanced AI chips to become law, even while warning that it would harm relations with Beijing.\n\nTraders were encouraged that Cuba had not retaliated as yet.\n\n\"If it stays at one strike and a diplomatic rupture, I think attention will return quickly to earnings, inflation and growth,\" said Nigel Green, CEO of deVere Group.\n\n\"Cruise lines are the most exposed because the region is central to their winter season, and passengers get nervous when they see military action near their route.\"\n\nThe biggest US cruise operators were down between two percent and four percent on Monday, while airline stocks also slipped.\n\nInvestors' focus during the holiday-shortened week will be on Wednesday's minutes of the US Federal Reserve's last meeting, when it raised rates and signalled more hikes in 2027.\n\nMoney markets have priced in at least two more Fed hikes next year and this outlook has helped to drive the dollar's eight percent gain in 2026, its largest annual increase since 2022.\n\nIn bond markets, Treasuries got only a slight safety bid after a couple of debt auctions drew disappointing demand on Monday. Yields on 10-year notes were a fraction lower at 5.0256 percent, having risen over the past week or so as equities rebounded. (Agencies)\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T03:06:59.000Z",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883223-20261229.htm"
+    },
+    {
+      "id": "414687283149ece7",
+      "title": "Five arrested after worker killed in slope collapse",
+      "excerpt": "Police on Tuesday said they arrested five construction workers who are suspected of breaching conditions of stay, after their work…",
+      "fullText": "Police on Tuesday said they arrested five construction workers who are suspected of breaching conditions of stay, after their work status came to light following a fatal industrial incident.\n\nTheir colleague, a 50-year-old man, died after mud and rocks collapsed on him at a works site on a slope in Sha Tin on Monday afternoon.\n\nOfficers received reports of a landslide at Fu Yung Pei village on Fei Ngo Shan Road at around 5pm. The man was working near a retaining wall on a private slope that was about eight metres tall when the mud and rocks suddenly gave way and struck him.\n\nHis fellow workers at the site pulled him out, but he was confirmed dead at the scene.\n\nThe five arrested workers are mainland residents aged between 47 and 56.\n\nThey were arrested on suspicion of breaching conditions of stay, and the case has been referred to the regional crime unit in Wong Tai Sin.\n\nThe Buildings Department said the Geotechnical Engineering Office initially considered the slope dangerous after its staff carried out a site investigation.\n\nThe department said police had evacuated residents from two nearby village houses and cordoned off the affected area.\n\nA preliminary investigation found that works were being carried out on the slope when the incident happened.\n\nHowever, the works had not received prior approval or consent from the Buildings Department under the Buildings Ordinance, making them unauthorised.\n\nThe department said it would thoroughly investigate the cause of the incident, including who ordered and arranged the unauthorised works, and would take serious action against any breaches of the ordinance, including prosecution.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T03:04:38.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883221-20261229.htm"
+    },
     {
       "id": "53f11a9d8cb84a76",
       "title": "CAF boss 'confident' in success of 2027 Afcon",
@@ -623,6 +645,17 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_162732_874.html"
     },
     {
+      "id": "3019c0c80c02ac89",
+      "title": "Fatal slope collapse works probed",
+      "excerpt": "The Buildings Department (BD) said it is investigating the unauthorised works linked to the fatal collapse of a private slope…",
+      "fullText": "The Buildings Department (BD) said it is investigating the unauthorised works linked to the fatal collapse of a private slope at Fu Yung Pei Village, Fei Ngo Shan today.\n\nThe BD expressed deep concern over the incident, which resulted in the death of a worker.\n\nUpon notification by the Fire Services Department and Police, the BD, along with the Geotechnical Engineering Office (GEO), immediately deployed staff to the site.\n\nThey found that an approximately eight-metre-high slope had collapsed.\n\nActing on the GEO’s assessment that the slope was dangerous, Police evacuated the residents of two nearby village houses and cordoned off the affected area.\n\nThe BD's preliminary investigation revealed that works were being carried out on the slope at the time of the incident without prior approval or consent from the BD under the Buildings Ordinance.\n\nThe BD will conduct a thorough investigation into the causes of the incident, including determining who ordered and arranged for the unauthorised works.\n\nIt added that it will take serious action against any breaches of the ordinance, including initiating prosecutions against offenders.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_224656_969/images/20261228232145103.jpg",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_224656_969.html"
+    },
+    {
       "id": "66127c9ccde6be2a",
       "title": "Top talent university list updated",
       "excerpt": "The Government today announced its annual update to the aggregate list of eligible universities under the Top Talent Pass Scheme…",
@@ -863,17 +896,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261227/20261227_121904_148.html"
-    },
-    {
-      "id": "95f5e69d6d7006e8",
-      "title": "Evening News on TV32 - Dec 26",
-      "excerpt": "Top stories for Saturday, Dec 26, 2026 - A lawmaker warns IT security specialists need help to combat a wave…",
-      "fullText": "Top stories for Saturday, Dec 26, 2026\n\n- A lawmaker warns IT security specialists need help to combat a wave of cyberattacks.\n\n- The government's urged to provide more support for SMEs as consumers remain cautious.\n\n- China, Myanmar and Thailand arrest hundreds over suspected scam farms.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-26T12:26:01.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882936-20261226.htm"
     },
     {
       "id": "828bb72671b0a7d6",
@@ -1215,17 +1237,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/laos/2026/12/23/laos-mining-villagers-protest-china/"
-    },
-    {
-      "id": "3c3e16971f8d5143",
-      "title": "Prize game licence bill published",
-      "excerpt": "The Gambling & Places of Public Entertainment Legislation (Miscellaneous Amendments) Bill 2026 was published in the Government Gazette today. It…",
-      "fullText": "The Gambling & Places of Public Entertainment Legislation (Miscellaneous Amendments) Bill 2026 was published in the Government Gazette today.\n\nIt seeks to amend related legislation to rationalise the licensing regime, so that amusement games with prizes that involve gambling elements and addiction risks, including claw machines on the market, are properly regulated.\n\nThe Home & Youth Affairs Bureau explained that games with gambling elements, such as claw machines, offer the chance to win a large prize for a small stake and may be addictive. They should therefore be properly regulated.\n\nBy clarifying the regulatory framework and setting out clear licensing requirements for these games, the bill will establish a level playing field for compliant operators to compete fairly.\n\nThis will also be conducive to the industry’s healthy development, the bureau added.\n\nUpon the bill's passage, operating amusement games with prizes will require an Amusements with Prizes Licence to regulate gambling elements and addiction risks.\n\nIf such games are operated in a public place, a Places of Public Entertainment Licence will also be required to address premises safety.\n\nThe Government plans to introduce an 18-month administrative adaptation period from the starting date of the legislation after the bill is passed, giving claw machine operators sufficient time to obtain the required licences.\n\nDuring this period, the Government will focus on promotion and education to help the industry comply with the new requirements.\n\nThe bill will be tabled at the Legislative Council on January 6.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261224/20261224_110537_841/images/20261224123425838.jpg",
-      "publishedAt": "2026-12-23T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261224/20261224_110537_841.html"
     },
     {
       "id": "8e0bde8d605ca067",
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_104817_540.html"
-    },
-    {
-      "id": "e8949d691a534234",
-      "title": "Youth scheme draws 8,900 entries",
-      "excerpt": "Chief Secretary Chan Kwok-ki convened a meeting of the fourth-term Partners' Board under the Strive & Rise Programme today, noting…",
-      "fullText": "Chief Secretary Chan Kwok-ki convened a meeting of the fourth-term Partners' Board under the Strive & Rise Programme today, noting that the programme received around 8,900 applications for the 4,000 places in its fifth cohort, bringing the total number of beneficiaries across the first four cohorts to more than 14,000 students.\n\nHe noted that the fourth cohort attracted comprehensive support from over 250 enterprises and organisations, including donations, mentor nominations, and diversified activities.\n\nAbout 50 star mentors from various professional fields also came together to share their valuable life experiences with the mentees, inspiring them to explore multiple pathways and pursue their goals.\n\nMr Chan thanked the enterprises and organisations serving as strategic partners on the board, expressing hope that members would draw on their collective wisdom to continuously enhance the programme, thereby benefiting more underprivileged youths.\n\nMembers were pleased to note that additional experiential activities and training programmes on innovation, technology, and artificial intelligence will be organised for mentees and graduates in the coming year to help them acquire essential skills for future growth and development.\n\nThey were also encouraged to learn that programme graduates have actively participated in alumni club activities, served on district youth committees, and joined various representative teams to further develop their strengths and pursue personal growth. The graduates also took part in a series of training sessions and experiential activities integrating Hong Kong pop culture with traditional Chinese arts.\n\nMr Chan called on all sectors of the community to continue supporting the programme to enable more underprivileged youths to broaden their horizons and build self-confidence. He expressed his hope that the community will continue to pool its strengths and work together to build Hong Kong into a more caring and inclusive society.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_172903_839/images/20261211181834254.jpg",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_172903_839.html"
     }
   ]
 }
