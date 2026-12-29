@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T09:45:20.142Z",
-  "checkedAt": "2026-12-29T09:45:20.142Z",
+  "generatedAt": "2026-12-29T10:00:50.066Z",
+  "checkedAt": "2026-12-29T10:00:50.066Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -379,6 +379,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_122341_295.html"
+    },
+    {
+      "id": "84c689374b08ff37",
+      "title": "Medical research applications open",
+      "excerpt": "Applications for grants from the Health & Medical Research Fund opened today. The fund, administered by the Health Bureau, aims…",
+      "fullText": "Applications for grants from the Health & Medical Research Fund opened today.\n\nThe fund, administered by the Health Bureau, aims to support research that may guide health policies, strengthen the health system, enhance healthcare practice and advance clinical service quality.\n\nIt also seeks to improve people's health by encouraging them to adopt healthier lifestyles.\n\nThe application process is open to locally based tertiary institutions, hospitals, medical schools, non-governmental organisations, and other qualifying centres, units and services.\n\nResearch proposals are invited for areas including primary healthcare, non-communicable diseases, and Chinese medicine; the prevention, treatment and control of infectious diseases; medical research that involves the application of advanced technologies; and health promotion.\n\nStarting from this round, all proposals must include a research translation module in accordance with the newly published Research Translation Guidelines .\n\nThe grant ceiling is $1.5 million per project. The deadline for applications is March 31.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_124148_401/images/20261229152449562.jpg",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_124148_401.html"
     },
     {
       "id": "0b005abf45d33843",
@@ -896,17 +907,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1882961-20261227.htm"
-    },
-    {
-      "id": "4a8b9b6aecba1620",
-      "title": "Pharmacy scheme offers closer care",
-      "excerpt": "For many patients with chronic illnesses, carrying home a large bag of medication after a medical appointment and figuring out…",
-      "fullText": "For many patients with chronic illnesses, carrying home a large bag of medication after a medical appointment and figuring out how to store and take every pill properly can be a daunting task.\n\nTo make medication dispensing more convenient and deliver personalised pharmaceutical care for better chronic disease management, the Government has begun rolling out a new Community Pharmacy Programme .\n\nThe programme covers two service models: the “community” model and the “residential care homes” model. The former is being launched first, initially as a pilot scheme across 20 selected community pharmacies in four districts: Eastern, Yau Tsim Mong, Sha Tin, and Yuen Long. Invited patients of Hospital Authority Family Medicine Clinics, along with participants in the Primary Healthcare Co-care Network, can choose one of the selected pharmacies to pair with.\n\nStaged refills\nSt. James' Settlement Senior Pharmacist Leo Lo, who works at a participating community pharmacy in North Point, believes the programme brings significant benefits to patients.\n\n“We observe that many elderly and chronic disease patients have to take several medications every day,” he said. “Some of them are unsure of why and when to take the medications, some miss doses, or take expired medications, or they mix up the old and new supplies of drugs at home.”\n\nUnder the programme, Family Medicine Clinic patients can collect their prescriptions in stages from their community pharmacy between clinic visits, eliminating the need to take home months of medication all at once. Meanwhile, Co-care Network participants can take prescriptions from their family doctor directly to their paired pharmacy. This gives pharmacists more regular contact with patients to better monitor their conditions.\n\nMr Lo stressed that staged refills can reduce the amount of drugs stored at home and minimise drug wastage. “At every refill, pharmacists follow up with patients on how they are taking their medications, providing consultations and advice. This could optimise medication safety and the continuity of care.”\n\nOptimised facilities\nTo join the programme, participating pharmacies must meet specified government standards.\n\nMr Lo explained: “Our dispensing system has also linked to eHealth, so that we can download the electronic prescription and upload the dispensing and follow-up data back to the system.”\n\nIn addition, the dispensary on the premises is equipped with round-the-clock air conditioning to control humidity and temperature, and a pharmaceutical refrigerator for medications requiring cold storage. The pharmacy also features individual private consultation rooms, allowing patients to discuss their needs with a pharmacist in a confidential setting.\n\nSubsidised fees\nDespite the enhanced services, authorities stress that Family Medicine Clinic patients will pay the same fees as they currently do at Hospital Authority clinics. For Co-care Network participants, charges follow the Community Drug Formulary fee structure: $2 per item per week for Tier 1 drugs, backed by an annual $200 co-payment subsidy, and $30 per item per week for Tier 2 drugs.\n\nThe formulary mainly covers medications for common chronic conditions such as high blood pressure, diabetes, and hyperlipidemia.\n\nHealth Bureau Strategic Purchasing Office Subject Matter Expert (Pharmacy) Anna Lee outlined that if a patient uses one chronic medication at $2 per week, the cost will run to only $104 a year – or $208 for two items, meaning the $200 annual subsidy almost covers the entire outlay.\n\nShe elaborated that Tier 2 drugs are patented medications, which typically cost $400 to $500 a month, sometimes more, on the open market. Under the programme, patients only pay $30 per week, or $120 a month. “In this context, we hope we can alleviate the financial burden on patients who require long-term medications for treating chronic diseases.”\n\nPlanned expansion\nMs Lee said the initial response to the programme has been encouraging, with more than 600 patients having paired with a community pharmacy as of mid-December. The first cohort of patients is expected to start collecting their refills in the first quarter of 2027.\n\nShe added that authorities will closely monitor service quality across the 20 selected pharmacies and gather feedback from patients, family doctors, and community pharmacists to fine-tune arrangements, before gradually expanding the scheme to all 18 districts.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261224/20261224_115913_458/images/20261224125709354.JPG",
-      "publishedAt": "2026-12-26T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261224/20261224_115913_458.html"
     },
     {
       "id": "92789dbb4452d10c",
