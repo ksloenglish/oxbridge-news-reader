@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T09:15:25.944Z",
-  "checkedAt": "2026-12-29T09:15:25.944Z",
+  "generatedAt": "2026-12-29T09:30:22.827Z",
+  "checkedAt": "2026-12-29T09:30:22.827Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "64d2c0ed661bde6c",
+      "title": "Queen Mary Hospital lifts repaired, service restored",
+      "excerpt": "Queen Mary Hospital on Tuesday said all lifts in its new clinical building have now been repaired and are in…",
+      "fullText": "Queen Mary Hospital on Tuesday said all lifts in its new clinical building have now been repaired and are in service, and that operations are broadly smooth.\n\nThe repairs follow government pressure on contractors after a series of lift defects delayed the building’s opening.\n\nHospital chief executive Theresa Li said the repairs had been completed and the lifts progressively returned to service since early this month.\n\nChan Kam-hoi, deputising chief manager of planning and commissioning, said the lift subcontractor would keep a round-the-clock technical team at the hospital.\n\n“During our opening phase, we requested that technical staff be stationed at Queen Mary Hospital 24 hours a day. That is, whenever there is any problem, they can come over immediately to carry out repairs,” he said.\n\n“We believe this approach will also mean that if our lifts do encounter problems in future, they can be handled quickly.”\n\nChan added that if someone were trapped or a similar situation occurred again, the hospital would call on the Fire Services Department for help.\n\nHe said drills had already been held for different scenarios.\n\nThe building has 28 lifts, with 10 for public use, six for transporting patients, and the remainder for staff and goods.\n\nThe hospital said it would introduce different lift control and diversion measures to ensure patient services are not affected.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T09:19:39.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883270-20261229.htm"
+    },
     {
       "id": "874e63433d3455c6",
       "title": "Hang Seng Index rises as regional tech plays rebound",
@@ -610,17 +621,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883069-20261228.htm"
-    },
-    {
-      "id": "2fe0ee54284166c2",
-      "title": "Three unis to be eligible under top-talent scheme",
-      "excerpt": "Three universities will be added to the aggregate list of eligible institutions under the Top Talent Pass Scheme (TTPS), while…",
-      "fullText": "Three universities will be added to the aggregate list of eligible institutions under the Top Talent Pass Scheme (TTPS), while six are to be removed, as the government announced updates on Monday to reflect changes in university rankings.\n\nThe new list takes effect on January 1, 2027.\n\nXiamen University, University College Dublin and Pratt Institute are the newly added institutions.\n\nSix others will be removed from the list: Nagoya University, University of Montreal, Technical University of Denmark, University of California, Santa Cruz, Dartmouth College and Hotelschool The Hague.\n\nFrom January 1, 2027, bachelor's degree graduates of these six institutions will no longer be eligible to apply under two of the three categories of the TTPS.\n\nThe government said the removals reflect changes in the relevant 2026 university rankings.\n\nThe number of eligible universities and institutions on the updated list will be 197, down from the current 200.\n\nThe TTPS aims to attract high-earning professionals and graduates from top global universities.\n\nAt present, the aggregate list comprises the top 100 universities or institutions in four world university rankings, the government said.\n\nThey are the Times Higher Education World University Rankings, the Quacquarelli Symonds (QS) World University Rankings, the US News and World Report's Best Global Universities Rankings and the ShanghaiRanking's Academic Ranking of World Universities.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T03:25:23.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883072-20261228.htm"
     },
     {
       "id": "e0c14c6562425418",
