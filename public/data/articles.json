@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T13:46:49.949Z",
-  "checkedAt": "2026-12-29T13:53:35.965Z",
+  "generatedAt": "2026-12-29T14:00:30.691Z",
+  "checkedAt": "2026-12-29T14:00:30.691Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "252a14e22621c979",
+      "title": "DH probes Matilda hospital data breach",
+      "excerpt": "The Department of Health on Tuesday said Matilda International Hospital has reported unauthorised access to some of its patients' personal…",
+      "fullText": "The Department of Health on Tuesday said Matilda International Hospital has reported unauthorised access to some of its patients' personal data on its website.\n\nAn investigation conducted by the private hospital on Mount Kellett Road showed the incident occurred on Sunday, with affected data covering patients' names, identity card numbers and phone numbers.\n\nThe hospital said it had notified affected patients, as well as relevant law enforcement and regulatory authorities.\n\nThe department said it is highly concerned and has launched an investigation, while asking the hospital to submit a detailed report within four weeks.\n\nIt will also assess whether the hospital has contravened the Private Healthcare Facilities Ordinance or the Code of Practice for Private Hospitals and take actions if necessary.\n\nThe department called on all private healthcare facilities to enhance their information security to protect patients' privacy.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T13:40:50.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883298-20261229.htm"
+    },
     {
       "id": "7918fc9e0dd738a0",
       "title": "Evening News on TV32 - Dec 29",
@@ -676,17 +687,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883118-20261228.htm"
-    },
-    {
-      "id": "0f0ead3d71f86300",
-      "title": "Mainland man held over 80 live birds found in luggage",
-      "excerpt": "Customs have seized 80 suspected illegally imported live birds at Lo Wu that have an estimated market value of about…",
-      "fullText": "Customs have seized 80 suspected illegally imported live birds at Lo Wu that have an estimated market value of about HK$12,000.\n\nThey were found in the luggage of a 31-year-old mainland man who had been stopped by officers on Sunday.\n\nHe was arrested, and the case was handed over to the Agriculture, Fisheries and Conservation Department for follow-up investigations.\n\nUnder the Public Health (Animals and Birds) Regulations, it is an offence to import any bird unless it is accompanied by a valid health certificate.\n\nUpon conviction, an offender can be fined up to HK$25,000.\n\nThe Customs and Excise Department has called on the public to report any suspected illegal import of live birds.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T07:25:24.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883101-20261228.htm"
     },
     {
       "id": "d30627b07df67a30",
