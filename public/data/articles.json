@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T04:00:33.845Z",
-  "checkedAt": "2026-12-30T04:00:33.845Z",
+  "generatedAt": "2026-12-30T04:15:26.594Z",
+  "checkedAt": "2026-12-30T04:15:26.594Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -50,7 +50,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "news-gov-hk-top",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 9
+      "articleCount": 10
     },
     {
       "id": "rfa-english",
@@ -95,10 +95,21 @@
   ],
   "articles": [
     {
+      "id": "9e46fb54cb1d7141",
+      "title": "Spanish tennis star Bucsa joins HK talent scheme",
+      "excerpt": "Tennis player Cristina Bucsa has become the latest athlete to settle in Hong Kong under one of the city’s talent…",
+      "fullText": "Tennis player Cristina Bucsa has become the latest athlete to settle in Hong Kong under one of the city’s talent schemes.\n\nThe Spanish player was admitted through the Quality Migrant Admission Scheme, following in the footsteps of snooker stars Ronnie O’Sullivan and Judd Trump and former NBA player Stephon Marbury.\n\nIn a video posted on the Immigration Department’s social media account on Wednesday, Bucsa said she has fallen in love with the city.\n\n\"The people here welcome me with open arms, making me feel warm and special. The city has such a great culture, and now I’ve decided to be a part of it,\" she said.\n\nThe Immigration Department said it'll continue to welcome highly skilled and passionate people from various sectors to Hong Kong.\n\nMoldova-born Bucsa is currently ranked 11th in the world in women’s doubles and 47th in women’s singles.\n\nHer career highlights include winning bronze in women’s doubles at the Paris Olympics with Sara Sorribes Tormo and finishing as runner-up in women’s singles at the 2025 Hong Kong Tennis Open.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T03:58:15.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883370-20261230.htm"
+    },
+    {
       "id": "617cb60e8d1ccd62",
       "title": "HK and Myanmar have strong economic ties: CS",
       "excerpt": "Chief Secretary Eric Chan on Wednesday said Hong Kong and Myanmar had strong economic ties and hoped to deepen the…",
-      "fullText": "Chief Secretary Eric Chan on Wednesday said Hong Kong and Myanmar had strong economic ties and hoped to deepen the city's connections with Myanmar.\n\n\"Bilateral trade in goods between Hong Kong and Myanmar reached about US$293.4 million last year, up more than 22 percent, year-on-year.\" Chan said.\n\nThe remarks came in a speech at the first Myanmar-Hong Kong Special Administrative Region Business Dialogue, where he welcomed Myanmar President Min Aung Hlaing in his first official visit to Hong Kong.\n\nChan thanked Myanmar for its support of Hong Kong's accession to RCEP, the Regional Comprehensive Economic Partnership, and believed the move would strengthen trade and broader ties between the SAR and the Southeast Asian nation.\n\nThere is more room for collaboration, he said, as Hong Kong's \"super connector\" role is supported by the National 15th Five-Year Plan among other national strategies, and he extended his invitation to Myanmar enterprises to enter the mainland market via Hong Kong.\n\nChan said Hong Kong would continue to foster a business-friendly environment to support and work with Myanmar.\n\nEdited by Tony Sabine",
+      "fullText": "Chief Secretary Eric Chan on Wednesday said Hong Kong and Myanmar had strong economic ties and hoped to deepen the city's connections with Myanmar.\n\n\"Bilateral trade in goods between Hong Kong and Myanmar reached about US$293.4 million last year, up more than 22 percent, year-on-year,\" Chan said.\n\nThe remarks came in a speech at the first Myanmar-Hong Kong Special Administrative Region Business Dialogue, where he welcomed Myanmar President Min Aung Hlaing in his first official visit to Hong Kong.\n\nChan thanked Myanmar for its support of Hong Kong's accession to RCEP, the Regional Comprehensive Economic Partnership, and believed the move would strengthen trade and broader ties between the SAR and the Southeast Asian nation.\n\nThere is more room for collaboration, he said, as Hong Kong's \"super connector\" role is supported by the National 15th Five-Year Plan among other national strategies, and he extended his invitation to Myanmar enterprises to enter the mainland market via Hong Kong.\n\nChan said Hong Kong would continue to foster a business-friendly environment to support and work with Myanmar.\n\nEdited by Tony Sabine",
       "imageUrl": null,
       "publishedAt": "2026-12-30T03:50:06.000Z",
       "source": "RTHK English — Local",
@@ -832,17 +843,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883124-20261228.htm"
     },
     {
-      "id": "27d13b443310a9ba",
-      "title": "HK ready for New Year's Eve border surge: CS",
-      "excerpt": "Hong Kong will beef up cross-border arrangements to handle an expected travel surge for New Year's Eve, Chief Secretary Eric…",
-      "fullText": "Hong Kong will beef up cross-border arrangements to handle an expected travel surge for New Year's Eve, Chief Secretary Eric Chan said on Monday, after smooth Christmas holiday immigration operations.\n\nIn a social media post, Chan noted there were reports of heavy return traffic to Hong Kong through the Hong Kong-Zhuhai-Macao Bridge (HZMB) Zhuhai port from noon on Sunday, which marked the end of the city's three-day Christmas holiday break.\n\nIn response, authorities had opened all inspection counters, channels and vehicle lanes on the Hong Kong side in advance.\n\nHe said the measures kept waiting times manageable, with private cars waiting less than 20 minutes during the evening peak period, and under 10 minutes during other times.\n\nTotal visitor arrivals topped 540,000 during the three-day Christmas holiday, up 20 percent from the same period last year, Chan said.\n\nAround 385,000 were from the mainland and 156,000 from other countries and regions.\n\nHe highlighted that non-mainland arrivals on Boxing Day reached a single-day high for the year.\n\nTourism-related sectors also performed strongly, he said, citing citywide hotel occupancy had averaged 90 percent during the holiday, with some hotels in key tourist districts exceeding that level.\n\nChan also said the catering sector reported brisk business, with December revenue estimated to rise by about 10 percent year on year.\n\nLooking ahead, the chief secretary said the Immigration Department expects a large influx of visitors on New Year’s Eve.\n\nWith countdown events also taking place, border control points are likely to be extremely busy from the evening through the early morning.\n\nTo manage the surge, the HZMB Hong Kong port and Huanggang port will maintain 24-hour operations.\n\nShenzhen Bay port will operate overnight, while Lo Wu port will extend its hours until 3am on New Year’s Day.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T08:38:48.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883125-20261228.htm"
-    },
-    {
       "id": "26e0d02cc1f6a3a4",
       "title": "HK Port auto clearance to speed up HZMB crossings",
       "excerpt": "The Immigration Department will launch a pilot automated immigration clearance scheme at the Hong Kong Port of the Hong Kong-Zhuhai-Macao…",
@@ -1558,17 +1558,6 @@
       "link": "https://www.foxnews.com/tech/how-turn-holiday-photos-movie-minutes"
     },
     {
-      "id": "ec931ec6ac5136e1",
-      "title": "Panthers, Jaguars clinch NFL playoff berths with wins",
-      "excerpt": "The Carolina Panthers and Jacksonville Jaguars clinched NFL playoff berths with impressive victories on Sunday while the New York Giants…",
-      "fullText": "The Carolina Panthers and Jacksonville Jaguars clinched NFL playoff berths with impressive victories on Sunday while the New York Giants boosted their divisional lead with a fightback triumph.\n\nCarolina's Bryce Young completed 23-of-31 passes for 340 yards and four touchdowns and Chuba Hubbard ran for 100 yards and two touchdowns to power the Panthers (8-6) over visiting Cincinnati 45-20.\n\nYoung became the first quarterback in Carolina history with four TD passes in consecutive games.\n\n\"It's all of us. I rely on my teammates and my coaching staff, the work they put in during the week,\" Young said.\n\n\"It's fun to win this. I'm super grateful to be part of the team. So proud of the team, a real team win.\"\n\nThe Panthers also needed a loss by Tampa Bay to clinch the NFC South division crown and New Orleans made that happen, the Saints rolling on the road 32-20 aided by five Buccaneers turnovers.\n\nAudric Estime ran for 57 yards and two touchdowns, Travis Etienne ran for a touchdown and Spencer Rattler threw for one as the Saints (4-10) snapped a five-game losing streak and the Bucs fell to 5-9.\n\nJacksonville quarterback Trevor Lawrence was sidelined by a concussion but the Jaguars managed a 16-10 victory at Houston to clinch the AFC South division crown.\n\nCam Little kicked three field goals, Bhayshul Tuten scored on a four-yard run and the Jacksonville defenders forced three turnovers to spark the Jaguars (10-4).\n\nConference leaders San Francisco (13-1) and Buffalo (12-2) had already clinched playoff berths.\n\nGreen Bay's Jordan Love threw for 215 yards and two touchdowns and ran for another score in a 28-7 Packers home victory over Miami, stretching the Dolphins' losing skid to eight games and preventing Chicago from clinching a playoff berth.\n\nThe Giants (8-5-1) rallied to beat visiting Cleveland 21-13 and stretch their NFC East lead.\n\nCam Skattebo and Tyrone Tracy each ran for touchdowns and JJ McCarthy threw for another to secure the victory while the Browns (8-6) stayed one game behind AFC North leader Cincinnati.\n\nAtlanta's Andy Dalton threw three touchdown passes, the last to Zachariah Branch with 25 seconds remaining, and flipped a game-winning two-point conversion to Chris Blair to give the Falcons a 22-21 triumph at Washington.\n\nThe Falcons snapped a six-game losing streak and dropped the Commanders two games behind the Giants in the NFC East.\n\nTyler Loop's 43-yard field goal with 15 seconds remaining in the fourth quarter lifted Baltimore level with Pittsburgh at 13-13 and a scoreless over-time left the teams deadlocked in a tie.\n\nThe Steelers (8-5-1) stayed a half-game behind Cincinnati while Baltimore (4-9-1) had a winless streak extended to nine games.\n\nCam Ward threw for 249 yards and two touchdowns to lead Tennessee over visiting Indianapolis 20-14. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T23:52:07.000Z",
-      "source": "RTHK English — Sport",
-      "sourceFeed": "rthk-sport",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1882272-20261221.htm"
-    },
-    {
       "id": "6f2d619f76170a2a",
       "title": "New robot could deliver your dinner without delivery fees",
       "excerpt": "HYPRLABS' Roobot! delivery robot travels up to 25 mph, climbs curbs into restaurants, and could cut delivery costs to roughly…",
@@ -1743,6 +1732,17 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_172903_839.html"
+    },
+    {
+      "id": "c6d7375f097992af",
+      "title": "‘Study in HK’ drive eyes top talent",
+      "excerpt": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to…",
+      "fullText": "Secretary for Education Choi Yuk-lin today officiated at the “Study in Hong Kong” Reception, outlining the Government’s latest strategy to develop the city into an international education hub.\n\n“Apart from advancing the development of the Northern Metropolis University Town to create fresh space for international academic and research collaboration, we are adopting a multipronged approach in building the city as a magnet for international talent of high calibre by stepping up both the scale and reach of our ‘Study in Hong Kong’ initiatives,” Ms Choi said at the event.\n\nHeld ahead of the Yidan Prize Awards Ceremony on the same day, the reception preceded an event that has celebrated leading contributors to educational research and development since its inception. Ms Choi said hosting the ceremony in Hong Kong caps a year of major international education gatherings that have drawn global attention and strengthened the city’s voice in international education dialogue.\n\nShe highlighted that under the Chief Executive’s 2026 Policy Address, the annual quota for the Belt & Road Scholarship will increase to 200 places to attract more outstanding talent to Hong Kong. Ms Choi said expanding the quota will open the city’s doors to even more top students, ensuring they can thrive in an open, diverse and supportive environment.\n\nShe added that the Government is tapping into the scholarship’s growing global alumni network so graduates returning home can serve as lifelong ambassadors, encouraging peers to study or conduct research in Hong Kong.\n\nThe reception also featured a panel discussion in which Belt & Road Scholarship Student Ambassadors shared their experiences of studying in the city.\n\nSince its launch in the 2016-17 academic year, the scholarship has supported more than 980 students from 58 Belt & Road countries and regions up to the 2026-27 academic year. All awardees receive full tuition coverage for full-time, publicly funded university studies in Hong Kong.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119/images/20261205220955013.jpeg",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261205/20261205_193449_119.html"
     }
   ]
 }
