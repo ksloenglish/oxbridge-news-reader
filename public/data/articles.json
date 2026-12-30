@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T11:00:30.956Z",
-  "checkedAt": "2026-12-30T12:30:24.109Z",
+  "generatedAt": "2026-12-30T12:45:19.834Z",
+  "checkedAt": "2026-12-30T12:45:19.834Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "rthk-finance",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 7
+      "articleCount": 6
     },
     {
       "id": "rfa-english",
@@ -95,10 +95,21 @@
   ],
   "articles": [
     {
+      "id": "64e52754f0ed6e5a",
+      "title": "Evening News on TV32 - Dec 30",
+      "excerpt": "Top stories for Wednesday, Dec 30, 2026 - Sources say a Japanese student has been arrested in connection with a…",
+      "fullText": "Top stories for Wednesday, Dec 30, 2026\n\n- Sources say a Japanese student has been arrested in connection with a security alert at Kowloon Tong MTR station.\n\n- Spanish tennis player Cristina Bucsa settles in Hong Kong under a talent scheme.\n\n- A new operator will take over the Kai Tak Cruise Terminal from mid-2028.",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T12:35:59.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883422-20261230.htm"
+    },
+    {
       "id": "d4426a640b864bce",
       "title": "Taxi driver condemned over rough handling of suitcases",
       "excerpt": "A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers’ suitcases…",
-      "fullText": "A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers’ suitcases onto the ground at the Hong Kong International Airport.\n\nThe video, which began circulating online since Tuesday, was filmed at the airport's departure drop-off area.\n\nThe two taxi passengers watched on as the driver removed suitcases from the trunk and slammed them to the ground. An airport staff member then approached the vehicle, but the cabbie drove away from the scene.\n\nReeve Kwan, co-founder of Amigo, one of five taxi fleet licence holders in Hong Kong, said that the driver only joined a few months ago after undergoing training.\n\nHe told RTHK that his company will not tolerate any behaviour that jeopardises passengers' safety or service quality. It is trying to reach out to the passengers for to apologise and follow up.\n\nKwan said the company has since stepped up driver training.\n\n\"In particular on handling passengers and service quality, we hope that they will know better how to respond to different unexpected incidents in the coming training classes,\" he said.\n\n\"We have again reminded them if they have any arguments with passengers or do not know how to handle the situation, they should call our customer service team right away so we can help the drivers to mediate.\"\n\nHe believes the incident is an isolated case, as many of the fleet's 1,000 or so drivers have been praised by passengers for their service quality.\n\nThe Transport Department said it has instructed the fleet operator to follow up on the incident and submit a written report, adding that the driver's behavior was unacceptable.\n\nIt has also ordered the operator to step up training for drivers.\n\nEdited by Raymond Yeung",
+      "fullText": "A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers’ suitcases onto the ground at the Hong Kong International Airport.\n\nThe video, which began circulating online since Tuesday, was filmed at the airport's departure drop-off area.\n\nThe two taxi passengers watched on as the driver removed suitcases from the trunk and slammed them to the ground. An airport staff member then approached the vehicle, but the cabbie drove away from the scene.\n\nReeve Kwan, co-founder of Amigo, one of five taxi fleet licence holders in Hong Kong, said that the driver only joined a few months ago and had received basic training.\n\nHe told RTHK that his company will not tolerate any behaviour that jeopardises passengers' safety or service quality. It is trying to reach out to the passengers for to apologise and follow up.\n\nKwan said the company has since stepped up driver training.\n\n\"In particular on handling passengers and service quality, we hope that they will know better how to respond to different unexpected incidents in the coming training classes,\" he said.\n\n\"We have again reminded them if they have any arguments with passengers or do not know how to handle the situation, they should call our customer service team right away so we can help the drivers to mediate.\"\n\nHe believes the incident is an isolated case, as many of the fleet's 1,000 or so drivers have been praised by passengers for their service quality.\n\nThe Transport Department said it has instructed the fleet operator to follow up on the incident and submit a written report, adding that the driver's behavior was unacceptable.\n\nIt has also ordered the operator to step up training for drivers.\n\nEdited by Raymond Yeung",
       "imageUrl": null,
       "publishedAt": "2026-12-30T10:44:35.000Z",
       "source": "RTHK English — Local",
@@ -662,8 +673,8 @@
       "fullText": "Standard Chartered said on Tuesday it had restored online and mobile banking services across impacted markets on Monday night after technical difficulties disrupted access to its digital services in Hong Kong, other parts of Asia as well as Africa.\n\nThe London-based lender said its investigations so far had found the issue was not cybersecurity-related.\n\n\"Protecting our clients and maintaining the resilience of our banking services remain our priorities,\" the bank said in an emailed statement, adding that it apologised for the inconvenience caused and thanked clients for their patience.\n\nThe outage was the lender's second disruption to online and mobile banking services this month.\n\nCyber incidents and precautionary service curbs have disrupted parts of Asia's financial sector during the year-end holiday period, raising concerns over digital banking resilience and fraud.\n\nOn Monday, Standard Chartered had said on its Malaysia Facebook page that it was experiencing service disruptions, with online and mobile banking unavailable.\n\nIn Hong Kong, the bank said several affected banking services had been restored after technical issues disrupted access to some online and mobile banking services earlier in the day.\n\nThe lender also said on its Singapore Facebook page that digital banking services had been restored across all channels in the Southeast Asian market, while confirming on X that online and mobile banking services had also resumed in Kenya.\n\nSingapore's central bank, the Monetary Authority of Singapore (MAS), said Standard Chartered Bank (Singapore) Ltd, or SCBSL, informed it on the afternoon of Monday of a disruption to its digital banking services.\n\nThe authority noted that the bank had said the disruption was not cybersecurity-related and was unrelated to incidents the lender experienced in early December. The affected services have been restored, it added.\n\n\"MAS is engaging SCBSL closely to establish the root causes and facts surrounding the service disruptions and the actions taken by the bank,\" an MAS spokesperson said.\n\nThe bank temporarily suspended online and mobile banking services across several markets in Asia and Africa this month as a precaution while introducing additional security measures. (Reuters)\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-29T05:20:22.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883239-20261229.htm"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/laos/2026/12/15/laos-largest-ever-mass-scammer-arrest/"
-    },
-    {
-      "id": "0b3662561a2e1bf9",
-      "title": "Delegates visit Sham Shui Po facility",
-      "excerpt": "Two members of the central authorities’ publicity delegation visited the Sham Shui Po East Community Living Room (CLR) today. CPC…",
-      "fullText": "Two members of the central authorities’ publicity delegation visited the Sham Shui Po East Community Living Room (CLR) today.\n\nCPC Central Committee Party School (National Academy of Governance) Executive Vice-President Xie Chuntao and Chinese Academy of Engineering President Zhang Yuzhuo are in Hong Kong this week. Yesterday, they spoke at a seminar in the city on the spirit of the Fifth Plenary Session of the 20th CPC Central Committee.\n\nThey were accompanied on their visit to the CLR by Secretary for Labour & Welfare Chris Sun and Acting Secretary for Constitutional & Mainland Affairs Clement Woo. Director of the Liaison Office of the Central People’s Government in the Hong Kong Special Administrative Region Zhang Yong was also present.\n\nUpon arrival, the two members were briefed by Mr Sun on the policy intention of establishing CLRs.\n\nLaunched in 2023, the “Pilot Programme on Community Living Room” is one of the current-term Government’s key targeted poverty alleviation initiatives. Since its implementation, it has garnered positive feedback from users and received strong support from various sectors of the community.\n\nThe number of CLRs now stands at 19, with these serving about 10,000 subdivided-unit (SDU) households and recording over 2.6 million individual attendances to date. A further CLR will open before the end of this year.\n\nFollowing Mr Sun’s introduction, the operator of the Sham Shui Po East CLR, operated by Pok Oi Hospital, led the members of the publicity delegation on a tour of the facilities, including the shared living room, kitchen, and study room for students, as well as the self-service laundry room and shower rooms.\n\nThe Sham Shui Po East CLR was officially opened in June 2025 and was expected to serve not fewer than 500 SDU households and record about 80,000 attendances per year.\n\nAs of the end of August this year, the CLR had served over 650 SDU households and recorded 207,000 attendances.\n\nIn addition to the facilities, the CLR also arranges Pok Oi Chinese medicine, dental and elderly support services. Pok Oi volunteer teams provide various services.\n\nDuring their visit the publicity delegation members conducted in-depth exchanges with the CLR operator and members.\n\nMr Sun expressed his gratitude to Mr Xie and Mr Zhang for their care and concern for livelihood matters in Hong Kong.\n\nHe added that the Hong Kong SAR Government will in the coming year continue to establish CLRs in districts in need through tripartite collaboration involving the Government, the business sector and the community.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_212040_487/images/20261215222856296.jpg",
-      "publishedAt": "2026-12-14T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_212040_487.html"
     }
   ]
 }
