@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T07:00:28.973Z",
-  "checkedAt": "2026-12-30T08:00:35.849Z",
+  "generatedAt": "2026-12-30T08:15:20.045Z",
+  "checkedAt": "2026-12-30T08:15:20.045Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "8b664380e52ba625",
+      "title": "Eight arrested over alcohol thefts",
+      "excerpt": "Police on Wednesday said they had arrested eight people belonging to a syndicate linked to a series of recent shop…",
+      "fullText": "Police on Wednesday said they had arrested eight people belonging to a syndicate linked to a series of recent shop thefts.\n\nOfficers said the syndicate was involved in at least nine shoplifting incidents targeting supermarkets across the territory.\n\nPolice said they stole 85 items of expensive alcoholic beverages worth around HK$40,000.\n\nSenior Inspector Choi Kin-wai of the New Territories South Regional Crime Unit explained how the arrests were made.\n\n\"Following in-depth investigation and analysis, we successfully identified various syndicate members. When three of them attempted to steal from a supermarket in Kwai Chung on Tuesday, officers arrested them at the scene and retrieved five stolen alcoholic beverages worth HK$2,000,\" he said.\n\n“At the same time, we carried out an arrest operation in Tsuen Wan and Kwai Chung, apprehending five other syndicate members.”\n\nDuring the operation, officers also seized equipment used to consume methamphetamine from one of the suspects' hotel rooms.\n\nFive men and three women, aged 23 to 65, have been detained on suspicion of offences such as theft, conspiracy to steal, and going equipped for stealing.\n\nPolice believe the syndicate planned to resell the stolen drinks for profit over the Christmas and New Year holidays, when demand for alcohol peaks.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T07:53:22.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883393-20261230.htm"
+    },
     {
       "id": "4200cc20a0f823a6",
       "title": "10-year lease of Kai Tak Cruise Terminal awarded",
@@ -830,17 +841,6 @@
       "source": "RTHK English — Sport",
       "sourceFeed": "rthk-sport",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883169-20261228.htm"
-    },
-    {
-      "id": "8a00058f00f3246e",
-      "title": "Worker dies after retaining wall collapse in Sha Tin",
-      "excerpt": "Police said a worker in his 40s died on Monday after a retaining wall collapsed in Sha Tin. Officers received…",
-      "fullText": "Police said a worker in his 40s died on Monday after a retaining wall collapsed in Sha Tin.\n\nOfficers received reports of a landslide at Fu Yung Pei village on Fei Ngo Shan Road at around 5pm.\n\nFive workers were carrying out retaining wall works when it collapsed.\n\nThe victim was trapped beneath falling mud and rocks.\n\nHe was certified dead at the scene.\n\nThe Labour Department said it immediately sent staff to the site and is investigating the cause of the incident.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T13:33:22.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883162-20261228.htm"
     },
     {
       "id": "5ba35841aeea6806",
