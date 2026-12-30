@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T05:30:25.240Z",
-  "checkedAt": "2026-12-30T05:30:25.240Z",
+  "generatedAt": "2026-12-30T05:45:19.476Z",
+  "checkedAt": "2026-12-30T05:45:19.476Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "4200cc20a0f823a6",
+      "title": "10-year lease of Kai Tak Cruise Terminal awarded",
+      "excerpt": "The government has granted Hong Kong Cruise Terminal Management Company Limited (HKCTMCL) a 10-year lease to operate Kai Tak Cruise…",
+      "fullText": "The government has granted Hong Kong Cruise Terminal Management Company Limited (HKCTMCL) a 10-year lease to operate Kai Tak Cruise Terminal according to the Culture, Sports and Tourism Bureau.\n\nThe lease will start on June 1, 2028 and could be extended for another five years subject to performance, the bureau said on Wednesday.\n\nHKCTMCL was formed in a joint venture between local maritime services provider Wallem Group and Global Ports Holding, the world's largest cruise terminal operator.\n\nThe move follows the evaluation of two submitted tenders under a two-envelope assessment, which weighted non-price proposals at 70 percent and price proposals at 30 percent.\n\nHKCTMCL attained the higher score in both categories combined, the bureau said.\n\nThe contract requires the operator to meet four key annual performance indicators including 140 ship calls, 20 non-cruise-related events, 25,000 visitors brought in by non-cruise-related events as well as achieve a 90 percent commercial occupancy rate.\n\nFactoring in the time needed for the new terminal operator to adjust and adapt to its operations, a compensation clause would be required if the annual KPIs are not met starting from the third year of the lease, the bureau said.\n\nThe operator will pay rent of about HK$417,000 per month as well as a turnover rent worth eight percent of its annual gross revenue to the government.\n\n\"We look forward to working hand in hand with HKCTMCL and the cruise industry to provide quality services to visiting cruise passengers and attract more cruise ships to deploy to and home port in Hong Kong, with a view to fully achieving the target of consolidating Hong Kong's position as Asia's hub for international cruises as set out in Hong Kong's first five-year plan,\" a bureau spokesman said.\n\nWorldwide Cruise Terminals — a consortium formed between Shun Tak, Worldwide Flight Services, and Royal Caribbean Cruises — currently manages the Kai Tak facility and its tenancy agreement will expire on May 31, 2028.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T05:22:45.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883384-20261230.htm"
+    },
     {
       "id": "e7550ee7ba747df2",
       "title": "Suspicious luggage at Kowloon Tong MTR; EOD called",
@@ -819,17 +830,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/returning-gift-one-wrong-call-could-cost-thousands"
-    },
-    {
-      "id": "27cde0d67e026e6b",
-      "title": "Evening News on TV32 - Dec 28",
-      "excerpt": "Top stories for Monday, Dec 28, 2026 - The US launches strikes against Cuba and warns the country not to…",
-      "fullText": "Top stories for Monday, Dec 28, 2026\n\n- The US launches strikes against Cuba and warns the country not to retaliate.\n\n- Talent visas for Hong Kong and Macao trips now cover residents across the mainland.\n\n- A new automated immigration system is to be trialled on the Hong Kong-Zhuhai-Macao Bridge.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T12:33:46.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883163-20261228.htm"
     },
     {
       "id": "5b3b3c7bbdb6cb7e",
