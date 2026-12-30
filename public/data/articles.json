@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T10:00:30.932Z",
-  "checkedAt": "2026-12-30T10:00:30.932Z",
+  "generatedAt": "2026-12-30T10:15:21.160Z",
+  "checkedAt": "2026-12-30T10:15:21.160Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -434,6 +434,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261230/20261230_104617_869.html"
+    },
+    {
+      "id": "795f308ddfe55d53",
+      "title": "CE meets President of Myanmar",
+      "excerpt": "Chief Executive John Lee today met Min Aung Hlaing at Government House on the second day of the Myanmar President's…",
+      "fullText": "Chief Executive John Lee today met Min Aung Hlaing at Government House on the second day of the Myanmar President's two-day visit to Hong Kong.\n\nThe Myanmar leader and his delegation attended a business conference in the city earlier today.\n\nMr Lee remarked that the Association of Southeast Asian Nations (ASEAN), of which Myanmar is a member state, is Hong Kong's second-largest trading partner, adding that the city attaches great importance to economic and trade co-operation with ASEAN countries.\n\nHe also mentioned that the Hong Kong Special Administrative Region Government demonstrated international humanitarianism last year when it deployed a search and rescue team to earthquake-stricken areas of Myanmar following its request for assistance.\n\nNoting that Myanmar enacted an Anti-Online Scam Law this year to combat online fraud and related cybercrimes, Mr Lee said Hong Kong and Myanmar could strengthen enforcement co-operation against cross-boundary scams.\n\nMr Lee added that in implementing its First Five-Year Plan, the Hong Kong SAR is seeking to pursue high-quality economic development and enhanced social well-being, while integrating into and serving China's overall development, advancing the development of the Guangdong-Hong Kong-Macao Greater Bay Area, and giving full play to its role as a functional platform Belt & Road development.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261230/20261230_160941_055/images/20261230172243878.jpg",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261230/20261230_160941_055.html"
     },
     {
       "id": "81c5a869fa9c30b9",
@@ -1061,17 +1072,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_162053_026.html"
-    },
-    {
-      "id": "3019c0c80c02ac89",
-      "title": "Fatal slope collapse works probed",
-      "excerpt": "The Buildings Department (BD) said it is investigating the unauthorised works linked to the fatal collapse of a private slope…",
-      "fullText": "The Buildings Department (BD) said it is investigating the unauthorised works linked to the fatal collapse of a private slope at Fu Yung Pei Village, Fei Ngo Shan today.\n\nThe BD expressed deep concern over the incident, which resulted in the death of a worker.\n\nUpon notification by the Fire Services Department and Police, the BD, along with the Geotechnical Engineering Office (GEO), immediately deployed staff to the site.\n\nThey found that an approximately eight-metre-high slope had collapsed.\n\nActing on the GEO’s assessment that the slope was dangerous, Police evacuated the residents of two nearby village houses and cordoned off the affected area.\n\nThe BD's preliminary investigation revealed that works were being carried out on the slope at the time of the incident without prior approval or consent from the BD under the Buildings Ordinance.\n\nThe BD will conduct a thorough investigation into the causes of the incident, including determining who ordered and arranged for the unauthorised works.\n\nIt added that it will take serious action against any breaches of the ordinance, including initiating prosecutions against offenders.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_224656_969/images/20261228232145103.jpg",
-      "publishedAt": "2026-12-27T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261228/20261228_224656_969.html"
     },
     {
       "id": "66127c9ccde6be2a",
