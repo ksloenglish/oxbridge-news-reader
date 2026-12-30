@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-30T15:30:25.860Z",
-  "checkedAt": "2026-12-30T15:35:31.823Z",
+  "checkedAt": "2026-12-30T15:45:39.970Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -58,8 +58,8 @@
       "url": "https://www.news.gov.hk/en/common/html/topstories.rss.xml",
       "category": "hk",
       "enabled": true,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "response was not RSS or Atom",
       "articleCount": 15
     },
     {
@@ -68,8 +68,8 @@
       "url": "https://www.news.gov.hk/en/categories/school_work/html/articlelist.rss.xml",
       "category": "hk",
       "enabled": true,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "response was not RSS or Atom",
       "articleCount": 6
     },
     {
