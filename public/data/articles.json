@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T09:15:21.552Z",
-  "checkedAt": "2026-12-30T09:48:06.757Z",
+  "generatedAt": "2026-12-30T10:00:30.932Z",
+  "checkedAt": "2026-12-30T10:00:30.932Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 18
+      "articleCount": 19
     },
     {
       "id": "rthk-world",
@@ -40,7 +40,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 12
+      "articleCount": 13
     },
     {
       "id": "rthk-sport",
@@ -70,7 +70,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 9
+      "articleCount": 7
     },
     {
       "id": "rfa-english",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "b84745118590588e",
+      "title": "HK, Italy seal working holiday deal",
+      "excerpt": "Hong Kong residents can soon stay in Italy for up to 12 months as part of the latest extension to…",
+      "fullText": "Hong Kong residents can soon stay in Italy for up to 12 months as part of the latest extension to the city's working holiday scheme.\n\nApplications for the Hong Kong-Italy Working Holiday Scheme will open on January 1, with an annual quota of 500 places each way, according to the Labour Department.\n\nUnder the programme, people aged 18 to 30 can stay in the host economy for up to 12 months, with the option to work for no more than six months and take short-term courses for up to half a year.\n\nSince 2001, Hong Kong has launched working holiday schemes with more than a dozen partners, including Australia, Germany and the UK.\n\nThe Labour Department said the scheme allows Hong Kong youngsters to broaden their horizons through experiencing different cultures first hand.\n\nEdited by Edmond Fong",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T09:32:49.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883417-20261230.htm"
+    },
+    {
+      "id": "9aa48ea78ad3e455",
+      "title": "Student arrested over Kowloon Tong MTR scare",
+      "excerpt": "Police have arrested a 28-year-old Japanese student after suspicious luggage found on the concourse at Kowloon Tong MTR Station on…",
+      "fullText": "Police have arrested a 28-year-old Japanese student after suspicious luggage found on the concourse at Kowloon Tong MTR Station on Wednesday morning triggered a security alert, sources said.\n\nAt around 10am, a passenger reported unidentified baggage near the lift at one of the station exits.\n\nThe Explosive Ordnance Disposal Bureau was called to the scene.\n\nThe MTR temporarily closed exits A1, A2 and E, which reopened shortly after 1pm.\n\nThe baggage was later found to contain two large lithium batteries, it is understood.\n\nAfter reviewing CCTV footage, police determined that a man had placed the baggage at the scene earlier.\n\nHe was subsequently arrested in Sham Shui Po on suspicion of a bomb hoax.\n\nSources said the arrested man had also been apprehended in October this year for using an electric mobility device, and the lithium batteries involved are suspected to be batteries for such a device.\n\nEdited by Tony Sabine",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T09:30:59.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883414-20261230.htm"
+    },
     {
       "id": "511030a22d36b3b1",
       "title": "'HK and Myanmar can cooperate more in fighting fraud'",
@@ -640,8 +662,8 @@
       "fullText": "Hong Kong’s private residential property prices fell for a second straight month in November, government data showed on Tuesday, while rents continued to climb to record highs.\n\nThe Rating and Valuation Department’s private residential price index fell to 315.9 last month, down more than 0.7 percent from October.\n\nDespite the monthly decline, prices were nearly 5.8 percent higher than a year earlier and have gained 5.4 percent over the first 11 months of the year.\n\nSmall and medium-sized units led the monthly softening, with prices down nearly 0.8 percent from October, while large-unit prices edged down about 0.2 percent.\n\nOn an annual basis, small and medium-sized units rose 5.6 percent and large units rose 7.9 percent.\n\nTheir cumulative gains over the first 11 months were 5.3 percent and 7.6 percent, respectively.\n\nRents, by contrast, remained on an upward trajectory.\n\nThe rental index reached 213.8 in November – a record high and its 13th consecutive monthly increase.\n\nIt was up 0.09 percent from October and nearly 6.7 percent from a year earlier, bringing its cumulative gain for the first 11 months to 6.6 percent.\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-29T04:36:53.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Finance",
+      "sourceFeed": "rthk-finance",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883229-20261229.htm"
     },
     {
@@ -651,8 +673,8 @@
       "fullText": "A motorists’ group on Tuesday hailed the pilot automated immigration clearance scheme at the Hong Kong Port of the Hong Kong-Zhuhai-Macao Bridge, but said more has to be done to offer commuters a better experience.\n\nUnder the pilot scheme which combines artificial intelligence and facial recognition technology starting on January 4, eligible cross-boundary passengers do not need to leave their cars or present documents when undergoing customs clearance.\n\nWhile the clearance process takes an average of two minutes per vehicle under the current manual in-vehicle checks, the new arrangement will significantly slash the time needed to about 20 seconds.\n\nRingo Lee, honourary life president of the Hong Kong, China Automobile Association told RTHK that the Immigration Department should also offer manual checks as a backup to ensure smooth operations.\n\n“In case of any issue or malfunction, drivers could still be told to move forward, but they have to keep to the left, and there has to be some temporary manual immigration clearance channels,” he said.\n\n“This way, vehicles queuing behind do not have to reverse.”\n\nHe noted that each car owner can invite up to 19 passengers to register, but said there should be a larger quota.\n\nMore dedicated lanes should also be set up, instead of relying on just one during the scheme's first phase, Lee added.\n\nLawmaker Ben Chan, for his part, said on the same show that the scheme will significantly improve clearance efficiency.\n\nAs the arrangement now only covers eligible cross-boundary vehicles that have no more than five seats, he hopes it can also cover seven-seaters as soon as possible.\n\nThe department said earlier that it will monitor the scheme, and it expects to cover eligible vehicles with up to eight seats by the first quarter of 2027.\n\nEdited by Aaron Tam",
       "imageUrl": null,
       "publishedAt": "2026-12-29T04:23:11.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883227-20261229.htm"
     },
     {
@@ -1721,28 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261214/20261214_111042_983.html"
-    },
-    {
-      "id": "61e5e7f4be885bcc",
-      "title": "AI tele-rehab aids seniors at home",
-      "excerpt": "A local medical technology startup is using artificial intelligence (AI) to transform home rehabilitation, allowing patients with joint and muscle…",
-      "fullText": "A local medical technology startup is using artificial intelligence (AI) to transform home rehabilitation, allowing patients with joint and muscle pain to do their physiotherapy anytime, anywhere. Its tele-rehabilitation solution, powered by AI, uses a standard camera to track skeletal alignment and movement.\n\nCo-founder Oscar Wong said the technology captures information on how users move as they exercise, and provides instant feedback.\n\n“At the same time, we also collect critical information and bring it back to the therapist. This allows the therapist to remotely manage how the patients rehab at home.”\n\nFounded in 2023, the firm is backed by government funding and incubated by Hong Kong Science & Technology Parks Corporation, or HKSTP.\n\nIts research and development (R&D) projects are already delivering real-world impact, with North District Hospital and several social welfare organisations adopting the platform to save time and boost rehabilitation outcomes.\n\n“Patients can have a professionally managed rehabilitation journey, while they are taking their exercise prescription at home, in their comfort zone, anytime, anywhere they want,” Mr Wong explained. “We save patients the inconvenience at the same time. We also help save them the cost of transportation.”\n\nHe added that the tele-rehabilitation platform allows therapists to service more patients with fewer resources.\n\nUnlocking value\nAs Hong Kong’s population ages, “silver-tech” has become a top priority for innovation and technology development.\n\nHKSTP is now home to around 80 silvertech companies. Employing more than 600 professionals, they form the city’s largest silver-tech ecosystem.\n\nTo unlock the true value of silvertech products, however, the technology needs to move out of the laboratory and into seniors’ daily lives.\n\nScaling up\nHKSTP Head of Life & Health Technology Vicky Tse said the park’s role is to provide startups with end-to-end support across the full value chain, from R&D and validation to implementation and scale-up.\n\n“Hong Kong has very distinctive advantages of enjoying strong support of the motherland and being closely connected to the world. Many outstanding Mainland and overseas companies hope to use the Science Park as their platform of choice to validate and refine their solutions in Hong Kong before going global.”\n\nThe annual Gerontech & Innovation Expo and Summit will run from December 17 to 20 at the Hong Kong Convention & Exhibition Centre in Wan Chai.\n\nTogether with around 50 park companies, HKSTP will use it to showcase innovative “gerontechnology” solutions that address the challenges of an aging society.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_114229_518/images/20261210170248007.JPG",
-      "publishedAt": "2026-12-12T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_114229_518.html"
-    },
-    {
-      "id": "220e4c54418461f4",
-      "title": "ERB rebrands as Upskill Hong Kong",
-      "excerpt": "The Government published the Employees Retraining (Amendment) Ordinance 2026 in the Gazette today, which will take effect on April 1…",
-      "fullText": "The Government published the Employees Retraining (Amendment) Ordinance 2026 in the Gazette today, which will take effect on April 1, 2027, when the Employees Retraining Board (ERB) will be renamed Upskill Hong Kong.\n\nUpskill Hong Kong will launch an 18-month AI Skills+ Scheme featuring a free online training course for all, focusing on workplace AI applications. Participants who complete the course may enrol in advanced courses for free.\n\nSecretary for Labour & Welfare Chris Sun said Upskill Hong Kong will take on the important role of promoting continuous upskilling for all while extending its mission of serving local grassroots workers.\n\nMr Sun added that the organisation will take the lead as a central platform in continuously identifying gaps in skills and course offerings through market trend research and the development of a skill-based training framework to meet Hong Kong's current and future development needs. It will also guide training bodies in developing and providing industry-recognised skills training.\n\nApart from the name change, the ordinance expands the statutory functions and powers of the ERB upon its upgrade to Upskill Hong Kong, enhances its financial flexibility and composition, streamlines the procedure for appointing training bodies and introduces other technical amendments.\n\nThe labour chief said the Government will continue to fully support Upskill Hong Kong in strengthening local training. Upskill Hong Kong will partner with training bodies, Industry Consultative Networks and enterprises to provide training and career services for the local workforce. It will also support career planning for local workers and develop continuous learning pathways.\n\nMr Sun noted that these efforts will enhance the local workforce’s competitiveness and unlock potential labour supply to meet the manpower needs of Hong Kong's economic development.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_104817_540/images/20261211115131270.jpg",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_104817_540.html"
     }
   ]
 }
