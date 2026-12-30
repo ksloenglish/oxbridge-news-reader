@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T10:15:21.160Z",
-  "checkedAt": "2026-12-30T10:45:18.997Z",
+  "generatedAt": "2026-12-30T11:00:30.956Z",
+  "checkedAt": "2026-12-30T11:00:30.956Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "d4426a640b864bce",
+      "title": "Taxi driver condemned over rough handling of suitcases",
+      "excerpt": "A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers’ suitcases…",
+      "fullText": "A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers’ suitcases onto the ground at the Hong Kong International Airport.\n\nThe video, which began circulating online since Tuesday, was filmed at the airport's departure drop-off area.\n\nThe two taxi passengers watched on as the driver removed suitcases from the trunk and slammed them to the ground. An airport staff member then approached the vehicle, but the cabbie drove away from the scene.\n\nReeve Kwan, co-founder of Amigo, one of five taxi fleet licence holders in Hong Kong, said that the driver only joined a few months ago after undergoing training.\n\nHe told RTHK that his company will not tolerate any behaviour that jeopardises passengers' safety or service quality. It is trying to reach out to the passengers for to apologise and follow up.\n\nKwan said the company has since stepped up driver training.\n\n\"In particular on handling passengers and service quality, we hope that they will know better how to respond to different unexpected incidents in the coming training classes,\" he said.\n\n\"We have again reminded them if they have any arguments with passengers or do not know how to handle the situation, they should call our customer service team right away so we can help the drivers to mediate.\"\n\nHe believes the incident is an isolated case, as many of the fleet's 1,000 or so drivers have been praised by passengers for their service quality.\n\nThe Transport Department said it has instructed the fleet operator to follow up on the incident and submit a written report, adding that the driver's behavior was unacceptable.\n\nIt has also ordered the operator to step up training for drivers.\n\nEdited by Raymond Yeung",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T10:44:35.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883420-20261230.htm"
+    },
     {
       "id": "b84745118590588e",
       "title": "HK, Italy seal working holiday deal",
@@ -403,6 +414,17 @@
       "link": "https://rfa.org/english/korea/2026/12/29/north-korea-nuclear-talks-cuba-strikes-trump/"
     },
     {
+      "id": "07dc424acf1954b1",
+      "title": "Training visa arrangements outlined",
+      "excerpt": "The Government today announced implementation arrangements for the “ Designated Training Programme ” visa category. The new category, which will…",
+      "fullText": "The Government today announced implementation arrangements for the “ Designated Training Programme ” visa category.\n\nThe new category, which will allow non-locals to visit Hong Kong to participate in training courses selected by the Government, was announced in the 2026 Policy Address, with a view to facilitating the city’s development as a regional training hub.\n\nThe move recognises that Hong Kong currently offers many industry-specific training courses that are well-placed to attract participants from elsewhere. Devised by the Security Bureau and the Immigration Department, the Designated Training Programme visa category seeks to support this sector without bringing more outside talent to Hong Kong.\n\nThe category comes with a stringent vetting and monitoring mechanism, with training providers and courses having to gain recognition from relevant government bureaus or departments before they can participate.\n\nBureaus and departments will also play a gatekeeping role to ensure that the visa arrangements continue to meet policy objectives, do not affect training opportunities for local residents and do not pose any risk of abuse, including illegal employment.\n\nThe Government expects to start announcing recognised training institutions and courses under the new visa category, and to begin accepting visa applications from prospective non-local trainees, in the first quarter of next year.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261230/20261230_161152_692/images/20261230175243583.jpg",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261230/20261230_161152_692.html"
+    },
+    {
       "id": "3c4e2ed36dfd142e",
       "title": "HK-Italy working holiday opens Jan 1",
       "excerpt": "The Labour Department today announced that applications for the Hong Kong–Italy bilateral Working Holiday Scheme will be accepted from January…",
@@ -656,17 +678,6 @@
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883236-20261229.htm"
     },
     {
-      "id": "ec58786b26cad1e6",
-      "title": "'New Kowloon waterfront walkway to improve over time'",
-      "excerpt": "The Harbourfront Commission on Tuesday said a balance needed to be struck between the needs of pedestrians and cargo docks…",
-      "fullText": "The Harbourfront Commission on Tuesday said a balance needed to be struck between the needs of pedestrians and cargo docks when the new waterfront path between West Kowloon and Tai Kok Tsui was planned.\n\nThe walkway opened on Monday, running along the New Yau Ma Tei Typhoon Shelter and past the New Yau Ma Tei Public Cargo Working Area.\n\nSpeaking on RTHK’s Backchat programme, the commission's chairman Ivan Ho explained that officials spent several years working with cargo operators there to revise site rules, allowing them to carve out space for pedestrians without disrupting the vital shipping trade.\n\n“All the building materials from the marine side land here, and then [are] distributed to different parts of Hong Kong,” he said.\n\n“This is a very important area for the economy of Hong Kong, which at the time being, cannot [be] relocated.”\n\nHe said the project takes an “incremental approach” – connecting the two locations first and then improving the passageway over time.\n\nWith roughly 13 kilometres of the Hong Kong Island waterfront now connected from Kennedy Town to Shau Kei Wan, Ho also said city planners are shifting their focus to Kowloon.\n\nHe noted that bridging Kowloon's remaining gaps, such as the Cheung Sha Wan market and the waterfront along the Kowloon City district, will be more challenging.\n\nBeyond walking paths, Ho also said the commission wants to pair green spaces with more food and drink options, moving from basic snack kiosks to outdoor dining moving forward.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-29T04:57:05.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883237-20261229.htm"
-    },
-    {
       "id": "a78d232236247da9",
       "title": "Hong Kong home prices fall again, rents hit record",
       "excerpt": "Hong Kong’s private residential property prices fell for a second straight month in November, government data showed on Tuesday, while…",
@@ -827,8 +838,8 @@
       "fullText": "The Government today announced the establishment of the Committee on Construction & Development of the University Town, chaired by Chief Secretary Chan Kwok-ki. An expert group under the committee will also be set up to gather views from the industry and experts in relevant fields on strengthening the planning, construction and development of the Northern Metropolis University Town (NMUT).\n\nThe Chief Executive announced in the 2026 Policy Address that the Working Group on Planning & Construction of the University Town under the Committee on Development of the Northern Metropolis (CDNM) would be upgraded to become the Committee on Construction & Development of the University Town and to include non-official expert members.\n\nThe committee will provide high-level steer with respect to the long-term strategic development of the NMUT, while promoting interdepartmental collaboration and facilitating the development of an internationally competitive university town. It will continue to report work progress to the CDNM to ensure the efficient advancement of the NMUT project.\n\nThe committee comprises official representatives from relevant policy bureaus and departments, as well as non-official ex-officio members representing the Hong Kong-Shenzhen Innovation & Technology Park, the Hung Shui Kiu Industry Park Company, and the San Tin Technopole Company, which are the three organisations related to the development of the Northern Metropolis.\n\nThe inclusion of the ex-officio members will further strengthen the planning interface and co-ordinated advancement among the NMUT and the surrounding key technology and industry development projects, promote the deep integration of education, research and industry, and ensure that the development strategy of the NMUT closely aligns with the overall industrial layout and the innovation and technology (I&T) ecosystem of the Northern Metropolis.\n\nThis will maximise clustering effects and synergistic advantages and support the creation of an internationally competitive development platform integrating industry, academia and research.\n\nThe expert group under the committee will be composed of non-local and local academics, representatives of the University Grants Committee-funded universities, as well as industry leaders and experts from the legal, financial, engineering and I&T sectors. It will provide strong support to the committee's planning work and further enhance the international competitiveness, innovation capacity and long-term sustainability of the NMUT.\n\nMr Chan said that the establishment of the committee marks a new milestone for the NMUT, as the work has formally moved from the planning stage into comprehensive construction and continuous development.\n\nHe noted that the committee will co-ordinate resources from all parties, accelerate the implementation of key projects, and ensure that the NMUT progresses in a high-quality and efficient manner according to plan.\n\nHe added that the establishment of the expert group will enable the timely introduction of diverse professional perspectives, assisting the Government in making more comprehensive judgements on complex planning and development issues, thereby further enhancing the long-term effectiveness of the NMUT project.\n\nThe Government will develop three university towns in San Tin, Hung Shui Kiu and Ta Kwu Ling based on the concept of town area, and plan around “One Town, Five Elements”, covering education, technology, industry, talent and urban development.\n\nClick here for the committee's membership list.",
       "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_122341_295/images/20261229133210112.jpg",
       "publishedAt": "2026-12-28T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
+      "source": "news.gov.hk — At School, At Work",
+      "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_122341_295.html"
     },
     {
@@ -1732,17 +1743,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261215/20261215_212040_487.html"
-    },
-    {
-      "id": "1ac6796fcbda2caf",
-      "title": "CS begins Beijing, Shaanxi trip",
-      "excerpt": "Chief Secretary Chan Kwok-ki will depart for Beijing this afternoon to call on the State Council Hong Kong & Macao…",
-      "fullText": "Chief Secretary Chan Kwok-ki will depart for Beijing this afternoon to call on the State Council Hong Kong & Macao Affairs Office and discuss issues such as patriotic education.\n\nHe will travel on to Shaanxi on the afternoon of December 15 and attend the plaque-unveiling ceremony for the Patriotic Education Base for Hong Kong & Macao Youth in Yan’an on December 16.\n\nSecretary for Education Choi Yuk-lin will join Mr Chan throughout his visit.\n\nThe Yan’an ceremony will also be attended by Secretary for Constitutional & Mainland Affairs Janice Tse and Convenor of the Constitution & Basic Law Promotion Steering Committee’s Working Group on Patriotic Education Eliza Chan.\n\nMr Chan and the delegation will return to Hong Kong on the afternoon of December 16.\n\nDuring Mr Chan’s absence, Deputy Chief Secretary Cheuk Wing-hing will be Acting Chief Secretary.\n\nIn the absence of Ms Choi and Ms Tse, Under Secretary for Education Sze Chun-fai will be Acting Secretary for Education, and Under Secretary for Constitutional & Mainland Affairs Clement Woo will be Acting Secretary for Constitutional & Mainland Affairs.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261214/20261214_111042_983/images/20261214114948239.jpg",
-      "publishedAt": "2026-12-13T16:00:00.000Z",
-      "source": "news.gov.hk — At School, At Work",
-      "sourceFeed": "news-gov-hk-school-work",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261214/20261214_111042_983.html"
     }
   ]
 }
