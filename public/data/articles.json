@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T14:45:18.948Z",
-  "checkedAt": "2026-12-31T15:31:11.083Z",
+  "generatedAt": "2026-12-31T15:40:19.490Z",
+  "checkedAt": "2026-12-31T15:40:19.490Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -645,6 +645,17 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_111654_688.html"
     },
     {
+      "id": "426d14545412c0a8",
+      "title": "Police recruitment app suspended",
+      "excerpt": "The Police Force discovered yesterday afternoon that accounts on its mobile recruitment application, “HKPF Recruit”, had been accessed without authorisation…",
+      "fullText": "The Police Force discovered yesterday afternoon that accounts on its mobile recruitment application, “HKPF Recruit”, had been accessed without authorisation, and immediately suspended the app as a precaution.\n\nInitial investigations revealed that the incident involved about 540 accounts. Police are contacting the affected users individually to verify the authenticity of the personal data in their accounts, and to remind them to remain vigilant against any suspicious phone calls or messages.\n\nSo far, the force has not found any other systems to have been affected.\n\nThose wishing to apply to join for the force can still submit their applications through the Civil Service Bureau website. Selection processes will also continue as usual.\n\nEnquiries can be made via email to the Police Recruitment Division.\n\nThe Cyber Security & Technology Crime Bureau is conducting a full investigation into the incident, including tracing its cause. It will also keep reviewing the system’s security measures.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_222520_725/images/20261231231341798.jpg",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_222520_725.html"
+    },
+    {
       "id": "87ca22b8f7282bd7",
       "title": "First ITIF sub-fund launched",
       "excerpt": "The Innovation, Technology & Industry Bureau today announced the launch of the first sub-fund under the Innovation & Technology Industry-Oriented…",
@@ -1193,17 +1204,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_193740_856.html"
-    },
-    {
-      "id": "ace2f986d3500e85",
-      "title": "Dog management meeting held",
-      "excerpt": "Holding its first meeting today, the Working Group on Dog Management in Rural Areas identified high-risk locations and discussed outreach…",
-      "fullText": "Holding its first meeting today, the Working Group on Dog Management in Rural Areas identified high-risk locations and discussed outreach work.\n\nJointly established by the Agriculture, Fisheries & Conservation Department and the Heung Yee Kuk New Territories (the Heung Yee Kuk), the working group met to formulate concrete steps.\n\nRepresentatives of the department spoke about its outreach work in rural areas. This includes deploying staff to provide one-stop rabies vaccinations and licensing services, and promote control and neutering of dogs.\n\nDrawing on its community connections in rural areas, the Heung Yee Kuk will help to co-ordinate local stakeholders in rolling out publicity and education activities. Where necessary, it will leverage its local network to support the department's outreach operations.\n\nDirector of Agriculture, Fisheries & Conservation Mickey Lai said that dog control in rural areas, including brownfield sites, cannot depend solely on enforcement, but also requires concerted efforts by the Government and local stakeholders.\n\nThe department, he addded, will deepen its co-operation with the Heung Yee Kuk in raising publicity around dog keepers' responsibilities on licensing, vaccinations and neutering, and in urging dog keepers to properly control their dogs.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_183109_218/images/20261229194324468.jpg",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_183109_218.html"
     },
     {
       "id": "3d29226d321413b9",
