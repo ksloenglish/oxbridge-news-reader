@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T15:40:19.490Z",
-  "checkedAt": "2026-12-31T16:15:16.011Z",
+  "generatedAt": "2026-12-31T16:30:38.019Z",
+  "checkedAt": "2026-12-31T16:30:38.019Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -667,6 +667,17 @@
       "link": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_125250_325.html"
     },
     {
+      "id": "972713115c72d627",
+      "title": "HB concerned over hospital data leak",
+      "excerpt": "The Health Bureau’s Electronic Health Record Office (eHRO) was notified by Hong Kong Adventist Hospital (HKAH) today that a cybersecurity…",
+      "fullText": "The Health Bureau’s Electronic Health Record Office (eHRO) was notified by Hong Kong Adventist Hospital (HKAH) today that a cybersecurity incident detected in November, involving its Stubbs Road branch, was more extensive than originally reported.\n\nAs required by the health authorities, the hospital engaged an independent cybersecurity expert to conduct an in-depth investigation into the incident after it was discovered. The probe found that the information systems of both the Stubbs Road and Tsuen Wan branches had been subject to unauthorised access, and that patient records kept on the hospital’s internal system were leaked.\n\nThe bureau said it is highly concerned about the incident and, as a precautionary measure, has suspended all connections to the eHealth system of healthcare institutions under HKAH. The suspensions will last until security risks related to the institutions’ systems are under control.\n\nIn view of the severity of the incident, the eHRO has immediately requested that HKAH take all necessary measures to thoroughly isolate the affected systems, plug known and potential security vulnerabilities, minimise the impact on patients, and submit a detailed follow-up report on the incident.\n\nThe eHRO received a report from HKAH on December 1 regarding the incident and immediately suspended the Stubbs Road branch’s connection to the eHealth system. This connection has not been resumed as yet.\n\nThe independent security assessment today submitted by HKAH to the eHRO stated that the patient records system at its Stubbs Road branch and the Diagnostic Imaging Department patient records system at its Tsuen Wan branch had both been subject to unauthorised access.\n\nThe incident resulted in the leakage of personal data and medical records relating to 646,600 and 965,000 individuals at the two branches, respectively. HKAH indicated that it is in the process of notifying affected individuals.\n\nDuring this period, the overall operation of the eHealth system has remained normal and there have been no further intrusions.\n\nAt this stage, there is no information indicating that the data leaked from HKAH’s internal system involves data from the eHealth system.\n\nDuring the suspension period, HKAH institutions are unable to view or upload patients’ medical records through the eHealth system.\n\nThe bureau has asked HKAH to immediately activate its contingency plan and coordinate on a case-by-case basis to ensure patient care is not disrupted.\n\nIt also urged healthcare institutions to fortify the defences of all healthcare information systems by reviewing system risks and plugging vulnerabilities early.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_221048_131/images/20261231234931921.jpg",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_221048_131.html"
+    },
+    {
       "id": "d8df4cce82cd4b81",
       "title": "Russia and Ukraine exchange more prisoners of war",
       "excerpt": "Russia and Ukraine on Wednesday swapped 350 prisoners of war each, Moscow and Kyiv said, in the latest stage of…",
@@ -1193,17 +1204,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_122341_295.html"
-    },
-    {
-      "id": "7398905ac8c0eb6b",
-      "title": "Fee reforms yield positive results",
-      "excerpt": "The Hospital Authority said today that reforms to public healthcare fees and charges, introduced on January 1 this year, have…",
-      "fullText": "The Hospital Authority said today that reforms to public healthcare fees and charges, introduced on January 1 this year, have strengthened protections for poorer patients and those with acute, serious or critical conditions, while reducing wastage and abuse.\n\nIn the first 11 months of the year, the additional amount incurred by enhancing the medical fee waiver mechanism was approximately $1 billion. As of November 30, the HA had received 354,291 medical fee waiver applications. Of these, 322,070 had been approved, representing an approval rate of over 90%.\n\nOver the same 11 months, the authority's 18 accident and emergency departments recorded over 1.7 million visits, down 1.1% compared with the corresponding period last year. Semi-urgent and non-urgent visits fell by 7.1%, with non-urgent cases dropping by a more pronounced 16.9%.\n\nFurthermore, the average waiting time for urgent cases was shortened from 22 minutes to approximately 20 minutes. About 89% of urgent cases were treated within 30 minutes, compared with 82.6% in the same period last year.\n\nTo address serious illnesses, the reform introduced an annual spending cap of $10,000 per patient without financial assessment. As of November 30, applications had been approved for nearly 30,000 patients, with an average reduction in fees paid of $10,200 per person. Total waived fees amounted to approximately $300 million.\n\nTo tackle critical illnesses, the reform also provided enhanced subsidies for the use of innovative drugs and medical devices for critically ill patients. In the first 11 months of the reforms being implemented, additional spending on innovative drugs and medical devices newly introduced by the authority totaled approximately $300 million.\n\nIn mid-April, the authority introduced an advance payment arrangement for examination appointments. Default rates, during the period from April to November, for computed tomography (CT), magnetic resonance imaging (MRI), and ultrasonography appointments then fell by approximately 31%, 42%, and 37%, respectively, compared with the same period in 2025.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_193740_856/images/20261229205032995.jpg",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_193740_856.html"
     },
     {
       "id": "3d29226d321413b9",
