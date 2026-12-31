@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T07:11:50.474Z",
-  "checkedAt": "2026-12-31T07:15:21.628Z",
+  "generatedAt": "2026-12-31T07:30:29.195Z",
+  "checkedAt": "2026-12-31T07:30:29.195Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -96,7 +96,7 @@
   "articles": [
     {
       "id": "abb1f22d0d448239",
-      "title": "Five remanded in custody over Sha TIn slope collapse",
+      "title": "Five remanded in custody over Sha Tin slope collapse",
       "excerpt": "Five suspected illegal construction workers - whose status came to light following a fatal industrial accident in Sha Tin earlier…",
       "fullText": "Five suspected illegal construction workers - whose status came to light following a fatal industrial accident in Sha Tin earlier this week - will be remanded in custody until February.\n\nThe suspects, all two-way permit holders from Fujian, allegedly took part in unauthorised slope works at Fu Yung Pei Village on Fei Ngo Shan Road. A 50-year-old man, believed to be their colleague, died after mud and rocks collapsed on him at the site on Monday afternoon.\n\nThe five men, aged between 47 and 56, were arrested on suspicion of breaching conditions of stay. They appeared at Kwun Tong Magistrates' Courts on Thursday and were not required to enter a plea.\n\nProsecutors alleged that the defendants had come to Hong Kong to work rather than sightsee, in breach of their conditions of stay, and applied for an eight-week adjournment pending further police investigation.\n\nThe Acting Principal Magistrate adjourned the case for mention until February 12 and refused bail for all five defendants. The magistrate cited their lack of local ties and ordered their remand in custody.\n\nPolice have so far arrested 17 people in connection with the unauthorised slope works, including the 49-year-old director of the company in charge of the site.\n\nEdited by Aaron Tam",
       "imageUrl": null,
@@ -423,6 +423,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/cyclist-calls-cops-driver-dash-cam-changes-everything"
+    },
+    {
+      "id": "18d94eb7d40db16d",
+      "title": "Chai Wan EV charging site to be sold",
+      "excerpt": "The Government today announced the sale , through public tendering, of Chai Wan Inland Lot No. 186 at the junction…",
+      "fullText": "The Government today announced the sale , through public tendering, of Chai Wan Inland Lot No. 186 at the junction of Sheung Mau Street and Shing Tai Road, Chai Wan, for conversion to a fast charging station for electric vehicles (EVs).\n\nThe lot has a site area of about 2,510 sq m. The tender invitation will close on March 12, 2027.\n\nThe Environment & Ecology Bureau said the area for retail use on the site is larger than that of a conventional petrol filling station, giving operators more flexibility to use the area to meet EV drivers’ needs.\n\nIt added that the Government has to date sold seven former petrol filling station sites, through open tender, for fast charging station purposes, and will continue to select suitable sites for conversion subject to actual market needs.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_111427_274/images/20261231120842548.jpg",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_111427_274.html"
     },
     {
       "id": "d8df4cce82cd4b81",
@@ -1072,17 +1083,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_193740_856.html"
-    },
-    {
-      "id": "9306429a4ce32c57",
-      "title": "Digital corporate ID platform launches",
-      "excerpt": "The Digital Policy Office (DPO) today announced the launch of its Digital Corporate Identity Platform (CorpID), which aims to provide…",
-      "fullText": "The Digital Policy Office (DPO) today announced the launch of its Digital Corporate Identity Platform (CorpID), which aims to provide local businesses with secure and trusted digital identities.\n\nAs the business version of “iAM Smart”, the platform gives enterprises access to over 200 digital services and includes key functions such as business identity verification, digital signing, form pre-filling and document wallets.\n\nServices connected through CorpID cover taxation; licence and permit applications; funding and grant application; trade and logistics services; finance services; and more.\n\nThe platform also provides an AI Assistant service that can answer CorpID users' queries, offer them personalised guidance, and point them to government funding schemes and other public resources.\n\nDuring the initial launch period, the DPO will run a pilot arrangement under which CorpID invitation codes will be distributed, for registration purposes, via chambers of commerce and other organisations, to their members. A series of seminars and workshops will also be held.\n\nThe pilot arrangement is expected to end in the second quarter of 2027. Thereafter, all eligible businesses can register for CorpID directly.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_163233_220/images/20261229173035954.jpg",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_163233_220.html"
     },
     {
       "id": "ace2f986d3500e85",
