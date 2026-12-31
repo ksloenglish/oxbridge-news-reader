@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T20:45:15.430Z",
-  "checkedAt": "2026-12-31T22:30:24.212Z",
+  "generatedAt": "2026-12-31T22:45:16.371Z",
+  "checkedAt": "2026-12-31T22:45:16.371Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "711736df65b0b5c2",
+      "title": "Police report cyberattack on their recruitment app",
+      "excerpt": "Police say a cyberattack has hit their recruitment app. In a statement on Thursday, police said an initial investigation pointed…",
+      "fullText": "Police say a cyberattack has hit their recruitment app.\n\nIn a statement on Thursday, police said an initial investigation pointed to about 540 accounts in its HKPF Recruit app being hacked.\n\nThe force said it was contacting those affected to check personal data, and to warn about suspicious phone calls and messages. It said no other systems had been affected so far.\n\nPolice said anyone wishing to apply to join the force could do so via the Civil Service Bureau website.\n\nThe force said existing selection processes would continue as usual.\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T22:27:42.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883631-20270101.htm"
+    },
     {
       "id": "fc31266fba6036ec",
       "title": "18 Pakistani soldiers killed in clashes with militants",
@@ -797,17 +808,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883402-20261230.htm"
-    },
-    {
-      "id": "7bd0e1c8f93bbc36",
-      "title": "New scheme allows non-locals to be in HK for training",
-      "excerpt": "The government will roll out a new visa category, allowing non-locals to come here and join short-term training programmes recognised…",
-      "fullText": "The government will roll out a new visa category, allowing non-locals to come here and join short-term training programmes recognised by the government.\n\nThe new Designated Training Programme scheme aims to bring Hong Kong's experience in various sectors to different regions, such as countries or regions along the Belt and Road Initiative, the authorities said.\n\nApplicants must be aged 18 or above and have already been admitted to a recognised programme. Full-time attendance is required.\n\nNon-local trainees also need to prove that they can afford the training fee as well as their living expenses in Hong Kong.\n\nThey will be allowed to stay in Hong Kong for a maximum of 12 months, but banned from bringing any dependents and working in the city during their stay, except for required internships.\n\nUnder the programme, there's no arrangement for trainees to stay in the SAR after their courses end.\n\nAuthorities said the training programmes would be subject to strict vetting by the government. For example, those launched by the aviation sector must be approved by transport authorities before being allowed to admit non-local trainees.\n\nThe government is expected to announce the recognised training courses and institutions from the first quarter of 2027.\n\nSources said officials would review the programmes from time to time to make sure they align with policy objectives and development needs.\n\nAuthorities also said the new visa category is not a talent admission scheme; instead, it aims to boost the SAR's development as a regional training hub and export technology from competitive industries locally to other regions.\n\nSources said there's no quota for the scheme.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T08:51:33.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883410-20261230.htm"
     },
     {
       "id": "47e22248c5b03e90",
