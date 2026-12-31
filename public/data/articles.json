@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T11:00:50.237Z",
-  "checkedAt": "2026-12-31T12:00:32.484Z",
+  "generatedAt": "2026-12-31T12:15:41.283Z",
+  "checkedAt": "2026-12-31T12:15:41.283Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -511,6 +511,17 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/cyclist-calls-cops-driver-dash-cam-changes-everything"
+    },
+    {
+      "id": "0cad66fb0ab15854",
+      "title": "10 university site plans received",
+      "excerpt": "The Education Bureau said today that during the application window it received 10 proposals from eligible post-secondary institutions for campus…",
+      "fullText": "The Education Bureau said today that during the application window it received 10 proposals from eligible post-secondary institutions for campus sites in the Hung Shui Kiu University Town.\n\nThe bureau was responding to media enquiries about applications, which closed today. Welcoming the 10 proposals, it said that interest from post-secondary institutions in the development of the overall Northern Metropolis University Town was strong.\n\nThe bureau outlined that a Designated Vetting Group, led by the Chief Secretary, will review and assess each proposal on its merits, openly and transparently, and decide which institutions are to be allocated campus sites.\n\nOnce vetting is complete, the Government expects to announce a list of the selected institutions and the associated development plans in the first quarter of 2027.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_185837_753/images/20261231193426246.jpg",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_185837_753.html"
     },
     {
       "id": "18d94eb7d40db16d",
@@ -1105,17 +1116,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_122341_295.html"
-    },
-    {
-      "id": "6a2ca5b15fb3310e",
-      "title": "HK streamlines satellite licensing",
-      "excerpt": "The Government announced today streamlined licensing arrangements for operating Low Earth Orbit (LEO) satellites, advancing the 2026 Policy Address initiative…",
-      "fullText": "The Government announced today streamlined licensing arrangements for operating Low Earth Orbit (LEO) satellites, advancing the 2026 Policy Address initiative to support the space economy from a telecommunications perspective.\n\nThe National 15th Five-Year Plan sets out to build an aerospace power, promote strategic emerging industries such as aviation and aerospace and accelerate the rollout of LEO satellite internet.\n\nAt present, the total number of satellites declared by the Mainland has exceeded 200,000, marking a new stage of large-scale development.\n\nTo proactively align with the National 15th Five-Year Plan, Hong Kong's First Five-Year Plan encourages closer collaboration across industry, academia and research to support emerging industries of strategic value and high-quality development potential, such as the aerospace economy.\n\nBuilding on this, the Hong Kong Special Administrative Region Government is facilitating commercial aerospace services by streamlining the LEO satellite licensing regime. Having completed its study on simplifying the vetting procedures, the Government will shift the licensing model from “one pair of licences for one satellite” to “one pair of licences for one constellation”.\n\nUnder existing legislation, operators running LEO satellites in Hong Kong must apply for an Outer Space Licence and a Space Station Carrier Licence for each satellite under the Outer Space Ordinance and the Telecommunications Ordinance – a “one pair of licences for one satellite” requirement.\n\nBecause LEO satellites operate in constellations – some consisting of thousands of satellites working in coordination the Government will simplify the regime to “one pair of licences for one constellation” – drawing on experience from the Mainland and overseas jurisdictions.\n\nThe Government said that the constellation-based licensing regime will significantly shorten and simplify the administrative procedures and better align the licensing framework with international commercial aerospace operations.\n\nThe streamlined vetting procedures for LEO satellite operating licences will take effect in early 2027. Details will be announced later.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_172622_365/images/20261229185613987.jpg",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_172622_365.html"
     },
     {
       "id": "7398905ac8c0eb6b",
