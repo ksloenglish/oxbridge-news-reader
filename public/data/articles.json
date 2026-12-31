@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T07:30:29.195Z",
-  "checkedAt": "2026-12-31T07:30:29.195Z",
+  "generatedAt": "2026-12-31T07:45:22.783Z",
+  "checkedAt": "2026-12-31T07:45:22.783Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -434,6 +434,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_111427_274.html"
+    },
+    {
+      "id": "3e0c6ae0d6ebd1f1",
+      "title": "10 'signature routes' launched",
+      "excerpt": "The Agriculture, Fisheries & Conservation Department today launched 10 “Eat·Play·Shop·Learn Signature Routes ” – curated rural and eco-tourism itineraries. The…",
+      "fullText": "The Agriculture, Fisheries & Conservation Department today launched 10 “Eat·Play·Shop·Learn Signature Routes ” – curated rural and eco-tourism itineraries.\n\nThe new initiative aims to encourage both members of the public and visitors to explore Hong Kong's hills and seas, and to discover the diverse and vibrant facets of its agriculture, fisheries, natural ecology and rural culture.\n\nThe 10 Signature Routes span different districts, covering leisure fisheries and farming, ecology, rural culture, and cuisine derived from local produce. They are divided into three categories: Culture & Cuisine; Natural Scenery; and Seasonal Specials. Each route is built around the core “Eat·Play·Shop·Learn” concept, and links local fisheries and farming with nearby attractions. Visitors are encouraged to savour authentic local delicacies, take part in distinctive activities, purchase local agricultural and fisheries products, and learn about Hong Kong’s agriculture, fisheries and natural ecology through hands-on experiences.\n\nThe department said that besides its bustling urban landscape, Hong Kong is also blessed with abundant agricultural and fisheries resources, beautiful natural scenery and a rich rural culture. It added that it hopes to guide people to experience Hong Kong's countryside and lesser-known natural corners, learn about the development of local agriculture and fisheries, and discover another side to the city.\n\nMoreover, to coincide with the centenary of the founding of the Heung Yee Kuk New Territories (HYK), the department and the HYK are holding a “10 Hues of Agri-Fisheries & Nature Design and Creative Competition\" . Entrants are invited to present Hong Kong's natural landscapes and the cultural characteristics of the 10 routes through a creative lens.\n\nThe competition runs from today until March 2027 and comprises a Creative Magnet Design Competition for primary and secondary school students and a Short Video Creation Competition that is open to the wider public.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_111654_688/images/20261231125402991.jpg",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_111654_688.html"
     },
     {
       "id": "d8df4cce82cd4b81",
@@ -1050,17 +1061,6 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_172937_639.html"
-    },
-    {
-      "id": "587facc5547e4696",
-      "title": "Cross-boundary platform enhanced",
-      "excerpt": "The Security Bureau today launched Easy Boundary 2.0, an upgrade to its one-stop immigration clearance information platform that introduces a…",
-      "fullText": "The Security Bureau today launched Easy Boundary 2.0, an upgrade to its one-stop immigration clearance information platform that introduces a real-time image function and leverages artificial intelligence (AI) to assess clearance conditions at land boundary control points (BCPs).\n\nPlatform users can view real-time images of clearance plazas and waiting areas to keep abreast of on-site passenger and vehicular flows.\n\nThe platform also utilises AI, as well as Bluetooth and other technologies, to assess real-time immigration clearance conditions at various land BCPs, thereby enhancing the accuracy of waiting time estimates.\n\nThe bureau said the upgrade will assist travellers in scheduling their journeys and selecting an appropriate BCP for immigration clearance.\n\nEasy Boundary 2.0 continues the use of green, yellow and red lights – signifying Normal, Busy and Very Busy, respectively – to indicate the clearance status of each land BCP.\n\nThe platform will also continue to display average waiting times. The signals and waiting times will be updated every 15 minutes, and the real-time images of land BCPs every five minutes.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_160746_080/images/20261229181557155.jpg",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_160746_080.html"
     },
     {
       "id": "6a2ca5b15fb3310e",
