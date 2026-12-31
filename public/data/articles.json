@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T07:45:22.783Z",
-  "checkedAt": "2026-12-31T08:00:30.609Z",
+  "generatedAt": "2026-12-31T08:15:21.590Z",
+  "checkedAt": "2026-12-31T08:15:21.590Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "610a8d5266014e9d",
+      "title": "Unis submit proposals as application deadline closes",
+      "excerpt": "At least four universities in Hong Kong have submitted proposals for campus sites in the Hung Shui Kiu university town…",
+      "fullText": "At least four universities in Hong Kong have submitted proposals for campus sites in the Hung Shui Kiu university town, with the application deadline closing on Thursday.\n\nThe three sites in the Hung Shui Kiu campus area total about 26 hectares. The project is the first of three university towns planned under the Northern Metropolis.\n\nThe Chinese University of Hong Kong said it aims to deepen collaboration with leading institutions and partners in the mainland and beyond, with shared teaching and research facilities to foster joint programmes, research and exchange.\n\nCity University of Hong Kong, meanwhile, proposed to establish a global campus that brings together international research talent and students.\n\nThe university said the initiative would also support the long-term development needs of the Greater Bay Area while helping Hong Kong better integrate into and contribute to national development.\n\nIf the government accepts its proposal, CityU expects to begin construction of major buildings in 2027 and to welcome its first cohort of students in the 2032-33 academic year.\n\nThe Hong Kong University of Science and Technology said it hopes to foster an integrated, industry-facing innovation ecosystem that connects applied education, frontier research, technology translation and international talent for the benefit of Hong Kong, the Greater Bay Area and beyond.\n\nIt added that leading universities and research institutions across Europe, Asia and the Middle East have expressed strong interest in partnering with HKUST on postgraduate education, applied research and global talent exchange within the proposed ecosystem.\n\nLingnan University said it looks forward to seizing the opportunities presented by the Hung Shui Kiu university town and fully leveraging the area’s advantages for integrated development across education, technology and industry.\n\nBy strengthening industry-academia-research collaboration, Lingnan aims to align academic research more closely with practical industry needs and help translate research findings into practical applications and wider adoption.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T07:50:32.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883528-20261231.htm"
+    },
     {
       "id": "abb1f22d0d448239",
       "title": "Five remanded in custody over Sha Tin slope collapse",
@@ -874,17 +885,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/hackers-hide-website-text-trick-ai-assistants"
-    },
-    {
-      "id": "252a14e22621c979",
-      "title": "DH probes Matilda hospital data breach",
-      "excerpt": "The Department of Health on Tuesday said Matilda International Hospital has reported unauthorised access to some of its patients' personal…",
-      "fullText": "The Department of Health on Tuesday said Matilda International Hospital has reported unauthorised access to some of its patients' personal data on its website.\n\nAn investigation conducted by the private hospital on Mount Kellett Road showed the incident occurred on Sunday, with affected data covering patients' names, identity card numbers and phone numbers.\n\nThe hospital said it had notified affected patients, as well as relevant law enforcement and regulatory authorities.\n\nThe department said it is highly concerned and has launched an investigation, while asking the hospital to submit a detailed report within four weeks.\n\nIt will also assess whether the hospital has contravened the Private Healthcare Facilities Ordinance or the Code of Practice for Private Hospitals and take actions if necessary.\n\nThe department called on all private healthcare facilities to enhance their information security to protect patients' privacy.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-29T13:40:50.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883298-20261229.htm"
     },
     {
       "id": "4daaafe16ad9a172",
