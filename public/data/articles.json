@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T06:55:12.073Z",
-  "checkedAt": "2026-12-31T07:00:29.754Z",
+  "generatedAt": "2026-12-31T07:11:50.474Z",
+  "checkedAt": "2026-12-31T07:11:50.474Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "abb1f22d0d448239",
+      "title": "Five remanded in custody over Sha TIn slope collapse",
+      "excerpt": "Five suspected illegal construction workers - whose status came to light following a fatal industrial accident in Sha Tin earlier…",
+      "fullText": "Five suspected illegal construction workers - whose status came to light following a fatal industrial accident in Sha Tin earlier this week - will be remanded in custody until February.\n\nThe suspects, all two-way permit holders from Fujian, allegedly took part in unauthorised slope works at Fu Yung Pei Village on Fei Ngo Shan Road. A 50-year-old man, believed to be their colleague, died after mud and rocks collapsed on him at the site on Monday afternoon.\n\nThe five men, aged between 47 and 56, were arrested on suspicion of breaching conditions of stay. They appeared at Kwun Tong Magistrates' Courts on Thursday and were not required to enter a plea.\n\nProsecutors alleged that the defendants had come to Hong Kong to work rather than sightsee, in breach of their conditions of stay, and applied for an eight-week adjournment pending further police investigation.\n\nThe Acting Principal Magistrate adjourned the case for mention until February 12 and refused bail for all five defendants. The magistrate cited their lack of local ties and ordered their remand in custody.\n\nPolice have so far arrested 17 people in connection with the unauthorised slope works, including the 49-year-old director of the company in charge of the site.\n\nEdited by Aaron Tam",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T06:57:58.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883521-20261231.htm"
+    },
     {
       "id": "c60b8ee754d322c1",
       "title": "Three HK tourists die, one injured, in Japan accident",
@@ -852,17 +863,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883298-20261229.htm"
-    },
-    {
-      "id": "7918fc9e0dd738a0",
-      "title": "Evening News on TV32 - Dec 29",
-      "excerpt": "Top stories for Tuesday, Dec 29, 2026 - A company director's arrested after an illegal worker was killed by falling…",
-      "fullText": "Top stories for Tuesday, Dec 29, 2026\n\n- A company director's arrested after an illegal worker was killed by falling mud and rocks.\n\n- Queen Mary Hospital says it's fixed the faulty lifts in its new clinical building.\n\n- China denounces America's military strikes on Cuba.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-29T12:32:48.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883292-20261229.htm"
     },
     {
       "id": "4daaafe16ad9a172",
