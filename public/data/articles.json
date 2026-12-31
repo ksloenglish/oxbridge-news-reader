@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T08:15:21.590Z",
-  "checkedAt": "2026-12-31T08:15:21.590Z",
+  "generatedAt": "2026-12-31T08:30:20.483Z",
+  "checkedAt": "2026-12-31T08:30:20.483Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -456,6 +456,17 @@
       "source": "news.gov.hk — Top Story",
       "sourceFeed": "news-gov-hk-top",
       "link": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_111654_688.html"
+    },
+    {
+      "id": "87ca22b8f7282bd7",
+      "title": "First ITIF sub-fund launched",
+      "excerpt": "The Innovation, Technology & Industry Bureau today announced the launch of the first sub-fund under the Innovation & Technology Industry-Oriented…",
+      "fullText": "The Innovation, Technology & Industry Bureau today announced the launch of the first sub-fund under the Innovation & Technology Industry-Oriented Fund (ITIF).\n\nThe sub-fund, GBA ITIF LPF, will reach a total size of $4 billion, with $1 billion coming from the Government and the remaining $3 billion being raised from the market.\n\nA signing ceremony was held by the Innovation & Technology Commission and the Greater Bay Area (GBA) Development Fund Management Limited.\n\nIt was witnessed by Secretary for Innovation, Technology & Industry Prof Sun Dong, who remarked: \"The establishment of this first sub-fund exemplifies the Government's commitment to empowering the real economy and innovation and technology (I&T) development through technology finance, marking a solid step forward in advancing new industrialisation in Hong Kong.\"\n\nUnder the ITIF, the Government stipulates frameworks, investment areas and requirements, but then acts solely as a limited partner in sub-funds. Shortlisted fund managers are responsible for raising capital to set up sub-funds.\n\nThe first sub-fund will focus on investing in enterprises related to I&T and new industrialisation chains in Hong Kong and the wider GBA.",
+      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_125250_325/images/20261231155957618.jpg",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "source": "news.gov.hk — Top Story",
+      "sourceFeed": "news-gov-hk-top",
+      "link": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_125250_325.html"
     },
     {
       "id": "d8df4cce82cd4b81",
@@ -1050,17 +1061,6 @@
       "source": "news.gov.hk — At School, At Work",
       "sourceFeed": "news-gov-hk-school-work",
       "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_122341_295.html"
-    },
-    {
-      "id": "550ab7aefb1c484b",
-      "title": "Health dept eyes hospital data leak",
-      "excerpt": "The Department of Health announced today that it is following up on an internet security incident reported by Matilda and…",
-      "fullText": "The Department of Health announced today that it is following up on an internet security incident reported by Matilda and War Memorial Hospital on the afternoon of December 28 involving unauthorised access to personal data on the hospital’s website.\n\nExpressing deep concern over the breach, the department immediately launched an investigation. According to information from Matilda and War Memorial Hospital, its internal review revealed that personal data – including names, identity card numbers and telephone numbers – was accessed without authorisation on December 27. The hospital has notified relevant law enforcement agencies, regulatory authorities and affected patients.\n\nThe department has urged Matilda and War Memorial Hospital to take appropriate measures to ensure the incident does not disrupt its operations and clinical services. It has also requested that the hospital to submit a detailed investigation report within four weeks.\n\nThe department said its investigation is ongoing. Depending on its findings, it will assess whether Matilda and War Memorial Hospital has contravened the Private Healthcare Facilities Ordinance or the Code of Practice for Private Hospitals, and take appropriate regulatory action if necessary.",
-      "imageUrl": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_172937_639/images/20261229190134352.jpg",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "source": "news.gov.hk — Top Story",
-      "sourceFeed": "news-gov-hk-top",
-      "link": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_172937_639.html"
     },
     {
       "id": "6a2ca5b15fb3310e",
