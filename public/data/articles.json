@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T15:15:20.907Z",
-  "checkedAt": "2027-01-01T23:15:15.838Z",
+  "generatedAt": "2027-01-01T23:30:18.016Z",
+  "checkedAt": "2027-01-01T23:30:18.016Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a58fe79f72d5f84f",
+      "title": "Iran reports explosions across the country",
+      "excerpt": "Iranian state media reported explosions across the nation, including the capital, Tehran, early on Saturday, as tensions between the US…",
+      "fullText": "Iranian state media reported explosions across the nation, including the capital, Tehran, early on Saturday, as tensions between the US and Iran have ratcheted up.\n\nThe extent of the apparent strikes or their targets were not immediately clear.\n\nThe US and Israeli governments did not immediately claim responsibility for the strikes, which came after US President Donald Trump suggested he was open to resuming strikes on Iran. The Pentagon and US Central Command did not immediately respond to inquiries.\n\nSaturday’s reported strikes reached across Iran, and if confirmed would mark the widest attacks since at least July. The apparent attacks come after months of relative quiet in the 10-month war that started with US and Israeli strikes that killed much of the Islamic Republic’s top leadership, including its supreme leader .\n\nThe fighting had devolved in recent months into a contest for control of the Strait of Hormuz . It was open to all without tolls before the war, when a fifth of the world’s traded oil and gas transited through it.\n\nIn recent weeks, Iran stepped up its attacks on tankers in the strait, seeking to restrict the flow of oil, in response to a US naval blockade that has deprived Tehran of energy revenues. (AP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T23:13:17.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883733-20270102.htm"
+    },
     {
       "id": "546c37d52558049a",
       "title": "Israeli strikes in Gaza kill 15 including two children",
@@ -742,17 +753,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883450-20261231.htm"
-    },
-    {
-      "id": "f54e6f596ba3ef61",
-      "title": "Snapchat to pay up to US$500mn in addiction settlement",
-      "excerpt": "Snapchat on Wednesday became the latest social media company to strike an agreement with US states to settle a youth…",
-      "fullText": "Snapchat on Wednesday became the latest social media company to strike an agreement with US states to settle a youth addiction suit, imposing time limits for users younger than 18.\n\nThe agreement, which requires approval by a US court, comes on the heels of a mammoth settlement between states and Meta announced in August in which the Facebook and Instagram parent agreed to significant restrictions to resolve claims it deliberately engineered its platforms to hook young users.\n\n\"We may be in California, but this is not the Wild West,\" said California Attorney General Rob Bonta at a news conference with other prosecutors from US states.\n\n\"Companies cannot break the law and use innovation as an excuse,\" Bonta said. \"That goes for Meta, that goes for Snap, and it goes for every platform our kids log into.\"\n\nUnder the settlement with 39 attorneys general from US states and territories, Snapchat will cap total use for young users at 90 minutes per day.\n\nThe agreement also requires Snapchat to pay US$350 million to currently participating US states and territories. The sum could reach US$500 million if additional US states join the agreement, Snapchat said.\n\nBesides designing the social media and messaging platform in ways to prolong use, an investigation showed Snapchat also allowed adults to befriend teens easily and to easily send or receive nude photos, Bonta's office said in a press release.\n\n\"Today's agreement introduces stronger protections for teens and more control for parents,\" said Zachary Briers, general counsel of Snap Inc. \"We're grateful to the bipartisan group of Attorneys General for working with us to reach this agreement.\"\n\nIn the Meta case, the tech giant agreed to pay as much as US$16.7 billion to 51 states and territories. Texas reached a separate agreement with Meta, which increased the total payout to around US$18 billion. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T23:09:40.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883451-20261231.htm"
     },
     {
       "id": "d78862f5a2c454ef",
