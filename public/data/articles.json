@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T12:15:17.759Z",
-  "checkedAt": "2027-01-01T12:30:27.124Z",
+  "generatedAt": "2027-01-01T12:45:23.890Z",
+  "checkedAt": "2027-01-01T12:45:23.890Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "727edb0425d547be",
+      "title": "Evening News on TV32 - Jan 01",
+      "excerpt": "Top stories for Friday, Jan 01, 2027 - Hong Kong's visitor numbers hit a post-pandemic high last year, surpassing 55…",
+      "fullText": "Top stories for Friday, Jan 01, 2027\n\n- Hong Kong's visitor numbers hit a post-pandemic high last year, surpassing 55 million.\n\n- The SAR welcomes its first baby this year at the stroke of midnight.\n\n- Large crowds gather in Beijing for the New Year flag-raising ceremony.",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T12:40:11.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883710-20270101.htm"
+    },
     {
       "id": "58c384ade2a8f354",
       "title": "Chinese astronauts send New Year greetings from space",
@@ -555,17 +566,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883504-20261231.htm"
-    },
-    {
-      "id": "b437b8080d81def3",
-      "title": "Per capita waste disposal hits 10-year low",
-      "excerpt": "Hong Kong’s daily municipal solid waste disposal per person fell to its lowest level in a decade in 2025, while…",
-      "fullText": "Hong Kong’s daily municipal solid waste disposal per person fell to its lowest level in a decade in 2025, while the recovery rate rose for the fifth year in a row, the Environmental Protection Department said on Thursday.\n\nSpeaking on RTHK’s Backchat programme, Steve Wong, the department’s acting deputy director for waste reduction, said the proportion of municipal solid waste recovered rose for the fifth year in a row, from 34 percent in 2024 to 35 percent in 2025.\n\nThe amount of food waste thrown away fell by 5.1 percent, while plastic waste disposal dropped by 3.1 percent.\n\nWong attributed the declines in part to the expansion of community recycling outlets and food waste collection services.\n\nHe said more than 140 companies had taken part in a government scheme to cut back on packaging.\n\n“Approximately 13,000 tons of packaging materials have been reduced in total, which is equivalent to the weight of about 900 double-decker buses,” he said.\n\nWong said the government is also expanding recycling at pick-up points so customers could leave packaging there for collection.\n\nMeanwhile, the total amount of construction waste generated in 2025 increased 0.6 percent from 2024 to an average of about 50,826 metric tons per day.\n\nThe amount sent to landfills rose 3.6 percent year over year, slightly lower than the approximately six percent rise recorded in 2024.\n\nHe said more than 90 percent of construction waste was recovered, with suitable materials either reused or stored for future projects such as reclamation.\n\nWong also pointed out that Hong Kong’s first waste-to-energy plant, I.PARK1, had treated about 480,000 tonnes of waste since trial operations began in December last year.\n\nWong said the second plant is expected to come on stream in the early 2030s.\n\nHe estimated that once both plants were fully operational, they could treat a combined 9,000 tonnes of municipal solid waste a day and help the city to meet its goal of ending its reliance on landfills by 2035.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T04:23:50.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883510-20261231.htm"
     },
     {
       "id": "6d8ae04dcf97eb00",
