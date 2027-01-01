@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T05:15:15.185Z",
-  "checkedAt": "2027-01-01T07:00:21.919Z",
+  "generatedAt": "2027-01-01T07:15:39.228Z",
+  "checkedAt": "2027-01-01T07:15:39.228Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a4e4584fddf9b4fe",
+      "title": "New Year gift as baby arrives at stroke of midnight",
+      "excerpt": "Hong Kong welcomed its first New Year’s baby at the stroke of midnight at CUHK Medical Centre. Weighing approximately 3.04…",
+      "fullText": "Hong Kong welcomed its first New Year’s baby at the stroke of midnight at CUHK Medical Centre.\n\nWeighing approximately 3.04 kg, the boy was originally due on January 21, according to his mother, Choi.\n\nShe said the natural delivery took about four hours.\n\n\"Much faster, about four hours of labour. [The original] due date was later in January so arriving at midnight on New Year's Day is a wonderful gift.,\" Choi said,\n\nHe is the first boy in the family, with Choi and her husband having two daughters aged five and two.\n\nThe father said he planned to set aside the government’s Newborn Baby Bonus of HK$30,000 for his children's education.\n\nUnder the Newborn Baby Bonus, a higher tier of a one-off HK$30,000 payment for the second and each subsequent child came into effect in 2026.\n\nChoi urged the government to provide greater support to help ease the burden on parents.\n\n\"I believe there are definitely many dual-income families in Hong Kong, and under these circumstances in particular, people are even less willing to have children,\" he said.\n\n\"If the government could provide a bit more support, perhaps more childcare centres, it could help more families in this situation and ease their burden so that when parents are going to work, the children won't be left alone as a result.\"\n\nOn his children's upbringing, Choi said he is mindful of a rapidly changing social landscape.\n\n\"Actually, I feel the social environment is changing very fast right now, especially with artificial intelligence taking off over the past few years,\" he said.\n\n\"So personally, I hope children can [develop], most importantly, lifelong learning.\n\n\"As long as they have that interest, that is, continuous learning, I think they'll be able to handle all challenges.\"\n\nEdited by Azam Khan",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T06:59:02.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883678-20270101.htm"
+    },
     {
       "id": "7ea4a7031daaf87f",
       "title": "Projected New Year's Eve spending augurs recovery",
@@ -819,17 +830,6 @@
       "source": "Fox News — Tech",
       "sourceFeed": "fox-news-tech",
       "link": "https://www.foxnews.com/tech/meta-urges-iphone-owners-update-dangerous-malware"
-    },
-    {
-      "id": "64e52754f0ed6e5a",
-      "title": "Evening News on TV32 - Dec 30",
-      "excerpt": "Top stories for Wednesday, Dec 30, 2026 - Sources say a Japanese student has been arrested in connection with a…",
-      "fullText": "Top stories for Wednesday, Dec 30, 2026\n\n- Sources say a Japanese student has been arrested in connection with a security alert at Kowloon Tong MTR station.\n\n- Spanish tennis player Cristina Bucsa settles in Hong Kong under a talent scheme.\n\n- A new operator will take over the Kai Tak Cruise Terminal from mid-2028.",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T12:35:59.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883422-20261230.htm"
     },
     {
       "id": "47e22248c5b03e90",
