@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T09:45:17.928Z",
-  "checkedAt": "2027-01-01T10:00:24.890Z",
+  "generatedAt": "2027-01-01T10:15:18.752Z",
+  "checkedAt": "2027-01-01T10:15:18.752Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -30,7 +30,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "rthk-finance",
@@ -80,7 +80,7 @@
       "enabled": true,
       "ok": true,
       "error": null,
-      "articleCount": 16
+      "articleCount": 17
     },
     {
       "id": "fox-news-tech",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "319192ac416a6b3e",
+      "title": "China vows to retaliate over 'vile' US car sales ban",
+      "excerpt": "China vowed on Friday to take retaliatory measures after Washington banned the sale of its vehicles in the United States…",
+      "fullText": "China vowed on Friday to take retaliatory measures after Washington banned the sale of its vehicles in the United States, slamming the move as \"vile\".\n\nUS President Donald Trump signed legislation this week banning the sale of Chinese vehicles in the domestic market until at least 2042.\n\nThe move came more than a year into a fragile trade war truce between Beijing and Washington, and after President Xi Jinping and Trump met four times throughout 2026.\n\n\"We will take resolute countermeasures to firmly safeguard national sovereignty, security and development interests,\" a Commerce Ministry spokesperson said.\n\n\"The US action is a quintessential example of unilateralism and protectionism, severely violating fundamental World Trade Organization principles,\" the ministry said in a statement.\n\nIt is \"extremely vile in nature\", and China \"firmly opposes the US Congress's insistence on pushing this legislation forward\", it added. (AFP)\n\nEdited by Azam Khan",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T09:59:04.000Z",
+      "source": "RTHK English — Greater China",
+      "sourceFeed": "rthk-greater-china",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883675-20270101.htm"
+    },
     {
       "id": "b2782c0639f74dbc",
       "title": "Utility fees and fares climb as New Year rolls in",
@@ -709,17 +720,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883468-20261231.htm"
-    },
-    {
-      "id": "8f09b89732ee5646",
-      "title": "Cuba vows never to 'kneel' before US",
-      "excerpt": "A defiant Cuban President Miguel Diaz-Canel vowed on Wednesday that his country will never \"kneel\" before the US \"empire,\" as…",
-      "fullText": "A defiant Cuban President Miguel Diaz-Canel vowed on Wednesday that his country will never \"kneel\" before the US \"empire,\" as Washington pressed for an end to the communist government in the wake of an airstrike on Havana.\n\nUS President Donald Trump said his administration was in talks with the Caribbean island's leadership after Monday's bombing of a naval shipyard, which he claimed housed drones and torpedoes that posed a security threat to the United States.\n\nTrump has not publicly detailed his demands but warned that Cuba could face further US attacks and has made clear he expects an end to the seven-decades-old communist ruling authority.\n\nDiaz-Canel denied that Cuba's weapons ever posed a threat to the United States and vowed to defend the legacy of the 1959 communist revolution led by the late Fidel Castro.\n\n\"We are not prepared to be branded cowards, much less to surrender and kneel before the empire,\" he told state-run Radio Rebelde.\n\nAcceding to Trump's demands \"would be to hand over the country to a power that would humiliate the nation and erase all that it has achieved and all the benefits of the revolution,\" he added.\n\nAt a Florida meeting with Latin American leaders on Tuesday, US Secretary of State Marco Rubio said that Washington's goal is to bring democratic elections.\n\n\"We don't want dominion. We don't want domination,\" Rubio said.\n\n\"What we are saying is the people of Cuba deserve... the ability to determine who leads them and the direction that their country can go.\"\n\nTwo days after the US bombing of Havana, the impoverished capital was calm. But underlining the heightened tensions, police patrolled armed with military assault rifles.\n\nAt his Mar-a-Lago estate in Florida, where he hosted the Latin American leaders, Trump said Rubio, a Cuban-American, had held \"extremely good talks\" with unnamed figures in Havana.\n\n\"He's been speaking to them on a daily basis, an hourly basis,\" Trump said.\n\nThe New York Times and CNN reported that Rubio had spoken to Raul Guillermo Rodriguez Castro, the grandson of former Cuban leader Raul Castro.\n\nTrump again insisted Cuba was producing \"very powerful\" weapons at the shipyard, adding: \"Some were new technology, and we're looking into where that came from – could have been Iran.\"\n\nDiaz-Canel cited analysis by international experts who he said had made clear it was \"ridiculous\" to claim the equipment posed a threat to the US.\n\n\"Those drones, many of which are commercial ones... in terms of their weight, their characteristics, their size and their range, at no point pose a threat,\" he said in the radio interview.\n\nHe said some of the facilities targeted in Monday's strikes were assembly plants for kitchen appliances and other household goods. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T22:49:12.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883465-20261231.htm"
     },
     {
       "id": "d78862f5a2c454ef",
@@ -1448,17 +1448,6 @@
       "link": "https://www.foxnews.com/tech/iphone-smarter-5-new-siri-tricks"
     },
     {
-      "id": "5723a20989144339",
-      "title": "China completes trade barrier probes into US actions",
-      "excerpt": "China has completed two trade barrier investigations into US actions that undermine global production and supply chains and impede trading…",
-      "fullText": "China has completed two trade barrier investigations into US actions that undermine global production and supply chains and impede trading of green products, and will release the final findings at an appropriate time, the Ministry of Commerce said on Sunday.\n\nA spokesperson said the ministry has conducted the investigations in a fair, impartial and transparent manner and drawn conclusions in accordance with relevant laws and regulations.\n\nThe two investigations were launched on March 27 as a reciprocal move after Washington launched two Section 301 investigations targeting China earlier that month, into claims of excess industrial capacity and forced labour.\n\nBeijing extended the probes by three months on September 27 to Sunday.\n\nThe announcement by the Ministry of Commerce came days after the two countries agreed to extend their trade truce by six months to July 2027 and Beijing criticised legislation passed by US lawmakers to tighten export controls on chips crucial to artificial intelligence, saying it would disrupt the global trade order. (Xinhua & agencies)\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T13:30:25.000Z",
-      "source": "RTHK English — Greater China",
-      "sourceFeed": "rthk-greater-china",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883016-20261227.htm"
-    },
-    {
       "id": "7124e9904ac85b1b",
       "title": "Blood test giant's data breach exposes 2.45 million patients",
       "excerpt": "Quest Diagnostics says a hacker accessed its Quanum system for nine days, exposing Social Security numbers and private lab results…",
@@ -1743,6 +1732,17 @@
       "source": "Radio Free Asia English",
       "sourceFeed": "rfa-english",
       "link": "https://rfa.org/english/tibet/2026/12/21/tibet-g20-transnational-repression-concerns/"
+    },
+    {
+      "id": "dbf14213266f7276",
+      "title": "At G20, two seconds of protest reflect a Chinese dissident’s decades-long struggle",
+      "excerpt": "Exiled Chinese activists seek to keep their democracy movement alive despite Beijing’s growing influence abroad.",
+      "fullText": "MIAMI, UNITED STATES – Jiang Xiaoming traveled some 2,500 miles (4,023 kilometers) across the United States for a chance to make his voice heard by Chinese President Xi Jinping at the Group of 20 summit in Miami. When the moment finally came, it lasted about two seconds.\nWearing a yellow-and-red Winnie the Pooh hoodie, a reference to the cartoon character often used to mock Xi, Jiang joined dozens of Chinese democracy activists who gathered on Dec. 13 in a government-designated protest area known as the First Amendment Zone.\nThey unfurled banners bearing the name of the China Democracy Party, held signs calling for an end to Communist Party rule and shouted slogans whenever a motorcade passed.\nJiang, a former telecommunications engineering company owner from the northeastern Chinese city of Changchun who now drives for Uber in Los Angeles, brought a whistle.\n“I came up with this myself,” he said, taking the whistle out of his mouth. “It makes the protest easier to hear without requiring much effort.”\nBut the protesters were vastly outnumbered by Xi’s supporters, many dressed in red sportswear and waving Chinese and American flags. They occupied much of the intersection, unfurling banners welcoming the Chinese leader and seeking to drown out the protesters’ chants.\nAround noon, the pro-Beijing demonstrators began packing up their banners and boarding buses.\n“Right, today’s mission is accomplished,” one woman was overheard saying. It was unclear what she meant or whether the gathering had been organized by Chinese authorities.\nFor Jiang and his fellow activists, the morning had ended in disappointment. They had not seen what they believed to be Xi’s motorcade.\nOther protesters appeared to have had more success. Videos circulated on social media later that day appeared to show Tibetan activists demonstrating against Xi’s visit near Miami’s airport, where they faced confrontations with his supporters.\nFor Chinese democracy activists living overseas, such protests are becoming increasingly challenging, with concerns extending beyond physical confrontations to the safety of family members still living in China.\nA group of people waving Chinese and American flags unfurled a banner on a street corner that read, “Warmly Welcome President Xi Jinping.”\n(-) From school districts to democracy\nBorn in the late 1960s, Jiang moved to the United States five years ago, primarily to secure a better education for his child.\nBut it was also his child’s education that first drew him into political activism in China.\nJiang said he had bought a property in Changchun within the boundaries of a prestigious school district. Local authorities subsequently redrew those boundaries, a decision he attributed to politically connected property interests seeking to increase housing prices elsewhere.\nHis attempts to organize protests and petition authorities went nowhere.\n“Ultimately, the question comes down to whether you have an electoral system,” Jiang said. “Do you have that ballot? That ballot determines your rights and dignity as an individual.”\nJiang later worked as deputy head of the Jilin provincial reporting office of Human Rights , a magazine established in 2002 by China’s State Council Information Office.\nHe said he was particularly influenced by Yanhuang Chunqiu , a liberal Chinese historical journal whose contributors included reform-minded Communist Party veterans.\nTheir access to historical records unavailable to ordinary citizens challenged his understanding of China’s political history, he said.\nJiang went on to assist the families of political prisoners, focusing on lesser-known individuals whose cases received little public attention.\nElfidar Iltebir, of the Uyghur American Association, second left, Gulchehra Hoja, a Uyghur journalist and former Radio Free Asia reporter, third right, and others protest against the Chinese government in the designated First Amendment zone during the G20 Leaders' Summit, Monday, Dec. 14, 2026, in Doral, Florida.\n(David Santiago/AP) Pressure beyond China’s borders\nJiang said activism overseas could come at a cost to relatives back home.\nOn the evening of the Dec. 13 protest, he said, relatives of three or four of his fellow activists received telephone calls or home visits from Chinese police.\nHe suspected Chinese authorities had used facial recognition technology to identify participants from footage recorded at the demonstration.\n“There were Chinese consular security personnel at the scene, including people responsible for filming,” Jiang said.\n“Once they capture your face, they can use facial recognition to establish who you are. They only need to find one of your relatives, and they can find the rest.”\nHis allegations could not be independently verified.\nJiang said he had discussed the potential consequences of his activism with relatives in China and was determined not to allow pressure on them to deter him.\nSuch concerns underscore the difficulties facing China’s overseas democracy movement, which has struggled to make political inroads at home while contending with Beijing’s expanding influence abroad.\nKeeping the flame alive\nThe China Democracy Party was founded in 1998 in an attempt to establish an independent opposition party in China. Authorities swiftly suppressed the movement, arresting and imprisoning prominent members.\nThe party subsequently established an overseas presence, including in the United States, but decades of activism have failed to bring about the political changes its members envisioned.\nJiang acknowledged the movement’s limitations and internal problems, including a lack of funding that requires members to finance their own activities.\n“As long as the Chinese Communist Party remains in existence and in power, the China Democracy Party has failed to achieve its objective,” he said. “It is only natural that people criticize us.”\n“Our purpose is to keep the flame of protest alive.”\nMembers of the China Democracy Party and other pro-democracy activists pay tribute to the victims of the 1989 Tiananmen Square massacre at a cemetery in Hangzhou on April 3, 1999.\n(AFP) Jiang believes meaningful political change must ultimately come from within China, rather than from activists living overseas.\nHe pointed to the young protesters who held up blank sheets of paper during demonstrations against China’s stringent COVID-19 restrictions in 2022, a movement that became known as the White Paper protests.\n“These young people in China are not only courageous but also resourceful,” he said. “They protested simply by holding up a blank piece of paper. When I saw those photographs, I was stunned.”\n“There is hope for democracy and freedom in China because new generations of young people are growing up, and they have their own ways of doing things.”\nSuch change, he said, might take generations and might not follow the political ideas espoused by older democracy activists.\nTwo seconds of protest\nOn the evening of Dec. 14, Jiang and his fellow activists finally got what they had come to Miami for.\nMembers of the China Democracy Party joined Tibetan and Uyghur activists and Falun Gong practitioners in demonstrating as a motorcade believed to be carrying Xi passed on its way to a dinner for G20 leaders.\nThe following day, Jiang showed a reporter a short, blurry video of the motorcade passing as protesters shouted slogans. Xi’s presence in the vehicles could not be independently confirmed from the footage.\nJiang said he drew inspiration from imprisoned Chinese dissidents, including legal scholar Xu Zhiyong and veteran democracy activist Qin Yongmin .\nHe said prison sentences handed down to members of the China Democracy Party in China had totaled more than 1,000 years.\n“Whenever we encounter difficulties, we think of those who are still resisting inside Chinese prisons,” he said.\nDuring the G20 summit, many protest groups staged demonstrations along routes used by officials’ motorcades. Pictured here are Falun Gong practitioners.\n(Julia Demaree Nikhinson/AP) Some received considerable media attention, he added, but many others served shorter prison sentences only to remain under surveillance after their release.\nAs the interview drew to a close, Jiang checked the time. A large bag containing his protest equipment lay at his feet. He needed to catch a flight back to California but hoped to squeeze in one final protest before leaving Miami.\nAsked whether traveling thousands of miles for a fleeting opportunity to protest was worthwhile, Jiang replied:\n“This is what we believe in – giving a voice to the powerless and helping those who have lost hope to move forward.”\nEdited by Taejun Kang and Eugene Whong.",
+      "imageUrl": "https://www.rfa.org/resizer/v2/Z4CJFA37PVAW7L2WKO2ST5BZB4.png?auth=ad8ad455fedd4933be4b40cf29b641786ea7f68a339c4ab4393dbee4cd30e89f&smart=true&width=1500",
+      "publishedAt": "2026-12-21T19:19:04.000Z",
+      "source": "Radio Free Asia English",
+      "sourceFeed": "rfa-english",
+      "link": "https://rfa.org/english/china/2026/12/21/china-dissidents-g20-protest/"
     }
   ]
 }
