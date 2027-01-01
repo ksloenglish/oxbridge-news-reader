@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T03:45:15.774Z",
-  "checkedAt": "2027-01-01T04:00:39.100Z",
+  "generatedAt": "2027-01-01T04:15:16.358Z",
+  "checkedAt": "2027-01-01T04:15:16.358Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "002c4eb46c35571b",
+      "title": "Woman dies in road accident in early hours of New Year",
+      "excerpt": "Police are investigating a fatal traffic accident in Wan Chai in the early hours of Friday that saw a 30-year-old…",
+      "fullText": "Police are investigating a fatal traffic accident in Wan Chai in the early hours of Friday that saw a 30-year-old mainland woman killed.\n\nPolice say the incident happened just after 3.40 am as the taxi was travelling west along Gloucester Road. As it approached Fleming Road, it hit the woman, who reportedly suddenly walked into the road.\n\nThe 30-year-old sustained serious head and limb injuries and was certified dead at Ruttonjee Hospital.\n\nPolice arrested the 64-year-old taxi driver on suspicion of dangerous driving causing death.\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T04:07:00.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883659-20270101.htm"
+    },
+    {
+      "id": "6edc530f8a890a8f",
+      "title": "Easy going for early finishers in fireworks revelry",
+      "excerpt": "Crowds thronged the 24-hour Huanggang Port in the early hours of New Year's Day as mainlanders headed back north following…",
+      "fullText": "Crowds thronged the 24-hour Huanggang Port in the early hours of New Year's Day as mainlanders headed back north following the countdown fireworks display.\n\nMost revellers arrived, as expected, at the crossing from 1 am, many by bus or cross-boundary coach.\n\nOne traveller said, however, she left halfway through the spectacle to beat the crowds.\n\n\"We were watching the fireworks at Victoria Harbour, but we left halfway through because there were so many people and we were worried about getting stuck in traffic,\" she said, and her early departure paid off.\n\n\"When we got on the bus, we didn't even have to queue.\"\n\nAnother traveller turned to online tips to plan the trip back.\n\n\"We set off at around 12.15 am, and it took an hour to get to the port. We took a cross-boundary coach,\" he said.\n\n\"Our strategy was to check social media in advance to see what transport options were available to get back.\"\n\nA Shenzhen visitor said he had originally planned to watch the fireworks, but gave up because the crowds were too large.\n\nWorried about congestion, he left Mong Kok by coach around 11.50 pm and reached Huanggang Port in about 45 minutes, with traffic smooth along the way.\n\nTo help cope with the post-countdown rush up north, Shenzhen Bay Port operated overnight while Huanggang Port maintained its usual 24-hour clearance service. Service hours at Lo Wu Control Point were also extended until 3 am on Friday.\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T04:01:28.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883653-20270101.htm"
+    },
     {
       "id": "6f8ecd08d0cd4a07",
       "title": "Trump restarts Canada trade war by upping auto tariffs",
@@ -808,28 +830,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883420-20261230.htm"
-    },
-    {
-      "id": "b84745118590588e",
-      "title": "HK, Italy seal working holiday deal",
-      "excerpt": "Hong Kong residents can soon stay in Italy for up to 12 months as part of the latest extension to…",
-      "fullText": "Hong Kong residents can soon stay in Italy for up to 12 months as part of the latest extension to the city's working holiday scheme.\n\nApplications for the Hong Kong-Italy Working Holiday Scheme will open on January 1, with an annual quota of 500 places each way, according to the Labour Department.\n\nUnder the programme, people aged 18 to 30 can stay in the host economy for up to 12 months, with the option to work for no more than six months and take short-term courses for up to half a year.\n\nSince 2001, Hong Kong has launched working holiday schemes with more than a dozen partners, including Australia, Germany and the UK.\n\nThe Labour Department said the scheme allows Hong Kong youngsters to broaden their horizons through experiencing different cultures first hand.\n\nEdited by Edmond Fong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T09:32:49.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883417-20261230.htm"
-    },
-    {
-      "id": "9aa48ea78ad3e455",
-      "title": "Student arrested over Kowloon Tong MTR scare",
-      "excerpt": "Police have arrested a 28-year-old Japanese student after suspicious luggage found on the concourse at Kowloon Tong MTR Station on…",
-      "fullText": "Police have arrested a 28-year-old Japanese student after suspicious luggage found on the concourse at Kowloon Tong MTR Station on Wednesday morning triggered a security alert, sources said.\n\nAt around 10am, a passenger reported unidentified baggage near the lift at one of the station exits.\n\nThe Explosive Ordnance Disposal Bureau was called to the scene.\n\nThe MTR temporarily closed exits A1, A2 and E, which reopened shortly after 1pm.\n\nThe baggage was later found to contain two large lithium batteries, it is understood.\n\nAfter reviewing CCTV footage, police determined that a man had placed the baggage at the scene earlier.\n\nHe was subsequently arrested in Sham Shui Po on suspicion of a bomb hoax.\n\nSources said the arrested man had also been apprehended in October this year for using an electric mobility device, and the lithium batteries involved are suspected to be batteries for such a device.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T09:30:59.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883414-20261230.htm"
     },
     {
       "id": "47e22248c5b03e90",
