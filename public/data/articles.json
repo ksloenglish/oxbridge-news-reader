@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T09:15:35.509Z",
-  "checkedAt": "2027-01-01T09:30:18.740Z",
+  "generatedAt": "2027-01-01T09:45:17.928Z",
+  "checkedAt": "2027-01-01T09:45:17.928Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "b2782c0639f74dbc",
+      "title": "Utility fees and fares climb as New Year rolls in",
+      "excerpt": "The public will have to dig deeper into their pockets with the arrival of the New Year as power tariffs…",
+      "fullText": "The public will have to dig deeper into their pockets with the arrival of the New Year as power tariffs, bus and ferry fares, and Housing Authority-managed car park charges rise.\n\nThe city’s two energy giants, CLP Power and Hongkong Electric, are raising their tariffs by 1.8 percent and 7.9 percent year on year, respectively.\n\nThe increases, which take effect on Friday, bring the per-unit average net tariff to 143.2 cents at CLP and 176.2 cents at HK Electric – though the latter utility's fuel charge is actually 2.2 percent lower than last month's.\n\nMonthly fees are rising by HK$150 for covered spaces and HK$130 for open spaces at Housing Authority car parks, while the hourly rates for cars, light goods vehicles and motorcycles will go up by HK$1.\n\nUnder an electric vehicle pilot scheme, \"shared charging zones\" have been set up at 27 selected car parks, allowing monthly users to take turns juicing up.\n\nThree franchised bus operators will raise fares on Sunday, with the vast majority of commuter routes seeing increases of HK$2 or less per trip.\n\nKMB fares will rise by an average of 7.3 percent, Citybus by 9 percent, and New Lantao Bus by 8.5 percent.\n\nStarting on January 25, fares for Star Ferry’s Central-Tsim Sha Tsui and Wan Chai-Tsim Sha Tsui routes will rise by between 60 cents and HK$1 per trip on weekdays and HK$1 and HK$1.80 on weekends.\n\nThat will result in, for example, the adult fare for an upper-deck trip between Central and Tsim Sha Tsui costing HK$6 on weekdays and HK$8.30 on weekends and public holidays.\n\nThere is better news for people making higher and longer trips as several carriers – Cathay Pacific, HK Express, Hong Kong Airlines and Greater Bay Airlines – have lowered fuel surcharges on multiple routes starting on Friday.\n\nEdited by Azam Khan",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T09:23:42.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883677-20270101.htm"
+    },
     {
       "id": "1958712609a4b196",
       "title": "EXPLAINED: Why a Buddhist enthronement in Mongolia has drawn China’s ire",
@@ -533,17 +544,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883497-20261231.htm"
-    },
-    {
-      "id": "a25b0f837ed89300",
-      "title": "2027 a pivotal year for Hong Kong: CE",
-      "excerpt": "Chief Executive John Lee on Thursday said 2027 holds profound significance for Hong Kong, as it marks the 30th anniversary…",
-      "fullText": "Chief Executive John Lee on Thursday said 2027 holds profound significance for Hong Kong, as it marks the 30th anniversary of the establishment of the SAR and the final year of the current administration.\n\nIn a New Year message published in the Bauhinia Magazine, Lee said the coming year will be a pivotal one for the advancement of Hong Kong's first five-year plan, ensuring the SAR's alignment with the national 15th Five-Year Plan.\n\nLee expressed three hopes for the new year, including fully and accurately implementing the \"One Country, Two Systems\" principle and upholding the principle of patriots administering Hong Kong to better coordinate development and security, and ensure the city's stability.\n\nHe said the government would work with various sectors in the SAR to host events celebrating the SAR's 30th anniversary while stepping up patriotic education.\n\nThe authorities would also continue to tell good stories of Hong Kong and the nation, he added.\n\nLee also expressed the hope that the city could implement plans set out in the city's first five-year plan, consolidating its traditional advantages while enhancing new drivers for development to better align with national strategies and promote the high-quality development of Hong Kong.\n\nIn the coming year, the government will translate its medium- to long-term development blueprint into concrete actions to further consolidate and enhance the city's status as an international financial, shipping, and trade centre, as well as a global aviation hub, he said.\n\nHong Kong will also develop an international innovation and technology centre and a hub for global high-end talent, accelerate the construction of the Northern Metropolis and participate in the development of the Greater Bay Area, he added.\n\nLee went on to say that the authorities would unite all sectors of society and continue reforms so that people can benefit from the city's development.\n\nHe said the SAR, with the nation's support and efforts made by various sectors, will take on new responsibilities and achieve new accomplishments.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T04:11:42.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883505-20261231.htm"
     },
     {
       "id": "559cc3fe91eac125",
