@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T14:15:18.663Z",
-  "checkedAt": "2027-01-01T15:00:25.712Z",
+  "generatedAt": "2027-01-01T15:15:20.907Z",
+  "checkedAt": "2027-01-01T15:15:20.907Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "546c37d52558049a",
+      "title": "Israeli strikes in Gaza kill 15 including two children",
+      "excerpt": "Israeli airstrikes and gunfire killed at least 15 people in Gaza on Friday including two children, according to rescue services…",
+      "fullText": "Israeli airstrikes and gunfire killed at least 15 people in Gaza on Friday including two children, according to rescue services, the highest single-day toll since new Prime Minister Gadi Eisenkot took office three weeks ago.\n\nGaza's civil defence agency said seven of the dead including the two children were killed overnight in a strike on a house in the Al-Tuffah neighbourhood of Gaza City.\n\nGaza's Al-Shifa Hospital said it had received seven bodies including a four-year-old child and a 15-year-old.\n\nAn AFP journalist at the hospital saw corpses wrapped in shrouds and laid out on the floor, including a young boy, as grieving relatives gathered around.\n\n\"We lost a little boy,\" said one mourner, Ola Al-Khalili, dark circles under her eyes after learning during the night that her brother and nephews had been killed.\n\n\"What did he do to deserve this?\"\n\nAnother family member, Jalal Al-Khalili, said: \"People were celebrating the arrival of 2027, while we were marking it in blood.\"\n\nThe Gaza health ministry said on Tuesday that more than 75,000 Palestinians, most of them civilians, have been killed since Israel began its bombardment in Gaza, following Hamas attacks against Israel on October 7, 2023.\n\nWhile the ceasefire has reduced the intensity of fighting and Israeli bombardments, the Israeli military still carries out strikes in Gaza almost daily. (AFP)\n\nEdited by Azam Khan",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T14:12:07.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883699-20270101.htm"
+    },
     {
       "id": "e7288232cbce0dd8",
       "title": "How to claim your child’s Trump Account and request $1,000",
@@ -742,17 +753,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883451-20261231.htm"
-    },
-    {
-      "id": "6ca18fd0d20deeb6",
-      "title": "Avalanches kill at least 25 in Indian Kashmir",
-      "excerpt": "At least 25 people have died after a week of the heaviest snowfall in decades in Indian Kashmir and more…",
-      "fullText": "At least 25 people have died after a week of the heaviest snowfall in decades in Indian Kashmir and more than 1,000 stranded tourists and locals were rescued over the last 24 hours, local authorities said on Wednesday.\n\nHeavy snowfall caused by back-to-back western disturbances – storm systems that form over the Mediterranean and bring winter rain and snow to northern India – has led to multiple avalanches in the Himalayan region.\n\nThe avalanches have killed at least 21 people, including four Indian Army personnel, in the last week, while four more people were killed when a boulder hit their car, local officials said.\n\nMore than 1,000 tourists and locals stranded in the snowbound mountain resort of Sonamarg were rescued and escorted to Srinagar, the region's main city, the office of the divisional commissioner in the region said in a post on X.\n\nTemperatures have dropped below minus 15 degrees Celsius at some places in the hills and the weather office said the cold wave was likely to persist across most parts of the region over the next four days.\n\nSpecialised avalanche rescue teams from the army were conducting search and rescue operations amid challenging weather and terrain, a spokesperson for the Defence Ministry said on X.\n\nDecember is a major tourist month for the region and draws many travellers for New Year celebrations. (Reuters)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T23:04:05.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883455-20261231.htm"
     },
     {
       "id": "d78862f5a2c454ef",
