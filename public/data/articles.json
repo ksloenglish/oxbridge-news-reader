@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T00:45:19.431Z",
-  "checkedAt": "2027-01-01T02:00:24.148Z",
+  "generatedAt": "2027-01-01T02:15:38.567Z",
+  "checkedAt": "2027-01-01T02:15:38.567Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a83907486de7319f",
+      "title": "Adventist Hospital hack worse than first reported",
+      "excerpt": "The Department of Health says the hacking of Hong Kong Adventist Hospital on Stubbs Road in early December is worse…",
+      "fullText": "The Department of Health says the hacking of Hong Kong Adventist Hospital on Stubbs Road in early December is worse than initially reported.\n\nIt said cybersecurity experts looking into the Stubbs Road hack had also found unauthorised access at the hospital's Tsuen Wan branch.\n\nThe department said both hospitals had informed it of the update on New Year's Eve.\n\nIt said the patient records system at the Stubbs Road branch and the patient records system of the Diagnostic Imaging Department at Adventist’s Tsuen Wan branch had been hit. The department said, as a result, the personal data and medical records of about 646,000 and 965,000 people were leaked, respectively.\n\nThe department has told the hospitals to submit detailed investigation reports within four weeks. It said it may, if necessary, take action under the Private Healthcare Facilities Ordinance or the Code of Practice for Private Hospitals.\n\nAs a precaution, the Health Bureau has suspended the connection of all Adventist healthcare institutions to the eHealth system. It suspended the Stubbs Road branch last month.\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T02:04:06.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883649-20270101.htm"
+    },
     {
       "id": "a386b5dc9ac4bbbc",
       "title": "US stocks end tumultuous year on a low note",
@@ -808,17 +819,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883414-20261230.htm"
-    },
-    {
-      "id": "511030a22d36b3b1",
-      "title": "'HK and Myanmar can cooperate more in fighting fraud'",
-      "excerpt": "Chief Executive John Lee on Wednesday said Hong Kong and Myanmar could strengthen law enforcement cooperation in combating cross boundary…",
-      "fullText": "Chief Executive John Lee on Wednesday said Hong Kong and Myanmar could strengthen law enforcement cooperation in combating cross boundary fraud.\n\nLee made the comments while meeting with Myanmar President Min Aung Hlaing at Government House, and both leaders exchanged views on issues of mutual concern, such as online fraud and related cybercrimes.\n\nMin Aung Hlaing was on his first official visit to Hong Kong, along with his delegation.\n\nEarlier on Wednesday, Myanmar's leader attended the Myanmar-Hong Kong Special Administrative Region Business Dialogue.\n\nLee said Asean, the Association of Southeast Asian Nations, is Hong Kong's second-largest trading partner, and the SAR had always attached importance to economic and trade cooperation with Asean member states, including Myanmar.\n\nHe added that the Hong Kong government was actively implementing the city's first five-year plan, giving full play to its role as a functional platform for the Belt and Road Initiative, in which Myanmar is a participating member, to promote high-quality development within the Belt and Road.\n\nEdited by Tony Sabine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T08:59:16.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883402-20261230.htm"
     },
     {
       "id": "47e22248c5b03e90",
