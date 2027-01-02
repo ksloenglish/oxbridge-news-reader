@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T09:15:38.364Z",
-  "checkedAt": "2027-01-02T09:45:18.775Z",
+  "generatedAt": "2027-01-02T10:00:24.587Z",
+  "checkedAt": "2027-01-02T10:00:24.587Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "0d3d080852480871",
+      "title": "Flights, oil exports disrupted as threats spread",
+      "excerpt": "Flight disruptions spread across the Middle East on Saturday as Iraq closed its airspace for 24 hours, Saudi Airlines cancelled…",
+      "fullText": "Flight disruptions spread across the Middle East on Saturday as Iraq closed its airspace for 24 hours, Saudi Airlines cancelled some Gulf flights, and Dubai reported delays and cancellations following the latest US-Israeli attacks on Iran.\n\nDubai International Airport, one of the world's busiest for international travel, said early on Saturday that some flights had been delayed or cancelled following the temporary partial closure of the United Arab Emirates' airspace \"amid evolving regional developments\".\n\nThe airport also said the partial closure of airspace had affected some flights at UAE's Al Maktoum International Airport and urged travellers to check their flight status with their airlines.\n\nThe UAE's General Civil Aviation Authority said it had activated operational response plans and was coordinating with airlines and airport operators to ensure air traffic safety.\n\nPrecautionary measures included flight delays, postponements and rerouting, it said, urging passengers to confirm their flight status before heading to airports.\n\nIraq's Civil Aviation Authority announced a 24-hour closure of its airspace to all flights, while Saudi Airlines cancelled flights to Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until Sunday morning.\n\nUAE airline Emirates said it had resumed check-ins for outbound flights from Dubai airports after an earlier suspension, while flydubai said some of its flights were affected and Qatar Airways said it was closely monitoring the situation in the region.\n\nBritish Airways said it is cancelling flights on Saturday to and from Tel Aviv, Amman, Dubai and Doha.\n\nGulf carriers, among the world's largest airlines, had been gradually restoring operations after the start of the US-Iran war in February 2026 disrupted global travel.\n\nThings are also starting to get bumpier on the marine front, with Oman's Sohar port telling ships to move to international waters and QatarEnergy saying it had suspended port operations and instructed all vessels, including oil and gas carriers, to immediately leave its Ras Laffan and Mesaieed Industrial City ports.\n\nThe moves by Oman and Qatar came after the Iran Revolutionary Guards Corp said oil tankers were prohibited from docking at oil terminals in the Gulf and the Gulf of Oman from 5pm Tehran time, warning that any terminal defying the order would be considered a legitimate target, Iranian state TV reported.\n\nThe US military also told shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz, people involved in oil and gas shipments through Hormuz have been cited as saying.\n\nThe US military advised against transit through the strait, saying it could not guarantee the safety of vessels or crews. (Reuters)\n\nEdited by Azam Khan",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T09:42:30.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883780-20270102.htm"
+    },
     {
       "id": "928e2f45b2d4d32a",
       "title": "Subsidised drugs' list hits 151 of 400 targeted",
@@ -775,17 +786,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883487-20261231.htm"
-    },
-    {
-      "id": "c86c7babbd52d4d4",
-      "title": "Guterres bids farewell to UN after 10 years in charge",
-      "excerpt": "UN Secretary-General Antonio Guterres bade farewell to UN staff and diplomats in New York on Wednesday as his 10-year tenure…",
-      "fullText": "UN Secretary-General Antonio Guterres bade farewell to UN staff and diplomats in New York on Wednesday as his 10-year tenure draws to a close.\n\nAmid applause and cheers from the crowd, Guterres made his way to a farewell ceremony at UN Headquarters in New York, where he thanked UN staff and diplomats for their dedication to the organisation.\n\nPortuguese Guterres laid a wreath at a memorial wall to pay tribute to UN personnel who lost their lives in the line of duty.\n\n\"The staff of the UN has demonstrated, in very difficult times, an enormous dedication, an enormous professionalism and an enormous competence,\" he said.\n\n\"Nothing that we were able to do during this period would have been possible without all the members of the staff of the UN,\" he added.\n\nLooking back on the financial difficulties faced by the organisation, Guterres said some UN staff members suffered as the body went through periods of extreme financial difficulties.\n\n\"We had to reduce some posts. And I know that there was an enormous anxiety in many of you,\" he said.\n\nIt was thanks to the dedication, understanding and additional efforts of UN staff that the organisation avoided financial collapse, he said.\n\nGuterres also thanked diplomats for their efforts to uphold multilateralism amid mounting challenges to international law.\n\n\"It was largely thanks to the work of the permanent representatives in the UN that the UN was able to fight and win the battle in favour of multilateralism,\" he said.\n\nGuterres wished UN Under-Secretary-General for Management Strategy, Policy and Compliance Catherine Pollard success as she prepares to assume the leadership of the organisation, saying that \"the UN will stay in good hands\".\n\nThe outgoing secretary-general said he would continue to perform his duties from Lisbon, Portugal, on Thursday, his final day in office, and remain committed to the values of the United Nations after leaving office.\n\n\"I can guarantee that the values I fought for as secretary-general will be the values I will be fighting for as a citizen of the world,\" he said.\n\nPollard was appointed caretaker UN secretary-general by the General Assembly for a two-month term beginning on January 1, 2027, following a recommendation from the Security Council, which failed to recommend a candidate to succeed Guterres. (Xinhua)\n\nEdited by Altis Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T01:02:33.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883476-20261231.htm"
     },
     {
       "id": "3a34aaaffbf95d25",
