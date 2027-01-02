@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T23:45:17.259Z",
-  "checkedAt": "2027-01-02T00:15:19.711Z",
+  "generatedAt": "2027-01-02T00:30:20.208Z",
+  "checkedAt": "2027-01-02T00:30:20.208Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "49f8848bee75dbc7",
+      "title": "Trump confirms strikes against Iran",
+      "excerpt": "US President Donald Trump announced heavy air strikes on Friday against Iran where explosions ripped through the capital Tehran and…",
+      "fullText": "US President Donald Trump announced heavy air strikes on Friday against Iran where explosions ripped through the capital Tehran and other cities, AFP journalists and local state media said.\n\nTrump posted on his Truth Social platform that Iran was being subjected to \"a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era\".\n\nTrump warned that if Iran follows through on frequent suggestions that it could retaliate by hitting regional energy facilities, then the \"IRANIAN INFRASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED\".\n\nAlso signalling that the assault was a return to major war, rather than the frequent precision strikes seen in recent months against individual Iranian sites, Trump described the Islamic Revolutionary Guard Corps -- the supreme leader's security force -- as a \"cancer\" that \"must be eradicated.\"\n\nHe cited \"Iran's increasingly brazen conduct,\" including alleged plots against US government officials, as justification.\n\nTrump's New Year's Day attack on Iran comes less than 48 hours before Democrats take control of Congress after a massive midterms election win in part based on Americans' anger at the Iran war.\n\nThe likely incoming Democratic speaker of the House of Representatives, Hakeem Jeffries, said the party would \"advance binding legislation to end the reckless and costly war of choice in Iran. Early. Next. Week.\"\n\nSeveral explosions were heard in central Tehran, according to an AFP journalist, with the blasts shaking the windows of buildings.\n\nThat came shortly after state media reported three blasts in Iran's second-largest city, Mashhad, in the northeast of the country.\n\nBlasts were also reported in Isfahan in the centre of the country.\n\nUS media reported Friday, citing senior officials, that US and Israeli forces had launched joint airstrikes against Iran.\n\nAir alert sirens were heard in Israel after the explosions in Iran.\n\nShortly before the explosions began, Iran's top security chief Mohsen Rezai posted on X: \"Know this, enemy: Any new aggression against Iran will mean facing a level of power and offensive capability that it has never experienced from the Islamic Republic of Iran's armed forces.\n\n\"The responsibility for an unprecedented global economic crisis will lie with you.\"\n\nState television reported that Iran's armed forces were \"firing at targets.\"\n\nThe war that Trump and Israel launched February 28 had settled into a stalemate with only sporadic attacks by either side in recent months.\n\nThe New York Times has reported that US administration officials have grown frustrated in recent weeks over Iranian attacks in the Strait of Hormuz and a lack of a response from Tehran over negotiations about ending the simmering 10-month conflict. (AFP)\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T00:18:44.000Z",
+      "source": "RTHK English — World",
+      "sourceFeed": "rthk-world",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883736-20270102.htm"
+    },
     {
       "id": "6ef40ce46ebc64a7",
       "title": "Leeds ease past Everton to go into top four",
@@ -753,17 +764,6 @@
       "source": "RTHK English — World",
       "sourceFeed": "rthk-world",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883446-20261231.htm"
-    },
-    {
-      "id": "47cfc06bc95b46ea",
-      "title": "German man charged with murder after building collapse",
-      "excerpt": "German police on Wednesday charged a man suspected of having caused a huge blast that destroyed a four-storey residential building…",
-      "fullText": "German police on Wednesday charged a man suspected of having caused a huge blast that destroyed a four-storey residential building this week with eight counts of murder.\n\nThe suspect, an unidentified 56-year-old man registered at the address of the demolished house, was found injured nearby.\n\nHe is being treated in hospital and is not fit for questioning, police said.\n\nThe building collapsed in Leverkusen, north of Cologne, after a pre-dawn explosion on Monday which sparked a massive rescue operation involving hundreds of firefighters and other emergency responders.\n\nFour people survived the disaster and eight people were killed.\n\n\"The accused is strongly suspected of having set a fire in his apartment in a manner yet to be determined... triggering an explosion which, according to current findings, caused the residential building to collapse,\" police said in a statement.\n\nPolice also charged the suspect with two counts of attempted murder, causing an explosion involving explosives that resulted in death, aggravated arson and arson resulting in death.\n\nPolice earlier searched the man's vehicle to secure evidence, seizing a mobile phone and tablet believed to belong to the suspect.\n\n\"In addition, investigators are currently reviewing video footage that reportedly shows the glow of a fire inside the building shortly before the collapse,\" an earlier police statement said.\n\nBild daily reported that the unnamed suspect may have sought revenge against his estranged wife and her new partner, both of whom were among those killed – but this was not confirmed and police did not mention a suspected motive. (AFP)\n\nEdited by Cecil Wong",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T23:10:55.000Z",
-      "source": "RTHK English — World",
-      "sourceFeed": "rthk-world",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883450-20261231.htm"
     },
     {
       "id": "d78862f5a2c454ef",
