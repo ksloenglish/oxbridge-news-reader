@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T05:15:15.036Z",
-  "checkedAt": "2027-01-02T05:15:15.036Z",
+  "generatedAt": "2027-01-02T05:30:24.240Z",
+  "checkedAt": "2027-01-02T05:30:24.240Z",
   "feeds": [
     {
       "id": "rthk-local",
@@ -94,6 +94,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "a7f59bec3024163e",
+      "title": "Bicycling worker killed by truck in Tsing Yi steelyard",
+      "excerpt": "A steelyard worker died on Saturday after being hit by a heavy goods vehicle in Tsing Yi while riding a…",
+      "fullText": "A steelyard worker died on Saturday after being hit by a heavy goods vehicle in Tsing Yi while riding a bicycle.\n\nPolice said the incident occurred around 8 am at a steel yard on Sai Tso Wan Road.\n\nThe 57-year-old man was declared dead at Yan Chai Hospital.\n\nA 48-year-old driver has been arrested on suspicion of dangerous driving causing death.\n\nEdited by Robert Kemp",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T05:11:58.000Z",
+      "source": "RTHK English — Local",
+      "sourceFeed": "rthk-local",
+      "link": "https://news.rthk.hk/rthk/en/component/k2/1883758-20270102.htm"
+    },
     {
       "id": "9dd3297e5ac27dfb",
       "title": "Workers suffer burns in Kwai Chung industrial accident",
@@ -577,17 +588,6 @@
       "source": "RTHK English — Local",
       "sourceFeed": "rthk-local",
       "link": "https://news.rthk.hk/rthk/en/component/k2/1883542-20261231.htm"
-    },
-    {
-      "id": "2dc47dccbaf0f748",
-      "title": "Lo Wai-kwok to chair new building maintenance council",
-      "excerpt": "The Development Bureau announced on Thursday that former engineering functional constituency lawmaker Lo Wai-kwok will chair the Building Maintenance Support…",
-      "fullText": "The Development Bureau announced on Thursday that former engineering functional constituency lawmaker Lo Wai-kwok will chair the Building Maintenance Support and Services Council's board of directors.\n\nThe council is a non-statutory company wholly owned by the Financial Secretary Incorporated created under the government’s building maintenance reforms.\n\nIt will help owners handle inspections, tendering and upkeep, with the aim of reducing bid-rigging risks and giving owners independent, reliable, efficient and robust professional support.\n\nAlongside Lo, the Chief Executive also approved the appointment of six official and nine non-official directors for a three-year term starting on Friday.\n\nThe official directors are the Secretary for Development, the Secretary for Home and Youth Affairs, the Secretary for Security, the Permanent Secretary for Development (Planning and Lands), the Director of Home Affairs and the Director of Buildings.\n\nThe non-official directors include lawmakers Chris Ip, Andrew Lam and Bill Tang, as well as Tony Wan, president of the Hong Kong Institute of Surveyors, and Stephen Tang of the Countryside Conservation Office.\n\nSecretary for Development Bernadette Linn described the council’s establishment as an important milestone in the government’s reform of the building-maintenance system and in strengthening support for owners and owners’ corporations.\n\n\"The first board brings together leaders from various sectors, including construction engineering, surveying, property management, law and district services, with rich professional knowledge and public service experience,\" she said in a statement.\n\nLinn has instructed the council to move quickly on practical work. It is to tender periodic contracts for building inspection consultants and begin contacting owners in about 1,800 existing smart tender cases who have not yet appointed contractors.\n\nThe council is also preparing three pre-qualification lists, covering building inspection consultants, supervision consultants and contractors.\n\nIt will start appointing building inspection consultants as soon as next month and conduct project tendering for owners within the first quarter.\n\nEdited by Aaron Tam",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T09:44:10.000Z",
-      "source": "RTHK English — Local",
-      "sourceFeed": "rthk-local",
-      "link": "https://news.rthk.hk/rthk/en/component/k2/1883547-20261231.htm"
     },
     {
       "id": "c08839ec204a2126",
